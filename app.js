@@ -103,7 +103,7 @@ function gruposEvo(a){
     const oks = e.p.resultados.filter(x=>x.estado==='OK' && x.segundos).map(x=>x.segundos).sort((x,y)=>x-y);
     const tot = oks.length, puesto = e.r.puesto;
     g.pts.push({c:e.c, cal, p:e.p, r:e.r, secs:e.r.segundos, puesto, tot, temp: cal?.temporada||'',
-      pct: tot>1 ? (tot-puesto)/(tot-1) : 1, podio: oks[Math.min(2, tot-1)], media: mediana(oks), cat: e.p.categoria});
+      pct: tot>1 ? (tot-puesto)/(tot-1) : 1, podio: oks[Math.min(2, tot-1)], media: mediana(oks), gan: oks[0], cat: e.p.categoria});
     if(e.s?.marca_seg && e.s.marca_piscina?.startsWith(String(e.c.piscina))) g.seeds = [...(g.seeds||[]), {secs:e.s.marca_seg, cal}];
   });
   return Object.values(G).map(g => {
@@ -125,7 +125,7 @@ function chartEvo(g, modo){
     [0,0.5,1].forEach(v=> svg += `<line x1="0" x2="${W}" y1="${y(v)}" y2="${y(v)}" class="grid"/><text x="0" y="${y(v)-3}" class="tag">${v===1?'primero':v===0.5?'mitad de la tabla':'último'}</text>`);
     svg += `<polyline points="${P.map((pt,i)=>`${xs[i]},${y(pt.pct)}`).join(' ')}" class="ln"/>`;
     P.forEach((pt,i)=> svg += `<circle cx="${xs[i]}" cy="${y(pt.pct)}" r="4.5" class="pt ${pt.puesto<=3?'gold':''}"/>${lbl(xs[i],i,`${pt.puesto}º/${pt.tot}`,y(pt.pct)-10,'val')}${lbl(xs[i],i,esc(fecha(pt.cal||{inicio:'2000-01-01',fin:'2000-01-01'})),H-14,'ax')}`);
-    return `<svg class="chart evo-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="Puesto en cada competición">${svg}</svg>`;
+    return `<svg class="chart evo-svg anim rank" viewBox="0 0 ${W} ${H}" role="img" aria-label="Puesto en cada competición">${svg}</svg>`;
   }
   const vals = P.flatMap(pt=>[pt.secs, pt.podio, pt.media]).concat(g.seed?[g.seed.secs]:[]).filter(v=>v!=null);
   const mn = Math.min(...vals), mx = Math.max(...vals), pad = (mx-mn)*.18 || 1;
@@ -145,6 +145,36 @@ function chartEvo(g, modo){
   return `<svg class="chart evo-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(P.map(pt=>fmt(pt.secs)).join(', '))}">${svg}</svg>
     <div class="legend"><span><i class="k ln"></i>Su tiempo</span><span><i class="k podio"></i>Podio</span><span><i class="k media"></i>Media de su categoría</span>${g.seed?'<span><i class="k seed"></i>Inscripción</span>':''}</div>`;
 }
+function chartLanes(g){
+  const P = g.pts.slice().reverse(), n = P.length, W=340, L=78, R=334, LH=40, H=12+n*LH+26;
+  const mx = Math.max(...P.map(pt=>Math.max(pt.secs-pt.gan, pt.media-pt.gan, 1))) * 1.1;
+  const x = v => L + Math.max(0,v)/mx*(R-L);
+  let svg = '';
+  P.forEach((pt,i)=>{ const y = 12 + i*LH, cy = y + (LH-8)/2, xs = x(pt.secs-pt.gan), best = pt===g.best;
+    svg += `<rect x="${L}" y="${y}" width="${R-L}" height="${LH-8}" rx="6" class="lane"/>
+      <line x1="${L}" x2="${R}" y1="${y+LH-4}" y2="${y+LH-4}" class="rope"/>
+      <line x1="${x(pt.podio-pt.gan)}" x2="${x(pt.podio-pt.gan)}" y1="${y+5}" y2="${y+LH-13}" class="mk podio"/>
+      <line x1="${x(pt.media-pt.gan)}" x2="${x(pt.media-pt.gan)}" y1="${y+5}" y2="${y+LH-13}" class="mk media"/>
+      <circle cx="${xs}" cy="${cy}" r="${best?8:7}" class="sw ${best?'gold':''}" style="--dx:${(L-xs).toFixed(1)}px;--d:${(i*0.18).toFixed(2)}s"/>
+      <text x="${L-8}" y="${y+13}" text-anchor="end" class="ax">${esc(fecha(pt.cal||{inicio:'2000-01-01',fin:'2000-01-01'}))}</text>
+      <text x="${L-8}" y="${y+27}" text-anchor="end" class="val fade" style="--d:${(i*0.18+0.5).toFixed(2)}s">${pt.secs===pt.gan?'Ganó':'+'+(pt.secs-pt.gan).toFixed(1).replace('.',',')+' s'}</text>`; });
+  svg += `<line x1="${L}" x2="${L}" y1="8" y2="${12+n*LH-4}" class="wall"/><text x="${L+4}" y="${H-6}" class="tag">pared: el ganador</text>`;
+  return `<svg class="chart evo-svg anim lanes" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(P.map(pt=>`${fecha(pt.cal||{inicio:'2000-01-01',fin:'2000-01-01'})}: a ${(pt.secs-pt.gan).toFixed(1)} segundos del ganador`).join('; '))}">${svg}</svg>
+    <div class="legend"><span><i class="k sw"></i>Su tiempo</span><span><i class="k podio"></i>Podio</span><span><i class="k mediav"></i>Media de su categoría</span></div>`;
+}
+function chartSteps(g){
+  const P = g.pts; if(P.length<2) return '';
+  const st = P.slice(1).map((pt,i)=>({l:`${fecha(P[i].cal)} → ${fecha(pt.cal)}`, v:pt.secs-P[i].secs}));
+  if(st.length>1) st.push({l:'Total', v:P.at(-1).secs-P[0].secs, tot:true});
+  const W=340, cx=190, BH=22, GAP=36, H=st.length*GAP+8, mv=Math.max(...st.map(x=>Math.abs(x.v)))||1, sc=v=>v/mv*136;
+  let svg = `<line x1="${cx}" x2="${cx}" y1="2" y2="${H-4}" class="grid"/>`;
+  st.forEach((x,i)=>{ const y=6+i*GAP+12, w=sc(x.v), bad=x.v>0, txt=(x.v<0?'−':'+')+Math.abs(x.v).toFixed(2).replace('.',',')+' s', dentro=Math.abs(w)>64;
+    svg += `<text x="0" y="${y-3}" class="ax ${x.tot?'strong':''}">${esc(x.l)}</text>
+      <rect x="${w<0?cx+w:cx}" y="${y+2}" width="${Math.max(2,Math.abs(w))}" height="${BH}" rx="5" class="bar ${bad?'bad':'ok'} ${x.tot?'tot':''}" style="transform-origin:${w<0?'right':'left'};--d:${(i*0.15).toFixed(2)}s"/>
+      <text x="${dentro?(w<0?cx-8:cx+8):(w<0?cx+w-6:cx+w+6)}" y="${y+18}" text-anchor="${w<0?'end':'start'}" class="${dentro?'inbar':'val'} fade" style="--d:${(i*0.15+0.4).toFixed(2)}s">${txt}</text>`; });
+  return `<p class="minihead">De una competición a la siguiente</p><svg class="chart evo-svg anim steps" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(st.map(x=>x.l+' '+x.v.toFixed(2)).join('; '))}">${svg}</svg>`;
+}
+
 function cardEvo(g, abierta){
   const P = g.pts, n = P.length, last = P[n-1], first = P[0];
   const modo = (S.evo ||= {})[g.k] || 't';
@@ -172,10 +202,11 @@ function cardEvo(g, abierta){
   }
   return `<details class="evo2" id="evo-${esc(g.k).replace(/[^a-zA-Z0-9]/g,'_')}" ${abierta?'open':''}>
     <summary><div class="evohead"><div><h3>${esc(g.nombre)}</h3><div class="s">Piscina de ${g.piscina} m. ${n===1?'Una competición':`${n} competiciones`}</div></div>
-      <div class="pb"><span>Mejor marca</span><b>${fmt(g.best.secs)}</b>${medal}</div></div></summary>
+      <div class="pb"><span>Mejor marca</span><b class="count" data-v="${g.best.secs}">${fmt(g.best.secs)}</b>${medal}</div></div></summary>
     ${resumen}
-    ${n>1 ? `<div class="seg" role="group" style="margin:14px 0 4px"><button data-evo="${esc(g.k)}|t" aria-pressed="${modo==='t'}">Tiempo</button><button data-evo="${esc(g.k)}|p" aria-pressed="${modo==='p'}">Puesto</button></div>` : ''}
-    ${chartEvo(g, n>1 ? modo : 't')}
+    ${n>1 ? `<div class="seg" role="group" style="margin:14px 0 4px"><button data-evo="${esc(g.k)}|t" aria-pressed="${modo==='t'}">Carriles</button><button data-evo="${esc(g.k)}|p" aria-pressed="${modo==='p'}">Puesto</button></div>` : ''}
+    ${n>1 && modo==='p' ? chartEvo(g,'p') : chartLanes(g)}
+    ${chartSteps(g)}
   </details>`;
 }
 
@@ -794,7 +825,22 @@ function route(){
   bind();
 }
 let io;
+// ---------- animaciones al aparecer en pantalla ----------
+const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const contar = el => { const v = +el.dataset.v, t0 = performance.now(), dur = 900;
+  const paso = t => { const k = Math.min(1,(t-t0)/dur), e = 1-Math.pow(1-k,3); el.textContent = fmt(Math.round(v*e*100)/100); if(k<1) requestAnimationFrame(paso); };
+  requestAnimationFrame(paso); };
+const obsAnim = 'IntersectionObserver' in window ? new IntersectionObserver(ents => ents.forEach(en => { if(!en.isIntersecting) return;
+  const el = en.target; obsAnim.unobserve(el); el.classList.add('go'); if(el.classList.contains('count')) contar(el); }), {threshold:0.35}) : null;
+function animar(raiz){
+  (raiz||document).querySelectorAll('.anim:not(.go), .count:not(.go)').forEach(el => {
+    if(quieto || !obsAnim){ el.classList.add('go'); return; }
+    if(el.classList.contains('count')) el.textContent = fmt(0);
+    obsAnim.observe(el);
+  });
+}
 function bind(){
+  animar();
   io?.disconnect();
   const t = $('#page [data-title]');
   if(t){ io = new IntersectionObserver(([en]) => $('#nav').classList.toggle('on', !en.isIntersecting && en.boundingClientRect.top<0), {rootMargin:'-50px 0px 0px 0px'}); io.observe(t); }
@@ -827,7 +873,7 @@ document.addEventListener('click', e => {
   const cf = e.target.closest('[data-cf]'); if(cf){ const [k,v] = cf.dataset.cf.split('|'); S.cf[k]=v; const y=scrollY; route(); scrollTo(0,y); return; }
   const ev = e.target.closest('[data-evo]'); if(ev){ e.preventDefault(); const k = ev.dataset.evo.slice(0,-2), m = ev.dataset.evo.slice(-1); (S.evo ||= {})[k] = m;
     const a = A.get(decodeURIComponent(location.hash.split('/')[2]||'')); const g = a && gruposEvo(a).find(x=>x.k===k);
-    if(g){ const el = ev.closest('details'); el.outerHTML = cardEvo(g, true); } return; }
+    if(g){ const el = ev.closest('details'), id = el.id; el.outerHTML = cardEvo(g, true); animar(document.getElementById(id)); } return; }
   const tm = e.target.closest('[data-tema]'); if(tm){ setTema(tm.dataset.tema); return; }
   if(e.target.closest('#gear')){ openTema(); return; }
   const p = e.target.closest('[data-prueba]');
