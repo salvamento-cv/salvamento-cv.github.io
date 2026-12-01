@@ -2,8 +2,8 @@ name: Robot de la FSSCV
 
 on:
   schedule:
-    - cron: "17 5 * * *"          # cada día a primera hora
-    - cron: "*/15 7-19 * * 6,0"   # sábados y domingos, cada 15 min (días de competición)
+    - cron: "17 5 * * *"          # revisión diaria completa (6:17 en invierno, hora de Madrid)
+    - cron: "*/15 6-20 * * *"     # cada 15 min: el robot solo consulta la federación si hoy hay competición y es su horario
   workflow_dispatch:               # botón "Run workflow" para lanzarlo a mano
 
 permissions:
@@ -25,7 +25,12 @@ jobs:
       - name: Instalar lector de PDF
         run: pip install pdfplumber==0.11.4
       - name: Revisar la web de la federación
-        run: python scripts/robot.py
+        run: |
+          if [ "${{ github.event.schedule }}" = "*/15 6-20 * * *" ]; then
+            python scripts/robot.py --modo directo
+          else
+            python scripts/robot.py --modo diario
+          fi
       - name: Regenerar los datos de la app
         run: python scripts/build_data.py datos data/data.js
       - name: Guardar cambios

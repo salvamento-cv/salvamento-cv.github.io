@@ -1,7 +1,10 @@
 """Robot de la app: recorre la web de la FSSCV, descarga los PDFs nuevos o cambiados,
 los lee con parser.py, comprueba que no se pierde ninguna fila y actualiza los datos.
 
-Uso: python scripts/robot.py [--max N] [--solo-recientes]
+Uso: python scripts/robot.py --modo diario|directo [--max N]
+  diario:  recorre la lista de competiciones de la federación (una vez al día).
+  directo: solo actúa si hoy hay competición y estamos en su horario; consulta únicamente esa competición.
+           Si no, termina sin hacer ninguna petición a la web de la federación.
 Se ejecuta en GitHub Actions (ver .github/workflows/robot.yml).
 Escribe datos/estado.json (qué PDF se procesó y su huella) y datos/robot-log.json (resumen de la última ejecución).
 """
@@ -9,7 +12,9 @@ import hashlib, html, json, re, sys, tempfile, time, unicodedata
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urljoin, urlparse
+from urllib.error import HTTPError
 from urllib.request import Request, urlopen
+from zoneinfo import ZoneInfo
 
 import pdfplumber
 
@@ -32,6 +37,23 @@ log = {"inicio": datetime.now(timezone.utc).isoformat(timespec="seconds"), "nuev
 def es_fsscv(url):
     h = urlparse(url).hostname or ""
     return urlparse(url).scheme == "https" and (h == "fsscv.es" or h.endswith(".fsscv.es"))
+
+
+def bajar_si_cambia(url, previo):
+    """Descarga solo si el archivo ha cambiado (ETag / Last-Modified). Devuelve (bytes|None, cabeceras)."""
+    if not es_fsscv(url):
+        raise ValueError(f"dominio no permitido: {url}")
+    h = {"User-Agent": UA}
+    if previo.get("etag"): h["If-None-Match"] = previo["etag"]
+    if previo.get("lm"): h["If-Modified-Since"] = previo["lm"]
+    time.sleep(PAUSA)
+    try:
+        with urlopen(Request(url, headers=h), timeout=60) as r:
+            return r.read(), {"etag": r.headers.get("ETag"), "lm": r.headers.get("Last-Modified")}
+    except HTTPError as e:
+        if e.code == 304:
+            return None, previo
+        raise
 
 
 def bajar(url, binario=False):
@@ -106,67 +128,110 @@ def slug(t):
 
 # ---------- proceso ----------
 def procesar(comp, cal_e, estado):
-    """Descarga los PDFs de una competición si han cambiado y regenera su JSON."""
+    """Comprueba si los PDFs de una competición han cambiado y, si es así, regenera su JSON."""
     docs = comp["docs"]
     if not ("Resultados" in docs or "Series" in docs):
-        return
+        return False
+    prev = estado.get(cal_e["id"], {})
+    http_prev = prev.get("http", {})
+    existe = (DATOS / f"{cal_e['id']}.json").exists()
+    contenidos, http_nuevo, cambios = {}, {}, False
+    for d in DOCS:
+        if d not in docs:
+            continue
+        mismo_url = prev.get("urls", {}).get(d) == docs[d]
+        b, cab = bajar_si_cambia(docs[d], http_prev.get(d, {}) if (mismo_url and existe) else {})
+        http_nuevo[d] = cab
+        if b is not None:
+            contenidos[d] = b
+            if prev.get("huellas", {}).get(d) != huella(b):
+                cambios = True
+    if not cambios and existe:
+        estado.setdefault(cal_e["id"], {})["http"] = http_nuevo
+        log["sin_cambios"] += 1
+        return False
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
-        cambios, huellas = False, {}
         for d in DOCS:
             if d not in docs:
                 continue
-            b = bajar(docs[d], binario=True)
-            huellas[d] = huella(b)
-            if estado.get(cal_e["id"], {}).get("huellas", {}).get(d) != huellas[d]:
-                cambios = True
+            b = contenidos.get(d) or bajar(docs[d], binario=True)  # el resto, solo si algo cambió
+            contenidos[d] = b
             (tmp / d.lower()).mkdir()
             (tmp / d.lower() / Path(urlparse(docs[d]).path).name).write_bytes(b)
-        if not cambios and (DATOS / f"{cal_e['id']}.json").exists():
-            log["sin_cambios"] += 1
-            return
+        huellas = {d: huella(b) for d, b in contenidos.items()}
+        base = {"huellas": huellas, "http": http_nuevo, "urls": dict(docs)}
         data = P.build(tmp)
         leidas = sum(len(p["resultados"]) for p in data["pruebas"])
         res_pdf = next((tmp / "resultados").glob("*.pdf"), None) if (tmp / "resultados").exists() else None
         esperadas = filas_pdf(res_pdf) if res_pdf else 0
         if res_pdf and (esperadas == 0 or leidas != esperadas):
-            estado[cal_e["id"]] = {"huellas": huellas, "estado": "pendiente", "motivo": f"filas PDF {esperadas}, leídas {leidas}"}
+            estado[cal_e["id"]] = {**base, "estado": "pendiente", "motivo": f"filas PDF {esperadas}, leídas {leidas}"}
             log["pendientes"].append({"id": cal_e["id"], "titulo": cal_e["titulo"], "motivo": estado[cal_e["id"]]["motivo"]})
-            return
+            return True
         if data.get("piscina") is None:
             data["piscina"] = 25
         (DATOS / f"{cal_e['id']}.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
-        estado[cal_e["id"]] = {"huellas": huellas, "estado": "ok", "resultados": leidas,
+        estado[cal_e["id"]] = {**base, "estado": "ok", "resultados": leidas,
                                "fecha_proceso": datetime.now(timezone.utc).isoformat(timespec="seconds")}
         log["procesadas"].append({"id": cal_e["id"], "titulo": cal_e["titulo"], "resultados": leidas})
+        return True
+
+
+def en_horario(e, ahora):
+    """¿Hoy es día de esta competición y estamos entre 1 h antes del inicio y 2 h después del final?"""
+    hoy = ahora.strftime("%Y-%m-%d")
+    if not (e.get("inicio", "") <= hoy <= e.get("fin", e.get("inicio", ""))):
+        return False
+    hs = re.findall(r"(\d{1,2}):(\d{2})", e.get("horario") or "")
+    ini = int(hs[0][0]) * 60 + int(hs[0][1]) if hs else 8 * 60
+    fin = int(hs[-1][0]) * 60 + int(hs[-1][1]) if len(hs) > 1 else 21 * 60
+    m = ahora.hour * 60 + ahora.minute
+    return ini - 60 <= m <= fin + 120
+
+
+def actualizar(url, cal, por_url, estado):
+    comp = leer_competicion(url, bajar(url))
+    e = por_url.get(url)
+    if not e:
+        fid = comp["fecha"] or datetime.now().strftime("%Y-%m-%d")
+        y, mth = int(fid[:4]), int(fid[5:7])
+        temp = f"{y}/{str(y+1)[2:]}" if mth >= 9 else f"{y-1}/{str(y)[2:]}"
+        e = {"id": f"{fid}-{slug(comp['titulo'])}", "temporada": temp, "inicio": fid, "fin": fid, "horario": "",
+             "titulo": comp["titulo"], "categorias": "", "lugar": "", "url": url, "cartel": comp["cartel"]}
+        cal.append(e); por_url[url] = e
+        log["nuevas"].append({"id": e["id"], "titulo": e["titulo"]})
+    if comp["docs"]:
+        e["docs"] = {**e.get("docs", {}), **comp["docs"]}
+    if not e.get("cartel") and comp["cartel"]:
+        e["cartel"] = comp["cartel"]
+    return procesar(comp, e, estado)
 
 
 def main():
+    modo = sys.argv[sys.argv.index("--modo") + 1] if "--modo" in sys.argv else "diario"
     maximo = int(sys.argv[sys.argv.index("--max") + 1]) if "--max" in sys.argv else 999
     cal_p, est_p = DATOS / "calendario.json", DATOS / "estado.json"
     cal = json.loads(cal_p.read_text(encoding="utf-8"))
     estado = json.loads(est_p.read_text(encoding="utf-8")) if est_p.exists() else {}
     por_url = {e["url"]: e for e in cal}
+    log["modo"] = modo
 
-    urls = enlaces_competiciones(bajar(LISTADO))
-    log["competiciones_en_web"] = len(urls)
-    for url in urls[:maximo]:
+    if modo == "directo":
+        ahora = datetime.now(ZoneInfo("Europe/Madrid"))
+        hoy = [e for e in cal if en_horario(e, ahora)]
+        if not hoy:
+            print("Hoy no hay competición en horario: no se consulta la web de la federación.")
+            return
+        urls = [e["url"] for e in hoy]
+    else:
+        urls = enlaces_competiciones(bajar(LISTADO))[:maximo]
+    log["competiciones_revisadas"] = len(urls)
+
+    algo = False
+    for url in urls:
         try:
-            comp = leer_competicion(url, bajar(url))
-            e = por_url.get(url)
-            if not e:
-                fid = comp["fecha"] or datetime.now().strftime("%Y-%m-%d")
-                y, mth = int(fid[:4]), int(fid[5:7])
-                temp = f"{y}/{str(y+1)[2:]}" if mth >= 9 else f"{y-1}/{str(y)[2:]}"
-                e = {"id": f"{fid}-{slug(comp['titulo'])}", "temporada": temp, "inicio": fid, "fin": fid, "horario": "",
-                     "titulo": comp["titulo"], "categorias": "", "lugar": "", "url": url, "cartel": comp["cartel"]}
-                cal.append(e); por_url[url] = e
-                log["nuevas"].append({"id": e["id"], "titulo": e["titulo"]})
-            if comp["docs"]:
-                e["docs"] = {**e.get("docs", {}), **comp["docs"]}
-            if not e.get("cartel") and comp["cartel"]:
-                e["cartel"] = comp["cartel"]
-            procesar(comp, e, estado)
+            algo = actualizar(url, cal, por_url, estado) or algo
         except Exception as ex:  # una competición rota no para al resto
             log["errores"].append({"url": url, "error": f"{type(ex).__name__}: {ex}"[:300]})
 
@@ -174,7 +239,9 @@ def main():
     cal_p.write_text(json.dumps(cal, ensure_ascii=False, indent=1), encoding="utf-8")
     est_p.write_text(json.dumps(estado, ensure_ascii=False, indent=1), encoding="utf-8")
     log["fin"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
-    (DATOS / "robot-log.json").write_text(json.dumps(log, ensure_ascii=False, indent=1), encoding="utf-8")
+    # el informe se guarda en la revisión diaria o cuando hay novedades, para no crear cambios cada 15 minutos
+    if modo == "diario" or algo or log["errores"] or log["nuevas"]:
+        (DATOS / "robot-log.json").write_text(json.dumps(log, ensure_ascii=False, indent=1), encoding="utf-8")
     print(json.dumps({k: (len(v) if isinstance(v, list) else v) for k, v in log.items()}, ensure_ascii=False))
 
 
