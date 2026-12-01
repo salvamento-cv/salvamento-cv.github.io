@@ -1,0 +1,195 @@
+"""Lector de PDFs de competiciones FSSCV/RFESS -> JSON.
+
+Uso: python parser.py <carpeta_competicion> <salida.json>
+La carpeta contiene subcarpetas circular/, dorsales/, series/, resultados/ (un PDF en cada una).
+"""
+import json, re, sys, unicodedata
+from pathlib import Path
+import pdfplumber
+
+TIME = r"\d{2}:\d{2}:\d{2}"
+STATUS = r"Baja|Descalificado|No presentado|Retirado|DNS|DSQ"
+UP = r"A-ZÁÉÍÓÚÜÑÀÈÌÒÙÇÏ"
+NAME = rf"[{UP}][{UP}'´`.\- ]*,\s*[{UP}][{UP}'´`.\- ]*"   # APELLIDOS, NOMBRE en mayúsculas
+CLUB = r"[A-ZÁÉÍÓÚ][a-záéíóúàèòçñü].*?"
+
+EVENT_RE = re.compile(r"^(?:\d+x)?\d+(?:,\d+)? ?m\.? .+\b(femenin[ao]|masculin[ao]|mixt[ao]|absolut[ao]|benjam[ií]n|alev[ií]n|infantil|cadete|juvenil|junior|m[aá]ster)$", re.I)
+IND_RES = re.compile(rf"^(\d+) ({NAME}) (\d{{4}}) ({CLUB}) ({TIME}|{STATUS})(?: (\d+))?$")
+REL_RES = re.compile(rf"^(\d+) ({NAME}) ({CLUB}) \(([^)]+)\) ({TIME}|{STATUS})(?: (\d+))?$")
+MEMBER = re.compile(rf"^({NAME})$")
+IND_SER = re.compile(rf"^(\d+) ({NAME}) (\d{{4}}) ({CLUB})(?: ({TIME}) (\d+[A-Z]))?$")
+REL_SER = re.compile(rf"^(\d+) ({CLUB}) \(([^)]+)\)(?: ({TIME}) (\d+[A-Z]))?$")
+DORSAL = re.compile(rf"^(\d+) ({NAME}) (\d{{4}}) ({CLUB})$")
+POOL = re.compile(r"^(\d{1,2} \w+ \d{4}) \(Piscina/Pool: (\d+) M\)")
+TIMING = re.compile(r"^(\d{1,2}:\d{2}) (\d{2}) (.+?) (\d{2}) \d{2}:\d{2}")
+
+
+def text_lines(pdf):
+    with pdfplumber.open(pdf) as p:
+        for pg in p.pages:
+            yield from (l.strip() for l in (pg.extract_text() or "").splitlines())
+
+
+def norm(s):
+    s = unicodedata.normalize("NFD", s.upper())
+    s = "".join(c for c in s if unicodedata.category(c) != "Mn")
+    return re.sub(r"\s+", " ", re.sub(r"\s*,\s*", ", ", s)).strip()
+
+
+def clean_name(s):
+    return re.sub(r"\s+,", ",", re.sub(r"\s+", " ", s)).strip()
+
+
+def athlete_id(name, year):
+    return f"{norm(clean_name(name))}|{year}"
+
+
+def secs(t):
+    m, s, c = (int(x) for x in t.split(":"))
+    return round(m * 60 + s + c / 100, 2)
+
+
+def clean_event(name):
+    words = name.split()
+    out = [w for i, w in enumerate(words) if i == 0 or w.lower() != words[i - 1].lower()]
+    return " ".join(out).lower()  # mismo formato en todas las competiciones
+
+
+def event_meta(name):
+    n = name.lower()
+    cat = next((c for c, k in [("benjamín","benjam"), ("alevín","alev"), ("infantil","infantil"), ("cadete","cadete"), ("juvenil","juvenil"), ("junior","junior"), ("absoluto","absolut"), ("máster","máster")] if k in n), None)
+    sexo = "F" if "femenin" in n else "M" if "masculin" in n else "X"
+    sexo = "X" if "mixt" in n else sexo
+    return {"categoria": cat, "sexo": sexo, "relevo": bool(re.match(r"^\d+x", n))}
+
+
+def header(pdf):
+    lines = list(text_lines(pdf))
+    for i, l in enumerate(lines):
+        m = POOL.match(l)
+        if m:
+            return {"nombre": lines[i - 2], "lugar": lines[i - 1], "fecha": m.group(1), "piscina": int(m.group(2))}
+    return {}
+
+
+def parse_results(pdf):
+    events, cur, last = [], None, None
+    for l in text_lines(pdf):
+        if EVENT_RE.match(l):
+            name = clean_event(l)
+            if not cur or cur["nombre"] != name:
+                cur = {"nombre": name, **event_meta(name), "resultados": []}
+                events.append(cur)
+            last = None
+            continue
+        if not cur:
+            continue
+        m = IND_RES.match(l)
+        if m and not cur["relevo"]:
+            pos, name, year, club, t, pts = m.groups()
+            r = {"puesto": int(pos), "nombre": clean_name(name), "anio": int(year), "club": club.strip(), "id": athlete_id(name, year)}
+            add_time(r, t, pts)
+            cur["resultados"].append(r)
+            continue
+        m = REL_RES.match(l)
+        if m and cur["relevo"]:
+            pos, name, club, cat, t, pts = m.groups()
+            last = {"puesto": int(pos), "club": club.strip(), "equipo": cat, "integrantes": [clean_name(name)]}
+            add_time(last, t, pts)
+            cur["resultados"].append(last)
+            continue
+        m = MEMBER.match(l)
+        if m and last is not None and len(last["integrantes"]) < 4:
+            last["integrantes"].append(clean_name(m.group(1)))
+    return events
+
+
+def add_time(r, t, pts):
+    if re.match(TIME, t):
+        r["tiempo"], r["segundos"], r["estado"] = t, secs(t), "OK"
+        r["puntos"] = int(pts) if pts else 0
+    else:
+        r["tiempo"], r["segundos"], r["estado"], r["puntos"] = None, None, t, 0
+        if pts and t == "Descalificado":
+            r["codigo"] = pts
+
+
+def parse_series(pdf):
+    events, cur, serie = {}, None, None
+    for l in text_lines(pdf):
+        if EVENT_RE.match(l):
+            cur = events.setdefault(clean_event(l), [])
+            continue
+        m = re.match(r"^Serie: (\d+)", l)
+        if m:
+            serie = int(m.group(1))
+            continue
+        if cur is None or serie is None:
+            continue
+        m = IND_SER.match(l)
+        if m:
+            calle, name, year, club, t, piscina = m.groups()
+            cur.append({"serie": serie, "calle": int(calle), "nombre": clean_name(name), "anio": int(year),
+                        "club": club.strip(), "id": athlete_id(name, year),
+                        "marca": t, "marca_seg": secs(t) if t else None, "marca_piscina": piscina})
+            continue
+        m = REL_SER.match(l)
+        if m:
+            calle, club, cat, t, piscina = m.groups()
+            cur.append({"serie": serie, "calle": int(calle), "club": club.strip(), "equipo": cat,
+                        "marca": t, "marca_seg": secs(t) if t else None, "marca_piscina": piscina})
+    return events
+
+
+def parse_dorsales(pdf):
+    out = []
+    for l in text_lines(pdf):
+        m = DORSAL.match(l)
+        if m:
+            d, name, year, club = m.groups()
+            out.append({"dorsal": int(d), "nombre": clean_name(name), "anio": int(year), "club": club.strip(), "id": athlete_id(name, year)})
+    return out
+
+
+def parse_timing(pdf):
+    """Horario estimado de cada prueba, en orden. Ignora filas que no son pruebas
+    (calentamiento, desmontar obstáculos) y duplica las filas 'femenino y masculino'."""
+    horas = []
+    for l in text_lines(pdf):
+        m = re.match(r"^(\d{1,2}:\d{2}) \d{2} ((?:\d+x)?\d+(?:,\d+)? ?m\b.*)", l, re.I)
+        if m:
+            horas.append(m.group(1))
+            if re.search(r"femenino y masculin", m.group(2), re.I):
+                horas.append(m.group(1))
+    return {i: h for i, h in enumerate(horas, 1)}
+
+
+def first_pdf(folder, sub):
+    files = sorted((folder / sub).glob("*.pdf")) if (folder / sub).exists() else []
+    return files[0] if files else None
+
+
+def build(folder):
+    folder = Path(folder)
+    res_pdf, ser_pdf = first_pdf(folder, "resultados"), first_pdf(folder, "series")
+    dor_pdf, cir_pdf = first_pdf(folder, "dorsales"), first_pdf(folder, "circular")
+    comp = header(res_pdf or ser_pdf or dor_pdf)
+    results = parse_results(res_pdf) if res_pdf else []
+    series = parse_series(ser_pdf) if ser_pdf else {}
+    timing = parse_timing(cir_pdf) if cir_pdf else {}
+    names = [e["nombre"] for e in results] or list(series)
+    pruebas = []
+    for i, name in enumerate(names, 1):
+        ev = next((e for e in results if e["nombre"] == name), {"nombre": name, **event_meta(name), "resultados": []})
+        pruebas.append({"num": i, **ev, "hora": timing.get(i), "series": series.get(name, [])})
+    comp["pruebas"] = pruebas
+    comp["dorsales"] = parse_dorsales(dor_pdf) if dor_pdf else []
+    return comp
+
+
+if __name__ == "__main__":
+    data = build(sys.argv[1])
+    Path(sys.argv[2]).write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+    n_res = sum(len(p["resultados"]) for p in data["pruebas"])
+    n_ser = sum(len(p["series"]) for p in data["pruebas"])
+    print(f"{data.get('nombre')} | {len(data['pruebas'])} pruebas | {n_res} resultados | {n_ser} en series | {len(data['dorsales'])} dorsales")
