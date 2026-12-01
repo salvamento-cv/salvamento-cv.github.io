@@ -59,6 +59,7 @@ const I = {
   star:'<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="m12 3.5 2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z"/></svg>',
   search:'<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg>',
   doc:'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M6 2.5h8l4.5 4.5v14.5H6z"/><path d="M14 2.5V7h4.5"/></svg>',
+  club:'<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 19c.8-3.2 3.1-5 6-5s5.2 1.8 6 5"/><circle cx="17" cy="9" r="2.6"/><path d="M16.5 14.2c2.4.2 4 1.8 4.5 4.3"/></svg>',
   trophy:'<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M8.5 20h7M10 17h4v3h-4z"/></svg>',
   gear:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1" stroke-linecap="round"/></svg>',
   ext:'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>'
@@ -571,14 +572,73 @@ function vRanking(){
   return h;
 }
 
+// ---------- clubes ----------
+const tempOf = c => calOf(c.id)?.temporada || '';
+function statsClubes(temp){
+  const M = new Map();
+  const get = k => { if(!M.has(k)) M.set(k,{club:k, pts:0, dep:new Set(), comps:new Set(), oros:0}); return M.get(k); };
+  D.competiciones.forEach(c => { if(temp!=='todas' && tempOf(c)!==temp) return;
+    c.dorsales.forEach(d => { const x=get(d.club); x.dep.add(d.id); x.comps.add(c.id); });
+    c.pruebas.forEach(p => p.resultados.forEach(r => { const x=get(r.club); x.pts += r.puntos||0; x.comps.add(c.id); if(r.estado==='OK' && r.puesto===1) x.oros++; if(r.id) x.dep.add(r.id); }));
+  });
+  return [...M.values()];
+}
+function vClubes(){
+  const temps = [...new Set(D.competiciones.map(tempOf).filter(Boolean))].sort().reverse();
+  const T = S.cl ||= {temp: temps[0] || 'todas', orden:'pts', q:''};
+  if(T.temp!=='todas' && !temps.includes(T.temp)) T.temp = temps[0] || 'todas';
+  let xs = statsClubes(T.temp);
+  const w = norm(T.q).split(' ').filter(Boolean);
+  if(w.length) xs = xs.filter(x => w.every(t => norm(x.club).includes(t)));
+  xs.sort((a,b) => T.orden==='pts' ? b.pts-a.pts : T.orden==='dep' ? b.dep.size-a.dep.size : a.club.localeCompare(b.club,'es'));
+  const total = statsClubes(T.temp).length;
+  let h = `<h1 class="lt" data-title="Clubes">Clubes<small>${total} clubes con resultados${T.temp==='todas'?'':` en la temporada ${T.temp}`}</small></h1>
+    <div class="search">${I.search}<input id="clq" type="search" placeholder="Buscar club" value="${esc(T.q)}" autocomplete="off" aria-label="Buscar club"></div>
+    <div class="fchips">${[...temps,'todas'].map(t=>`<button data-cl="temp|${t}" aria-pressed="${T.temp===t}">${t==='todas'?'Todas las temporadas':'Temporada '+t}</button>`).join('')}</div>
+    <div class="seg" role="group" aria-label="Ordenar"><button data-cl="orden|pts" aria-pressed="${T.orden==='pts'}">Puntos</button><button data-cl="orden|dep" aria-pressed="${T.orden==='dep'}">Deportistas</button><button data-cl="orden|az" aria-pressed="${T.orden==='az'}">A-Z</button></div>
+    <div id="clres">${listaClubes(xs, T)}</div>`;
+  return h;
+}
+function listaClubes(xs, T){
+  if(!xs.length) return `<div class="empty"><b>Ningún club coincide</b>Prueba con otra palabra del nombre.</div>`;
+  return `<div class="group">` + xs.map((x,i)=>`<a class="cell" href="#/club/${encodeURIComponent(x.club)}">${T.orden!=='az'?posCell({estado:'OK',puesto:i+1}):''}
+    <div class="main"><div class="t wrap">${esc(x.club)}</div><div class="s">${x.dep.size} deportistas, ${x.comps.size} ${x.comps.size===1?'competición':'competiciones'}${x.oros?`, ${x.oros} ${x.oros===1?'victoria':'victorias'}`:''}</div></div>
+    <span class="tc"><span class="time" style="font-size:17px">${x.pts}</span><span class="s">puntos</span></span>${I.chev}</a>`).join('') + `</div>`;
+}
+function depClub(club, filtro){
+  const A2 = [...A.values()].filter(a=>a.club===club).map(a => {
+    const ok = a.entradas.filter(e=>e.r?.estado==='OK');
+    const ult = a.entradas.slice().sort((x,y)=>(calOf(y.c.id)?.inicio||'').localeCompare(calOf(x.c.id)?.inicio||''))[0];
+    return {a, cat: ult?.p.categoria || '', sx: a.entradas.some(e=>/masculin/i.test(e.p.nombre)) ? 'M' : a.entradas.some(e=>/femenin/i.test(e.p.nombre)) ? 'F' : '',
+      pts: ok.reduce((t,e)=>t+(e.r.puntos||0),0) + a.relevos.reduce((t,x)=>t+(x.r.puntos||0),0), pruebas: ok.length};
+  });
+  return A2;
+}
+
 function vClubHome(club){
   const miembros = [...A.values()].filter(a=>a.club===club).sort((x,y)=>x.nombre.localeCompare(y.nombre,'es'));
   const T = todas().filter(x=>x.r.club===club);
   const compsC = D.competiciones.filter(c=>c.dorsales.some(d=>d.club===club)).sort((x,y)=>calOf(y.id).inicio.localeCompare(calOf(x.id).inicio));
   const mode = S.chMode || 'marcas';
   let h = `<h1 class="lt" data-title="${esc(club)}">${esc(club)}<small>${miembros.length} deportistas, ${compsC.length} ${compsC.length===1?'competición':'competiciones'} en la app</small></h1>
-    <div class="seg" role="group"><button data-chm="marcas" aria-pressed="${mode==='marcas'}">Mejores marcas</button><button data-chm="dep" aria-pressed="${mode==='dep'}">Deportistas</button><button data-chm="comp" aria-pressed="${mode==='comp'}">Competiciones</button></div>`;
-  if(mode==='dep') return h + `<div class="group">` + miembros.map(a=>`<a class="cell ${isFollow(a.id)?'hl':''}" href="#/d/${encodeURIComponent(a.id)}"><div class="avatar" style="${avatarStyle(a.nombre)};width:36px;height:36px;font-size:14px;margin:0;box-shadow:none">${esc(initials(a.nombre))}</div><div class="main"><div class="t">${esc(person(a.nombre).full)}</div><div class="s">${a.anio}</div></div>${I.chev}</a>`).join('') + `</div>`;
+    <div class="seg" role="group"><button data-chm="marcas" aria-pressed="${mode==='marcas'}">Marcas</button><button data-chm="dep" aria-pressed="${mode==='dep'}">Deportistas</button><button data-chm="comp" aria-pressed="${mode==='comp'}">Competiciones</button></div>`;
+  if(mode==='dep'){
+    const F = S.cf ||= {cat:'todas', sx:'todos', orden:'nombre'};
+    let xs = depClub(club);
+    const cats = [...new Set(xs.map(x=>x.cat).filter(Boolean))].sort((a,b)=>CATORD.indexOf(a)-CATORD.indexOf(b));
+    if(F.cat!=='todas' && !cats.includes(F.cat)) F.cat='todas';
+    xs = xs.filter(x => (F.cat==='todas' || x.cat===F.cat) && (F.sx==='todos' || x.sx===F.sx));
+    xs.sort((a,b) => F.orden==='pts' ? b.pts-a.pts : F.orden==='pruebas' ? b.pruebas-a.pruebas : a.a.nombre.localeCompare(b.a.nombre,'es'));
+    h += `${cats.length>1?`<div class="fchips">${['todas',...cats].map(c=>`<button data-cf="cat|${c}" aria-pressed="${F.cat===c}">${c==='todas'?'Todas':catTxt(c)}</button>`).join('')}</div>`:''}
+      <div class="fchips">${[['todos','Todos'],['F','Chicas'],['M','Chicos']].map(([k,l])=>`<button data-cf="sx|${k}" aria-pressed="${F.sx===k}">${l}</button>`).join('')}</div>
+      <div class="seg" role="group" aria-label="Ordenar"><button data-cf="orden|nombre" aria-pressed="${F.orden==='nombre'}">Nombre</button><button data-cf="orden|pts" aria-pressed="${F.orden==='pts'}">Puntos</button><button data-cf="orden|pruebas" aria-pressed="${F.orden==='pruebas'}">Pruebas</button></div>
+      <p class="hint">${xs.length} deportistas. La categoría es la de su última competición.</p>`;
+    if(!xs.length) return h + `<div class="empty"><b>Nadie con estos filtros</b></div>`;
+    return h + `<div class="group">` + xs.map(x=>`<a class="cell ${isFollow(x.a.id)?'hl':''}" href="#/d/${encodeURIComponent(x.a.id)}"><div class="avatar" style="${avatarStyle(x.a.nombre)};width:36px;height:36px;font-size:14px;margin:0;box-shadow:none">${esc(initials(x.a.nombre))}</div>
+      <div class="main"><div class="t">${esc(person(x.a.nombre).full)}</div><div class="s">${catTxt(x.cat)}, ${x.a.anio}. ${x.pruebas} ${x.pruebas===1?'prueba':'pruebas'}</div></div>
+      <span class="tc"><span class="time" style="font-size:17px">${x.pts}</span><span class="s">puntos</span></span>${I.chev}</a>`).join('') + `</div>`;
+  }
+  if(false) return h + `<div class="group">` + miembros.map(a=>`<a class="cell ${isFollow(a.id)?'hl':''}" href="#/d/${encodeURIComponent(a.id)}"><div class="avatar" style="${avatarStyle(a.nombre)};width:36px;height:36px;font-size:14px;margin:0;box-shadow:none">${esc(initials(a.nombre))}</div><div class="main"><div class="t">${esc(person(a.nombre).full)}</div><div class="s">${a.anio}</div></div>${I.chev}</a>`).join('') + `</div>`;
   if(mode==='comp') return h + `<div class="group">` + compsC.map(c=>{ const e=calOf(c.id); return `<a class="cell" href="#/c/${c.id}/club/${encodeURIComponent(club)}"><div class="main"><div class="dateb">${fecha(e)}</div><div class="t wrap">${esc(e.titulo)}</div><div class="s">${esc(e.lugar)}</div></div>${I.chev}</a>`; }).join('') + `</div>`;
   const grupos = {};
   T.forEach(x => { (grupos[`${x.p.categoria}|${sexo(x.p.nombre)}`] ||= []).push(x); });
@@ -626,7 +686,8 @@ function route(){
   else if(r==='d'){ html = vFicha(x); back = 'history'; tab = isFollow(x)?'sig':null; }
   else if(r==='siguiendo'){ html = vSiguiendo(); tab='sig'; }
   else if(r==='ranking'){ html = vRanking(); tab='rk'; }
-  else if(r==='club'){ html = vClubHome(x); back = 'history'; tab=null; }
+  else if(r==='clubes'){ html = vClubes(); tab='cl'; }
+  else if(r==='club'){ html = vClubHome(x); back = 'history'; tab='cl'; }
   else if(r==='cmp'){ html = vComparar(x, y); back = 'history'; tab=null; }
   else if(r==='buscar'){ html = vBuscar(); tab='bus'; }
   else { html = vHome(); tab='home'; }
@@ -635,7 +696,7 @@ function route(){
   pg.innerHTML = html + `<p class="foot">App no oficial, sin relación con la FSSCV ni la RFESS. Datos de los documentos públicos de fsscv.es. Dirección oficial de esta app: salvamento-cv.github.io. Nunca pide datos personales ni pagos.</p>`;
   $('#backSlot').innerHTML = back ? `<button class="back" id="backBtn" aria-label="Atrás">${I.back}</button>` : '';
   $('#backBtn')?.addEventListener('click', () => back==='history' && history.length>1 ? history.back() : (location.hash = back==='history' ? '#/' : back));
-  $('#tabs').innerHTML = [['home','#/','Competiciones',I.cal],['sig','#/siguiendo','Siguiendo',I.star],['rk','#/ranking','Ranking',I.trophy],['bus','#/buscar','Buscar',I.search]]
+  $('#tabs').innerHTML = [['home','#/','Competiciones',I.cal],['sig','#/siguiendo','Siguiendo',I.star],['cl','#/clubes','Clubes',I.club],['rk','#/ranking','Ranking',I.trophy],['bus','#/buscar','Buscar',I.search]]
     .map(([k,href,l,ic])=>`<a href="${href}" ${tab===k?'aria-current="page"':''}>${ic}${l}</a>`).join('');
   const titled = pg.querySelector('[data-title]');
   $('#navTitle').textContent = titled?.dataset.title || '';
@@ -652,6 +713,10 @@ function bind(){
     cq.oninput = () => { const w = norm(cq.value).split(' ').filter(Boolean); if(norm(cq.value).length<2){ $('#cres').innerHTML='<p class="hint">Escribe un nombre o un apellido.</p>'; return; }
       const xs = [...A.values()].filter(a=>a.id!==id1 && w.every(t=>norm(a.nombre+' '+a.club).includes(t))).slice(0,30);
       $('#cres').innerHTML = xs.length ? `<div class="group">${xs.map(a=>`<a class="cell" href="#/cmp/${encodeURIComponent(id1)}/${encodeURIComponent(a.id)}"><div class="main"><div class="t">${esc(person(a.nombre).full)}</div><div class="s">${esc(a.club)}, ${a.anio}</div></div>${I.chev}</a>`).join('')}</div>` : '<div class="empty"><b>Sin coincidencias</b></div>'; }; }
+  const clq = $('#clq'); if(clq){ clq.oninput = () => { S.cl.q = clq.value; let xs = statsClubes(S.cl.temp); const w = norm(clq.value).split(' ').filter(Boolean);
+    if(w.length) xs = xs.filter(x => w.every(t => norm(x.club).includes(t)));
+    xs.sort((a,b) => S.cl.orden==='pts' ? b.pts-a.pts : S.cl.orden==='dep' ? b.dep.size-a.dep.size : a.club.localeCompare(b.club,'es'));
+    $('#clres').innerHTML = listaClubes(xs, S.cl); }; }
   const dq = $('#dq'); if(dq){ dq.oninput = () => { S.dq = dq.value; const c = compOf(location.hash.split('/')[2]); $('#dres').innerHTML = dorsalList(c, dq.value); }; }
   const q = $('#q');
   if(q){ const solo = !!q.closest('.page') && location.hash.includes('siguiendo');
@@ -667,6 +732,8 @@ document.addEventListener('click', e => {
   const se = e.target.closest('[data-season]'); if(se){ shareSeason(se.dataset.season); return; }
   const rk = e.target.closest('[data-rk]'); if(rk){ const [k,...v] = rk.dataset.rk.split('|'); S.rk[k] = v.join('|'); const y=scrollY; route(); scrollTo(0,y); return; }
   const chm = e.target.closest('[data-chm]'); if(chm){ S.chMode = chm.dataset.chm; route(); return; }
+  const cl = e.target.closest('[data-cl]'); if(cl){ const [k,v] = cl.dataset.cl.split('|'); S.cl[k]=v; const y=scrollY; route(); scrollTo(0,y); return; }
+  const cf = e.target.closest('[data-cf]'); if(cf){ const [k,v] = cf.dataset.cf.split('|'); S.cf[k]=v; const y=scrollY; route(); scrollTo(0,y); return; }
   const tm = e.target.closest('[data-tema]'); if(tm){ setTema(tm.dataset.tema); return; }
   if(e.target.closest('#gear')){ openTema(); return; }
   const p = e.target.closest('[data-prueba]');
