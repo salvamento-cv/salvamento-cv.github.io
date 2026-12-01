@@ -1,180 +1,7 @@
 {
- "inicio": "2026-12-01T18:51:55+00:00",
- "nuevas": [
-  {
-   "id": "2026-12-13-ii-jornada-de-liga-espanola-de-clubes-jo",
-   "titulo": "II JORNADA DE LIGA ESPAÑOLA DE CLUBES – JOCS ESPORTIUS"
-  },
-  {
-   "id": "2025-06-14-campeonato-autonomico-de-playa-jocs-espo",
-   "titulo": "Campeonato Autonómico de Playa – Jocs Esportius – Categorías Absoluta / Máster"
-  },
-  {
-   "id": "2025-06-08-campeonato-autonomico-de-playa-jocs-espo",
-   "titulo": "Campeonato Autonómico de Playa – Jocs Esportius – Categorías Benjamín / Alevín"
-  },
-  {
-   "id": "2025-06-07-campeonato-autonomico-de-playa-jocs-espo",
-   "titulo": "Campeonato Autonómico de Playa – Jocs Esportius – Categorías Infantil / Cadete"
-  },
-  {
-   "id": "2025-05-17-ii-jornada-del-circuito-de-playa-de-la-c",
-   "titulo": "II Jornada del Circuito de Playa de la Comunidad Valenciana – Jocs Esportius"
-  },
-  {
-   "id": "2025-05-10-iii-jornada-de-liga-espanola-de-clubes-c",
-   "titulo": "III Jornada de Liga Española de Clubes – Cpto. Autonómico Benjamín y Alevín"
-  },
-  {
-   "id": "2025-04-05-iv-jornada-de-liga-espanola-de-clubes-cp",
-   "titulo": "IV Jornada de Liga Española de Clubes – Cpto. Autonómico Absoluto"
-  },
-  {
-   "id": "2025-03-23-iv-jornada-de-liga-espanola-de-clubes-cp",
-   "titulo": "IV Jornada de Liga Española de Clubes – Cpto. Autonómico Infantil y Cadete"
-  },
-  {
-   "id": "2025-03-09-iii-jornada-de-liga-espanola-de-clubes-a",
-   "titulo": "III Jornada de Liga Española de Clubes absoluta y Cpto. Autonómico Máster"
-  },
-  {
-   "id": "2025-02-22-ii-jornada-de-liga-espanola-de-clubes-be",
-   "titulo": "II Jornada de Liga Española de Clubes – Benjamin y Alevín"
-  },
-  {
-   "id": "2025-02-16-iii-jornada-de-liga-espanola-de-clubes-i",
-   "titulo": "III Jornada de Liga Española de Clubes Infantil y Cadete"
-  },
-  {
-   "id": "2025-02-08-iii-trofeo-de-distancias-cortas-juvenil-",
-   "titulo": "III Trofeo de Distancias Cortas – Juvenil, Júnior y Absoluta"
-  },
-  {
-   "id": "2025-01-19-ii-jornada-de-liga-espanola-de-clubes-ab",
-   "titulo": "II Jornada de Liga Española de Clubes – Absolutos y Máster"
-  },
-  {
-   "id": "2024-12-22-vii-trofeo-de-navidad-categorias-infanti",
-   "titulo": "VII TROFEO DE NAVIDAD – Categorías Infantil y Cadete"
-  },
-  {
-   "id": "2024-12-15-ii-trofeo-de-navidad-categorias-benjamin",
-   "titulo": "II TROFEO DE NAVIDAD – Categorías Benjamín y Alevín"
-  },
-  {
-   "id": "2024-12-01-i-jornada-de-liga-espanola-de-clubes-inf",
-   "titulo": "I Jornada de Liga Española de Clubes Infantil y Cadete"
-  },
-  {
-   "id": "2024-11-23-i-jornada-de-playa-jocs-esportius-todas-",
-   "titulo": "I Jornada de playa Jocs Esportius (todas las categorías)"
-  },
-  {
-   "id": "2024-11-17-i-jornada-de-liga-espanola-de-clubes-abs",
-   "titulo": "I Jornada de Liga Española de Clubes Absoluto y Máster"
-  },
-  {
-   "id": "2024-10-20-full-lifeguard-cup-beach",
-   "titulo": "FULL LIFEGUARD CUP – BEACH"
-  },
-  {
-   "id": "2024-10-19-full-lifeguard-cup-pool",
-   "titulo": "FULL LIFEGUARD CUP – POOL"
-  },
-  {
-   "id": "2024-02-18-jocs-esportius-ii-jornada-de-liga-espano",
-   "titulo": "Jocs Esportius – II Jornada de Liga Española de Clubes – Categorías Infantil y Cadete"
-  },
-  {
-   "id": "2024-02-10-jocs-esportius-ii-jornada-de-liga-espano",
-   "titulo": "Jocs Esportius – II Jornada de Liga Española – Categorías Benjamín y Alevín"
-  },
-  {
-   "id": "2024-01-14-jocs-esportius-ii-trofeo-de-distancias-c",
-   "titulo": "Jocs Esportius II TROFEO DE DISTANCIAS CORTAS"
-  },
-  {
-   "id": "2023-12-17-vi-trofeo-de-navidad-2023-categorias-inf",
-   "titulo": "VI TROFEO DE NAVIDAD 2023 – Categorías Infantil y Cadete"
-  },
-  {
-   "id": "2023-12-03-ii-trofeo-de-navidad-2023-categorias-ben",
-   "titulo": "II TROFEO DE NAVIDAD 2023 – Categorías Benjamín y Alevín"
-  },
-  {
-   "id": "2023-11-12-i-jornada-de-liga-espanola-de-clubes-cat",
-   "titulo": "I JORNADA DE LIGA ESPAÑOLA DE CLUBES – Categorías Absoluta y Másters"
-  },
-  {
-   "id": "2023-11-04-jocs-esportius-i-jornada-de-liga-espanol",
-   "titulo": "Jocs Esportius I JORNADA DE LIGA ESPAÑOLA DE CLUBES – Categorías Infantil y Cadete"
-  },
-  {
-   "id": "2023-10-22-ii-open-full-life-guard-cup-beach-2023",
-   "titulo": "II OPEN FULL LIFE GUARD CUP BEACH 2023"
-  },
-  {
-   "id": "2023-10-21-ii-open-full-life-guard-cup-pool-2023",
-   "titulo": "II OPEN FULL LIFE GUARD CUP POOL 2023"
-  }
- ],
- "procesadas": [
-  {
-   "id": "2026-11-29-nazaret",
-   "titulo": "Festival de Navidad, I Jornada de Liga Española de Clubes",
-   "resultados": 246
-  },
-  {
-   "id": "2026-11-22-lanucia",
-   "titulo": "I Jornada de Liga Española de Clubes, distancias cortas",
-   "resultados": 674
-  },
-  {
-   "id": "2026-11-15-betera",
-   "titulo": "I Jornada de Liga Española de Clubes, Jocs Esportius",
-   "resultados": 669
-  },
-  {
-   "id": "2026-04-26-benifaio",
-   "titulo": "Campeonato Autonómico, II Jornada de Liga Española de Clubes",
-   "resultados": 279
-  },
-  {
-   "id": "2026-03-21-tossal",
-   "titulo": "I Jornada de Liga Española de Clubes",
-   "resultados": 282
-  },
-  {
-   "id": "2026-03-08-nazaret",
-   "titulo": "Campeonato Autonómico y IV Jornada de Liga Española de Clubes",
-   "resultados": 644
-  },
-  {
-   "id": "2026-02-08-betera",
-   "titulo": "III Jornada de Liga Española de Clubes",
-   "resultados": 612
-  },
-  {
-   "id": "2025-12-21-cullera",
-   "titulo": "VIII Trofeo de Navidad, II Jornada de Liga Española de Clubes",
-   "resultados": 576
-  },
-  {
-   "id": "2025-11-30-nazaret",
-   "titulo": "I Jornada de Liga Española de Clubes",
-   "resultados": 655
-  },
-  {
-   "id": "2025-10-26-flg-piscina",
-   "titulo": "IV Open Full Lifeguard Cup, piscina",
-   "resultados": 722
-  },
-  {
-   "id": "2025-03-09-iii-jornada-de-liga-espanola-de-clubes-a",
-   "titulo": "III Jornada de Liga Española de Clubes absoluta y Cpto. Autonómico Máster",
-   "resultados": 506
-  }
- ],
+ "inicio": "2026-12-01T22:08:12+00:00",
+ "nuevas": [],
+ "procesadas": [],
  "pendientes": [
   {
    "id": "2026-10-24-flg-playa",
@@ -318,17 +145,17 @@
   },
   {
    "id": "2024-10-20-full-lifeguard-cup-beach",
-   "titulo": "FULL LIFEGUARD CUP – BEACH",
+   "titulo": "Full Lifeguard Cup, Beach",
    "motivo": "filas PDF 23, leídas 0"
   },
   {
    "id": "2024-10-19-full-lifeguard-cup-pool",
-   "titulo": "FULL LIFEGUARD CUP – POOL",
+   "titulo": "Full Lifeguard Cup, Pool",
    "motivo": "filas PDF 545, leídas 542"
   },
   {
    "id": "2024-01-14-jocs-esportius-ii-trofeo-de-distancias-c",
-   "titulo": "Jocs Esportius II TROFEO DE DISTANCIAS CORTAS",
+   "titulo": "Jocs Esportius II Trofeo de Distancias Cortas",
    "motivo": "filas PDF 732, leídas 0"
   },
   {
@@ -353,18 +180,18 @@
   },
   {
    "id": "2023-10-22-ii-open-full-life-guard-cup-beach-2023",
-   "titulo": "II OPEN FULL LIFE GUARD CUP BEACH 2023",
+   "titulo": "II Open Full Life Guard Cup Beach 2023",
    "motivo": "filas PDF 111, leídas 0"
   },
   {
    "id": "2023-10-21-ii-open-full-life-guard-cup-pool-2023",
-   "titulo": "II OPEN FULL LIFE GUARD CUP POOL 2023",
+   "titulo": "II Open Full Life Guard Cup Pool 2023",
    "motivo": "filas PDF 972, leídas 962"
   }
  ],
  "errores": [],
- "sin_cambios": 0,
+ "sin_cambios": 11,
  "modo": "diario",
  "competiciones_revisadas": 52,
- "fin": "2026-12-01T19:12:51+00:00"
+ "fin": "2026-12-01T22:24:56+00:00"
 }

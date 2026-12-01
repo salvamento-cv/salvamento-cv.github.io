@@ -135,8 +135,29 @@
    "Series": "https://fsscv.es/wp-content/uploads/2026/10/Series-Full-Playa-24102026.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2026/10/RESULTADOS-FULL-BEACH-24102026.pdf"
   },
+  "lector": "e93f4f64760b",
   "estado": "pendiente",
-  "motivo": "filas PDF 17, leídas 0"
+  "motivo": "filas PDF 17, leídas 0",
+  "muestra": {
+   "filas": [
+    "15 SERENO RÍOS, PABLO 2014 Club Leucante Descalificado",
+    "6 JUAN GÓMEZ, VERA 2015 Club Deportivo Sirenas de Catarroja Descalificado",
+    "24 MORENO DE LA OSSA, MARTIN 2015 Club Salvamento y Natación Silla Baja",
+    "8 AGUILERA GUTIÉRREZ, LAIA 2018 Club Deportivo Sirenas de Catarroja Baja",
+    "25 GARCIA ENCARNACION, IRENE 2012 Club Deportivo Natación Aldaia Baja",
+    "32 ALMENDROS DÍAZ, PEDRO 2004 Club Natación SOS Bétera Baja",
+    "13 OLAVE SÁNCHEZ, UNAI 2014 Club Leucante Baja",
+    "24 MORENO DE LA OSSA, MARTIN 2015 Club Salvamento y Natación Silla Baja",
+    "31 ARNAL GARCIA, AINA 2008 Club Natación SOS Bétera Baja",
+    "32 SÁENZ MORALES, SOFIA 2010 Club Amics de Riudoms Descalificado",
+    "33 VIDAL GARCIA, RUT 2006 Club Amics de Riudoms Descalificado",
+    "35 ALMENDROS DIAZ, JORGE 2010 Club Natación SOS Bétera Baja",
+    "36 ALMENDROS DÍAZ, PEDRO 2004 Club Natación SOS Bétera Baja",
+    "37 RODES GALVEZ, DANIEL 2000 Club Salvamento y Natación Silla Descalificado",
+    "4 CABALLERO FUSET, LOLA Club Natación SOS Bétera (absoluta) Descalificado"
+   ],
+   "pruebas_leidas": []
+  }
  },
  "2026-10-24-flg-piscina": {
   "huellas": {
@@ -169,8 +190,33 @@
    "Series": "https://fsscv.es/wp-content/uploads/2026/10/Series-Full-Piscina-25102026.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2026/10/Resultados-Full-pool-25102026.pdf"
   },
+  "lector": "e93f4f64760b",
   "estado": "pendiente",
-  "motivo": "filas PDF 669, leídas 668"
+  "motivo": "filas PDF 669, leídas 668",
+  "muestra": {
+   "filas": [],
+   "pruebas_leidas": [
+    "50 m. natación con obstáculos absoluta femenina",
+    "50 m. natación con obstáculos absoluta masculina",
+    "50 m. socorrista absoluta femenina",
+    "50 m. socorrista absoluta masculina",
+    "50 m. combinada de salvamento absoluta femenina",
+    "50 m. combinada de salvamento absoluta masculina",
+    "100 m. supersocorrista absoluta femenina",
+    "100 m. supersocorrista absoluta masculina",
+    "50 m. remolque de maniquí con aletas absoluta femenina",
+    "50 m. remolque de maniquí con aletas absoluta masculina",
+    "25 m. remolque de maniquí absoluta femenina",
+    "25 m. remolque de maniquí absoluta masculina",
+    "4x25 m. natación con obstáculos absoluta femenina",
+    "4x25 m. natación con obstáculos absoluta masculina",
+    "4x12,5 m. remolque de maniquí absoluta femenina",
+    "4x12,5 m. remolque de maniquí absoluta masculina",
+    "4x25 m. relevo combinado absoluta femenina",
+    "4x25 m. relevo combinado absoluta masculina",
+    "4x25 m. relevo socorrista mixto absoluta"
+   ]
+  }
  },
  "2026-06-28-playa-benale": {
   "huellas": {
@@ -203,8 +249,24 @@
    "Series": "https://fsscv.es/wp-content/uploads/2026/05/Lista-inscritos-cpto.-autonomico-benjalev-28062026.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2026/05/Resultados-autonomico-benjalev-28062026.pdf"
   },
+  "lector": "e93f4f64760b",
   "estado": "pendiente",
-  "motivo": "filas PDF 10, leídas 0"
+  "motivo": "filas PDF 10, leídas 0",
+  "muestra": {
+   "filas": [
+    "32 PLASENCIA MONROY, DORIAN MANUEL 2017 Club Deportivo Sirenas de Catarroja Baja",
+    "7 SABIROV, DANIEL 2018 Club Leucante Baja",
+    "25 DIEZ IBAÑEZ, ADRIANA 2017 Club Natación Top Ten Alicante Descalificado",
+    "32 PLASENCIA MONROY, DORIAN MANUEL 2017 Club Deportivo Sirenas de Catarroja Baja",
+    "6 SABIROV, DANIEL 2018 Club Leucante Baja",
+    "7 PEIRÓ ALFONSO, NICOLÁS 2018 Club Deportivo Sirenas de Catarroja Descalificado",
+    "31 PLASENCIA MONROY, DORIAN MANUEL 2017 Club Deportivo Sirenas de Catarroja Baja",
+    "32 PERONA CAMEROS, VÍCTOR 2017 Club Leucante Descalificado",
+    "8 AGUILERA GUTIÉRREZ, LAIA 2018 Club Deportivo Sirenas de Catarroja Descalificado",
+    "7 SABIROV, DANIEL 2018 Club Leucante Baja"
+   ],
+   "pruebas_leidas": []
+  }
  },
  "2026-06-27-playa-infcad": {
   "huellas": {
@@ -237,8 +299,29 @@
    "Series": "https://fsscv.es/wp-content/uploads/2026/05/lista-inscitos-autonomico-infcad-27062026.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2026/05/Resultados-autonomico-infcad-27062026.pdf"
   },
+  "lector": "e93f4f64760b",
   "estado": "pendiente",
-  "motivo": "filas PDF 16, leídas 0"
+  "motivo": "filas PDF 16, leídas 0",
+  "muestra": {
+   "filas": [
+    "10 VERA VAILLANT, CANDELA 2013 Club Leucante Descalificado 7",
+    "3 GARCIA NAVARRO, EMMA Club Deportivo Sirenas de Catarroja (cadete) Descalificado",
+    "28 ZHANG, SHUHAN 2013 Club Natación SOS Bétera Baja",
+    "21 STANCIU COZAC , AINHOA 2014 Club Natación Top Ten Alicante Baja",
+    "22 GARCÍA GARCÍA, MARTA 2014 Club Deportivo Sirenas de Catarroja Descalificado",
+    "23 GONZÁLEZ CHRISTOPHE, NICOLE 2015 Club Leucante Descalificado",
+    "21 ALVAREZ ALVES, TAMIRA 2012 Club Deportivo Neptuno Benidorm Descalificado",
+    "28 ZHANG, SHUHAN 2013 Club Natación SOS Bétera Baja",
+    "23 STANCIU COZAC , AINHOA 2014 Club Natación Top Ten Alicante Baja",
+    "36 BARQUIN ESPI, PABLO 2015 Club Natación SOS Bétera Descalificado",
+    "37 VASILEV CASANOVA, VICTOR 2015 Club Salvamento y Natación Silla Descalificado",
+    "3 DIAZ MARTIN, MARINA Club Deportivo Neptuno Benidorm (cadete) Descalificado",
+    "5 HIDALGO LLINARES, HECTOR Club Leucante (cadete) Descalificado",
+    "23 STANCIU COZAC , AINHOA 2014 Club Natación Top Ten Alicante Baja",
+    "37 AGUILERA GUTIÉRREZ, BLAI 2015 Club Deportivo Sirenas de Catarroja Descalificado"
+   ],
+   "pruebas_leidas": []
+  }
  },
  "2026-06-13-playa-abs": {
   "huellas": {
@@ -271,8 +354,29 @@
    "Series": "https://fsscv.es/wp-content/uploads/2026/05/Lista-inscritos-Cpto.-autonomico-absmaster-13062026.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2026/05/Resultados-Cpto.-autonomico-abs-1314062026.pdf"
   },
+  "lector": "e93f4f64760b",
   "estado": "pendiente",
-  "motivo": "filas PDF 84, leídas 0"
+  "motivo": "filas PDF 84, leídas 0",
+  "muestra": {
+   "filas": [
+    "37 URBANO ROBLEDO, AITANA 2011 Club Deportivo Sirenas de Catarroja Baja",
+    "38 JUAN GOMEZ, AILA 2011 Club Deportivo Sirenas de Catarroja Baja",
+    "39 JUAN LOBATO, SERENA 1996 Club Leucante Baja",
+    "17 URBANO ROBLEDO, AITANA 2011 Club Deportivo Sirenas de Catarroja Baja",
+    "18 JUAN GOMEZ, AILA 2011 Club Deportivo Sirenas de Catarroja Baja",
+    "53 PERAMOS COMOS, HUGO 2010 Club Deportivo Sirenas de Catarroja Baja",
+    "54 SIRVENT RUIZ, PABLO 2003 Club Leucante Baja",
+    "21 PERAMOS COMOS, HUGO 2010 Club Deportivo Sirenas de Catarroja Baja",
+    "43 ROMAN, CARLA-STEFANIA 2010 Club Deportivo Sirenas de Catarroja Baja",
+    "44 URBANO ROBLEDO, AITANA 2011 Club Deportivo Sirenas de Catarroja Baja",
+    "45 JUAN GOMEZ, AILA 2011 Club Deportivo Sirenas de Catarroja Descalificado",
+    "16 ROMAN, CARLA-STEFANIA 2010 Club Deportivo Sirenas de Catarroja Baja",
+    "17 URBANO ROBLEDO, AITANA 2011 Club Deportivo Sirenas de Catarroja Baja",
+    "18 JUAN GOMEZ, AILA 2011 Club Deportivo Sirenas de Catarroja Descalificado",
+    "64 PERAMOS COMOS, HUGO 2010 Club Deportivo Sirenas de Catarroja Baja"
+   ],
+   "pruebas_leidas": []
+  }
  },
  "2026-06-06-heroes": {
   "huellas": {
@@ -305,8 +409,51 @@
    "Series": "https://fsscv.es/wp-content/uploads/2026/04/Series-piscina-Heroes-06062026.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2026/04/Resultados-piscina-y-playa-0607062026-1.pdf"
   },
+  "lector": "e93f4f64760b",
   "estado": "pendiente",
-  "motivo": "filas PDF 331, leídas 288"
+  "motivo": "filas PDF 331, leídas 288",
+  "muestra": {
+   "filas": [
+    "1 PARDOS ALONSO, CARLA Mª 2016 Club Deportivo Sacualud 00:37:43",
+    "1 Club Polideportivo Andorra 01:18:78",
+    "2 Club Deportivo Sirenas de Catarroja (alevín) 01:19:00",
+    "3 Club Natación Top Ten Alicante (alevín) 01:19:09",
+    "4 Club Natación SOS Bétera (alevín) 01:32:15",
+    "1 Club Deportivo Natación Aldaia (alevín) 01:20:15",
+    "2 Club Deportivo Sirenas de Catarroja (alevín) 01:25:47",
+    "3 Club Salvamento y Natación Silla (alevín) 01:25:63",
+    "4 Club Natación Top Ten Alicante (alevín) 01:26:17",
+    "5 Club Natación SOS Bétera (alevín) 01:27:64",
+    "6 Club Deportivo Neptuno Benidorm (alevín) 01:32:86",
+    "1 Club Deportivo Sirenas de Catarroja (benjamín) Baja",
+    "8 PARDOS ALONSO, CARLA Mª 2016 Club Deportivo Sacualud 00:36:10",
+    "1 Club Polideportivo Andorra 02:18:12",
+    "2 Club Natación Top Ten Alicante (alevín) 02:21:93"
+   ],
+   "pruebas_leidas": [
+    "50 m. natación con obstáculos alevín femenina",
+    "50 m. natación con obstáculos alevín masculina",
+    "50 m. natación con obstáculos benjamín femenina",
+    "50 m. natación con obstáculos benjamín masculina",
+    "4x25 m. relevo natación con obstáculos alevín femenina",
+    "4x25 m. relevo natación con obstáculos alevín masculina",
+    "4x25 m. relevo natación con obstáculos benjamín masculina",
+    "50 m. remolque de maniquí pequeño con aletas alevín femenina",
+    "50 m. remolque de maniquí pequeño con aletas alevín masculina",
+    "50 m. remolque de maniquí pequeño con aletas benjamín femenina",
+    "50 m. remolque de maniquí pequeño con aletas benjamín masculina",
+    "4x50 m. relevo natación con aletas alevín femenina",
+    "4x50 m. relevo natación con aletas alevín masculina",
+    "25 m. remolque de maniquí pequeño alevín femenina",
+    "25 m. remolque de maniquí pequeño alevín masculina",
+    "25 m. remolque de maniquí pequeño benjamín femenina",
+    "25 m. remolque de maniquí pequeño benjamín masculina",
+    "4x12,5 m. relevo remolque de maniquí pequeño alevín femenina",
+    "4x12,5 m. relevo remolque de maniquí pequeño alevín masculina",
+    "4x50 m. relevo socorrista mixto alevín mixta",
+    "4x50 m. relevo socorrista mixto benjamín mixta"
+   ]
+  }
  },
  "2026-05-16-copa-playa": {
   "huellas": {
@@ -339,8 +486,29 @@
    "Series": "https://fsscv.es/wp-content/uploads/2026/04/Lista-inscritos-III-Jornada-Copa-playa-16052026.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2026/04/Resultados-III-Jornada-I-Copa-playa-16052025.pdf"
   },
+  "lector": "e93f4f64760b",
   "estado": "pendiente",
-  "motivo": "filas PDF 49, leídas 0"
+  "motivo": "filas PDF 49, leídas 0",
+  "muestra": {
+   "filas": [
+    "21 URBANO ROBLEDO, AITANA 2011 Club Deportivo Sirenas de Catarroja Baja",
+    "30 GOMEZ CASILDA, RICARDO 2008 Club Deportivo Natación Aldaia Baja",
+    "31 DIONIS GONZALEZ, GUILLERMO 2009 Club Leucante Baja",
+    "32 HERRERO LLOPIS, LUCA 2011 Club Natación Top Ten Alicante Baja",
+    "33 AGULLO RODRIGUEZ, DANIEL 2011 Club Leucante Baja",
+    "34 BOVEDA LORENTE, DANIEL 2004 Club Salvamento y Natación Silla Baja",
+    "35 MATEU PLANELLS, MANUEL 2004 Club Salvamento y Natación Silla Baja",
+    "36 CHOCERO SÁNCHEZ, AARÓN 2010 Club Leucante Baja",
+    "3 SERRANO TORRES, LOURDES 1974 Club Natación SOS Bétera Baja",
+    "8 PEREZ PAYNO, IGNACIO 1973 Club Natación SOS Bétera Baja",
+    "18 VILA PEIRO, BRIAN 2012 Club Natación Top Ten Alicante Baja",
+    "19 AKCHICHE, ABDELGHANI RACIM 2013 Club Natación Top Ten Alicante Baja",
+    "19 DIEZ IBÁÑEZ, ROCIO 2014 Club Natación Top Ten Alicante Baja",
+    "16 YAYONARDO PEREZ, ISABELLA ALEJANDRA 2016 Club Natación Top Ten Alicante Baja",
+    "17 REQUENA ROMEU, TELMA 2016 Club Deportivo Sirenas de Catarroja Baja"
+   ],
+   "pruebas_leidas": []
+  }
  },
  "2026-04-26-benifaio": {
   "huellas": {
@@ -408,8 +576,39 @@
    "Series": "https://fsscv.es/wp-content/uploads/2026/03/Series-IV-Jornada-liga-Abs-cpo.auton_.-22032026.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2026/03/Resultados-IV-Jornada-ABS-Autonomico-22-MARZO-26-1.pdf"
   },
+  "lector": "e93f4f64760b",
   "estado": "pendiente",
-  "motivo": "filas PDF 661, leídas 647"
+  "motivo": "filas PDF 661, leídas 647",
+  "muestra": {
+   "filas": [
+    "42 CREUSET, MYRIANA ANITA, 2006 Club Deportivo Natación Aldaia 01:15:33",
+    "63 CREUSET, MYRIANA ANITA, 2006 Club Deportivo Natación Aldaia 00:53:69",
+    "48 CREUSET, MYRIANA ANITA, 2006 Club Deportivo Natación Aldaia 01:17:36",
+    "38 CREUSET, MYRIANA ANITA, 2006 Club Deportivo Natación Aldaia 01:48:04",
+    "29 CREUSET, MYRIANA ANITA, 2006 Club Deportivo Natación Aldaia 02:57:68"
+   ],
+   "pruebas_leidas": [
+    "4x50 m. relevo socorrista mixto absoluta mixta",
+    "100 m. remolque de maniquí con aletas absoluta masculina",
+    "100 m. remolque de maniquí con aletas absoluta femenina",
+    "50 m. remolque de maniquí absoluta masculina",
+    "50 m. remolque de maniquí absoluta femenina",
+    "200 m. supersocorrista absoluta masculina",
+    "200 m. supersocorrista absoluta femenina",
+    "4x50 m. relevo combinado absoluta masculina",
+    "4x50 m. relevo combinado absoluta femenina",
+    "4x25 m. relevo remolque de maniquí absoluta masculina",
+    "4x25 m. relevo remolque de maniquí absoluta femenina",
+    "100 m. socorrista absoluta masculina",
+    "100 m. socorrista absoluta femenina",
+    "100 m. combinada de salvamento absoluta masculina",
+    "100 m. combinada de salvamento absoluta femenina",
+    "4x50 m. relevo natación con obstáculos absoluta masculina",
+    "4x50 m. relevo natación con obstáculos absoluta femenina",
+    "200 m. natación con obstáculos absoluta masculina",
+    "200 m. natación con obstáculos absoluta femenina"
+   ]
+  }
  },
  "2026-03-21-tossal": {
   "huellas": {
@@ -506,8 +705,29 @@
    "Dorsales": "https://fsscv.es/wp-content/uploads/2026/02/Dorsales-II-Jornada-Copa-Playa-28022026.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2026/02/Resultados-II-Jornada-Copa-playa-28022026.pdf"
   },
+  "lector": "e93f4f64760b",
   "estado": "pendiente",
-  "motivo": "filas PDF 15, leídas 0"
+  "motivo": "filas PDF 15, leídas 0",
+  "muestra": {
+   "filas": [
+    "14 MIRAVET SERRANO, ANGELA 2009 Club Natación SOS Bétera Baja",
+    "15 ORDOÑEZ BOCHONS, ANA INES 2007 Club Natación SOS Bétera Baja",
+    "29 HERRERO LLOPIS, LUCA 2011 Club Natación Top Ten Alicante Baja",
+    "8 PEREZ PAYNO, IGNACIO 1973 Club Natación SOS Bétera Baja",
+    "16 ORDOÑEZ BOCHONS, ANA INES 2007 Club Natación SOS Bétera Baja",
+    "26 LOPEZ ALCOLEA, SERGIO 2007 Club Leucante Baja",
+    "27 HERRERO LLOPIS, LUCA 2011 Club Natación Top Ten Alicante Baja",
+    "6 MELGUIZO MEGÍAS, DAVID 1980 Club Leucante Baja",
+    "7 PEREZ PAYNO, IGNACIO 1973 Club Natación SOS Bétera Baja",
+    "30 CARBONELL SEMESHKO, YERAY-ENRIQUE 2010 Club Deportivo Sirenas de Catarroja Baja",
+    "31 HERRERO LLOPIS, LUCA 2011 Club Natación Top Ten Alicante Baja",
+    "32 GINERES GARRE, JORGE 2008 Club Leucante Descalificado",
+    "14 PASTOR HERRADOR, ANHEL 2015 Club Deportivo Sirenas de Catarroja Baja",
+    "18 SIRVENT RUIZ, MARTA 2005 Club Leucante Baja",
+    "25 CARBONELL SEMESHKO, YERAY-ENRIQUE 2010 Club Deportivo Sirenas de Catarroja Baja"
+   ],
+   "pruebas_leidas": []
+  }
  },
  "2026-02-22-betera": {
   "huellas": {
@@ -540,8 +760,47 @@
    "Series": "https://fsscv.es/wp-content/uploads/2026/01/Series-III-Jornada-absmast-22022026.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2026/01/Resultados-IIIJLEC-ABS_AUTONOMICO_MASTER-22FEB26.pdf"
   },
+  "lector": "e93f4f64760b",
   "estado": "pendiente",
-  "motivo": "filas PDF 670, leídas 649"
+  "motivo": "filas PDF 670, leídas 649",
+  "muestra": {
+   "filas": [],
+   "pruebas_leidas": [
+    "100 m. socorrista absoluta masculina",
+    "100 m. socorrista absoluta femenina",
+    "100 m. socorrista máster masculina",
+    "100 m. socorrista máster femenina",
+    "100 m. combinada de salvamento absoluta masculina",
+    "100 m. combinada de salvamento absoluta femenina",
+    "4x50 m. relevo natación con obstáculos máster r4 masculina",
+    "4x50 m. relevo natación con obstáculos máster r4 femenina",
+    "4x50 m. relevo natación con obstáculos absoluta masculina",
+    "4x50 m. relevo natación con obstáculos absoluta femenina",
+    "100 m. natación con obstáculos máster masculina",
+    "100 m. natación con obstáculos máster femenina",
+    "200 m. natación con obstáculos absoluta masculina",
+    "200 m. natación con obstáculos absoluta femenina",
+    "4x50 m. relevo socorrista mixto absoluta mixta",
+    "4x25 m. relevo remolque de maniquí máster r4 masculina",
+    "4x25 m. relevo remolque de maniquí máster r4 femenina",
+    "4x25 m. relevo remolque de maniquí absoluta masculina",
+    "4x25 m. relevo remolque de maniquí absoluta femenina",
+    "4x50 m. relevo combinado máster r4 masculina",
+    "4x50 m. relevo combinado máster r4 femenina",
+    "4x50 m. relevo combinado absoluta masculina",
+    "4x50 m. relevo combinado absoluta femenina",
+    "100 m. remolque de maniquí con aletas máster masculina",
+    "100 m. remolque de maniquí con aletas máster femenina",
+    "100 m. remolque de maniquí con aletas absoluta masculina",
+    "100 m. remolque de maniquí con aletas absoluta femenina",
+    "50 m. remolque de maniquí máster masculina",
+    "50 m. remolque de maniquí máster femenina",
+    "50 m. remolque de maniquí absoluta masculina",
+    "50 m. remolque de maniquí absoluta femenina",
+    "200 m. supersocorrista absoluta masculina",
+    "200 m. supersocorrista absoluta femenina"
+   ]
+  }
  },
  "2026-02-08-betera": {
   "huellas": {
@@ -609,8 +868,35 @@
    "Series": "https://fsscv.es/wp-content/uploads/2026/01/Series-II-Liga-absmaster-18012026.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2026/01/Resultados-IIJLEC-ABSMAS-18ENE26.pdf"
   },
+  "lector": "e93f4f64760b",
   "estado": "pendiente",
-  "motivo": "filas PDF 632, leídas 619"
+  "motivo": "filas PDF 632, leídas 619",
+  "muestra": {
+   "filas": [],
+   "pruebas_leidas": [
+    "4x50 m. relevo socorrista mixto absoluta mixta",
+    "100 m. remolque de maniquí con aletas absoluta y máster masculina",
+    "100 m. remolque de maniquí con aletas absoluta y máster",
+    "50 m. remolque de maniquí absoluta y máster masculina",
+    "50 m. remolque de maniquí absoluta y máster femenina",
+    "200 m. supersocorrista absoluta masculina",
+    "200 m. supersocorrista absoluta femenina",
+    "4x50 m. relevo combinado absoluta y máster masculina",
+    "4x50 m. relevo combinado absoluta y máster femenina",
+    "4x25 m. relevo remolque de maniquí absoluta y máster masculina",
+    "4x25 m. relevo remolque de maniquí absoluta y máster femenina",
+    "100 m. socorrista absoluta y máster masculina",
+    "100 m. socorrista absoluta y máster femenina",
+    "100 m. combinada de salvamento absoluta masculina",
+    "100 m. combinada de salvamento absoluta femenina",
+    "4x50 m. relevo natación con obstáculos absoluta y máster masculina",
+    "4x50 m. relevo natación con obstáculos absoluta y máster femenina",
+    "100 m. natación con obstáculos máster masculina",
+    "100 m. natación con obstáculos máster femenina",
+    "200 m. natación con obstáculos absoluta y máster masculina",
+    "200 m. natación con obstáculos absoluta y máster femenina"
+   ]
+  }
  },
  "2025-12-21-cullera": {
   "huellas": {
@@ -713,8 +999,34 @@
    "Series": "https://fsscv.es/wp-content/uploads/2025/11/Series-I-Jornada-liga-absmaster-23112025.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2025/11/Resultados-IJLEC_abs_mas_23NOV25.pdf"
   },
+  "lector": "e93f4f64760b",
   "estado": "pendiente",
-  "motivo": "filas PDF 773, leídas 756"
+  "motivo": "filas PDF 773, leídas 756",
+  "muestra": {
+   "filas": [],
+   "pruebas_leidas": [
+    "100 m. socorrista absoluta y máster masculina",
+    "100 m. socorrista absoluta y máster femenina",
+    "100 m. combinada de salvamento absoluta masculina",
+    "100 m. combinada de salvamento absoluta femenina",
+    "4x50 m. relevo natación con obstáculos absoluta y máster masculina",
+    "4x50 m. relevo natación con obstáculos absoluta y máster femenina",
+    "100 m. natación con obstáculos máster masculina",
+    "200 m. natación con obstáculos absoluta y máster masculina",
+    "200 m. natación con obstáculos absoluta y máster femenina",
+    "4x50 m. relevo socorrista mixto absoluta mixta",
+    "4x25 m. relevo remolque de maniquí absoluta y máster masculina",
+    "4x25 m. relevo remolque de maniquí absoluta y máster femenina",
+    "4x50 m. relevo combinado absoluta y máster masculina",
+    "4x50 m. relevo combinado absoluta y máster femenina",
+    "100 m. remolque de maniquí con aletas absoluta y máster masculina",
+    "100 m. remolque de maniquí con aletas absoluta y máster",
+    "50 m. remolque de maniquí absoluta y máster masculina",
+    "50 m. remolque de maniquí absoluta y máster femenina",
+    "200 m. supersocorrista absoluta masculina",
+    "200 m. supersocorrista absoluta femenina"
+   ]
+  }
  },
  "2025-10-26-flg-piscina": {
   "huellas": {
@@ -782,8 +1094,29 @@
    "Series": "https://fsscv.es/wp-content/uploads/2025/10/Lista-inscritos-Full-Live-Beach-25102025-1.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2025/10/Resultados-Full-Life-Beach-25102025.pdf"
   },
+  "lector": "e93f4f64760b",
   "estado": "pendiente",
-  "motivo": "filas PDF 52, leídas 0"
+  "motivo": "filas PDF 52, leídas 0",
+  "muestra": {
+   "filas": [
+    "40 BRICIO MORENO, ALICIA 2007 Club Natación SOS Bétera Baja",
+    "41 LLUCH RODRIGUEZ, MARINA 2009 Club Salvamento y Natación Silla Baja",
+    "42 MUÑOZ DE MORALES CASTRO, CELIA 1994 Club Salvamento y Natación Silla Baja",
+    "31 INIESTA CARREÑO, LUCAS 2011 Club Natación Top Ten Alicante Baja",
+    "32 ESPARCIA DYACHENKO, DANIEL 2011 Club Natación Top Ten Alicante Baja",
+    "33 RENGEL ORTEGA, AITOR 2007 Club Salvamento y Natación Silla Baja",
+    "34 FERNÁNDEZ MORELLÓ, ALVARO 2008 Club Salvamento y Natación Silla Baja",
+    "14 ROMERO DELGADO, LEYRE 2013 Club Deportivo Natación Aldaia Baja",
+    "20 LIMONGE GARCIA, AARON 2012 Club Deportivo Sirenas de Catarroja Baja",
+    "14 GISPERT GARCÍA, AINA 2015 Club Amics de Riudoms Baja",
+    "15 CHINCHILLA MUELAS, JULIA 2014 Club Natación SOS Bétera Baja",
+    "27 SERENO RÍOS, PABLO 2014 Club Leucante Baja",
+    "28 OLAVE SÁNCHEZ, UNAI 2014 Club Leucante Baja",
+    "19 LOPEZ GOMEZ, CARLA 2016 Club Natación SOS Bétera Baja",
+    "19 BALAN URSU, KEVIN STEFAN 2016 Club Amics de Riudoms Baja"
+   ],
+   "pruebas_leidas": []
+  }
  },
  "2025-06-14-campeonato-autonomico-de-playa-jocs-espo": {
   "huellas": {
@@ -816,8 +1149,29 @@
    "Series": "https://fsscv.es/wp-content/uploads/2025/06/Series-autonomico-playa-absmaster-1415062025.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2025/06/Resultados-autonomico-absmaster-1415062025.pdf"
   },
+  "lector": "e93f4f64760b",
   "estado": "pendiente",
-  "motivo": "filas PDF 64, leídas 0"
+  "motivo": "filas PDF 64, leídas 0",
+  "muestra": {
+   "filas": [
+    "37 MUÑOZ DE MORALES CASTRO, CELIA 1994 Club Salvamento y Natación Silla Baja",
+    "38 CABANILLAS RODRIGUEZ, NATALIA 2007 Club Salvamento y Natación Silla Baja",
+    "39 HERRADA RUIZ, LAURA 2010 Club Deportivo Natación Aldaia Baja",
+    "59 CARBONELL SEMESHKO, YERAY-ENRIQUE 2010 Club Deportivo Sirenas de Catarroja Baja",
+    "60 CERVERA LOPEZ, ADRIAN 1992 Club Salvamento y Natación Silla Baja",
+    "5 SERRANO TORRES, LOURDES 1974 Club Natación SOS Bétera Baja",
+    "6 SEMPERE FERRE, VERONICA 1993 Club Leucante Baja",
+    "11 GOMEZ GRACIA, GONZALO 1992 Club Leucante Baja",
+    "4 RUBIO IBAÑEZ, IGNACIO Club Deportivo Sirenas de Catarroja (absoluta) Baja",
+    "5 ALBERT FUENTES, CARLOS Club Salvamento y Natación Silla (absoluta) Descalificado 12",
+    "52 HERRADA RUIZ, LAURA 2010 Club Deportivo Natación Aldaia Baja",
+    "53 ALAGARDA CHIRIVELLA, MAR 2009 Club Deportivo Sirenas de Catarroja Baja",
+    "54 MARTINEZ MATEU, PAULA 2009 Club Salvamento y Natación Silla Baja",
+    "64 CARBONELL SEMESHKO, YERAY-ENRIQUE 2010 Club Deportivo Sirenas de Catarroja Baja",
+    "65 CERVERA LOPEZ, ADRIAN 1992 Club Salvamento y Natación Silla Baja"
+   ],
+   "pruebas_leidas": []
+  }
  },
  "2025-06-08-campeonato-autonomico-de-playa-jocs-espo": {
   "huellas": {
@@ -850,8 +1204,29 @@
    "Series": "https://fsscv.es/wp-content/uploads/2025/05/Series-autonomico-benjalv-08062025.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2025/05/Resultados-autonomico-benjalev-08062025.pdf"
   },
+  "lector": "e93f4f64760b",
   "estado": "pendiente",
-  "motivo": "filas PDF 25, leídas 0"
+  "motivo": "filas PDF 25, leídas 0",
+  "muestra": {
+   "filas": [
+    "24 ERMACHKOVA, VIKTORIA 2015 PS Water Benidorm Baja",
+    "25 MARTINEZ RUIZ, ANDREA 2016 PS Water Benidorm Baja",
+    "26 SARABIA ARIZA, MIRIAM 2016 Club Natación SOS Bétera Baja",
+    "37 VAZQUEZ MORENO, LUCA 2015 Club Deportivo Sirenas de Catarroja Baja",
+    "23 GONZÁLEZ COLMÁN, CHLOE 2017 Club Deportivo Sirenas de Catarroja Baja",
+    "24 MARTINEZ PEREZ, DANIELA 2017 Club Natación Red Mar Top Ten Alicante Baja",
+    "22 HUERTAS PINILLA, ANGEL 2017 Club Deportivo Sirenas de Catarroja Baja",
+    "23 DEL CASTILLO MARTINEZ, LUIS 2017 Club Natación Red Mar Top Ten Alicante Baja",
+    "24 GARCIA VERDET, HUGO 2017 Club Deportivo Sirenas de Catarroja Baja",
+    "24 ERMACHKOVA, VIKTORIA 2015 PS Water Benidorm Baja",
+    "25 MARTINEZ RUIZ, ANDREA 2016 PS Water Benidorm Baja",
+    "26 SARABIA ARIZA, MIRIAM 2016 Club Natación SOS Bétera Baja",
+    "20 CONTRERAS HORTA, ISRAEL 2016 PS Water Benidorm Baja",
+    "37 VAZQUEZ MORENO, LUCA 2015 Club Deportivo Sirenas de Catarroja Baja",
+    "20 AGUILERA GUTIÉRREZ, LAIA 2018 Club Deportivo Sirenas de Catarroja Baja"
+   ],
+   "pruebas_leidas": []
+  }
  },
  "2025-06-07-campeonato-autonomico-de-playa-jocs-espo": {
   "huellas": {
@@ -884,8 +1259,29 @@
    "Series": "https://fsscv.es/wp-content/uploads/2025/05/Series-autonomico-infcad-07062025.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2025/05/Resultados-autonomico-infcad-07062025.pdf"
   },
+  "lector": "e93f4f64760b",
   "estado": "pendiente",
-  "motivo": "filas PDF 38, leídas 0"
+  "motivo": "filas PDF 38, leídas 0",
+  "muestra": {
+   "filas": [
+    "30 GALLARDO LOPEZ, MARIO 2012 Club Natación Red Mar Top Ten Alicante Baja 30",
+    "5 HEREDIA MARTINEZ, MARCOS PS Water Benidorm (infantil) Descalificado 12",
+    "4 ALEGRE FERNANDEZ, CLAUDIA PS Water Benidorm (cadete) Baja",
+    "27 MAYOR ZILLI, CHLOE 2014 PS Water Benidorm Baja",
+    "28 AVAYAN, MARIA 2014 Club Natación Red Mar Top Ten Alicante Baja",
+    "29 DIEZ IBÁÑEZ, ROCIO 2014 Club Natación Red Mar Top Ten Alicante Baja",
+    "30 MIÑAN BARRANCO , SARA 2013 Club Natación Red Mar Top Ten Alicante Baja",
+    "24 SHAMSHYN, HLIB 2013 PS Water Benidorm Baja",
+    "25 SANTAMARÍA POSTOLACHE, VÍCTOR 2013 Club Leucante Baja",
+    "26 HERNANDEZ ASENSI, LEO 2014 Club Natación SOS Bétera Descalificado 12",
+    "30 GALLARDO LOPEZ, MARIO 2012 Club Natación Red Mar Top Ten Alicante Baja",
+    "27 MIÑAN BARRANCO , SARA 2013 Club Natación Red Mar Top Ten Alicante Baja",
+    "28 AVAYAN, MARIA 2014 Club Natación Red Mar Top Ten Alicante Baja",
+    "29 DIEZ IBÁÑEZ, ROCIO 2014 Club Natación Red Mar Top Ten Alicante Baja",
+    "30 GUILLOT MARTINEZ, DANIELA 2013 Club Natación SOS Bétera Baja"
+   ],
+   "pruebas_leidas": []
+  }
  },
  "2025-05-17-ii-jornada-del-circuito-de-playa-de-la-c": {
   "huellas": {
@@ -918,8 +1314,29 @@
    "Series": "https://fsscv.es/wp-content/uploads/2025/04/Series-II-Jornada-circuito-de-playa.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2025/04/Resultados-II-Jornada-circuito-playa-17052025.pdf"
   },
+  "lector": "e93f4f64760b",
   "estado": "pendiente",
-  "motivo": "filas PDF 48, leídas 0"
+  "motivo": "filas PDF 48, leídas 0",
+  "muestra": {
+   "filas": [
+    "15 IBARS ABELLAN, CARMEN 2011 Club Natación Red Mar Top Ten Alicante Baja",
+    "19 DEL VAL VIZUETE, UXUE 2013 Club Deportivo Natación Aldaia Baja",
+    "16 SANTAMANS FUENTES, ALFONSO 2013 Club Deportivo Sirenas de Catarroja Baja",
+    "15 BOX OLMEDO, MARTINA 2016 Club Natación Red Mar Top Ten Alicante Baja",
+    "16 YAYONARDO PEREZ, ISABELLA ALEJANDRA 2016 Club Natación Red Mar Top Ten Alicante Baja",
+    "17 ALMONACID MATA, ALMA 2016 Club Deportivo Sirenas de Catarroja Descalificado",
+    "25 LOZANO RAGA, PAU 2015 Club Deportivo Sirenas de Catarroja Baja",
+    "9 GARCIA SANTOS, LUCIA 2017 Club Deportivo Natación Aldaia Baja",
+    "10 DIEZ IBAÑEZ, ADRIANA 2017 Club Natación Red Mar Top Ten Alicante Baja",
+    "11 MILLAN LOPEZ, LAURA 2018 Club Natación Red Mar Top Ten Alicante Baja",
+    "12 AGUILERA GUTIÉRREZ, LAIA 2018 Club Deportivo Sirenas de Catarroja Baja",
+    "13 MINAYA AGUADO, INÉS 2017 Club Deportivo Sirenas de Catarroja Descalificado",
+    "13 PLASENCIA MONROY, DORIAN MANUEL 2017 Club Deportivo Sirenas de Catarroja Baja",
+    "14 BUENDÍA RODRIGUEZ, JOSE 2017 Club Deportivo Natación Aldaia Baja",
+    "15 PASTOR IONANOV, LUCAS 2017 Club Natación Red Mar Top Ten Alicante Baja"
+   ],
+   "pruebas_leidas": []
+  }
  },
  "2025-05-10-iii-jornada-de-liga-espanola-de-clubes-c": {
   "huellas": {
@@ -952,8 +1369,56 @@
    "Series": "https://fsscv.es/wp-content/uploads/2025/03/Series-autonomico-bejalev-10052025.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2025/03/Resultados-Cpto-Autonomico-BEN_ALE-10MAY25.pdf"
   },
+  "lector": "e93f4f64760b",
   "estado": "pendiente",
-  "motivo": "filas PDF 373, leídas 325"
+  "motivo": "filas PDF 373, leídas 325",
+  "muestra": {
+   "filas": [
+    "10 SHAMSHYN, KYRYLL 2017 PS Water Benidorm 00:34:35 7",
+    "12 SENCHENKO , ALEXEY 2017 PS Water Benidorm 00:36:30 5",
+    "13 BENEDICTO BONET, MARTI 2017 PS Water Benidorm 00:38:29 4",
+    "19 LEÓN ALBIÑANA , JESUS 2017 PS Water Benidorm 00:43:63",
+    "4 ZAGORODNIUK, MILA 2017 PS Water Benidorm 00:33:98 14",
+    "12 ROMERO COYLE, GEORGINA 2017 PS Water Benidorm 00:38:70 5",
+    "13 OLCINA SELLES, EMMA 2017 PS Water Benidorm 00:39:56 4",
+    "10 FERNÁNDEZ SANCHEZ, ARON 2016 PS Water Benidorm 00:26:60 7",
+    "24 CONTRERAS HORTA, ISRAEL 2016 PS Water Benidorm 00:32:07",
+    "26 SOLER MARTÍNEZ, JORDI 2016 PS Water Benidorm 00:34:18",
+    "29 BADICA, ALEXEI 2016 PS Water Benidorm 00:36:87",
+    "32 GUEBLES , ANDRÉ 2015 PS Water Benidorm 00:43:81",
+    "2 GIRONA GARCIA, AITANA 2015 PS Water Benidorm 00:24:92 18",
+    "5 ERMACHKOVA, VIKTORIA 2015 PS Water Benidorm 00:26:23 13",
+    "21 IBÁÑEZ NARANJO, JULIA 2015 PS Water Benidorm 00:34:86"
+   ],
+   "pruebas_leidas": [
+    "4x50 m. relevo socorrista mixto benjamín mixta",
+    "4x50 m. relevo socorrista mixto alevín mixta",
+    "4x12,5 m. relevo remolque de maniquí pequeño benjamín masculina",
+    "4x12,5 m. relevo remolque de maniquí pequeño benjamín femenina",
+    "4x12,5 m. relevo remolque de maniquí pequeño alevín masculina",
+    "4x12,5 m. relevo remolque de maniquí pequeño alevín femenina",
+    "25 m. remolque de maniquí pequeño benjamín masculina",
+    "25 m. remolque de maniquí pequeño benjamín femenina",
+    "25 m. remolque de maniquí pequeño alevín masculina",
+    "25 m. remolque de maniquí pequeño alevín femenina",
+    "4x50 m. relevo natación con aletas benjamín masculina",
+    "4x50 m. relevo natación con aletas benjamín femenina",
+    "4x50 m. relevo natación con aletas alevín masculina",
+    "4x50 m. relevo natación con aletas alevín femenina",
+    "50 m. remolque de maniquí pequeño con aletas benjamín masculina",
+    "50 m. remolque de maniquí pequeño con aletas benjamín femenina",
+    "50 m. remolque de maniquí pequeño con aletas alevín masculina",
+    "50 m. remolque de maniquí pequeño con aletas alevín femenina",
+    "4x25 m. relevo natación con obstáculos benjamín masculina",
+    "4x25 m. relevo natación con obstáculos benjamín femenina",
+    "4x25 m. relevo natación con obstáculos alevín masculina",
+    "4x25 m. relevo natación con obstáculos alevín femenina",
+    "50 m. natación con obstáculos benjamín masculina",
+    "50 m. natación con obstáculos benjamín femenina",
+    "50 m. natación con obstáculos alevín masculina",
+    "50 m. natación con obstáculos alevín femenina"
+   ]
+  }
  },
  "2025-04-05-iv-jornada-de-liga-espanola-de-clubes-cp": {
   "huellas": {
@@ -986,8 +1451,65 @@
    "Series": "https://fsscv.es/wp-content/uploads/2025/03/Series-Cpt.Autonom.-abs-IV-Jornada-liga-master-05042025.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2025/03/Resultados-Cpt.Autonom.IVLigamaster-05042025.pdf"
   },
+  "lector": "e93f4f64760b",
   "estado": "pendiente",
-  "motivo": "filas PDF 961, leídas 926"
+  "motivo": "filas PDF 961, leídas 926",
+  "muestra": {
+   "filas": [
+    "18 URS, DENISA-MARIA 2010 PS Water Benidorm 02:41:90",
+    "25 PALMA PEREZ, CAROLA 2010 PS Water Benidorm 02:50:69",
+    "8 URS, DENISA-MARIA 2010 PS Water Benidorm 02:41:90 10",
+    "12 PALMA PEREZ, CAROLA 2010 PS Water Benidorm 02:50:69 5",
+    "27 MOYA GOMEZ, UNAI 2010 PS Water Benidorm 02:25:08",
+    "5 MOYA GOMEZ, UNAI 2010 PS Water Benidorm 02:25:08 13",
+    "21 URS, DENISA-MARIA 2010 PS Water Benidorm 01:32:72",
+    "9 URS, DENISA-MARIA 2010 PS Water Benidorm 01:32:72 8",
+    "25 PALMA PEREZ, PEDRO 2007 PS Water Benidorm 01:14:18",
+    "35 MOYA GOMEZ, UNAI 2010 PS Water Benidorm 01:19:62",
+    "54 GASCÓ FRESN,.,.,..E•D A , CARLES 2009 Club Salvamento y Natación Silla Baja",
+    "7 MOYA GOMEZ, UNAI 2010 PS Water Benidorm 01:19:62 11",
+    "49 PALMA PEREZ, CAROLA 2010 PS Water Benidorm 01:26:93",
+    "54 CISCAR BIEDM ,.,.,..A•, P AU 2005 Club Salvamento y Natación Silla Descalificado 20",
+    "23 PALMA PEREZ, CAROLA 2010 PS Water Benidorm 01:26:93"
+   ],
+   "pruebas_leidas": [
+    "200 m. natación con obstáculos absoluta femenina",
+    "200 m. natación con obstáculos femenina",
+    "200 m. natación con obstáculos absoluta masculina",
+    "200 m. natación con obstáculos masculina",
+    "200 m. natación con obstáculos máster femenina y masculina",
+    "100 m. natación con obstáculos máster masculina",
+    "4x50 m. relevo natación con obstáculos absoluta y máster femenina",
+    "4x50 m. relevo natación con obstáculos absoluta y máster masculina",
+    "100 m. combinada de salvamento absoluta femenina",
+    "100 m. combinada de salvamento femenina",
+    "100 m. combinada de salvamento absoluta masculina",
+    "100 m. combinada de salvamento masculina",
+    "100 m. socorrista máster femenina y masculina",
+    "100 m. socorrista absoluta femenina",
+    "100 m. socorrista absoluta masculina",
+    "100 m. socorrista masculina",
+    "4x25 m. relevo remolque de maniquí absoluta y máster femenina",
+    "4x25 m. relevo remolque de maniquí absoluta y máster masculina",
+    "4x50 m. relevo combinado absoluta y máster femenina",
+    "4x50 m. relevo combinado absoluta y máster masculina",
+    "200 m. supersocorrista absoluta femenina",
+    "200 m. supersocorrista femenina",
+    "200 m. supersocorrista absoluta masculina",
+    "200 m. supersocorrista masculina",
+    "50 m. remolque de maniquí máster femenina y masculina",
+    "50 m. remolque de maniquí absoluta femenina",
+    "50 m. remolque de maniquí femenina",
+    "50 m. remolque de maniquí absoluta masculina",
+    "50 m. remolque de maniquí masculina",
+    "100 m. remolque de maniquí con aletas máster femenina y masculina",
+    "100 m. remolque de maniquí con aletas absoluta femenina",
+    "100 m. remolque de maniquí con aletas femenina",
+    "100 m. remolque de maniquí con aletas absoluta masculina",
+    "100 m. remolque de maniquí con aletas masculina",
+    "4x50 m. relevo socorrista mixto absoluta mixta"
+   ]
+  }
  },
  "2025-03-23-iv-jornada-de-liga-espanola-de-clubes-cp": {
   "huellas": {
@@ -1020,8 +1542,66 @@
    "Series": "https://fsscv.es/wp-content/uploads/2025/03/Series-Autonomico-infcad-23022025.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2025/03/Resultados-Cpto-Autonomico-INF_CAD-23MAR25.pdf"
   },
+  "lector": "e93f4f64760b",
   "estado": "pendiente",
-  "motivo": "filas PDF 565, leídas 504"
+  "motivo": "filas PDF 565, leídas 504",
+  "muestra": {
+   "filas": [
+    "12 SHAMSHYN, HLIB 2013 PS Water Benidorm 00:49:74 5",
+    "13 OLCINA SELLES, GUILLEM 2014 PS Water Benidorm 00:49:78 4",
+    "14 HEREDIA MARTINEZ, MARCOS 2013 PS Water Benidorm 00:50:71 3",
+    "16 SENCHENKO, ANDREY 2014 PS Water Benidorm 00:52:57",
+    "17 FERNÁNDEZ SÁNCHEZ, RAFA 2013 PS Water Benidorm 00:52:66",
+    "1 SÁNCHEZ GILCHRIST, CYNTHIA 2013 PS Water Benidorm 00:42:23 20",
+    "10 ROMERO COYLE, VALENTINA ROSE 2013 PS Water Benidorm 00:49:50 7",
+    "13 BENEDICTO BONET, PAULA 2014 PS Water Benidorm 00:51:63 4",
+    "17 RODRIGUEZ CANO, CELIA 2013 PS Water Benidorm 00:53:25",
+    "21 DIAZ MARTIN, MARINA 2013 PS Water Benidorm 00:54:35",
+    "34 VALERO TRENINA, PAULA 2013 PS Water Benidorm Descalificado 18",
+    "16 DIAZ MARTIN, SAMUEL 2011 PS Water Benidorm 00:44:11 1",
+    "18 DURAN IVARS, SERGI 2012 PS Water Benidorm 00:44:69",
+    "4 ALVAREZ ALVES, TAMIRA 2012 PS Water Benidorm 00:42:43 14",
+    "15 ALEGRE FERNANDEZ, CLAUDIA 2011 PS Water Benidorm 00:56:85 2"
+   ],
+   "pruebas_leidas": [
+    "4x50 m. relevo socorrista mixto infantil mixta",
+    "4x50 m. relevo socorrista mixto cadete mixta",
+    "4x50 m. relevo natación con aletas infantil masculina",
+    "4x50 m. relevo natación con aletas infantil femenina",
+    "4x50 m. relevo natación con aletas cadete masculina",
+    "4x50 m. relevo natación con aletas cadete femenina",
+    "50 m. remolque de maniquí pequeño infantil masculina",
+    "50 m. remolque de maniquí pequeño infantil femenina",
+    "50 m. remolque de maniquí cadete masculina",
+    "50 m. remolque de maniquí cadete femenina",
+    "100 m. remolque de maniquí pequeño con aletas infantil masculina",
+    "100 m. remolque de maniquí pequeño con aletas infantil femenina",
+    "200 m. supersocorrista cadete masculina",
+    "200 m. supersocorrista cadete femenina",
+    "4x25 m. relevo remolque de maniquí cadete masculina",
+    "4x25 m. relevo remolque de maniquí cadete femenina",
+    "4x25 m. relevo remolque de maniquí infantil masculina",
+    "4x25 m. relevo remolque de maniquí infantil femenina",
+    "4x50 m. relevo combinado cadete masculina",
+    "4x50 m. relevo combinado cadete femenina",
+    "4x50 m. relevo combinado infantil masculina",
+    "4x50 m. relevo combinado infantil femenina",
+    "100 m. remolque de maniquí con aletas de goma cadete masculina",
+    "100 m. remolque de maniquí con aletas de goma cadete femenina",
+    "100 m. socorrista infantil masculina",
+    "100 m. socorrista infantil femenina",
+    "100 m. combinada de salvamento cadete masculina",
+    "100 m. combinada de salvamento cadete femenina",
+    "4x50 m. relevo natación con obstáculos infantil masculina",
+    "4x50 m. relevo natación con obstáculos infantil femenina",
+    "4x50 m. relevo natación con obstáculos cadete masculina",
+    "4x50 m. relevo natación con obstáculos cadete femenina",
+    "100 m. natación con obstáculos infantil masculina",
+    "100 m. natación con obstáculos infantil femenina",
+    "200 m. natación con obstáculos cadete masculina",
+    "200 m. natación con obstáculos cadete femenina"
+   ]
+  }
  },
  "2025-03-09-iii-jornada-de-liga-espanola-de-clubes-a": {
   "huellas": {
@@ -1089,8 +1669,56 @@
    "Series": "https://fsscv.es/wp-content/uploads/2025/02/Series-II-Jornada-liga-alevbenj-22022025.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2025/02/Resultados-II-JLEC-benjamin_alevin-22FEB25.pdf"
   },
+  "lector": "e93f4f64760b",
   "estado": "pendiente",
-  "motivo": "filas PDF 369, leídas 312"
+  "motivo": "filas PDF 369, leídas 312",
+  "muestra": {
+   "filas": [
+    "6 SHAMSHYN, KYRYLL 2017 PS Water Benidorm 00:49:44 12",
+    "11 SENCHENKO , ALEXEY 2017 PS Water Benidorm 00:57:98 6",
+    "13 BENEDICTO BONET, MARTI 2017 PS Water Benidorm 01:01:89 4",
+    "14 LEÓN ALBIÑANA , JESUS 2017 PS Water Benidorm 01:06:22 3",
+    "3 ROMERO COYLE, GEORGINA 2017 PS Water Benidorm 00:57:47 16",
+    "13 ZAGORODNIUK, MILA 2017 PS Water Benidorm 01:07:47 4",
+    "14 OLCINA SELLES, EMMA 2017 PS Water Benidorm 01:09:80 3",
+    "11 CONTRERAS HORTA, ISRAEL 2016 PS Water Benidorm 00:44:46 6",
+    "16 FERNÁNDEZ SANCHEZ, ARON 2016 PS Water Benidorm 00:45:74 1",
+    "24 PASTRANA AGULLO , NOEL 2015 PS Water Benidorm 00:53:66",
+    "25 SOLER MARTÍNEZ, JORDI 2016 PS Water Benidorm 00:54:39",
+    "32 VARÓN URUEÑA , SANTIAGO 2016 PS Water Benidorm 01:04:70",
+    "35 BADICA, ALEXEI 2016 PS Water Benidorm 01:11:10",
+    "36 GUEBLES , ANDRÉ 2015 PS Water Benidorm 01:12:35",
+    "2 GIRONA GARCIA, AITANA 2015 PS Water Benidorm 00:40:32 18"
+   ],
+   "pruebas_leidas": [
+    "4x50 m. relevo socorrista mixto benjamín mixta",
+    "4x50 m. relevo socorrista mixto alevín mixta",
+    "4x25 m. relevo natación con obstáculos benjamín masculina",
+    "4x25 m. relevo natación con obstáculos benjamín femenina",
+    "4x25 m. relevo natación con obstáculos alevín masculina",
+    "4x25 m. relevo natación con obstáculos alevín femenina",
+    "50 m. natación con obstáculos benjamín masculina",
+    "50 m. natación con obstáculos benjamín femenina",
+    "50 m. natación con obstáculos alevín masculina",
+    "50 m. natación con obstáculos alevín femenina",
+    "4x50 m. relevo natación con aletas benjamín masculina",
+    "4x50 m. relevo natación con aletas benjamín femenina",
+    "4x50 m. relevo natación con aletas alevín masculina",
+    "4x50 m. relevo natación con aletas alevín femenina",
+    "50 m. remolque de maniquí pequeño con aletas benjamín masculina",
+    "50 m. remolque de maniquí pequeño con aletas benjamín femenina",
+    "50 m. remolque de maniquí pequeño con aletas alevín masculina",
+    "50 m. remolque de maniquí pequeño con aletas alevín femenina",
+    "4x12,5 m. relevo remolque de maniquí pequeño benjamín masculina",
+    "4x12,5 m. relevo remolque de maniquí pequeño benjamín femenina",
+    "4x12,5 m. relevo remolque de maniquí pequeño alevín masculina",
+    "4x12,5 m. relevo remolque de maniquí pequeño alevín femenina",
+    "25 m. remolque de maniquí pequeño benjamín masculina",
+    "25 m. remolque de maniquí pequeño benjamín femenina",
+    "25 m. remolque de maniquí pequeño alevín masculina",
+    "25 m. remolque de maniquí pequeño alevín femenina"
+   ]
+  }
  },
  "2025-02-16-iii-jornada-de-liga-espanola-de-clubes-i": {
   "huellas": {
@@ -1123,8 +1751,66 @@
    "Series": "https://fsscv.es/wp-content/uploads/2025/01/Series-III-Jornada-liga-infcad-16022025.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2025/01/Resultados-III-JLEC-infantil_cadete-16FEB25.pdf"
   },
+  "lector": "e93f4f64760b",
   "estado": "pendiente",
-  "motivo": "filas PDF 598, leídas 542"
+  "motivo": "filas PDF 598, leídas 542",
+  "muestra": {
+   "filas": [
+    "5 HEREDIA MARTINEZ, MARCOS 2013 PS Water Benidorm 01:12:76 13",
+    "8 OLCINA SELLES, GUILLEM 2014 PS Water Benidorm 01:14:78 10",
+    "10 FERNÁNDEZ SÁNCHEZ, RAFA 2013 PS Water Benidorm 01:17:69 7",
+    "13 SHAMSHYN, HLIB 2013 PS Water Benidorm 01:21:46 4",
+    "14 SENCHENKO, ANDREY 2014 PS Water Benidorm 01:21:86 3",
+    "1 VALERO TRENINA, PAULA 2013 PS Water Benidorm 01:03:67 20",
+    "2 SÁNCHEZ GILCHRIST, CYNTHIA 2013 PS Water Benidorm 01:06:78 18",
+    "3 ROMERO COYLE, VALENTINA ROSE 2013 PS Water Benidorm 01:09:78 16",
+    "5 AUSÓ QUESADA, VICTORIA 2013 PS Water Benidorm 01:15:55 13",
+    "15 RODRIGUEZ CANO, CELIA 2013 PS Water Benidorm 01:19:81 2",
+    "22 DIAZ MARTIN, MARINA 2013 PS Water Benidorm 01:23:27",
+    "31 MAYOR ZILLI, CHLOE 2014 PS Water Benidorm 01:31:49",
+    "12 DURAN IVARS, SERGI 2012 PS Water Benidorm 01:12:45 5",
+    "1 ALVAREZ ALVES, TAMIRA 2012 PS Water Benidorm 01:07:63 20",
+    "10 HEREDIA MARTINEZ, MARCOS 2013 PS Water Benidorm 01:26:72 7"
+   ],
+   "pruebas_leidas": [
+    "4x50 m. relevo combinado infantil masculina",
+    "4x50 m. relevo combinado infantil femenina",
+    "4x50 m. relevo combinado cadete masculina",
+    "4x50 m. relevo combinado cadete femenina",
+    "100 m. socorrista infantil masculina",
+    "100 m. socorrista infantil femenina",
+    "100 m. remolque de maniquí con aletas de goma cadete masculina",
+    "100 m. remolque de maniquí con aletas de goma cadete femenina",
+    "4x50 m. relevo natación con obstáculos infantil masculina",
+    "4x50 m. relevo natación con obstáculos infantil femenina",
+    "4x50 m. relevo natación con obstáculos cadete masculina",
+    "4x50 m. relevo natación con obstáculos cadete femenina",
+    "100 m. natación con obstáculos infantil masculina",
+    "100 m. natación con obstáculos infantil femenina",
+    "200 m. natación con obstáculos cadete masculina",
+    "200 m. natación con obstáculos cadete femenina",
+    "4x50 m. relevo socorrista mixto cadete mixta",
+    "4x50 m. relevo socorrista mixto infantil mixta",
+    "4x25 m. relevo remolque de maniquí cadete masculina",
+    "4x25 m. relevo remolque de maniquí cadete femenina",
+    "4x25 m. relevo remolque de maniquí infantil masculina",
+    "4x25 m. relevo remolque de maniquí infantil femenina",
+    "4x50 m. relevo natación con aletas cadete masculina",
+    "4x50 m. relevo natación con aletas cadete femenina",
+    "4x50 m. relevo natación con aletas infantil masculina",
+    "4x50 m. relevo natación con aletas infantil femenina",
+    "100 m. combinada de salvamento cadete masculina",
+    "100 m. combinada de salvamento cadete femenina",
+    "50 m. remolque de maniquí pequeño infantil masculina",
+    "50 m. remolque de maniquí pequeño infantil femenina",
+    "50 m. remolque de maniquí cadete masculina",
+    "50 m. remolque de maniquí cadete femenina",
+    "100 m. remolque de maniquí pequeño con aletas infantil masculina",
+    "100 m. remolque de maniquí pequeño con aletas infantil femenina",
+    "200 m. supersocorrista cadete masculina",
+    "200 m. supersocorrista cadete femenina"
+   ]
+  }
  },
  "2025-02-08-iii-trofeo-de-distancias-cortas-juvenil-": {
   "huellas": {
@@ -1157,8 +1843,29 @@
    "Series": "https://fsscv.es/wp-content/uploads/2025/01/Series-distancias-cortas-08022025.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2025/01/Resultados-III-Trofeo-Distancias-Cortas-8FEB25.pdf"
   },
+  "lector": "e93f4f64760b",
   "estado": "pendiente",
-  "motivo": "filas PDF 739, leídas 0"
+  "motivo": "filas PDF 739, leídas 0",
+  "muestra": {
+   "filas": [
+    "1 REMUZGO COSMOS, DAVID Club Salvamento y Natación Silla (absoluta) 00:56:79 20",
+    "2 LÓPEZ VICENTE, AMAIA Club Leucante (absoluta) 00:57:22 18",
+    "3 SERRANO TORREGROSA, EMMA Club Natación Red Mar Top Ten Alicante (absoluta) 00:59:89 16",
+    "4 CEBRIAN CABO, VICTOR Club Natación SOS Bétera (absoluta) 01:03:01 14",
+    "5 TARANCON MORENO, HECTOR Club Deportivo Natación Aldaia (absoluta) Descalificado 40",
+    "6 JUAN GOMEZ, AILA Club Deportivo Sirenas de Catarroja (absoluta) Descalificado 40",
+    "1 MURGUI ALCOY, HECTOR Club Salvamento y Natación Silla (absoluta) 00:45:87 20",
+    "2 IZQUIERDO PAMÍES, AARÓN Club Natación Red Mar Top Ten Alicante (absoluta) 00:46:10 18",
+    "3 MORA SECADES, BRUNO Club Leucante (absoluta) 00:46:69 16",
+    "4 GOMEZ CASILDA, RICARDO Club Deportivo Natación Aldaia (absoluta) 00:48:41 14",
+    "5 MEDINA MICO, RAUL Club Deportivo Sirenas de Catarroja (absoluta) 00:48:88 13",
+    "6 CABALLERO FUSET, JUAN Club Natación SOS Bétera (absoluta) 00:50:31 12",
+    "7 PLAMENOV HRISTOV, ANTONIO Club Inia Salvamento y Socorrismo (absoluta) 00:50:52",
+    "8 MARTINEZ PEREZ, PABLO PS Water Benidorm (absoluta) Descalificado 40",
+    "1 LÓPEZ VICENTE, AMAIA Club Leucante (absoluta) 00:52:21 20"
+   ],
+   "pruebas_leidas": []
+  }
  },
  "2025-01-19-ii-jornada-de-liga-espanola-de-clubes-ab": {
   "huellas": {
@@ -1191,8 +1898,51 @@
    "Series": "https://fsscv.es/wp-content/uploads/2025/01/Series-II-liga-absmaster-19012025.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2025/01/Resultados-IIJLEC-Abs_Mas-19ENE25.pdf"
   },
+  "lector": "e93f4f64760b",
   "estado": "pendiente",
-  "motivo": "filas PDF 506, leídas 475"
+  "motivo": "filas PDF 506, leídas 475",
+  "muestra": {
+   "filas": [
+    "4 SHLYAPIN, ARTEM 2009 PS Water Benidorm 00:54:77 14",
+    "9 PALMA PEREZ, PEDRO 2007 PS Water Benidorm 00:57:56 8",
+    "5 URS, DENISA-MARIA 2010 PS Water Benidorm 01:05:79 13",
+    "50 PALMA PEREZ, CAROLA 2010 PS Water Benidorm Baja",
+    "3 PALMA PEREZ, PEDRO 2007 PS Water Benidorm 00:33:17 16",
+    "18 MARTINEZ PEREZ, PABLO 2009 PS Water Benidorm 00:36:37",
+    "19 SHLYAPIN, ARTEM 2009 PS Water Benidorm 00:36:89",
+    "5 URS, DENISA-MARIA 2010 PS Water Benidorm 00:40:40 13",
+    "23 PALMA PEREZ, CAROLA 2010 PS Water Benidorm 00:45:80",
+    "4 SHLYAPIN, ARTEM 2009 PS Water Benidorm 00:58:52 14",
+    "40 PALMA PEREZ, CAROLA 2010 PS Water Benidorm 01:26:54",
+    "7 PALMA PEREZ, PEDRO 2007 PS Water Benidorm 01:11:79 11",
+    "18 MARTINEZ PEREZ, PABLO 2009 PS Water Benidorm 01:19:34",
+    "4 URS, DENISA-MARIA 2010 PS Water Benidorm 01:26:48 14",
+    "5 SHLYAPIN, ARTEM 2009 PS Water Benidorm 02:20:14 13"
+   ],
+   "pruebas_leidas": [
+    "4x50 m. relevo socorrista mixto absoluta mixta",
+    "100 m. remolque de maniquí con aletas absoluta y máster masculina",
+    "100 m. remolque de maniquí con aletas absoluta y máster femenina",
+    "50 m. remolque de maniquí absoluta y máster masculina",
+    "50 m. remolque de maniquí absoluta y máster femenina",
+    "200 m. supersocorrista absoluta masculina",
+    "200 m. supersocorrista absoluta femenina",
+    "4x50 m. relevo combinado absoluta y máster masculina",
+    "4x50 m. relevo combinado absoluta y máster femenina",
+    "4x25 m. relevo remolque de maniquí absoluta y máster masculina",
+    "4x25 m. relevo remolque de maniquí absoluta y máster femenina",
+    "100 m. socorrista absoluta y máster masculina",
+    "100 m. socorrista absoluta y máster femenina",
+    "100 m. combinada de salvamento absoluta masculina",
+    "100 m. combinada de salvamento absoluta femenina",
+    "4x50 m. relevo natación con obstáculos absoluta y máster masculina",
+    "4x50 m. relevo natación con obstáculos absoluta y máster femenina",
+    "100 m. natación con obstáculos máster masculina",
+    "100 m. natación con obstáculos máster femenina",
+    "200 m. natación con obstáculos absoluta y máster masculina",
+    "200 m. natación con obstáculos absoluta y máster femenina"
+   ]
+  }
  },
  "2024-12-22-vii-trofeo-de-navidad-categorias-infanti": {
   "huellas": {
@@ -1225,8 +1975,66 @@
    "Series": "https://fsscv.es/wp-content/uploads/2024/11/Series-VII-Trofeo-Navidad-22122024.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2024/11/241222-Resultados-VII-Trofeo-Navidad-INF_CAD-DIC24.pdf"
   },
+  "lector": "e93f4f64760b",
   "estado": "pendiente",
-  "motivo": "filas PDF 581, leídas 533"
+  "motivo": "filas PDF 581, leídas 533",
+  "muestra": {
+   "filas": [
+    "10 SHAMSHYN, HLIB 2013 PS Water Benidorm 00:51:11 7",
+    "12 HEREDIA MARTINEZ, MARCOS 2013 PS Water Benidorm 00:51:49 5",
+    "15 OLCINA SELLES, GUILLEM 2014 PS Water Benidorm 00:54:09 2",
+    "16 FERNÁNDEZ SÁNCHEZ, RAFA 2013 PS Water Benidorm 00:55:05",
+    "1 VALERO TRENINA, PAULA 2013 PS Water Benidorm 00:40:47 20",
+    "2 SÁNCHEZ GILCHRIST, CYNTHIA 2013 PS Water Benidorm 00:44:31 18",
+    "8 ROMERO COYLE, VALENTINA ROSE 2013 PS Water Benidorm 00:48:38 10",
+    "20 RODRIGUEZ CANO, CELIA 2013 PS Water Benidorm 00:54:39",
+    "21 BENEDICTO BONET, PAULA 2014 PS Water Benidorm 00:54:64",
+    "22 DIAZ MARTIN, MARINA 2013 PS Water Benidorm 00:54:78",
+    "38 MAYOR ZILLI, CHLOE 2014 PS Water Benidorm Baja",
+    "12 DIAZ MARTIN, SAMUEL 2011 PS Water Benidorm 00:42:49 5",
+    "13 GARCIA CONTRERAS, YOEL 2011 PS Water Benidorm 00:42:62 4",
+    "23 DURAN IVARS, SERGI 2012 PS Water Benidorm 00:47:31",
+    "2 ALVAREZ ALVES, TAMIRA 2012 PS Water Benidorm 00:42:32 18"
+   ],
+   "pruebas_leidas": [
+    "4x50 m. relevo socorrista mixto infantil mixta",
+    "4x50 m. relevo socorrista mixto cadete mixta",
+    "4x50 m. relevo natación con aletas infantil masculina",
+    "4x50 m. relevo natación con aletas infantil femenina",
+    "4x50 m. relevo natación con aletas cadete masculina",
+    "4x50 m. relevo natación con aletas cadete femenina",
+    "50 m. remolque de maniquí pequeño infantil masculina",
+    "50 m. remolque de maniquí pequeño infantil femenina",
+    "50 m. remolque de maniquí cadete masculina",
+    "50 m. remolque de maniquí cadete femenina",
+    "100 m. remolque de maniquí pequeño con aletas infantil masculina",
+    "100 m. remolque de maniquí pequeño con aletas infantil femenina",
+    "200 m. supersocorrista cadete masculina",
+    "200 m. supersocorrista cadete femenina",
+    "4x25 m. relevo remolque de maniquí cadete masculina",
+    "4x25 m. relevo remolque de maniquí cadete femenina",
+    "4x25 m. relevo remolque de maniquí infantil masculina",
+    "4x25 m. relevo remolque de maniquí infantil femenina",
+    "4x50 m. relevo combinado cadete masculina",
+    "4x50 m. relevo combinado cadete femenina",
+    "4x50 m. relevo combinado infantil masculina",
+    "4x50 m. relevo combinado infantil femenina",
+    "100 m. remolque de maniquí con aletas de goma cadete masculina",
+    "100 m. remolque de maniquí con aletas de goma cadete femenina",
+    "100 m. socorrista infantil masculina",
+    "100 m. socorrista infantil femenina",
+    "100 m. combinada de salvamento cadete masculina",
+    "100 m. combinada de salvamento cadete femenina",
+    "4x50 m. relevo natación con obstáculos infantil masculina",
+    "4x50 m. relevo natación con obstáculos infantil femenina",
+    "4x50 m. relevo natación con obstáculos cadete masculina",
+    "4x50 m. relevo natación con obstáculos cadete femenina",
+    "100 m. natación con obstáculos infantil masculina",
+    "100 m. natación con obstáculos infantil femenina",
+    "200 m. natación con obstáculos cadete masculina",
+    "200 m. natación con obstáculos cadete femenina"
+   ]
+  }
  },
  "2024-12-15-ii-trofeo-de-navidad-categorias-benjamin": {
   "huellas": {
@@ -1259,8 +2067,56 @@
    "Series": "https://fsscv.es/wp-content/uploads/2024/10/Series-benjalv-15122024.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2024/10/20241215-Resultados-II-Trofeo-Navidad-I-JLEC-BEN_ALE.pdf"
   },
+  "lector": "e93f4f64760b",
   "estado": "pendiente",
-  "motivo": "filas PDF 343, leídas 310"
+  "motivo": "filas PDF 343, leídas 310",
+  "muestra": {
+   "filas": [
+    "10 SHAMSHYN, KYRYLL 2017 PS Water Benidorm 00:36:30 7",
+    "14 SENCHENKO , ALEXEY 2017 PS Water Benidorm 00:41:41 3",
+    "17 BENEDICTO BONET, MARTI 2017 PS Water Benidorm 00:49:32",
+    "6 ROMERO COYLE, GEORGINA 2017 PS Water Benidorm 00:37:39 12",
+    "14 FERNÁNDEZ SANCHEZ, ARON 2016 PS Water Benidorm 00:28:17 3",
+    "18 CONTRERAS HORTA, ISRAEL 2016 PS Water Benidorm 00:29:93",
+    "24 SOLER MARTÍNEZ, JORDI 2016 PS Water Benidorm 00:31:97",
+    "3 GIRONA GARCIA, AITANA 2015 PS Water Benidorm 00:26:03 16",
+    "6 ERMACHKOVA, VIKTORIA 2015 PS Water Benidorm 00:27:61 12",
+    "22 IBÁÑEZ NARANJO, JULIA 2015 PS Water Benidorm 00:38:71",
+    "23 ALEGRE FERNANDEZ, VEGA 2016 PS Water Benidorm 00:40:71",
+    "5 SHAMSHYN, KYRYLL 2017 PS Water Benidorm 00:41:17 13",
+    "6 SENCHENKO , ALEXEY 2017 PS Water Benidorm 00:42:23 12",
+    "11 BENEDICTO BONET, MARTI 2017 PS Water Benidorm 00:44:24 6",
+    "5 ROMERO COYLE, GEORGINA 2017 PS Water Benidorm 00:45:54 13"
+   ],
+   "pruebas_leidas": [
+    "4x50 m. relevo socorrista mixto benjamín mixta",
+    "4x50 m. relevo socorrista mixto alevín mixta",
+    "4x12,5 m. relevo remolque de maniquí pequeño benjamín masculina",
+    "4x12,5 m. relevo remolque de maniquí pequeño benjamín femenina",
+    "4x12,5 m. relevo remolque de maniquí pequeño alevín masculina",
+    "4x12,5 m. relevo remolque de maniquí pequeño alevín femenina",
+    "25 m. remolque de maniquí pequeño benjamín masculina",
+    "25 m. remolque de maniquí pequeño benjamín femenina",
+    "25 m. remolque de maniquí pequeño alevín masculina",
+    "25 m. remolque de maniquí pequeño alevín femenina",
+    "4x50 m. relevo natación con aletas benjamín masculina",
+    "4x50 m. relevo natación con aletas benjamín femenina",
+    "4x50 m. relevo natación con aletas alevín masculina",
+    "4x50 m. relevo natación con aletas alevín femenina",
+    "50 m. remolque de maniquí pequeño con aletas benjamín masculina",
+    "50 m. remolque de maniquí pequeño con aletas benjamín femenina",
+    "50 m. remolque de maniquí pequeño con aletas alevín masculina",
+    "50 m. remolque de maniquí pequeño con aletas alevín femenina",
+    "4x25 m. relevo natación con obstáculos benjamín masculina",
+    "4x25 m. relevo natación con obstáculos benjamín femenina",
+    "4x25 m. relevo natación con obstáculos alevín masculina",
+    "4x25 m. relevo natación con obstáculos alevín femenina",
+    "50 m. natación con obstáculos benjamín masculina",
+    "50 m. natación con obstáculos benjamín femenina",
+    "50 m. natación con obstáculos alevín masculina",
+    "50 m. natación con obstáculos alevín femenina"
+   ]
+  }
  },
  "2024-12-01-i-jornada-de-liga-espanola-de-clubes-inf": {
   "huellas": {
@@ -1293,8 +2149,66 @@
    "Series": "https://fsscv.es/wp-content/uploads/2024/10/Series-I-Jornada-liga-infcad-01122024.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2024/10/01122024-Resultados-I-JLEC-INF_CAD.pdf"
   },
+  "lector": "e93f4f64760b",
   "estado": "pendiente",
-  "motivo": "filas PDF 632, leídas 560"
+  "motivo": "filas PDF 632, leídas 560",
+  "muestra": {
+   "filas": [
+    "6 HEREDIA MARTINEZ, MARCOS 2013 PS Water Benidorm 01:13:21 12",
+    "10 FERNÁNDEZ SÁNCHEZ, RAFA 2013 PS Water Benidorm 01:19:65 7",
+    "13 SHAMSHYN, HLIB 2013 PS Water Benidorm 01:21:73 4",
+    "18 SENCHENKO, ANDREY 2014 PS Water Benidorm 01:28:16",
+    "29 SANTAMARIA VERA, FELIPE 2013 PS Water Benidorm Baja",
+    "1 VALERO TRENINA, PAULA 2013 PS Water Benidorm 01:03:83 20",
+    "2 SÁNCHEZ GILCHRIST, CYNTHIA 2013 PS Water Benidorm 01:07:21 18",
+    "17 RODRIGUEZ CANO, CELIA 2013 PS Water Benidorm 01:24:68",
+    "18 DIAZ MARTIN, MARINA 2013 PS Water Benidorm 01:24:99",
+    "20 BENEDICTO BONET, PAULA 2014 PS Water Benidorm 01:25:13",
+    "36 AUSÓ QUESADA, VICTORIA 2013 PS Water Benidorm Descalificado 34",
+    "37 ROMERO COYLE, VALENTINA ROSE 2013 PS Water Benidorm Descalificado 30",
+    "10 DIAZ MARTIN, SAMUEL 2011 PS Water Benidorm 01:12:74 7",
+    "15 DURAN IVARS, SERGI 2012 PS Water Benidorm 01:15:21 2",
+    "16 GARCIA CONTRERAS, YOEL 2011 PS Water Benidorm 01:15:87 1"
+   ],
+   "pruebas_leidas": [
+    "4x50 m. relevo combinado infantil masculina",
+    "4x50 m. relevo combinado infantil femenina",
+    "4x50 m. relevo combinado cadete masculina",
+    "4x50 m. relevo combinado cadete femenina",
+    "100 m. socorrista infantil masculina",
+    "100 m. socorrista infantil femenina",
+    "100 m. remolque de maniquí con aletas de goma cadete masculina",
+    "100 m. remolque de maniquí con aletas de goma cadete femenina",
+    "4x50 m. relevo natación con obstáculos infantil masculina",
+    "4x50 m. relevo natación con obstáculos infantil femenina",
+    "4x50 m. relevo natación con obstáculos cadete masculina",
+    "4x50 m. relevo natación con obstáculos cadete femenina",
+    "100 m. natación con obstáculos infantil masculina",
+    "100 m. natación con obstáculos infantil femenina",
+    "200 m. natación con obstáculos cadete masculina",
+    "200 m. natación con obstáculos cadete femenina",
+    "4x50 m. relevo socorrista mixto cadete mixta",
+    "4x50 m. relevo socorrista mixto infantil mixta",
+    "4x25 m. relevo remolque de maniquí cadete masculina",
+    "4x25 m. relevo remolque de maniquí cadete femenina",
+    "4x25 m. relevo remolque de maniquí infantil masculina",
+    "4x25 m. relevo remolque de maniquí infantil femenina",
+    "4x50 m. relevo natación con aletas cadete masculina",
+    "4x50 m. relevo natación con aletas cadete femenina",
+    "4x50 m. relevo natación con aletas infantil masculina",
+    "4x50 m. relevo natación con aletas infantil femenina",
+    "100 m. combinada de salvamento cadete masculina",
+    "100 m. combinada de salvamento cadete femenina",
+    "50 m. remolque de maniquí pequeño infantil masculina",
+    "50 m. remolque de maniquí pequeño infantil femenina",
+    "50 m. remolque de maniquí cadete masculina",
+    "50 m. remolque de maniquí cadete femenina",
+    "100 m. remolque de maniquí pequeño con aletas infantil masculina",
+    "100 m. remolque de maniquí pequeño con aletas infantil femenina",
+    "200 m. supersocorrista cadete masculina",
+    "200 m. supersocorrista cadete femenina"
+   ]
+  }
  },
  "2024-11-17-i-jornada-de-liga-espanola-de-clubes-abs": {
   "huellas": {
@@ -1327,8 +2241,49 @@
    "Series": "https://fsscv.es/wp-content/uploads/2024/10/Series-I-Jornada-Absmaster-17112024.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2024/11/17112024-Resultados-I-JLEC-ABSMAS.pdf"
   },
+  "lector": "e93f4f64760b",
   "estado": "pendiente",
-  "motivo": "filas PDF 561, leídas 514"
+  "motivo": "filas PDF 561, leídas 514",
+  "muestra": {
+   "filas": [
+    "7 SHLYAPIN, ARTEM 2009 PS Water Benidorm 01:01:83 11",
+    "50 PALMA PEREZ, PEDRO 2007 PS Water Benidorm Baja",
+    "42 PALMA PEREZ, CAROLA 2010 PS Water Benidorm 01:32:48",
+    "23 MOYA GOMEZ, UNAI 2010 PS Water Benidorm 01:20:48",
+    "32 GARCIA CONTRERAS, YOEL 2011 PS Water Benidorm 01:36:41",
+    "40 PALMA PEREZ, PEDRO 2007 PS Water Benidorm Baja",
+    "42 DIAZ MARTIN, SAMUEL 2011 PS Water Benidorm Descalificado 22",
+    "5 URS, DENISA-MARIA 2010 PS Water Benidorm 01:28:00 13",
+    "18 PASQUET, CHARLOTTE ELISE 2009 PS Water Benidorm 01:41:58",
+    "24 PASQUET, CHLOE 2011 PS Water Benidorm 01:48:56",
+    "6 SHLYAPIN, ARTEM 2009 PS Water Benidorm 02:16:89 12",
+    "17 MOYA GOMEZ, UNAI 2010 PS Water Benidorm 02:27:10",
+    "27 GARCIA CONTRERAS, YOEL 2011 PS Water Benidorm 02:39:82",
+    "32 DIAZ MARTIN, SAMUEL 2011 PS Water Benidorm 02:52:85",
+    "2 URS, DENISA-MARIA 2010 PS Water Benidorm 02:29:00 18"
+   ],
+   "pruebas_leidas": [
+    "100 m. socorrista absoluta y máster masculina",
+    "100 m. socorrista absoluta y máster femenina",
+    "100 m. combinada de salvamento absoluta masculina",
+    "100 m. combinada de salvamento absoluta femenina",
+    "4x50 m. relevo natación con obstáculos absoluta y máster masculina",
+    "4x50 m. relevo natación con obstáculos absoluta y máster femenina",
+    "100 m. natación con obstáculos máster masculina",
+    "200 m. natación con obstáculos absoluta y máster masculina",
+    "200 m. natación con obstáculos absoluta y máster femenina",
+    "4x50 m. relevo socorrista mixto absoluta mixta",
+    "4x25 m. relevo remolque de maniquí absoluta y máster masculina",
+    "4x25 m. relevo remolque de maniquí absoluta y máster femenina",
+    "4x50 m. relevo combinado absoluta y máster masculina",
+    "100 m. remolque de maniquí con aletas absoluta y máster masculina",
+    "100 m. remolque de maniquí con aletas absoluta y máster femenina",
+    "50 m. remolque de maniquí absoluta y máster masculina",
+    "50 m. remolque de maniquí absoluta y máster femenina",
+    "200 m. supersocorrista absoluta masculina",
+    "200 m. supersocorrista absoluta femenina"
+   ]
+  }
  },
  "2024-10-20-full-lifeguard-cup-beach": {
   "huellas": {
@@ -1361,8 +2316,29 @@
    "Series": "https://fsscv.es/wp-content/uploads/2024/10/Lista-de-salida-III-Open-Full-Life-Beach.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2024/09/Resultados-III-Open-Full-Life-Beach.pdf"
   },
+  "lector": "e93f4f64760b",
   "estado": "pendiente",
-  "motivo": "filas PDF 23, leídas 0"
+  "motivo": "filas PDF 23, leídas 0",
+  "muestra": {
+   "filas": [
+    "17 BLANCO GRAU, INÉS 2014 Club Leucante Baja",
+    "22 GIL POLO, ELOY 2014 Club Natación SOS Bétera Baja",
+    "17 AGUILERA GUTIÉRREZ, BLAI 2015 Club Deportivo Sirenas de Catarroja Baja",
+    "6 PASTOR IONANOV, LUCAS 2017 Club Natación Red Mar Top Ten Alicante Baja",
+    "10 GARCIA NAVARRO, EMMA 2012 Club Deportivo Sirenas de Catarroja Descalificado 1",
+    "11 AKCHICHE, SARAH 2011 Club Natación Red Mar Top Ten Alicante Descalificado 1",
+    "22 SAEZ TARRAGA, JORGE 2011 Club Natación Red Mar Top Ten Alicante Baja",
+    "23 GALLARDO LOPEZ, MARIO 2012 Club Natación Red Mar Top Ten Alicante Baja",
+    "24 HERRERO LLOPIS, LUCA 2011 Club Natación Red Mar Top Ten Alicante Descalificado 1",
+    "29 ROMAN, CARLA-STEFANIA 2010 Club Deportivo Sirenas de Catarroja Baja",
+    "30 SANTAMANS FUENTES, ALBA 2009 Club Salvamento y Natación Silla Descalificado 1",
+    "24 MURGUI ALCOY, HECTOR 2008 Club Salvamento y Natación Silla Baja",
+    "25 MEDINA MICO, RAUL 2010 Club Deportivo Sirenas de Catarroja Baja",
+    "26 FERNÁNDEZ MORELLÓ, ALVARO 2008 Club Salvamento y Natación Silla Descalificado 1",
+    "40 GARCIA GARCIA, DAVID 2010 Club Deportivo Sirenas de Catarroja Baja"
+   ],
+   "pruebas_leidas": []
+  }
  },
  "2024-10-19-full-lifeguard-cup-pool": {
   "huellas": {
@@ -1395,8 +2371,32 @@
    "Series": "https://fsscv.es/wp-content/uploads/2024/10/Lista-de-salidas-III-Open-Full-Life-Pool.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2024/09/Resultados-III-Open-Full-Life-Pool.pdf"
   },
+  "lector": "e93f4f64760b",
   "estado": "pendiente",
-  "motivo": "filas PDF 545, leídas 542"
+  "motivo": "filas PDF 545, leídas 542",
+  "muestra": {
+   "filas": [
+    "1 MANTECON RUIZ-SANTAQUITERIA, YAEL 2008 C. D. SOS La Bañeza 01:16:45 01:14:39 20",
+    "2 MANTECON RUIZ-SANTAQUITERIA, YAEL 2008 C. D. SOS La Bañeza 00:57:44 00:57:59 18",
+    "1 MANTECON RUIZ-SANTAQUITERIA, YAEL 2008 C. D. SOS La Bañeza 00:36:68 00:36:11 20"
+   ],
+   "pruebas_leidas": [
+    "100 m. socorrista categoría absoluta femenina",
+    "100 m. socorrista categoría absoluta masculina",
+    "100 m. socorrista categoría máster femenina",
+    "100 m. socorrista categoría máster masculina",
+    "100 m. combinada de salvamento categoría absoluta femenina",
+    "100 m. combinada de salvamento categoría absoluta masculina",
+    "100 m. remolque de maniquí con aletas categoría máster femenina",
+    "100 m. remolque de maniquí con aletas categoría máster masculina",
+    "100 m. remolque de maniquí con aletas categoría absoluta femenina",
+    "100 m. remolque de maniquí con aletas categoría absoluta masculina",
+    "50 m. remolque de maniquí categoría máster femenina",
+    "50 m. remolque de maniquí categoría máster masculina",
+    "50 m. remolque de maniquí categoría absoluta femenina",
+    "50 m. remolque de maniquí categoría absoluta masculina"
+   ]
+  }
  },
  "2024-01-14-jocs-esportius-ii-trofeo-de-distancias-c": {
   "huellas": {
@@ -1429,8 +2429,29 @@
    "Series": "https://fsscv.es/wp-content/uploads/2024/09/Series-distancias-cortas-14012024.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2024/09/Resultados-Trofeo-Distancias-Cortas-14ENE24.pdf"
   },
+  "lector": "e93f4f64760b",
   "estado": "pendiente",
-  "motivo": "filas PDF 732, leídas 0"
+  "motivo": "filas PDF 732, leídas 0",
+  "muestra": {
+   "filas": [
+    "1 ALMENDROS DÍAZ, PEDRO Club Natación SOS Bétera (absoluta) 00:58:93 20",
+    "2 LOPEZ HERREROS, PAU Club Deportivo Natación Aldaia (absoluta) 00:58:94 18",
+    "3 CABANILLAS RODRIGUEZ, NATALIA Club Salvamento y Natación Silla (absoluta) 00:59:83 16",
+    "4 SIRVENT RUIZ, MARTA Club Leucante (absoluta) 01:00:92 14",
+    "5 HIDALGO LLINARES, IRENE Club Natación Benidorm (absoluta) 01:00:96 13",
+    "6 BULAT KARMAZ, VLADISLAVA Club Natación Red Mar Top Ten Alicante (absoluta) Baja",
+    "7 HUERTA GIMENO, DAVID Club Deportivo Sirenas de Catarroja (absoluta) Descalificado 51",
+    "1 CORONADO TEJEDA, CARLOS Club Deportivo Natación Aldaia (absoluta) 00:44:84 20",
+    "2 TELLO MARTINEZ, IAN Club Salvamento y Natación Silla (absoluta) 00:45:24 18",
+    "3 ALLES LLEDO, JUAN Club Leucante (absoluta) 00:47:06 16",
+    "4 BLANCO MIRZOYAN, ALVARO Club Natación Benidorm (absoluta) 00:49:02 14",
+    "5 ABRAHAM FUENTES, JAIME Club Natación SOS Bétera (absoluta) 00:53:32 13",
+    "6 ALABAU TORRES, DIEGO Club Deportivo Sirenas de Catarroja (absoluta) 01:05:91 12",
+    "7 BUTUC JANDIC, DAN Club Natación Red Mar Top Ten Alicante (absoluta) Baja",
+    "1 REMUZGO COSMOS, LAURA Club Salvamento y Natación Silla (absoluta) 00:52:02 20"
+   ],
+   "pruebas_leidas": []
+  }
  },
  "2023-12-17-vi-trofeo-de-navidad-2023-categorias-inf": {
   "huellas": {
@@ -1463,8 +2484,29 @@
    "Series": "https://fsscv.es/wp-content/uploads/2024/09/Series-VI-Trofeo-navidad-infcad-17122023.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2024/09/Resultados-Trofeo-navidad-infcad-17122023-.pdf"
   },
+  "lector": "e93f4f64760b",
   "estado": "pendiente",
-  "motivo": "filas PDF 675, leídas 0"
+  "motivo": "filas PDF 675, leídas 0",
+  "muestra": {
+   "filas": [
+    "1 ALAGARDA CHIRIVELLA, PAU Club Deportivo Sirenas de Catarroja (infantil) 02:19:05 20",
+    "2 ARNAL ORON, JOSE Club Natación SOS Bétera (infantil) 02:21:97 18",
+    "3 AGUILAR ONTAÑON, NICOLAS Club Natación Red Mar Top Ten Alicante (infantil) 02:25:64 16",
+    "4 FERNÁNDEZ SÁNCHEZ, RAFA Club Natación Benidorm (infantil) 02:30:17 14",
+    "1 AUSÓ QUESADA, VICTORIA Club Natación Benidorm (infantil) 02:24:48 20",
+    "2 GARCIA NAVARRO, EMMA Club Deportivo Sirenas de Catarroja (infantil) 02:42:03 18",
+    "3 FERNANDEZ JUAN, CARMEN Club Natación Red Mar Top Ten Alicante (infantil) 03:00:62 16",
+    "4 CHARRO MADRID, JULIA Club Deportivo Natación Aldaia (infantil) Descalificado 46",
+    "5 DASI MOLINA, MARIA Club Natación SOS Bétera (infantil) Descalificado 47",
+    "1 CARDONA COLORADO, JOAQUIN Club Natación Red Mar Top Ten Alicante (cadete) 02:00:13 20",
+    "2 MESA ROCA, PAU Club Deportivo Natación Aldaia (cadete) 02:00:59 18",
+    "3 MEDINA MICO, RAUL Club Deportivo Sirenas de Catarroja (cadete) 02:00:92 16",
+    "4 DIAZ MARTIN, SAMUEL Club Natación Benidorm (cadete) 02:23:36 14",
+    "5 CABALLERO FUSET, JUAN Club Natación SOS Bétera (cadete) Descalificado 40",
+    "1 ABRAHAM FUENTES, LAURA Club Natación SOS Bétera (cadete) 02:01:74 20"
+   ],
+   "pruebas_leidas": []
+  }
  },
  "2023-12-03-ii-trofeo-de-navidad-2023-categorias-ben": {
   "huellas": {
@@ -1497,8 +2539,29 @@
    "Series": "https://fsscv.es/wp-content/uploads/2024/09/Series-II-Trofeo-navidad-bejalev-1.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2024/09/Resultados-II-Trofeo-Navidad-3DIC23.pdf"
   },
+  "lector": "e93f4f64760b",
   "estado": "pendiente",
-  "motivo": "filas PDF 295, leídas 0"
+  "motivo": "filas PDF 295, leídas 0",
+  "muestra": {
+   "filas": [
+    "1 CARRASQUER RÓDENAS, JULIO Club Deportivo Sirenas de Catarroja (benjamín) 03:48:85 20",
+    "2 BOX OLMEDO, MARTINA Club Natación Red Mar Top Ten Alicante (benjamín) 04:22:17 18",
+    "3 FRESNEDA BERBEGAL, MIA Club Deportivo Natación Aldaia (benjamín) 04:51:57 16",
+    "4 CONTRERAS HORTA, ISRAEL Club Natación Benidorm (benjamín) Baja",
+    "1 BOCANCA, BOGDAN FABIÁN Club Natación Red Mar Top Ten Alicante (alevín) 02:58:43 20",
+    "2 ALVARADO COMPANY, SANTIAGO Club Natación Benidorm (alevín) 03:02:74 18",
+    "3 CHIRIVELLA SOLER, ALEXANDRE Club Deportivo Sirenas de Catarroja (alevín) 03:15:62 16",
+    "4 GARCIA RADUCANU, SARA Club Deportivo Natación Aldaia (alevín) 03:38:06 14",
+    "5 VAZQUEZ RODRIGUEZ, RAUL Salvament i Natació Rafelbunyol (alevín) 04:58:62 13",
+    "1 CONTRERAS HORTA, ISRAEL Club Natación Benidorm (benjamín) 01:24:88 20",
+    "2 GARCÍA MARTÍNEZ, ANDREU Club Deportivo Sirenas de Catarroja (benjamín) 01:27:92 18",
+    "1 NÁCHER BOTELLA, ÁNGELA Club Deportivo Sirenas de Catarroja (benjamín) 01:55:50 20",
+    "1 CERVERA MANCHA, MARC Club Deportivo Natación Aldaia (alevín) 00:59:76 20",
+    "2 QUINTANA LIJERON, GUSTAVO JESUS Club Deportivo Sirenas de Catarroja (alevín) 01:06:90 18",
+    "3 BOCANCA, BOGDAN FABIÁN Club Natación Red Mar Top Ten Alicante (alevín) 01:07:47 16"
+   ],
+   "pruebas_leidas": []
+  }
  },
  "2023-11-12-i-jornada-de-liga-espanola-de-clubes-cat": {
   "huellas": {
@@ -1531,8 +2594,29 @@
    "Series": "https://fsscv.es/wp-content/uploads/2024/10/Series-I-jornada-liga-absmaster-12112023.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2024/10/Resultados-I-JL-abs-mas-12NOV23.pdf"
   },
+  "lector": "e93f4f64760b",
   "estado": "pendiente",
-  "motivo": "filas PDF 585, leídas 568"
+  "motivo": "filas PDF 585, leídas 568",
+  "muestra": {
+   "filas": [],
+   "pruebas_leidas": [
+    "100 m. socorrista absoluta y máster masculina",
+    "100 m. socorrista absoluta y máster femenina",
+    "4x50 m. relevo natación con obstáculos absoluta y máster masculina",
+    "4x50 m. relevo natación con obstáculos absoluta y máster femenina",
+    "100 m. natación con obstáculos máster 55-59 y 60-64 masculina",
+    "200 m. natación con obstáculos absoluta y máster masculina",
+    "200 m. natación con obstáculos absoluta y máster femenina",
+    "4x25 m. relevo remolque de maniquí absoluta y máster masculina",
+    "4x25 m. relevo remolque de maniquí absoluta y máster femenina",
+    "4x50 m. relevo combinado absoluta y máster masculino",
+    "4x50 m. relevo combinado absoluta y máster femenina",
+    "100 m. remolque de maniquí con aletas absoluta y máster masculina",
+    "100 m. remolque de maniquí con aletas absoluta y máster femenina",
+    "50 m. remolque de maniquí absoluta y máster masculina",
+    "50 m. remolque de maniquí absoluta y máster femenina"
+   ]
+  }
  },
  "2023-11-04-jocs-esportius-i-jornada-de-liga-espanol": {
   "huellas": {
@@ -1565,8 +2649,29 @@
    "Series": "https://fsscv.es/wp-content/uploads/2024/10/Series-I-Jornada-liga-infcad-04112023.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2024/10/ResultadosIJornadaligainfcad04112023.pdf"
   },
+  "lector": "e93f4f64760b",
   "estado": "pendiente",
-  "motivo": "filas PDF 762, leídas 0"
+  "motivo": "filas PDF 762, leídas 0",
+  "muestra": {
+   "filas": [
+    "1 URS, DENISA-MARIA 2010 Club Natación Benidorm 02:34:25 20",
+    "2 MELITON CAÑADAS, AITANA 2010 Club Natación SOS Bétera 02:36:31 18",
+    "3 IÑIGUEZ SEGUÍ, DANIELA 2010 Club Natación Red Mar Top Ten Alicante 02:41:40 16",
+    "4 ORTS JIMÉNEZ, MARTINA 2011 Club Natación Red Mar Top Ten Alicante 02:42:40 14",
+    "5 URBANO ROBLEDO, AITANA 2011 Club Deportivo Sirenas de Catarroja 02:43:65 13",
+    "6 BOVEDA LORENTE, LORENA 2010 Club Salvamento y Natación Silla 02:45:43 12",
+    "7 CAMPOS PALACIOS, MARTA 2011 Club Natación SOS Bétera 02:47:82 11",
+    "8 IBARS ABELLAN, CARMEN 2011 Club Natación Red Mar Top Ten Alicante 02:47:99 10",
+    "9 BARRAGAN DE HARO, CLAUDIA 2010 Club Deportivo Sirenas de Catarroja 02:48:59 8",
+    "10 ROMAN, CARLA-STEFANIA 2010 Club Deportivo Sirenas de Catarroja 02:49:59 7",
+    "11 JUAN GOMEZ, AILA 2011 Club Deportivo Sirenas de Catarroja 02:50:75 6",
+    "12 SANCHEZ PORTALES, SARA 2011 Club Deportivo Sirenas de Catarroja 02:52:69 5",
+    "13 TEJELO RODRIGUEZ, ANTIA 2011 Club Natación SOS Bétera 02:53:11 4",
+    "14 TIDO SOTO, NOEMI 2011 Club Deportivo Sirenas de Catarroja 02:53:88 3",
+    "15 ABRAHAM FUENTES, LAURA 2010 Club Natación SOS Bétera 02:54:46 2"
+   ],
+   "pruebas_leidas": []
+  }
  },
  "2023-10-22-ii-open-full-life-guard-cup-beach-2023": {
   "huellas": {
@@ -1599,8 +2704,29 @@
    "Series": "https://fsscv.es/wp-content/uploads/2024/10/Series-full-life-guard-playa.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2024/10/Resultados-Full-Life-Guard-Beach-22102023.pdf"
   },
+  "lector": "e93f4f64760b",
   "estado": "pendiente",
-  "motivo": "filas PDF 111, leídas 0"
+  "motivo": "filas PDF 111, leídas 0",
+  "muestra": {
+   "filas": [
+    "9 PRATS MARTINEZ, ELENA 2016 Club Natación Red Mar Top Ten Alicante Baja",
+    "18 GIRONA GARCIA, AITANA 2015 Club Natación Benidorm Baja",
+    "26 SENCHENKO, ANDREY 2014 Club Natación Benidorm Baja",
+    "24 FERNANDEZ JUAN, CARMEN 2013 Club Natación Red Mar Top Ten Alicante Baja",
+    "25 PALOP TORROME, CLOE 2013 Club Deportivo Natación Aldaia Baja",
+    "26 LÓPEZ LILLO, ÁLVARO 2012 Club Natación Red Mar Top Ten Alicante Baja",
+    "27 SHLYAPIN, ANDREY 2012 Club Natación Benidorm Baja",
+    "21 CAPARRÓS SÁNCHEZ, VALERIA 2010 Club Natación Red Mar Top Ten Alicante Baja",
+    "22 ESPINOSA PASTOR, MARTINA 2010 Club Natación Red Mar Top Ten Alicante Baja",
+    "37 GARCIA CONTRERAS, YOEL 2011 Club Natación Benidorm Baja",
+    "38 PRATS MARTÍNEZ , ANDRES 2011 Club Natación Red Mar Top Ten Alicante Baja",
+    "39 TORMO NAVARRO , NICOLAS 2010 Club Natación Red Mar Top Ten Alicante Baja",
+    "32 POVEDA MARTINEZ, AITANA 2006 Club Leucante Baja",
+    "35 HOYOS OSPINA, JUAN MIGUEL 2009 Club Natación Red Mar Top Ten Alicante Baja",
+    "2 URBANO ROBLEDO , GADEA 2016 Club Deportivo Sirenas de Catarroja Baja"
+   ],
+   "pruebas_leidas": []
+  }
  },
  "2023-10-21-ii-open-full-life-guard-cup-pool-2023": {
   "huellas": {
@@ -1633,7 +2759,36 @@
    "Series": "https://fsscv.es/wp-content/uploads/2024/10/Series-full-life-guard-piscina.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2024/10/Resultados-Full-Life-Guard-Pool-21102023.pdf"
   },
+  "lector": "e93f4f64760b",
   "estado": "pendiente",
-  "motivo": "filas PDF 972, leídas 962"
+  "motivo": "filas PDF 972, leídas 962",
+  "muestra": {
+   "filas": [
+    "2 IPPOLITO, FRANCESCO 1996 ASD Gorizia Nuoto 00:53:24 18",
+    "2 IPPOLITO, FRANCESCO 1996 ASD Gorizia Nuoto 00:53:24 18",
+    "1 IPPOLITO, FRANCESCO 1996 ASD Gorizia Nuoto 01:01:48 20",
+    "1 IPPOLITO, FRANCESCO 1996 ASD Gorizia Nuoto 01:01:48 20",
+    "2 IPPOLITO, FRANCESCO 1996 ASD Gorizia Nuoto 02:09:43 18",
+    "2 IPPOLITO, FRANCESCO 1996 ASD Gorizia Nuoto 02:09:43 18",
+    "1 IPPOLITO, FRANCESCO 1996 ASD Gorizia Nuoto 00:28:68 20",
+    "1 IPPOLITO, FRANCESCO 1996 ASD Gorizia Nuoto 00:28:68 20",
+    "4 IPPOLITO, FRANCESCO 1996 ASD Gorizia Nuoto 00:50:37 14",
+    "4 IPPOLITO, FRANCESCO 1996 ASD Gorizia Nuoto 00:50:37 14"
+   ],
+   "pruebas_leidas": [
+    "200 m. natación con obstáculos femenino",
+    "200 m. natación con obstáculos masculino",
+    "100 m. socorrista femenino",
+    "100 m. socorrista masculino",
+    "100 m. combinada de salvamento femenino",
+    "100 m. combinada de salvamento masculino",
+    "200 m. supersocorrista femenino",
+    "200 m. supersocorrista masculino",
+    "50 m. remolque de maniquí femenino",
+    "50 m. remolque de maniquí masculino",
+    "100 m. remolque de maniquí con aletas femenino",
+    "100 m. remolque de maniquí con aletas masculino"
+   ]
+  }
  }
 }
