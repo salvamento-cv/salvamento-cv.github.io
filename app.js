@@ -830,8 +830,30 @@ const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const contar = el => { const v = +el.dataset.v, t0 = performance.now(), dur = 900;
   const paso = t => { const k = Math.min(1,(t-t0)/dur), e = 1-Math.pow(1-k,3); el.textContent = fmt(Math.round(v*e*100)/100); if(k<1) requestAnimationFrame(paso); };
   requestAnimationFrame(paso); };
-const obsAnim = 'IntersectionObserver' in window ? new IntersectionObserver(ents => ents.forEach(en => { if(!en.isIntersecting) return;
-  const el = en.target; obsAnim.unobserve(el); el.classList.add('go'); if(el.classList.contains('count')) contar(el); }), {threshold:0.35}) : null;
+// Las gráficas se repiten en bucle mientras están en pantalla: animación, pausa para leer, vuelta a empezar.
+const CICLO = {anim: 2000, pausa: 5000, hueco: 500};
+const bucles = new WeakMap();
+function arrancar(el){
+  if(bucles.has(el)) return;
+  const vuelta = () => {
+    el.classList.add('go');
+    const t1 = setTimeout(() => {               // terminada la animación y la pausa de lectura
+      el.classList.add('reset'); el.classList.remove('go');
+      void el.getBoundingClientRect();         // vuelve al inicio sin animar
+      el.classList.remove('reset');
+      const t2 = setTimeout(vuelta, CICLO.hueco);
+      bucles.set(el, t2);
+    }, CICLO.anim + CICLO.pausa);
+    bucles.set(el, t1);
+  };
+  vuelta();
+}
+function parar(el){ clearTimeout(bucles.get(el)); bucles.delete(el); el.classList.add('go'); }
+const obsAnim = 'IntersectionObserver' in window ? new IntersectionObserver(ents => ents.forEach(en => {
+  const el = en.target;
+  if(el.classList.contains('count')){ if(en.isIntersecting){ obsAnim.unobserve(el); el.classList.add('go'); contar(el); } return; }
+  if(en.isIntersecting) arrancar(el); else parar(el);   // fuera de pantalla no gasta batería
+}), {threshold:0.35}) : null;
 function animar(raiz){
   (raiz||document).querySelectorAll('.anim:not(.go), .count:not(.go)').forEach(el => {
     if(quieto || !obsAnim){ el.classList.add('go'); return; }
