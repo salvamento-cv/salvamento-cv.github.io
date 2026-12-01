@@ -94,21 +94,25 @@ function chart(pts){
 function vHome(){
   const prox = CAL.filter(e=>d8(e.fin)>=HOY).reverse();
   const pasadas = CAL.filter(e=>d8(e.fin)<HOY);
-  const destacada = prox[0] || pasadas[0];
   let h = `<button class="gear" id="gear" aria-label="Apariencia">${I.gear}</button><h1 class="lt" data-title="Competiciones">Competiciones<small>Salvamento y socorrismo en la Comunitat Valenciana</small></h1>
-    <p class="notice">App no oficial. Ordena la información que publica la FSSCV en <a href="https://fsscv.es/proximas-competiciones/" target="_blank" rel="noopener">fsscv.es</a>; si algo no cuadra, manda el documento oficial.</p>`;
-  if(destacada){
-    h += `<a class="hero" href="#/c/${destacada.id}">${poster(destacada,'')}
-      <div class="glass"><div class="when">${prox[0]?'Próxima':'Última celebrada'}, ${fecha(destacada,true)}</div>
-      <div class="ttl">${esc(destacada.titulo)}</div><div class="where">${esc([destacada.categorias,destacada.lugar].filter(Boolean).join('. '))}</div>
-      ${destacada.conDatos?'<div style="margin-top:10px"><span class="badge live">Resultados en la app</span></div>':''}</div></a>`;
+    <p class="notice">App no oficial. Ordena la información que publica la FSSCV en <a href="https://fsscv.es/proximas-competiciones/" target="_blank" rel="noopener">fsscv.es</a>; si algo no cuadra, manda el documento oficial.</p>
+    <h2 class="sec" style="margin-top:8px">Próximas competiciones</h2>`;
+  if(!prox.length){
+    h += `<p class="hint">La federación aún no ha publicado la próxima competición. Aparecerá aquí en cuanto la suba.</p>`;
+  } else {
+    const e = prox[0], dias = Math.round((d8(e.inicio)-HOY)/864e5);
+    const cuando = dias<=0 ? 'Hoy' : dias===1 ? 'Mañana' : `Dentro de ${dias} días`;
+    h += `<a class="hero" href="#/c/${e.id}">${poster(e,'')}
+      <div class="glass"><div class="when">${cuando}, ${fecha(e,true)}${e.horario?`, ${esc(e.horario)}`:''}</div>
+      <div class="ttl">${esc(e.titulo)}</div><div class="where">${esc([e.categorias,e.lugar].filter(Boolean).join('. ')) || 'Detalles en la web de la federación'}</div>
+      ${e.docs&&Object.keys(e.docs).length?`<div style="margin-top:10px"><span class="badge live">${Object.keys(e.docs).join(', ')} publicados</span></div>`:''}</div></a>`;
+    if(prox.length>1) h += `<div style="margin-top:12px">${list(prox.slice(1))}</div>`;
   }
-  if(!prox.length) h += `<p class="hint" style="margin-top:14px">La federación aún no ha publicado la próxima competición. Aparecerá aquí en cuanto la suba.</p>`;
-  else if(prox.length>1) h += `<h2 class="sec">Próximas</h2>` + list(prox.slice(1));
-  const temporadas = [...new Set(pasadas.map(e=>e.temporada))];
+  const temporadas = [...new Set(pasadas.map(e=>e.temporada||''))];
+  if(pasadas.length) h += `<h2 class="sec">Ya celebradas</h2>`;
   temporadas.forEach(t => {
-    const es = pasadas.filter(e=>e.temporada===t && e!==destacada);
-    if(es.length) h += `<h2 class="sec">Temporada ${t}</h2>` + list(es);
+    const es = pasadas.filter(e=>(e.temporada||'')===t);
+    if(es.length) h += `<div class="subsec">${t?`Temporada ${t}`:'Otras'}</div>` + list(es);
   });
   return h;
 }

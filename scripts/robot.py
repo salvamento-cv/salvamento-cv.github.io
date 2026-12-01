@@ -80,14 +80,44 @@ def enlaces_competiciones(h):
     return urls
 
 
+NOMBRES_PROPIOS = ["Liga Española de Clubes", "Jocs Esportius", "Full Life Guard", "Full Lifeguard Cup", "Open", "Trofeo de Navidad",
+                   "Campeonato Autonómico", "Cpto. Autonómico", "Copa Autonómica", "Circuito de Playa", "Comunidad Valenciana",
+                   "Jornada", "Trofeo", "Cup", "Distancias Cortas", "Heroes Open Rescue", "Beach", "Pool", "FSSCV", "RFESS"]
+
+
+def bonito(t):
+    """Pasa a minúsculas los títulos escritos todo en mayúsculas, respetando números romanos y nombres propios."""
+    letras = [c for c in t if c.isalpha()]
+    if not letras or sum(c.isupper() for c in letras) / len(letras) < 0.7:
+        return t
+    t = t.lower()
+    t = re.sub(r"\b(i{1,3}|iv|v|vi{1,3}|ix|x)\b", lambda m: m.group(1).upper(), t)
+    for n in NOMBRES_PROPIOS:
+        t = re.sub(re.escape(n.lower()), n, t)
+    t = t.replace(" – ", ", ").replace(" - ", ", ")
+    return t[:1].upper() + t[1:]
+
+
 def leer_competicion(url, h):
     meta = lambda prop: (re.search(rf'<meta[^>]+property="{prop}"[^>]+content="([^"]*)"', h) or
                          re.search(rf'<meta[^>]+content="([^"]*)"[^>]+property="{prop}"', h))
     m = meta("og:title")
     titulo = html.unescape(m.group(1)) if m else texto((re.search(r"<h1[^>]*>(.*?)</h1>", h, re.S) or [None, ""])[1])
     titulo = re.sub(r"\s*[|–-]\s*(FSSCV|Federaci[oó]n.*)$", "", titulo).strip()
+    titulo = bonito(titulo)
     m = meta("og:image")
     cartel = html.unescape(m.group(1)) if m and es_fsscv(html.unescape(m.group(1))) else None
+    if not cartel:  # la web no usa og:image: primera imagen del contenido que no sea un logo
+        cands = []
+        for tag in re.findall(r"<img\b[^>]*>", h, re.I):
+            src = re.search(r'(?:data-src|src)="([^"]+)"', tag)
+            if not src:
+                continue
+            u = urljoin(url, html.unescape(src.group(1)))
+            nom = Path(urlparse(u).path).name.lower()
+            if "/wp-content/uploads/" in u and es_fsscv(u) and not re.search(r"logo|icon|favicon|banner|patrocin", nom):
+                cands.append(re.sub(r"-\d+x\d+(?=\.\w+$)", "", u))  # quita el sufijo de miniatura
+        cartel = next((c for c in cands if "cartel" in c.lower()), cands[0] if cands else None)
     docs = {}
     for href, cuerpo in re.findall(r'<a[^>]+href="([^"]+\.pdf)"[^>]*>(.*?)</a>', h, re.S | re.I):
         u = urljoin(url, html.unescape(href))
@@ -105,7 +135,16 @@ def leer_competicion(url, h):
     m = re.search(r"(\d{1,2})\s*(?:de\s+)?(" + "|".join(MESES) + r")\s*(?:de\s+)?(\d{4})", t, re.I)
     if m:
         fecha = f"{m.group(3)}-{MESES[m.group(2).lower()]:02d}-{int(m.group(1)):02d}"
-    return {"url": url, "titulo": titulo, "cartel": cartel, "docs": docs, "fecha": fecha}
+    hm = re.search(r"(\d{1,2}:\d{2})\s*(?:-|–|—|a)\s*(\d{1,2}:\d{2})", t)
+    horario = f"{hm.group(1)}–{hm.group(2)}" if hm else ""
+    lm = (re.search(r'class="[^"]*venue[^"]*"[^>]*>\s*(?:<a[^>]*>)?([^<]{4,80})<', h, re.I) or
+          re.search(r'href="[^"]*/(?:recinto|venue|lugar)/[^"]*"[^>]*>([^<]{4,80})<', h, re.I))
+    lugar = html.unescape(lm.group(1)).strip() if lm else ""
+    cats = [c for c in ["Benjamín", "Alevín", "Infantil", "Cadete", "Juvenil", "Júnior", "Absoluta", "Máster"]
+            if re.search(c[:5].lower() if c != "Júnior" else "j[uú]nior", unicodedata.normalize("NFC", titulo.lower()).replace("benjamin", "benjamín").replace("alevin", "alevín"))]
+    categorias = (", ".join(cats[:-1]) + " y " + cats[-1]).capitalize() if len(cats) > 1 else (cats[0] if cats else "")
+    return {"url": url, "titulo": titulo, "cartel": cartel, "docs": docs, "fecha": fecha,
+            "horario": horario, "lugar": lugar, "categorias": categorias}
 
 
 # ---------- validación ----------
@@ -216,8 +255,9 @@ def actualizar(url, cal, por_url, estado):
         log["nuevas"].append({"id": e["id"], "titulo": e["titulo"]})
     if comp["docs"]:
         e["docs"] = {**e.get("docs", {}), **comp["docs"]}
-    if not e.get("cartel") and comp["cartel"]:
-        e["cartel"] = comp["cartel"]
+    for k in ("cartel", "horario", "lugar", "categorias"):  # completa lo que falte, sin pisar lo revisado a mano
+        if not e.get(k) and comp.get(k):
+            e[k] = comp[k]
     return procesar(comp, e, estado)
 
 
