@@ -29,6 +29,7 @@ PAUSA = 2.0  # segundos entre peticiones, para no cargar la web de la federació
 DOCS = ["Circular", "Dorsales", "Series", "Resultados"]
 MESES = {m: i for i, m in enumerate(["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto",
                                      "septiembre", "octubre", "noviembre", "diciembre"], 1)}
+LECTOR = hashlib.sha256((Path(__file__).parent / "parser.py").read_bytes()).hexdigest()[:12]  # versión del lector
 log = {"inicio": datetime.now(timezone.utc).isoformat(timespec="seconds"), "nuevas": [], "procesadas": [],
        "pendientes": [], "errores": [], "sin_cambios": 0}
 
@@ -113,7 +114,16 @@ FILA_RES = re.compile(r"^\d+ [A-ZÁÉÍÓÚÑÜ].*(\d{2}:\d{2}:\d{2}|Baja|Descal
 
 def filas_pdf(pdf):
     with pdfplumber.open(pdf) as p:
-        return sum(1 for pg in p.pages for l in (pg.extract_text() or "").splitlines() if FILA_RES.match(l.strip()))
+        return [l.strip() for pg in p.pages for l in (pg.extract_text() or "").splitlines() if FILA_RES.match(l.strip())]
+
+
+def no_leidas(filas, data):
+    """Filas del PDF cuyo nombre no aparece en lo leído: sirven para mejorar el lector."""
+    nombres = {P.norm(r.get("nombre") or "") for p in data["pruebas"] for r in p["resultados"]}
+    nombres |= {P.norm(r["integrantes"][0]) for p in data["pruebas"] for r in p["resultados"] if r.get("integrantes")}
+    titulos = [p["nombre"] for p in data["pruebas"]]
+    fuera = [f for f in filas if not any(n and n in P.norm(f) for n in nombres)]
+    return {"filas": fuera[:15], "pruebas_leidas": titulos}
 
 
 def huella(b):
@@ -134,7 +144,8 @@ def procesar(comp, cal_e, estado):
         return False
     prev = estado.get(cal_e["id"], {})
     http_prev = prev.get("http", {})
-    existe = (DATOS / f"{cal_e['id']}.json").exists()
+    pendiente_viejo = prev.get("estado") == "pendiente" and prev.get("lector") != LECTOR  # lector mejorado: reintentar
+    existe = (DATOS / f"{cal_e['id']}.json").exists() or (prev.get("estado") == "pendiente" and not pendiente_viejo)
     contenidos, http_nuevo, cambios = {}, {}, False
     for d in DOCS:
         if d not in docs:
@@ -160,13 +171,15 @@ def procesar(comp, cal_e, estado):
             (tmp / d.lower()).mkdir()
             (tmp / d.lower() / Path(urlparse(docs[d]).path).name).write_bytes(b)
         huellas = {d: huella(b) for d, b in contenidos.items()}
-        base = {"huellas": huellas, "http": http_nuevo, "urls": dict(docs)}
+        base = {"huellas": huellas, "http": http_nuevo, "urls": dict(docs), "lector": LECTOR}
         data = P.build(tmp)
         leidas = sum(len(p["resultados"]) for p in data["pruebas"])
         res_pdf = next((tmp / "resultados").glob("*.pdf"), None) if (tmp / "resultados").exists() else None
-        esperadas = filas_pdf(res_pdf) if res_pdf else 0
+        filas = filas_pdf(res_pdf) if res_pdf else []
+        esperadas = len(filas)
         if res_pdf and (esperadas == 0 or leidas != esperadas):
-            estado[cal_e["id"]] = {**base, "estado": "pendiente", "motivo": f"filas PDF {esperadas}, leídas {leidas}"}
+            estado[cal_e["id"]] = {**base, "estado": "pendiente", "motivo": f"filas PDF {esperadas}, leídas {leidas}",
+                                   "muestra": no_leidas(filas, data)}
             log["pendientes"].append({"id": cal_e["id"], "titulo": cal_e["titulo"], "motivo": estado[cal_e["id"]]["motivo"]})
             return True
         if data.get("piscina") is None:
@@ -211,6 +224,7 @@ def actualizar(url, cal, por_url, estado):
 def main():
     modo = sys.argv[sys.argv.index("--modo") + 1] if "--modo" in sys.argv else "diario"
     maximo = int(sys.argv[sys.argv.index("--max") + 1]) if "--max" in sys.argv else 999
+    limite = time.time() + 60 * (int(sys.argv[sys.argv.index("--minutos") + 1]) if "--minutos" in sys.argv else 45)
     cal_p, est_p = DATOS / "calendario.json", DATOS / "estado.json"
     cal = json.loads(cal_p.read_text(encoding="utf-8"))
     estado = json.loads(est_p.read_text(encoding="utf-8")) if est_p.exists() else {}
@@ -228,16 +242,22 @@ def main():
         urls = enlaces_competiciones(bajar(LISTADO))[:maximo]
     log["competiciones_revisadas"] = len(urls)
 
+    def guardar():
+        cal.sort(key=lambda e: e["inicio"], reverse=True)
+        cal_p.write_text(json.dumps(cal, ensure_ascii=False, indent=1), encoding="utf-8")
+        est_p.write_text(json.dumps(estado, ensure_ascii=False, indent=1), encoding="utf-8")
+
     algo = False
-    for url in urls:
+    for i, url in enumerate(urls):
+        if time.time() > limite:  # se acaba el tiempo: guarda y sigue en la próxima ejecución
+            log["sin_tiempo"] = f"revisadas {i} de {len(urls)}; el resto, en la próxima ejecución"
+            break
         try:
             algo = actualizar(url, cal, por_url, estado) or algo
         except Exception as ex:  # una competición rota no para al resto
             log["errores"].append({"url": url, "error": f"{type(ex).__name__}: {ex}"[:300]})
-
-    cal.sort(key=lambda e: e["inicio"], reverse=True)
-    cal_p.write_text(json.dumps(cal, ensure_ascii=False, indent=1), encoding="utf-8")
-    est_p.write_text(json.dumps(estado, ensure_ascii=False, indent=1), encoding="utf-8")
+        guardar()
+    guardar()
     log["fin"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
     # el informe se guarda en la revisión diaria o cuando hay novedades, para no crear cambios cada 15 minutos
     if modo == "diario" or algo or log["errores"] or log["nuevas"]:
