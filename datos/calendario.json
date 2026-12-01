@@ -1,5 +1,17 @@
 [
  {
+  "id": "2026-12-13-ii-jornada-de-liga-espanola-de-clubes-jo",
+  "temporada": "2026/27",
+  "inicio": "2026-12-13",
+  "fin": "2026-12-13",
+  "horario": "",
+  "titulo": "II JORNADA DE LIGA ESPAÑOLA DE CLUBES – JOCS ESPORTIUS",
+  "categorias": "",
+  "lugar": "",
+  "url": "https://fsscv.es/competiciones/ii-jornada-de-liga-espanola-de-clubes-jocs-esportius/",
+  "cartel": null
+ },
+ {
   "id": "2026-11-29-nazaret",
   "temporada": "2026/27",
   "inicio": "2026-11-29",
@@ -63,7 +75,13 @@
   "categorias": "",
   "lugar": "",
   "url": "https://fsscv.es/competiciones/v-full-life-guard-2026/",
-  "cartel": "https://fsscv.es/wp-content/uploads/2026/10/D9450A07-EEE0-4C75-A4EE-3B99221F1EC1.png"
+  "cartel": "https://fsscv.es/wp-content/uploads/2026/10/D9450A07-EEE0-4C75-A4EE-3B99221F1EC1.png",
+  "docs": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2026/10/Circular-FLG-2026_compressed-1.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2026/10/Dorsales-Full-Playa-24102026.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2026/10/Series-Full-Playa-24102026.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2026/10/RESULTADOS-FULL-BEACH-24102026.pdf"
+  }
  },
  {
   "id": "2026-10-24-flg-piscina",
@@ -75,7 +93,13 @@
   "categorias": "",
   "lugar": "",
   "url": "https://fsscv.es/competiciones/v-full-life-guard-piscina-2026/",
-  "cartel": "https://fsscv.es/wp-content/uploads/2026/10/D9450A07-EEE0-4C75-A4EE-3B99221F1EC1.png"
+  "cartel": "https://fsscv.es/wp-content/uploads/2026/10/D9450A07-EEE0-4C75-A4EE-3B99221F1EC1.png",
+  "docs": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2026/10/Circular-FLG-2026_compressed-1.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2026/10/Dorsales-Full-Piscina-25102026.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2026/10/Series-Full-Piscina-25102026.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2026/10/Resultados-Full-pool-25102026.pdf"
+  }
  },
  {
   "id": "2026-06-28-playa-benale",
@@ -87,7 +111,13 @@
   "categorias": "Benjamín y alevín",
   "lugar": "C. Sicilia",
   "url": "https://fsscv.es/competiciones/jocs-esportius-cto-autonomico-playa-ben-ale/",
-  "cartel": "https://fsscv.es/wp-content/uploads/2026/05/Cartel-Autonomico-Playa-BEN_ALE-JUN26.jpeg"
+  "cartel": "https://fsscv.es/wp-content/uploads/2026/05/Cartel-Autonomico-Playa-BEN_ALE-JUN26.jpeg",
+  "docs": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2026/05/III-Cto-Autonomico-playa-pequenos-Jocs-Esportius.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2026/05/Dorsales-cpto.-autonomico-benjalev-28062026.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2026/05/Lista-inscritos-cpto.-autonomico-benjalev-28062026.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2026/05/Resultados-autonomico-benjalev-28062026.pdf"
+  }
  },
  {
   "id": "2026-06-27-playa-infcad",
@@ -99,7 +129,13 @@
   "categorias": "Infantil y cadete",
   "lugar": "C. Sicilia",
   "url": "https://fsscv.es/competiciones/jocs-esportius-cto-autonomico-playa-inf-cad/",
-  "cartel": "https://fsscv.es/wp-content/uploads/2026/05/Cartel-Autonomico-Playa-INF_CAD-JUN26.jpeg"
+  "cartel": "https://fsscv.es/wp-content/uploads/2026/05/Cartel-Autonomico-Playa-INF_CAD-JUN26.jpeg",
+  "docs": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2026/06/V-Cto-Autonomico-INF-CAD-playa-Jocs-Esportius.-Medianos-.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2026/05/Dorsales-autonomico-infcad-27062026.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2026/05/lista-inscitos-autonomico-infcad-27062026.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2026/05/Resultados-autonomico-infcad-27062026.pdf"
+  }
  },
  {
   "id": "2026-06-13-playa-abs",
@@ -111,7 +147,13 @@
   "categorias": "Absoluto y máster",
   "lugar": "El Campello",
   "url": "https://fsscv.es/competiciones/cto-autonomico-de-playa-absoluto-y-master/",
-  "cartel": "https://fsscv.es/wp-content/uploads/2026/05/Cartel-Autonomico-Playa-Abs_Mas_2026.jpeg"
+  "cartel": "https://fsscv.es/wp-content/uploads/2026/05/Cartel-Autonomico-Playa-Abs_Mas_2026.jpeg",
+  "docs": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2026/05/V-Cto-Autonomico-playa-Mayores.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2026/05/Dorsales-Cpto.-autonomico-absmaster-1314062026.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2026/05/Lista-inscritos-Cpto.-autonomico-absmaster-13062026.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2026/05/Resultados-Cpto.-autonomico-abs-1314062026.pdf"
+  }
  },
  {
   "id": "2026-06-06-heroes",
@@ -123,7 +165,13 @@
   "categorias": "Benjamín y alevín",
   "lugar": "Piscina Municipal Monte Tossal",
   "url": "https://fsscv.es/competiciones/i-heroes-open-rescue-categorias-benjamin-y-alevin/",
-  "cartel": "https://fsscv.es/wp-content/uploads/2026/04/Cartel-I-Heroes-Open-Rescue.jpeg"
+  "cartel": "https://fsscv.es/wp-content/uploads/2026/04/Cartel-I-Heroes-Open-Rescue.jpeg",
+  "docs": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2026/04/I-HEROES-RESCUE.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2026/04/Dorsales-Heroes-piscina-y-playa-0607062026.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2026/04/Series-piscina-Heroes-06062026.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2026/04/Resultados-piscina-y-playa-0607062026-1.pdf"
+  }
  },
  {
   "id": "2026-05-16-copa-playa",
@@ -135,7 +183,13 @@
   "categorias": "",
   "lugar": "Playa de Muchavista, El Campello",
   "url": "https://fsscv.es/competiciones/jocs-esportius-iii-jornada-i-copa-autonomica-de-playa-de-clubes/",
-  "cartel": "https://fsscv.es/wp-content/uploads/2026/04/Cartel-Copa-Playa-El-Campello-16MAY26.jpeg"
+  "cartel": "https://fsscv.es/wp-content/uploads/2026/04/Cartel-Copa-Playa-El-Campello-16MAY26.jpeg",
+  "docs": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2026/04/Jocs-Esportius-III-Jornada-I-COPA-AUTONOMICA-DE-PLAYA-DE-CLUBES-1.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2026/04/Dorsales-III-Jornada-I-Copa-playa-16052026.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2026/04/Lista-inscritos-III-Jornada-Copa-playa-16052026.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2026/04/Resultados-III-Jornada-I-Copa-playa-16052025.pdf"
+  }
  },
  {
   "id": "2026-04-26-benifaio",
@@ -147,7 +201,13 @@
   "categorias": "Benjamín y alevín",
   "lugar": "Piscina Cubierta Benifaió",
   "url": "https://fsscv.es/competiciones/jocs-esportius-campeonato-autonomico-benjamin-y-alevin-ii-jornada-liga-espanola-de-clubes/",
-  "cartel": "https://fsscv.es/wp-content/uploads/2026/04/Cartel-Autonomico-benjamin-alevin-26ABR26.jpeg"
+  "cartel": "https://fsscv.es/wp-content/uploads/2026/04/Cartel-Autonomico-benjamin-alevin-26ABR26.jpeg",
+  "docs": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2026/04/II-Jornada-Liga-Espanola-de-Clubes-pequenos-1.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2026/04/Dorsales-II-Jornada-liga-benjavel-26042026.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2026/04/Series-II-Jornada-liga-benjalev-26042926.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2026/04/Resultados-Cpto-Jocs-Esportius-Autonomico-ben_alev_26ABR26.pdf"
+  }
  },
  {
   "id": "2026-03-22-castellon",
@@ -159,7 +219,13 @@
   "categorias": "",
   "lugar": "Piscina Olímpica Municipal de Castellón",
   "url": "https://fsscv.es/competiciones/cto-autonomico-de-piscina-iv-jor-de-liga-espanola-de-clubes/",
-  "cartel": "https://fsscv.es/wp-content/uploads/2026/03/847db767-51c5-47a6-8cf3-513b04fa69a3.jpeg"
+  "cartel": "https://fsscv.es/wp-content/uploads/2026/03/847db767-51c5-47a6-8cf3-513b04fa69a3.jpeg",
+  "docs": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2026/03/IV-Jornada-Liga-Espanola-de-Clubes-Mayores-Autonomico-2.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2026/03/Dorsales-IV-Jornada-liga-Abs-cpo.auton_.-22032026.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2026/03/Series-IV-Jornada-liga-Abs-cpo.auton_.-22032026.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2026/03/Resultados-IV-Jornada-ABS-Autonomico-22-MARZO-26-1.pdf"
+  }
  },
  {
   "id": "2026-03-21-tossal",
@@ -171,7 +237,13 @@
   "categorias": "Benjamín y alevín",
   "lugar": "Piscina Municipal Monte Tossal",
   "url": "https://fsscv.es/competiciones/i-jornada-de-liga-espanola-de-clubes-benjamin-y-alevin/",
-  "cartel": "https://fsscv.es/wp-content/uploads/2026/01/Cartel-21MAR26.jpeg"
+  "cartel": "https://fsscv.es/wp-content/uploads/2026/01/Cartel-21MAR26.jpeg",
+  "docs": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2026/03/I-Jornada-Liga-Espanola-de-Clubes-pequenos-1.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2026/01/Dorsales-I-jornada-liga-benjalev-21032026.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2026/01/Series-I-jornada-liga-benjalev-21032026.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2026/01/Resultados-I-Jornada-liga-benjalv-21032026.pdf"
+  }
  },
  {
   "id": "2026-03-08-nazaret",
@@ -183,7 +255,13 @@
   "categorias": "Infantil y cadete",
   "lugar": "Piscina Municipal de Nazaret",
   "url": "https://fsscv.es/competiciones/ii-jornada-i-copa-autonomica-de-playa-de-clubes/",
-  "cartel": "https://fsscv.es/wp-content/uploads/2026/01/Cartel-Auto_pisc-inf_cad-8MAR26.jpeg"
+  "cartel": "https://fsscv.es/wp-content/uploads/2026/01/Cartel-Auto_pisc-inf_cad-8MAR26.jpeg",
+  "docs": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2026/03/Jocs-Esportius.-IV-JOR.-LIGA-ESPANOLA-DE-CLUBES-CAMPEONATO-AUTONOMICO-INF-CAD-PISCINA-Medianos.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2026/01/Dorsales-IV-Jornada-liga-infcad-Cpto.-Autonomico-08032026.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2026/01/Series-IV-Jornada-liga-infcad-Cpto.-Autonomico-08032026.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2026/01/Resultados-JEsportius-Cpto-Autonom-INF_CAD-8MAR26.pdf"
+  }
  },
  {
   "id": "2026-02-28-copa-playa",
@@ -195,7 +273,12 @@
   "categorias": "",
   "lugar": "Playa de Muchavista, El Campello",
   "url": "https://fsscv.es/competiciones/jocs-esportius-ii-jornada-i-copa-autonomica-de-playa-de-clubes/",
-  "cartel": "https://fsscv.es/wp-content/uploads/2026/01/Cartel-28FEB26.jpeg"
+  "cartel": "https://fsscv.es/wp-content/uploads/2026/01/Cartel-28FEB26.jpeg",
+  "docs": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2026/02/I-COPA-AUTONOMICA-DE-PLAYA.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2026/02/Dorsales-II-Jornada-Copa-Playa-28022026.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2026/02/Resultados-II-Jornada-Copa-playa-28022026.pdf"
+  }
  },
  {
   "id": "2026-02-22-betera",
@@ -207,7 +290,13 @@
   "categorias": "Absoluta y máster",
   "lugar": "Piscina Coberta Bétera",
   "url": "https://fsscv.es/competiciones/iii-jornada-de-liga-espanola-de-clubes-absoluta-y-master/",
-  "cartel": "https://fsscv.es/wp-content/uploads/2026/01/Cartel-22FEB26.jpeg"
+  "cartel": "https://fsscv.es/wp-content/uploads/2026/01/Cartel-22FEB26.jpeg",
+  "docs": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2026/02/III-Jornada-Liga-Espanola-de-Clubes-Mayores-1-1.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2026/01/Dorsales-III-Jornada-absmast-22022026.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2026/01/Series-III-Jornada-absmast-22022026.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2026/01/Resultados-IIIJLEC-ABS_AUTONOMICO_MASTER-22FEB26.pdf"
+  }
  },
  {
   "id": "2026-02-08-betera",
@@ -219,7 +308,13 @@
   "categorias": "Infantil y cadete",
   "lugar": "Piscina Coberta Bétera",
   "url": "https://fsscv.es/competiciones/ii-jornada-de-liga-espanola-de-clubes-infantil-y-cadete/",
-  "cartel": "https://fsscv.es/wp-content/uploads/2026/01/Cartel-8FEB26.jpeg"
+  "cartel": "https://fsscv.es/wp-content/uploads/2026/01/Cartel-8FEB26.jpeg",
+  "docs": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2026/02/III-Jornada-Liga-Espanola-de-Clubes-Medianos.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2026/01/Dorsales-III-Jornada-liga-infcad-08022026.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2026/01/Series-III-jornada-liga-infcad-08022026.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2026/01/Resultados-IIIJLEC-inf_cad-8FEB26.pdf"
+  }
  },
  {
   "id": "2026-01-18-gandia",
@@ -231,7 +326,13 @@
   "categorias": "Absoluta y máster",
   "lugar": "Polideportivo de Gandia",
   "url": "https://fsscv.es/competiciones/ii-jornada-de-liga-espanola-de-clubes-categorias-absoluta-y-master/",
-  "cartel": "https://fsscv.es/wp-content/uploads/2026/01/Cartel-II-JLEC-18ENE26.jpeg"
+  "cartel": "https://fsscv.es/wp-content/uploads/2026/01/Cartel-II-JLEC-18ENE26.jpeg",
+  "docs": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2026/01/II-Jornada-Liga-Espanola-de-Clubes-Mayores-1.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2026/01/Dorsales-II-Liga-absmaster-18012026.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2026/01/Series-II-Liga-absmaster-18012026.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2026/01/Resultados-IIJLEC-ABSMAS-18ENE26.pdf"
+  }
  },
  {
   "id": "2025-12-21-cullera",
@@ -243,7 +344,13 @@
   "categorias": "Infantil y cadete",
   "lugar": "Piscina Cubierta Cullera",
   "url": "https://fsscv.es/competiciones/vii-trofeo-navidad-ii-jornada-de-liga-espanola-de-clubes-infantil-y-cadete/",
-  "cartel": "https://fsscv.es/wp-content/uploads/2025/12/PHOTO-2025-12-08-11-45-05.jpeg"
+  "cartel": "https://fsscv.es/wp-content/uploads/2025/12/PHOTO-2025-12-08-11-45-05.jpeg",
+  "docs": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2025/12/Jocs-Esportius.-II-JOR.-LIGA-ESPANOLA-DE-CLUBES-VIII-TROFEO-NAVIDAD-FSSCV-Medianos-1-1.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2025/12/Dorsales-Trofeo-navidad-infcad-21122025.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2025/12/Series-Trofeo-navidad-infcad-21122025.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2025/12/Resultados-II-JLEC-Trofeo-Navidad-21DIC25.pdf"
+  }
  },
  {
   "id": "2025-11-30-nazaret",
@@ -255,7 +362,13 @@
   "categorias": "Infantil y cadete",
   "lugar": "Piscina Municipal de Nazaret",
   "url": "https://fsscv.es/competiciones/i-jornada-de-liga-espanola-de-clubes-categorias-infantil-y-cadete/",
-  "cartel": "https://fsscv.es/wp-content/uploads/2025/11/Cartel-IJLEC-inf_cad-30NOV25.jpeg"
+  "cartel": "https://fsscv.es/wp-content/uploads/2025/11/Cartel-IJLEC-inf_cad-30NOV25.jpeg",
+  "docs": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2025/11/I-Jornada-Liga-Espanola-de-Clubes-Medianos-1.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2025/11/Dorsales-I-jornada-liga-infcad-30112025.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2025/11/Series-I-jornada-liga-infcad-30112025.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2025/11/Resultados-IJLEC-NAZARET-30NOV25.pdf"
+  }
  },
  {
   "id": "2025-11-23-betera",
@@ -267,7 +380,13 @@
   "categorias": "Absoluta y máster",
   "lugar": "Piscina Coberta Bétera",
   "url": "https://fsscv.es/competiciones/i-jornada-de-liga-espanola-de-clubes-categorias-absoluta-y-master/",
-  "cartel": "https://fsscv.es/wp-content/uploads/2025/11/Cartel-IJLEC-abs_mas-23NOV25.jpeg"
+  "cartel": "https://fsscv.es/wp-content/uploads/2025/11/Cartel-IJLEC-abs_mas-23NOV25.jpeg",
+  "docs": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2025/11/I-Jornada-Liga-Espanola-de-Clubes-Mayores.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2025/11/Dorsales-I-Jornada-liga-absmaster-23112025.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2025/11/Series-I-Jornada-liga-absmaster-23112025.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2025/11/Resultados-IJLEC_abs_mas_23NOV25.pdf"
+  }
  },
  {
   "id": "2025-10-26-flg-piscina",
@@ -279,7 +398,13 @@
   "categorias": "",
   "lugar": "",
   "url": "https://fsscv.es/competiciones/iv-open-full-lifeguard-cup-25-poll/",
-  "cartel": "https://fsscv.es/wp-content/uploads/2025/10/cartelFLG25.png"
+  "cartel": "https://fsscv.es/wp-content/uploads/2025/10/cartelFLG25.png",
+  "docs": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2025/10/Circular-FLG-2025.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2025/10/Dorsales-Full-Live-Pool-Distancias-Cortas-26102025.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2025/10/Series-Full-Live-Pool-Distancias-Cortas-26102025.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2025/10/Resultados-IV-Open-Full-Life-Pool-26102025.pdf"
+  }
  },
  {
   "id": "2025-10-25-flg-playa",
@@ -291,6 +416,507 @@
   "categorias": "",
   "lugar": "",
   "url": "https://fsscv.es/competiciones/iv-open-full-lifeguard-cup-25/",
-  "cartel": "https://fsscv.es/wp-content/uploads/2025/10/cartelFLG25.png"
+  "cartel": "https://fsscv.es/wp-content/uploads/2025/10/cartelFLG25.png",
+  "docs": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2025/10/Circular-FLG-2025.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2025/10/Dorsales-Full-Live-Beach-25102025.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2025/10/Lista-inscritos-Full-Live-Beach-25102025-1.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2025/10/Resultados-Full-Life-Beach-25102025.pdf"
+  }
+ },
+ {
+  "id": "2025-06-14-campeonato-autonomico-de-playa-jocs-espo",
+  "temporada": "2024/25",
+  "inicio": "2025-06-14",
+  "fin": "2025-06-14",
+  "horario": "",
+  "titulo": "Campeonato Autonómico de Playa – Jocs Esportius – Categorías Absoluta / Máster",
+  "categorias": "",
+  "lugar": "",
+  "url": "https://fsscv.es/events/campeonato-autonomico-de-playa-jocs-esportius-categorias-absoluta-master/",
+  "cartel": null,
+  "docs": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2025/06/6o-CIRCULAR-PLAYA-MAYORES-.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2025/06/Dorsales-autonomico-playa-absmaster-1415062025.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2025/06/Series-autonomico-playa-absmaster-1415062025.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2025/06/Resultados-autonomico-absmaster-1415062025.pdf"
+  }
+ },
+ {
+  "id": "2025-06-08-campeonato-autonomico-de-playa-jocs-espo",
+  "temporada": "2024/25",
+  "inicio": "2025-06-08",
+  "fin": "2025-06-08",
+  "horario": "",
+  "titulo": "Campeonato Autonómico de Playa – Jocs Esportius – Categorías Benjamín / Alevín",
+  "categorias": "",
+  "lugar": "",
+  "url": "https://fsscv.es/events/campeonato-autonomico-de-playa-jocs-esportius-categorias-benjamin-alevin/",
+  "cartel": null,
+  "docs": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2025/05/4o-CIRCULAR-BENJ-Y-ALEV.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2025/05/Dorsales-autonomico-benjalv-08062025.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2025/05/Series-autonomico-benjalv-08062025.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2025/05/Resultados-autonomico-benjalev-08062025.pdf"
+  }
+ },
+ {
+  "id": "2025-06-07-campeonato-autonomico-de-playa-jocs-espo",
+  "temporada": "2024/25",
+  "inicio": "2025-06-07",
+  "fin": "2025-06-07",
+  "horario": "",
+  "titulo": "Campeonato Autonómico de Playa – Jocs Esportius – Categorías Infantil / Cadete",
+  "categorias": "",
+  "lugar": "",
+  "url": "https://fsscv.es/events/campeonato-autonomico-de-playa-jocs-esportius-categorias-infantil-cadete/",
+  "cartel": null,
+  "docs": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2025/05/5o-CIRCULAR-INF-Y-CAD-.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2025/05/Dorsales-autonomico-infcad-07062025.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2025/05/Series-autonomico-infcad-07062025.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2025/05/Resultados-autonomico-infcad-07062025.pdf"
+  }
+ },
+ {
+  "id": "2025-05-17-ii-jornada-del-circuito-de-playa-de-la-c",
+  "temporada": "2024/25",
+  "inicio": "2025-05-17",
+  "fin": "2025-05-17",
+  "horario": "",
+  "titulo": "II Jornada del Circuito de Playa de la Comunidad Valenciana – Jocs Esportius",
+  "categorias": "",
+  "lugar": "",
+  "url": "https://fsscv.es/events/ii-jornada-del-circuito-de-playa-de-la-comunidad-valenciana-jocs-esportius/",
+  "cartel": null,
+  "docs": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2025/04/2o-CIRCULAR-CIRCUITO-DE-PLAYA-1.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2025/04/Dorsales-II-Jornada-circuito-de-playa.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2025/04/Series-II-Jornada-circuito-de-playa.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2025/04/Resultados-II-Jornada-circuito-playa-17052025.pdf"
+  }
+ },
+ {
+  "id": "2025-05-10-iii-jornada-de-liga-espanola-de-clubes-c",
+  "temporada": "2024/25",
+  "inicio": "2025-05-10",
+  "fin": "2025-05-10",
+  "horario": "",
+  "titulo": "III Jornada de Liga Española de Clubes – Cpto. Autonómico Benjamín y Alevín",
+  "categorias": "",
+  "lugar": "",
+  "url": "https://fsscv.es/events/iii-jornada-de-liga-espanola-de-clubes-cpto-autonomico-benjamin-y-alevin/",
+  "cartel": null,
+  "docs": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2025/04/3o-CIRCULAR-BENJ-Y-ALEV.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2025/03/Dorsales-autonomico-bejalev-10052025.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2025/03/Series-autonomico-bejalev-10052025.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2025/03/Resultados-Cpto-Autonomico-BEN_ALE-10MAY25.pdf"
+  }
+ },
+ {
+  "id": "2025-04-05-iv-jornada-de-liga-espanola-de-clubes-cp",
+  "temporada": "2024/25",
+  "inicio": "2025-04-05",
+  "fin": "2025-04-05",
+  "horario": "",
+  "titulo": "IV Jornada de Liga Española de Clubes – Cpto. Autonómico Absoluto",
+  "categorias": "",
+  "lugar": "",
+  "url": "https://fsscv.es/events/iv-jlec-campeonato-autonomico-absoluto/",
+  "cartel": null,
+  "docs": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2025/03/5o-CIRCULAR-MAYORES-1.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2025/03/Dorsales-Cpt.Autonom.-abs-IV-Jornada-liga-master-05042025.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2025/03/Series-Cpt.Autonom.-abs-IV-Jornada-liga-master-05042025.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2025/03/Resultados-Cpt.Autonom.IVLigamaster-05042025.pdf"
+  }
+ },
+ {
+  "id": "2025-03-23-iv-jornada-de-liga-espanola-de-clubes-cp",
+  "temporada": "2024/25",
+  "inicio": "2025-03-23",
+  "fin": "2025-03-23",
+  "horario": "",
+  "titulo": "IV Jornada de Liga Española de Clubes – Cpto. Autonómico Infantil y Cadete",
+  "categorias": "",
+  "lugar": "",
+  "url": "https://fsscv.es/events/iv-jornada-de-liga-espanola-de-clubes-cpto-autonomico-infantil-y-cadete/",
+  "cartel": null,
+  "docs": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2025/03/4o-CIRCULAR-INF-Y-CAD.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2025/03/Dorsales-Autonomico-infcad-23022025.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2025/03/Series-Autonomico-infcad-23022025.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2025/03/Resultados-Cpto-Autonomico-INF_CAD-23MAR25.pdf"
+  }
+ },
+ {
+  "id": "2025-03-09-iii-jornada-de-liga-espanola-de-clubes-a",
+  "temporada": "2024/25",
+  "inicio": "2025-03-09",
+  "fin": "2025-03-09",
+  "horario": "",
+  "titulo": "III Jornada de Liga Española de Clubes absoluta y Cpto. Autonómico Máster",
+  "categorias": "",
+  "lugar": "",
+  "url": "https://fsscv.es/events/iii-jornada-de-liga-espanola-de-clubes-absoluta-y-cpto-autonomico-master/",
+  "cartel": null,
+  "docs": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2025/02/4o-CIRCULAR-MAYORES.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2025/02/Dorsales-III-Jornada-liga-abs-autonomico-master-09032025.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2025/02/Series-III-Jornada-liga-abs-autonomico-master-09032025.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2025/02/Resultados-III-JLEC-Cpto.-Autonomico-Master-9MAR25.pdf"
+  }
+ },
+ {
+  "id": "2025-02-22-ii-jornada-de-liga-espanola-de-clubes-be",
+  "temporada": "2024/25",
+  "inicio": "2025-02-22",
+  "fin": "2025-02-22",
+  "horario": "",
+  "titulo": "II Jornada de Liga Española de Clubes – Benjamin y Alevín",
+  "categorias": "",
+  "lugar": "",
+  "url": "https://fsscv.es/events/ii-jornada-de-liga-espanola-de-clubes-benjamin-y-alevin/",
+  "cartel": null,
+  "docs": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2025/01/2o-CIRCULAR-BENJ-Y-ALEV.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2025/02/Dorsales-II-Jornada-liga-alvebenj-22022025.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2025/02/Series-II-Jornada-liga-alevbenj-22022025.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2025/02/Resultados-II-JLEC-benjamin_alevin-22FEB25.pdf"
+  }
+ },
+ {
+  "id": "2025-02-16-iii-jornada-de-liga-espanola-de-clubes-i",
+  "temporada": "2024/25",
+  "inicio": "2025-02-16",
+  "fin": "2025-02-16",
+  "horario": "",
+  "titulo": "III Jornada de Liga Española de Clubes Infantil y Cadete",
+  "categorias": "",
+  "lugar": "",
+  "url": "https://fsscv.es/events/iii-jornada-de-liga-espanola-de-clubes-infantil-y-cadete/",
+  "cartel": null,
+  "docs": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2025/01/3o-CIRCULAR-INF-Y-CAD.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2025/01/Dorsales-III-Jornada-liga-infcad-16022025.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2025/01/Series-III-Jornada-liga-infcad-16022025.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2025/01/Resultados-III-JLEC-infantil_cadete-16FEB25.pdf"
+  }
+ },
+ {
+  "id": "2025-02-08-iii-trofeo-de-distancias-cortas-juvenil-",
+  "temporada": "2024/25",
+  "inicio": "2025-02-08",
+  "fin": "2025-02-08",
+  "horario": "",
+  "titulo": "III Trofeo de Distancias Cortas – Juvenil, Júnior y Absoluta",
+  "categorias": "",
+  "lugar": "",
+  "url": "https://fsscv.es/events/iii-trofeo-de-distancias-cortas-juvenil-junior-y-absoluta/",
+  "cartel": null,
+  "docs": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2025/01/3o-CIRCULAR-MAYORES-trofeo-distancias-cortas.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2025/01/Dorsales-distancias-cortas-08022025.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2025/01/Series-distancias-cortas-08022025.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2025/01/Resultados-III-Trofeo-Distancias-Cortas-8FEB25.pdf"
+  }
+ },
+ {
+  "id": "2025-01-19-ii-jornada-de-liga-espanola-de-clubes-ab",
+  "temporada": "2024/25",
+  "inicio": "2025-01-19",
+  "fin": "2025-01-19",
+  "horario": "",
+  "titulo": "II Jornada de Liga Española de Clubes – Absolutos y Máster",
+  "categorias": "",
+  "lugar": "",
+  "url": "https://fsscv.es/events/ii-jornada-de-liga-espanola-de-clubes-absolutos-y-master/",
+  "cartel": null,
+  "docs": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2025/01/2o-CIRCULAR-MAYORES.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2025/01/Dorsales-II-liga-absmaster-19012025.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2025/01/Series-II-liga-absmaster-19012025.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2025/01/Resultados-IIJLEC-Abs_Mas-19ENE25.pdf"
+  }
+ },
+ {
+  "id": "2024-12-22-vii-trofeo-de-navidad-categorias-infanti",
+  "temporada": "2024/25",
+  "inicio": "2024-12-22",
+  "fin": "2024-12-22",
+  "horario": "",
+  "titulo": "VII TROFEO DE NAVIDAD – Categorías Infantil y Cadete",
+  "categorias": "",
+  "lugar": "",
+  "url": "https://fsscv.es/events/vii-trofeo-de-navidad-categorias-infantil-y-cadete/",
+  "cartel": null,
+  "docs": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2024/11/2o-CIRCULAR-INF-Y-CAD.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2024/11/Dorsales-VII-Trofeo-Navidad-22122024.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2024/11/Series-VII-Trofeo-Navidad-22122024.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2024/11/241222-Resultados-VII-Trofeo-Navidad-INF_CAD-DIC24.pdf"
+  }
+ },
+ {
+  "id": "2024-12-15-ii-trofeo-de-navidad-categorias-benjamin",
+  "temporada": "2024/25",
+  "inicio": "2024-12-15",
+  "fin": "2024-12-15",
+  "horario": "",
+  "titulo": "II TROFEO DE NAVIDAD – Categorías Benjamín y Alevín",
+  "categorias": "",
+  "lugar": "",
+  "url": "https://fsscv.es/events/ii-trofeo-de-navidad-categorias-benjamin-y-alevin/",
+  "cartel": null,
+  "docs": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2024/11/1o-CIRCULAR-BENJ-Y-ALEV.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2024/10/Dorsales-benjalv-15122024.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2024/10/Series-benjalv-15122024.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2024/10/20241215-Resultados-II-Trofeo-Navidad-I-JLEC-BEN_ALE.pdf"
+  }
+ },
+ {
+  "id": "2024-12-01-i-jornada-de-liga-espanola-de-clubes-inf",
+  "temporada": "2024/25",
+  "inicio": "2024-12-01",
+  "fin": "2024-12-01",
+  "horario": "",
+  "titulo": "I Jornada de Liga Española de Clubes Infantil y Cadete",
+  "categorias": "",
+  "lugar": "",
+  "url": "https://fsscv.es/events/i-jornada-de-liga-espanola-de-clubes-infantil-y-cadete/",
+  "cartel": null,
+  "docs": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2024/11/1o-CIRCULAR-INF-Y-CAD.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2024/10/Dorsales-I-Jornada-liga-infcad-01122024.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2024/10/Series-I-Jornada-liga-infcad-01122024.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2024/10/01122024-Resultados-I-JLEC-INF_CAD.pdf"
+  }
+ },
+ {
+  "id": "2024-11-23-i-jornada-de-playa-jocs-esportius-todas-",
+  "temporada": "2024/25",
+  "inicio": "2024-11-23",
+  "fin": "2024-11-23",
+  "horario": "",
+  "titulo": "I Jornada de playa Jocs Esportius (todas las categorías)",
+  "categorias": "",
+  "lugar": "",
+  "url": "https://fsscv.es/events/1a-jornada-de-playa-jocs-esportius-todas-las-categorias/",
+  "cartel": null,
+  "docs": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2024/10/1o-CIRCULAR-CIRCUITO-DE-PLAYA-2.pdf"
+  }
+ },
+ {
+  "id": "2024-11-17-i-jornada-de-liga-espanola-de-clubes-abs",
+  "temporada": "2024/25",
+  "inicio": "2024-11-17",
+  "fin": "2024-11-17",
+  "horario": "",
+  "titulo": "I Jornada de Liga Española de Clubes Absoluto y Máster",
+  "categorias": "",
+  "lugar": "",
+  "url": "https://fsscv.es/events/1a-jornada-de-liga-espanola-de-clubes/",
+  "cartel": null,
+  "docs": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2024/10/1o-CIRCULAR-MAYORES-2.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2024/10/Dorsales-I-jornada-Absmaster-17112024.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2024/10/Series-I-Jornada-Absmaster-17112024.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2024/11/17112024-Resultados-I-JLEC-ABSMAS.pdf"
+  }
+ },
+ {
+  "id": "2024-10-20-full-lifeguard-cup-beach",
+  "temporada": "2024/25",
+  "inicio": "2024-10-20",
+  "fin": "2024-10-20",
+  "horario": "",
+  "titulo": "FULL LIFEGUARD CUP – BEACH",
+  "categorias": "",
+  "lugar": "",
+  "url": "https://fsscv.es/events/full-lifeguard-cup-beach/",
+  "cartel": null,
+  "docs": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2024/10/CIRCULAR-FLG-1.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2024/09/Dorsales-III-Open-Full-Life-Beach.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2024/10/Lista-de-salida-III-Open-Full-Life-Beach.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2024/09/Resultados-III-Open-Full-Life-Beach.pdf"
+  }
+ },
+ {
+  "id": "2024-10-19-full-lifeguard-cup-pool",
+  "temporada": "2024/25",
+  "inicio": "2024-10-19",
+  "fin": "2024-10-19",
+  "horario": "",
+  "titulo": "FULL LIFEGUARD CUP – POOL",
+  "categorias": "",
+  "lugar": "",
+  "url": "https://fsscv.es/events/full-lifeguard-cup/",
+  "cartel": null,
+  "docs": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2024/10/CIRCULAR-FLG-1.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2024/09/Dorsales-III-Open-Full-Life-Pool.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2024/10/Lista-de-salidas-III-Open-Full-Life-Pool.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2024/09/Resultados-III-Open-Full-Life-Pool.pdf"
+  }
+ },
+ {
+  "id": "2024-02-18-jocs-esportius-ii-jornada-de-liga-espano",
+  "temporada": "2023/24",
+  "inicio": "2024-02-18",
+  "fin": "2024-02-18",
+  "horario": "",
+  "titulo": "Jocs Esportius – II Jornada de Liga Española de Clubes – Categorías Infantil y Cadete",
+  "categorias": "",
+  "lugar": "",
+  "url": "https://fsscv.es/events/jocs-esportius-ii-jornada-de-liga-espanola-de-clubes-categorias-infantil-y-cadete/",
+  "cartel": null,
+  "docs": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2024/09/Jocs-Esportius-III-JOR.-DE-LIGA-ESPANOLA-DE-CLUBES-INF-CAD-1.pdf"
+  }
+ },
+ {
+  "id": "2024-02-10-jocs-esportius-ii-jornada-de-liga-espano",
+  "temporada": "2023/24",
+  "inicio": "2024-02-10",
+  "fin": "2024-02-10",
+  "horario": "",
+  "titulo": "Jocs Esportius – II Jornada de Liga Española – Categorías Benjamín y Alevín",
+  "categorias": "",
+  "lugar": "",
+  "url": "https://fsscv.es/events/jocs-esportius-ii-jornada-de-liga-espanola-categorias-benjamin-y-alevin/",
+  "cartel": null,
+  "docs": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2024/09/Jocs-Esportius-II-JOR.-DE-LIGA-ESPANOLA-DE-CLUBES-BEN-ALE.pdf"
+  }
+ },
+ {
+  "id": "2024-01-14-jocs-esportius-ii-trofeo-de-distancias-c",
+  "temporada": "2023/24",
+  "inicio": "2024-01-14",
+  "fin": "2024-01-14",
+  "horario": "",
+  "titulo": "Jocs Esportius II TROFEO DE DISTANCIAS CORTAS",
+  "categorias": "",
+  "lugar": "",
+  "url": "https://fsscv.es/events/distancias-cortas-2024/",
+  "cartel": null,
+  "docs": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2024/09/Jocs-Esportius-II-TROFEO-DE-DISTANCIAS-CORTAS-1.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2024/09/dorsales-distancias-cortas-14012024.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2024/09/Series-distancias-cortas-14012024.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2024/09/Resultados-Trofeo-Distancias-Cortas-14ENE24.pdf"
+  }
+ },
+ {
+  "id": "2023-12-17-vi-trofeo-de-navidad-2023-categorias-inf",
+  "temporada": "2023/24",
+  "inicio": "2023-12-17",
+  "fin": "2023-12-17",
+  "horario": "",
+  "titulo": "VI TROFEO DE NAVIDAD 2023 – Categorías Infantil y Cadete",
+  "categorias": "",
+  "lugar": "",
+  "url": "https://fsscv.es/events/vi-trofeo-de-navidad-2023-categorias-infantil-y-cadete/",
+  "cartel": null,
+  "docs": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2024/09/Jocs-Esportius-VI-T.-NAVIDAD-JUNTA-DE-MONTES-FSSCV-II-JOR.-LIGA-ESP-DE-CLUBES.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2024/09/Dorsales-VI-Trofeo-navidad-infcad-17122023.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2024/09/Series-VI-Trofeo-navidad-infcad-17122023.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2024/09/Resultados-Trofeo-navidad-infcad-17122023-.pdf"
+  }
+ },
+ {
+  "id": "2023-12-03-ii-trofeo-de-navidad-2023-categorias-ben",
+  "temporada": "2023/24",
+  "inicio": "2023-12-03",
+  "fin": "2023-12-03",
+  "horario": "",
+  "titulo": "II TROFEO DE NAVIDAD 2023 – Categorías Benjamín y Alevín",
+  "categorias": "",
+  "lugar": "",
+  "url": "https://fsscv.es/events/ii-trofeo-de-navidad-2023-categorias-benjamin-y-alevin/",
+  "cartel": null,
+  "docs": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2024/09/Jocs-Esportius-II-TROFEO-DE-NAVIDAD-FSSCV-I-JOR.-LIGA-ESP-DE-CLUBES.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2024/09/Dorsales-II-Trofeo-navidad-bejalev-1.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2024/09/Series-II-Trofeo-navidad-bejalev-1.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2024/09/Resultados-II-Trofeo-Navidad-3DIC23.pdf"
+  }
+ },
+ {
+  "id": "2023-11-12-i-jornada-de-liga-espanola-de-clubes-cat",
+  "temporada": "2023/24",
+  "inicio": "2023-11-12",
+  "fin": "2023-11-12",
+  "horario": "",
+  "titulo": "I JORNADA DE LIGA ESPAÑOLA DE CLUBES – Categorías Absoluta y Másters",
+  "categorias": "",
+  "lugar": "",
+  "url": "https://fsscv.es/events/i-jornada-de-liga-espanola-de-clubes-categorias-absoluta-y-masters/",
+  "cartel": null,
+  "docs": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2024/10/CIRCULAR-I-JOR.-DE-LIGA-ESPANOLA-DE-CLUBES-1-2.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2024/10/Dorsales-I-jornada-liga-absmaster-12112023.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2024/10/Series-I-jornada-liga-absmaster-12112023.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2024/10/Resultados-I-JL-abs-mas-12NOV23.pdf"
+  }
+ },
+ {
+  "id": "2023-11-04-jocs-esportius-i-jornada-de-liga-espanol",
+  "temporada": "2023/24",
+  "inicio": "2023-11-04",
+  "fin": "2023-11-04",
+  "horario": "",
+  "titulo": "Jocs Esportius I JORNADA DE LIGA ESPAÑOLA DE CLUBES – Categorías Infantil y Cadete",
+  "categorias": "",
+  "lugar": "",
+  "url": "https://fsscv.es/events/jocs-esportius-i-jornada-de-liga-espanola-de-clubes/",
+  "cartel": null,
+  "docs": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2024/10/CIRCULAR-Jocs-Esportius-I-JOR.-DE-LIGA-ESPANOLA-DE-CLUBES.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2024/10/Dorsales-I-Jornada-liga-infcad-04112023.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2024/10/Series-I-Jornada-liga-infcad-04112023.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2024/10/ResultadosIJornadaligainfcad04112023.pdf"
+  }
+ },
+ {
+  "id": "2023-10-22-ii-open-full-life-guard-cup-beach-2023",
+  "temporada": "2023/24",
+  "inicio": "2023-10-22",
+  "fin": "2023-10-22",
+  "horario": "",
+  "titulo": "II OPEN FULL LIFE GUARD CUP BEACH 2023",
+  "categorias": "",
+  "lugar": "",
+  "url": "https://fsscv.es/events/ii-open-full-life-guard-cup-beach-2023/",
+  "cartel": null,
+  "docs": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2024/10/CIRCULAR-FLG.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2024/10/DORSALES-FULL-22102023.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2024/10/Series-full-life-guard-playa.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2024/10/Resultados-Full-Life-Guard-Beach-22102023.pdf"
+  }
+ },
+ {
+  "id": "2023-10-21-ii-open-full-life-guard-cup-pool-2023",
+  "temporada": "2023/24",
+  "inicio": "2023-10-21",
+  "fin": "2023-10-21",
+  "horario": "",
+  "titulo": "II OPEN FULL LIFE GUARD CUP POOL 2023",
+  "categorias": "",
+  "lugar": "",
+  "url": "https://fsscv.es/events/ii-open-full-life-guard-cup-pool-2023/",
+  "cartel": null,
+  "docs": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2024/10/CIRCULAR-FLG.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2024/10/DORSALES-FULL-22102023.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2024/10/Series-full-life-guard-piscina.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2024/10/Resultados-Full-Life-Guard-Pool-21102023.pdf"
+  }
  }
 ]

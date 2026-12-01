@@ -1,0 +1,1639 @@
+{
+ "2026-11-29-nazaret": {
+  "huellas": {
+   "Circular": "41460f499dee1f34",
+   "Dorsales": "d9a956708e784bde",
+   "Series": "4f36b029ab5525e7",
+   "Resultados": "069a0642206f9531"
+  },
+  "http": {
+   "Circular": {
+    "etag": "\"781ba-660f976462f33\"",
+    "lm": null
+   },
+   "Dorsales": {
+    "etag": "\"794fd-6611aa752f8ca\"",
+    "lm": null
+   },
+   "Series": {
+    "etag": "\"29b8c4-6611aa98d19ea\"",
+    "lm": null
+   },
+   "Resultados": {
+    "etag": "\"30a88b-6616a9ad839db\"",
+    "lm": null
+   }
+  },
+  "urls": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2026/11/I-Jornada-Liga-Espanola-de-Clubes-pequenos_compressed.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2026/11/Dorsales-Festival-I-Jornada-benalev-29112926.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2026/11/Series-Festival-I-Jornada-benalev-29112926.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2026/11/Resultados-I-Jornada-Liga-BenjAlev-291126.pdf"
+  },
+  "estado": "ok",
+  "resultados": 246,
+  "fecha_proceso": "2026-12-01T18:52:23+00:00"
+ },
+ "2026-11-22-lanucia": {
+  "huellas": {
+   "Circular": "548cb028b4fd94bc",
+   "Dorsales": "d5b5afad98e3ad85",
+   "Series": "89494b46273c0abf",
+   "Resultados": "21e66436ea707ab1"
+  },
+  "http": {
+   "Circular": {
+    "etag": "\"82a89-6602cc0bf1a52\"",
+    "lm": null
+   },
+   "Dorsales": {
+    "etag": "\"9613d-6609280bb32cf\"",
+    "lm": null
+   },
+   "Series": {
+    "etag": "\"e0925-660928261af0f\"",
+    "lm": null
+   },
+   "Resultados": {
+    "etag": "\"622cbd-660dcae910e07\"",
+    "lm": null
+   }
+  },
+  "urls": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2026/11/I-Jornada-Liga-Espanola-de-Clubes-Mayores_compressed.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2026/11/Dorsales-Distancias-Cortas-22112026.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2026/11/Series-Distancias-Cortas-22112026.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2026/11/Resultados-Distancias-Cortas-abs-22112026.pdf"
+  },
+  "estado": "ok",
+  "resultados": 674,
+  "fecha_proceso": "2026-12-01T18:52:49+00:00"
+ },
+ "2026-11-15-betera": {
+  "huellas": {
+   "Circular": "22927e42ff7d75e9",
+   "Dorsales": "3def1aac75867bee",
+   "Series": "b6744cce6ef6f3fc",
+   "Resultados": "b2ab79be7be02b90"
+  },
+  "http": {
+   "Circular": {
+    "etag": "\"8adf4-65f9ce105b9cb\"",
+    "lm": null
+   },
+   "Dorsales": {
+    "etag": "\"1420e4-6603b4cbc91cc\"",
+    "lm": null
+   },
+   "Series": {
+    "etag": "\"de426f-6603b50fa628c\"",
+    "lm": null
+   },
+   "Resultados": {
+    "etag": "\"25b08c-660549fcc8ba9\"",
+    "lm": null
+   }
+  },
+  "urls": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2026/11/I-Jornada-Liga-Espanola-de-Clubes-Medianos.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2026/11/Dorsales-I-Jornada-liga-infcad-15112026.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2026/11/Series-I-Jornada-liga-infcad-15112026.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2026/11/Resultados-I-Jornada-Liga-InfCad-151126.pdf"
+  },
+  "estado": "ok",
+  "resultados": 669,
+  "fecha_proceso": "2026-12-01T18:53:17+00:00"
+ },
+ "2026-10-24-flg-playa": {
+  "huellas": {
+   "Circular": "ce7c9edda01b5373",
+   "Dorsales": "df36dbc22d720f5a",
+   "Series": "afa55dbe888e1913",
+   "Resultados": "3ccc19f2bf9d7803"
+  },
+  "http": {
+   "Circular": {
+    "etag": "\"bbe7a-65dfc72657956\"",
+    "lm": null
+   },
+   "Dorsales": {
+    "etag": "\"5246a-65e58e05f7a5b\"",
+    "lm": null
+   },
+   "Series": {
+    "etag": "\"4c629-65e58e2587b9b\"",
+    "lm": null
+   },
+   "Resultados": {
+    "etag": "\"32fb6d-65e9bee7d370b\"",
+    "lm": null
+   }
+  },
+  "urls": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2026/10/Circular-FLG-2026_compressed-1.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2026/10/Dorsales-Full-Playa-24102026.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2026/10/Series-Full-Playa-24102026.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2026/10/RESULTADOS-FULL-BEACH-24102026.pdf"
+  },
+  "estado": "pendiente",
+  "motivo": "filas PDF 17, leídas 0"
+ },
+ "2026-10-24-flg-piscina": {
+  "huellas": {
+   "Circular": "ce7c9edda01b5373",
+   "Dorsales": "9ef36d818ddec342",
+   "Series": "8364a40301c61c03",
+   "Resultados": "db21793c94532ee5"
+  },
+  "http": {
+   "Circular": {
+    "etag": "\"bbe7a-65dfc72657956\"",
+    "lm": null
+   },
+   "Dorsales": {
+    "etag": "\"51d87-65e58d60f8ed3\"",
+    "lm": null
+   },
+   "Series": {
+    "etag": "\"8de01-65e58d86f30bb\"",
+    "lm": null
+   },
+   "Resultados": {
+    "etag": "\"2c6d2c-65eadde694e9d\"",
+    "lm": null
+   }
+  },
+  "urls": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2026/10/Circular-FLG-2026_compressed-1.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2026/10/Dorsales-Full-Piscina-25102026.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2026/10/Series-Full-Piscina-25102026.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2026/10/Resultados-Full-pool-25102026.pdf"
+  },
+  "estado": "pendiente",
+  "motivo": "filas PDF 669, leídas 668"
+ },
+ "2026-06-28-playa-benale": {
+  "huellas": {
+   "Circular": "6a6c87d1cf36d664",
+   "Dorsales": "50713529d66ff6a9",
+   "Series": "9e2bd6f47e96add9",
+   "Resultados": "480137e67000a9ca"
+  },
+  "http": {
+   "Circular": {
+    "etag": "\"6a2408-6525b00195d58\"",
+    "lm": null
+   },
+   "Dorsales": {
+    "etag": "\"72c4c-654d8c20c337b\"",
+    "lm": null
+   },
+   "Series": {
+    "etag": "\"21c767-65486fae1b209\"",
+    "lm": null
+   },
+   "Resultados": {
+    "etag": "\"1397b2-6554ed68d7ae7\"",
+    "lm": null
+   }
+  },
+  "urls": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2026/05/III-Cto-Autonomico-playa-pequenos-Jocs-Esportius.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2026/05/Dorsales-cpto.-autonomico-benjalev-28062026.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2026/05/Lista-inscritos-cpto.-autonomico-benjalev-28062026.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2026/05/Resultados-autonomico-benjalev-28062026.pdf"
+  },
+  "estado": "pendiente",
+  "motivo": "filas PDF 10, leídas 0"
+ },
+ "2026-06-27-playa-infcad": {
+  "huellas": {
+   "Circular": "7d0298c0d6efc275",
+   "Dorsales": "833308ff5c95d13e",
+   "Series": "3fea6085cb85e0d6",
+   "Resultados": "3cfef2f182a837df"
+  },
+  "http": {
+   "Circular": {
+    "etag": "\"686a0a-65445ecda6866\"",
+    "lm": null
+   },
+   "Dorsales": {
+    "etag": "\"735c6-654d8b63dfbfb\"",
+    "lm": null
+   },
+   "Series": {
+    "etag": "\"2aacd0-65473661d18b3\"",
+    "lm": null
+   },
+   "Resultados": {
+    "etag": "\"21ae65-6554d697e1aab\"",
+    "lm": null
+   }
+  },
+  "urls": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2026/06/V-Cto-Autonomico-INF-CAD-playa-Jocs-Esportius.-Medianos-.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2026/05/Dorsales-autonomico-infcad-27062026.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2026/05/lista-inscitos-autonomico-infcad-27062026.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2026/05/Resultados-autonomico-infcad-27062026.pdf"
+  },
+  "estado": "pendiente",
+  "motivo": "filas PDF 16, leídas 0"
+ },
+ "2026-06-13-playa-abs": {
+  "huellas": {
+   "Circular": "3521e8d6b64da2eb",
+   "Dorsales": "7b4a1c4728e5fdc8",
+   "Series": "36b138ccc18e955b",
+   "Resultados": "3ed031795649ecbb"
+  },
+  "http": {
+   "Circular": {
+    "etag": "\"5b3d12-6525b01a2dbb8\"",
+    "lm": null
+   },
+   "Dorsales": {
+    "etag": "\"97eb6-653d6e162c061\"",
+    "lm": null
+   },
+   "Series": {
+    "etag": "\"5f8700-65358ac89095e\"",
+    "lm": null
+   },
+   "Resultados": {
+    "etag": "\"3b84e2-654372ed026ee\"",
+    "lm": null
+   }
+  },
+  "urls": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2026/05/V-Cto-Autonomico-playa-Mayores.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2026/05/Dorsales-Cpto.-autonomico-absmaster-1314062026.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2026/05/Lista-inscritos-Cpto.-autonomico-absmaster-13062026.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2026/05/Resultados-Cpto.-autonomico-abs-1314062026.pdf"
+  },
+  "estado": "pendiente",
+  "motivo": "filas PDF 84, leídas 0"
+ },
+ "2026-06-06-heroes": {
+  "huellas": {
+   "Circular": "d99a1ac07008b8c3",
+   "Dorsales": "89d2f2da7cc32524",
+   "Series": "3be0dc2a1ffbd5d5",
+   "Resultados": "2ee72d4edbc5f407"
+  },
+  "http": {
+   "Circular": {
+    "etag": "\"8081cd-651b15d170fed\"",
+    "lm": null
+   },
+   "Dorsales": {
+    "etag": "\"78daf-6535a8e2677c1\"",
+    "lm": null
+   },
+   "Series": {
+    "etag": "\"2e548d-6535a90f2e601\"",
+    "lm": null
+   },
+   "Resultados": {
+    "etag": "\"2180b0-653a71c880787\"",
+    "lm": null
+   }
+  },
+  "urls": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2026/04/I-HEROES-RESCUE.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2026/04/Dorsales-Heroes-piscina-y-playa-0607062026.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2026/04/Series-piscina-Heroes-06062026.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2026/04/Resultados-piscina-y-playa-0607062026-1.pdf"
+  },
+  "estado": "pendiente",
+  "motivo": "filas PDF 331, leídas 288"
+ },
+ "2026-05-16-copa-playa": {
+  "huellas": {
+   "Circular": "3919c3a6f9c7cc51",
+   "Dorsales": "ee8d58ed8de82dd9",
+   "Series": "33cdc844c0fe1fa2",
+   "Resultados": "e9c2da80a6e856df"
+  },
+  "http": {
+   "Circular": {
+    "etag": "\"5ae420-650b40674a4c5\"",
+    "lm": null
+   },
+   "Dorsales": {
+    "etag": "\"bb79a-651c67be20d37\"",
+    "lm": null
+   },
+   "Series": {
+    "etag": "\"3c2b12-65125d312f376\"",
+    "lm": null
+   },
+   "Resultados": {
+    "etag": "\"2fd085-651efade96d51\"",
+    "lm": null
+   }
+  },
+  "urls": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2026/04/Jocs-Esportius-III-Jornada-I-COPA-AUTONOMICA-DE-PLAYA-DE-CLUBES-1.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2026/04/Dorsales-III-Jornada-I-Copa-playa-16052026.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2026/04/Lista-inscritos-III-Jornada-Copa-playa-16052026.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2026/04/Resultados-III-Jornada-I-Copa-playa-16052025.pdf"
+  },
+  "estado": "pendiente",
+  "motivo": "filas PDF 49, leídas 0"
+ },
+ "2026-04-26-benifaio": {
+  "huellas": {
+   "Circular": "757fc73186d3dbdd",
+   "Dorsales": "24c3ea437399ff48",
+   "Series": "47fcfaca6c427b75",
+   "Resultados": "9bc227da9d8c8d4d"
+  },
+  "http": {
+   "Circular": {
+    "etag": "\"5dc4eb-6503501ef2ff6\"",
+    "lm": null
+   },
+   "Dorsales": {
+    "etag": "\"73cd7-6500eeadff888\"",
+    "lm": null
+   },
+   "Series": {
+    "etag": "\"2578de-6500ee972bc88\"",
+    "lm": null
+   },
+   "Resultados": {
+    "etag": "\"2457fd-6506180456843\"",
+    "lm": null
+   }
+  },
+  "urls": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2026/04/II-Jornada-Liga-Espanola-de-Clubes-pequenos-1.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2026/04/Dorsales-II-Jornada-liga-benjavel-26042026.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2026/04/Series-II-Jornada-liga-benjalev-26042926.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2026/04/Resultados-Cpto-Jocs-Esportius-Autonomico-ben_alev_26ABR26.pdf"
+  },
+  "estado": "ok",
+  "resultados": 279,
+  "fecha_proceso": "2026-12-01T18:56:31+00:00"
+ },
+ "2026-03-22-castellon": {
+  "huellas": {
+   "Circular": "68c2839abd00be06",
+   "Dorsales": "0f3cf0e76eb3d5d8",
+   "Series": "190e7701c67f3431",
+   "Resultados": "7a2cdefcb24d7e1c"
+  },
+  "http": {
+   "Circular": {
+    "etag": "\"5ee9cc-64d8d807e400b\"",
+    "lm": null
+   },
+   "Dorsales": {
+    "etag": "\"97480-64d2a8e319c5c\"",
+    "lm": null
+   },
+   "Series": {
+    "etag": "\"3b3ac3-64d2a90ed515c\"",
+    "lm": null
+   },
+   "Resultados": {
+    "etag": "\"329752-64db7d41edaeb\"",
+    "lm": null
+   }
+  },
+  "urls": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2026/03/IV-Jornada-Liga-Espanola-de-Clubes-Mayores-Autonomico-2.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2026/03/Dorsales-IV-Jornada-liga-Abs-cpo.auton_.-22032026.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2026/03/Series-IV-Jornada-liga-Abs-cpo.auton_.-22032026.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2026/03/Resultados-IV-Jornada-ABS-Autonomico-22-MARZO-26-1.pdf"
+  },
+  "estado": "pendiente",
+  "motivo": "filas PDF 661, leídas 647"
+ },
+ "2026-03-21-tossal": {
+  "huellas": {
+   "Circular": "b2143cd58c8af91b",
+   "Dorsales": "5cd6e553d591753f",
+   "Series": "670f89694141c3d4",
+   "Resultados": "965a026397580855"
+  },
+  "http": {
+   "Circular": {
+    "etag": "\"6a0bfe-64d2db30db5a2\"",
+    "lm": null
+   },
+   "Dorsales": {
+    "etag": "\"73851-64d39e9feb6a7\"",
+    "lm": null
+   },
+   "Series": {
+    "etag": "\"20fe26-64d39ec5bffc7\"",
+    "lm": null
+   },
+   "Resultados": {
+    "etag": "\"25dc06-64d8b94841cfb\"",
+    "lm": null
+   }
+  },
+  "urls": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2026/03/I-Jornada-Liga-Espanola-de-Clubes-pequenos-1.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2026/01/Dorsales-I-jornada-liga-benjalev-21032026.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2026/01/Series-I-jornada-liga-benjalev-21032026.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2026/01/Resultados-I-Jornada-liga-benjalv-21032026.pdf"
+  },
+  "estado": "ok",
+  "resultados": 282,
+  "fecha_proceso": "2026-12-01T18:57:20+00:00"
+ },
+ "2026-03-08-nazaret": {
+  "huellas": {
+   "Circular": "aaeeff249743850b",
+   "Dorsales": "d4b334f46136ed81",
+   "Series": "93ba3c78770c134c",
+   "Resultados": "e7ada1465929c507"
+  },
+  "http": {
+   "Circular": {
+    "etag": "\"625497-64c2f00e8ef55\"",
+    "lm": null
+   },
+   "Dorsales": {
+    "etag": "\"97b8c-64c36119e517b\"",
+    "lm": null
+   },
+   "Series": {
+    "etag": "\"3943c8-64c361481167b\"",
+    "lm": null
+   },
+   "Resultados": {
+    "etag": "\"2f3924-64c9dbf76ad78\"",
+    "lm": null
+   }
+  },
+  "urls": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2026/03/Jocs-Esportius.-IV-JOR.-LIGA-ESPANOLA-DE-CLUBES-CAMPEONATO-AUTONOMICO-INF-CAD-PISCINA-Medianos.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2026/01/Dorsales-IV-Jornada-liga-infcad-Cpto.-Autonomico-08032026.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2026/01/Series-IV-Jornada-liga-infcad-Cpto.-Autonomico-08032026.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2026/01/Resultados-JEsportius-Cpto-Autonom-INF_CAD-8MAR26.pdf"
+  },
+  "estado": "ok",
+  "resultados": 644,
+  "fecha_proceso": "2026-12-01T18:57:49+00:00"
+ },
+ "2026-02-28-copa-playa": {
+  "huellas": {
+   "Circular": "70cd81d732a0b6dc",
+   "Dorsales": "d50a48c704c38679",
+   "Resultados": "c8d382f336dc2e92"
+  },
+  "http": {
+   "Circular": {
+    "etag": "\"59baa9-64b9853f1dd46\"",
+    "lm": null
+   },
+   "Dorsales": {
+    "etag": "\"6cf34-64ba778d15e62\"",
+    "lm": null
+   },
+   "Resultados": {
+    "etag": "\"9594f8-64be2f7a126ba\"",
+    "lm": null
+   }
+  },
+  "urls": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2026/02/I-COPA-AUTONOMICA-DE-PLAYA.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2026/02/Dorsales-II-Jornada-Copa-Playa-28022026.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2026/02/Resultados-II-Jornada-Copa-playa-28022026.pdf"
+  },
+  "estado": "pendiente",
+  "motivo": "filas PDF 15, leídas 0"
+ },
+ "2026-02-22-betera": {
+  "huellas": {
+   "Circular": "9595be6cb76bf621",
+   "Dorsales": "0e46cb3302e73382",
+   "Series": "93a71854374f7ccb",
+   "Resultados": "b3c2fd96c344c1a7"
+  },
+  "http": {
+   "Circular": {
+    "etag": "\"5cc840-64af9f26633fe\"",
+    "lm": null
+   },
+   "Dorsales": {
+    "etag": "\"98d66-64b1a1f9d3232\"",
+    "lm": null
+   },
+   "Series": {
+    "etag": "\"401304-64b1a21b0fed2\"",
+    "lm": null
+   },
+   "Resultados": {
+    "etag": "\"42b700-64b6f7252e059\"",
+    "lm": null
+   }
+  },
+  "urls": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2026/02/III-Jornada-Liga-Espanola-de-Clubes-Mayores-1-1.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2026/01/Dorsales-III-Jornada-absmast-22022026.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2026/01/Series-III-Jornada-absmast-22022026.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2026/01/Resultados-IIIJLEC-ABS_AUTONOMICO_MASTER-22FEB26.pdf"
+  },
+  "estado": "pendiente",
+  "motivo": "filas PDF 670, leídas 649"
+ },
+ "2026-02-08-betera": {
+  "huellas": {
+   "Circular": "9a51b336dcbbe7cd",
+   "Dorsales": "9acc12aa59ffe0f0",
+   "Series": "ccb6eb4e602427ce",
+   "Resultados": "340bc0f478d4888b"
+  },
+  "http": {
+   "Circular": {
+    "etag": "\"5cbeaf-649f2a607acd4\"",
+    "lm": null
+   },
+   "Dorsales": {
+    "etag": "\"96e5d-649f1c9dfa482\"",
+    "lm": null
+   },
+   "Series": {
+    "etag": "\"3907a3-649f1cdd2e734\"",
+    "lm": null
+   },
+   "Resultados": {
+    "etag": "\"338b14-64a53e56e25c4\"",
+    "lm": null
+   }
+  },
+  "urls": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2026/02/III-Jornada-Liga-Espanola-de-Clubes-Medianos.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2026/01/Dorsales-III-Jornada-liga-infcad-08022026.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2026/01/Series-III-jornada-liga-infcad-08022026.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2026/01/Resultados-IIIJLEC-inf_cad-8FEB26.pdf"
+  },
+  "estado": "ok",
+  "resultados": 612,
+  "fecha_proceso": "2026-12-01T18:59:07+00:00"
+ },
+ "2026-01-18-gandia": {
+  "huellas": {
+   "Circular": "9642fd7f83c48a2c",
+   "Dorsales": "0436abb39a72bdf5",
+   "Series": "d0bbd75a23841443",
+   "Resultados": "5b958a8d2f1665ea"
+  },
+  "http": {
+   "Circular": {
+    "etag": "\"5d42c1-648239fabe983\"",
+    "lm": null
+   },
+   "Dorsales": {
+    "etag": "\"97e4d-6484b00b010f6\"",
+    "lm": null
+   },
+   "Series": {
+    "etag": "\"3c4bdb-6484b030796b4\"",
+    "lm": null
+   },
+   "Resultados": {
+    "etag": "\"38c83b-648ad81adc3f2\"",
+    "lm": null
+   }
+  },
+  "urls": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2026/01/II-Jornada-Liga-Espanola-de-Clubes-Mayores-1.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2026/01/Dorsales-II-Liga-absmaster-18012026.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2026/01/Series-II-Liga-absmaster-18012026.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2026/01/Resultados-IIJLEC-ABSMAS-18ENE26.pdf"
+  },
+  "estado": "pendiente",
+  "motivo": "filas PDF 632, leídas 619"
+ },
+ "2025-12-21-cullera": {
+  "huellas": {
+   "Circular": "0146f054fe931d92",
+   "Dorsales": "36ae2e995ed47635",
+   "Series": "68af62775021e718",
+   "Resultados": "1a2c69bf6b150512"
+  },
+  "http": {
+   "Circular": {
+    "etag": "\"5c587a-6462dbe392be2\"",
+    "lm": null
+   },
+   "Dorsales": {
+    "etag": "\"738b4-6461670d9e2e2\"",
+    "lm": null
+   },
+   "Series": {
+    "etag": "\"3cda95-6461674434ca2\"",
+    "lm": null
+   },
+   "Resultados": {
+    "etag": "\"32f882-64678fa9acbaf\"",
+    "lm": null
+   }
+  },
+  "urls": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2025/12/Jocs-Esportius.-II-JOR.-LIGA-ESPANOLA-DE-CLUBES-VIII-TROFEO-NAVIDAD-FSSCV-Medianos-1-1.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2025/12/Dorsales-Trofeo-navidad-infcad-21122025.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2025/12/Series-Trofeo-navidad-infcad-21122025.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2025/12/Resultados-II-JLEC-Trofeo-Navidad-21DIC25.pdf"
+  },
+  "estado": "ok",
+  "resultados": 576,
+  "fecha_proceso": "2026-12-01T19:00:02+00:00"
+ },
+ "2025-11-30-nazaret": {
+  "huellas": {
+   "Circular": "ca38f5a2f0be4c15",
+   "Dorsales": "a9363f84749ca6ab",
+   "Series": "95ad2463961fca72",
+   "Resultados": "95595c2774d21127"
+  },
+  "http": {
+   "Circular": {
+    "etag": "\"5ee5e5-6445f440d8704\"",
+    "lm": null
+   },
+   "Dorsales": {
+    "etag": "\"976bb-6447064b48385\"",
+    "lm": null
+   },
+   "Series": {
+    "etag": "\"3f3585-6447067020d65\"",
+    "lm": null
+   },
+   "Resultados": {
+    "etag": "\"2b83f3-644d3049e683c\"",
+    "lm": null
+   }
+  },
+  "urls": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2025/11/I-Jornada-Liga-Espanola-de-Clubes-Medianos-1.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2025/11/Dorsales-I-jornada-liga-infcad-30112025.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2025/11/Series-I-jornada-liga-infcad-30112025.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2025/11/Resultados-IJLEC-NAZARET-30NOV25.pdf"
+  },
+  "estado": "ok",
+  "resultados": 655,
+  "fecha_proceso": "2026-12-01T19:00:30+00:00"
+ },
+ "2025-11-23-betera": {
+  "huellas": {
+   "Circular": "3212cdb8841d39f6",
+   "Dorsales": "440147d3e67336bd",
+   "Series": "dc1dc1266f842ed1",
+   "Resultados": "0b76457896a8a381"
+  },
+  "http": {
+   "Circular": {
+    "etag": "\"483d81-643cab33fb756\"",
+    "lm": null
+   },
+   "Dorsales": {
+    "etag": "\"98db6-643f9773a3b0a\"",
+    "lm": null
+   },
+   "Series": {
+    "etag": "\"45484f-643f97ba98baa\"",
+    "lm": null
+   },
+   "Resultados": {
+    "etag": "\"356d38-6444828faa79a\"",
+    "lm": null
+   }
+  },
+  "urls": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2025/11/I-Jornada-Liga-Espanola-de-Clubes-Mayores.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2025/11/Dorsales-I-Jornada-liga-absmaster-23112025.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2025/11/Series-I-Jornada-liga-absmaster-23112025.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2025/11/Resultados-IJLEC_abs_mas_23NOV25.pdf"
+  },
+  "estado": "pendiente",
+  "motivo": "filas PDF 773, leídas 756"
+ },
+ "2025-10-26-flg-piscina": {
+  "huellas": {
+   "Circular": "4f85bcacf5e46168",
+   "Dorsales": "3df8bb41315d1529",
+   "Series": "8678760e4f2993b6",
+   "Resultados": "caf131a44db7a75f"
+  },
+  "http": {
+   "Circular": {
+    "etag": "\"4761ba-6419507d25a43\"",
+    "lm": null
+   },
+   "Dorsales": {
+    "etag": "\"9ca0f-641c4e7dcce8e\"",
+    "lm": null
+   },
+   "Series": {
+    "etag": "\"41b2b7-641c4edf01d2c\"",
+    "lm": null
+   },
+   "Resultados": {
+    "etag": "\"2d0449-6422b25bb9761\"",
+    "lm": null
+   }
+  },
+  "urls": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2025/10/Circular-FLG-2025.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2025/10/Dorsales-Full-Live-Pool-Distancias-Cortas-26102025.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2025/10/Series-Full-Live-Pool-Distancias-Cortas-26102025.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2025/10/Resultados-IV-Open-Full-Life-Pool-26102025.pdf"
+  },
+  "estado": "ok",
+  "resultados": 722,
+  "fecha_proceso": "2026-12-01T19:01:28+00:00"
+ },
+ "2025-10-25-flg-playa": {
+  "huellas": {
+   "Circular": "4f85bcacf5e46168",
+   "Dorsales": "e2006ed76498df6c",
+   "Series": "3c1b765fea8abc24",
+   "Resultados": "f7f3c44643468aa5"
+  },
+  "http": {
+   "Circular": {
+    "etag": "\"4761ba-6419507d25a43\"",
+    "lm": null
+   },
+   "Dorsales": {
+    "etag": "\"bbbcd-64199c3f7a9cd\"",
+    "lm": null
+   },
+   "Series": {
+    "etag": "\"84bd0-6415db8f7b846\"",
+    "lm": null
+   },
+   "Resultados": {
+    "etag": "\"315099-6420b954ec7c0\"",
+    "lm": null
+   }
+  },
+  "urls": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2025/10/Circular-FLG-2025.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2025/10/Dorsales-Full-Live-Beach-25102025.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2025/10/Lista-inscritos-Full-Live-Beach-25102025-1.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2025/10/Resultados-Full-Life-Beach-25102025.pdf"
+  },
+  "estado": "pendiente",
+  "motivo": "filas PDF 52, leídas 0"
+ },
+ "2025-06-14-campeonato-autonomico-de-playa-jocs-espo": {
+  "huellas": {
+   "Circular": "87c069e4165baebd",
+   "Dorsales": "50f7679835fe69e7",
+   "Series": "c8f1b59c47337cc7",
+   "Resultados": "57ed09c045a3cdd4"
+  },
+  "http": {
+   "Circular": {
+    "etag": "\"3597ca-636ad1912cba1\"",
+    "lm": null
+   },
+   "Dorsales": {
+    "etag": "\"d8026-6374b61335ec3\"",
+    "lm": null
+   },
+   "Series": {
+    "etag": "\"6698b2-6374b6306e643\"",
+    "lm": null
+   },
+   "Resultados": {
+    "etag": "\"3d83e7-63866dfd0887f\"",
+    "lm": null
+   }
+  },
+  "urls": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2025/06/6o-CIRCULAR-PLAYA-MAYORES-.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2025/06/Dorsales-autonomico-playa-absmaster-1415062025.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2025/06/Series-autonomico-playa-absmaster-1415062025.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2025/06/Resultados-autonomico-absmaster-1415062025.pdf"
+  },
+  "estado": "pendiente",
+  "motivo": "filas PDF 64, leídas 0"
+ },
+ "2025-06-08-campeonato-autonomico-de-playa-jocs-espo": {
+  "huellas": {
+   "Circular": "d8edd28b5b78d2a0",
+   "Dorsales": "4100b1dfbeee9de5",
+   "Series": "c0139860e27f2c63",
+   "Resultados": "5b5616328f9b79bc"
+  },
+  "http": {
+   "Circular": {
+    "etag": "\"3b6cdf-635a23e08930a\"",
+    "lm": null
+   },
+   "Dorsales": {
+    "etag": "\"9e6d7-636bf81c810d2\"",
+    "lm": null
+   },
+   "Series": {
+    "etag": "\"361c2d-636bf807d50f2\"",
+    "lm": null
+   },
+   "Resultados": {
+    "etag": "\"1b84f9-6371488884918\"",
+    "lm": null
+   }
+  },
+  "urls": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2025/05/4o-CIRCULAR-BENJ-Y-ALEV.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2025/05/Dorsales-autonomico-benjalv-08062025.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2025/05/Series-autonomico-benjalv-08062025.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2025/05/Resultados-autonomico-benjalev-08062025.pdf"
+  },
+  "estado": "pendiente",
+  "motivo": "filas PDF 25, leídas 0"
+ },
+ "2025-06-07-campeonato-autonomico-de-playa-jocs-espo": {
+  "huellas": {
+   "Circular": "133ef5f8fc4c4d0d",
+   "Dorsales": "ae0fa8d69701cf69",
+   "Series": "cded16b604574bc7",
+   "Resultados": "8beeccbb49846665"
+  },
+  "http": {
+   "Circular": {
+    "etag": "\"3a1e45-636110054cb31\"",
+    "lm": null
+   },
+   "Dorsales": {
+    "etag": "\"9d1fa-636bf7da025aa\"",
+    "lm": null
+   },
+   "Series": {
+    "etag": "\"409120-636bf7c31e00e\"",
+    "lm": null
+   },
+   "Resultados": {
+    "etag": "\"1d0cb8-636fd70a10b71\"",
+    "lm": null
+   }
+  },
+  "urls": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2025/05/5o-CIRCULAR-INF-Y-CAD-.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2025/05/Dorsales-autonomico-infcad-07062025.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2025/05/Series-autonomico-infcad-07062025.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2025/05/Resultados-autonomico-infcad-07062025.pdf"
+  },
+  "estado": "pendiente",
+  "motivo": "filas PDF 38, leídas 0"
+ },
+ "2025-05-17-ii-jornada-del-circuito-de-playa-de-la-c": {
+  "huellas": {
+   "Circular": "9c4ba808650da7d6",
+   "Dorsales": "893c61f33b27a852",
+   "Series": "e23530f6aa82a254",
+   "Resultados": "3cb36eda87b94525"
+  },
+  "http": {
+   "Circular": {
+    "etag": "\"3ba842-6338321ae6ab8\"",
+    "lm": null
+   },
+   "Dorsales": {
+    "etag": "\"10f61c-63531d4c04715\"",
+    "lm": null
+   },
+   "Series": {
+    "etag": "\"6012d0-63531d6f426b1\"",
+    "lm": null
+   },
+   "Resultados": {
+    "etag": "\"164dd43-6357ed06300cd\"",
+    "lm": null
+   }
+  },
+  "urls": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2025/04/2o-CIRCULAR-CIRCUITO-DE-PLAYA-1.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2025/04/Dorsales-II-Jornada-circuito-de-playa.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2025/04/Series-II-Jornada-circuito-de-playa.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2025/04/Resultados-II-Jornada-circuito-playa-17052025.pdf"
+  },
+  "estado": "pendiente",
+  "motivo": "filas PDF 48, leídas 0"
+ },
+ "2025-05-10-iii-jornada-de-liga-espanola-de-clubes-c": {
+  "huellas": {
+   "Circular": "277e0ade8391c275",
+   "Dorsales": "16c74d323f94b4ef",
+   "Series": "42b48b44acd1a394",
+   "Resultados": "0588e8ef6f35cb0d"
+  },
+  "http": {
+   "Circular": {
+    "etag": "\"3ad4d4-633833f220745\"",
+    "lm": null
+   },
+   "Dorsales": {
+    "etag": "\"b244d-634a4fccee028\"",
+    "lm": null
+   },
+   "Series": {
+    "etag": "\"10d4fd-634a4fe5bd928\"",
+    "lm": null
+   },
+   "Resultados": {
+    "etag": "\"2e706c-634cd9cac7375\"",
+    "lm": null
+   }
+  },
+  "urls": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2025/04/3o-CIRCULAR-BENJ-Y-ALEV.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2025/03/Dorsales-autonomico-bejalev-10052025.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2025/03/Series-autonomico-bejalev-10052025.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2025/03/Resultados-Cpto-Autonomico-BEN_ALE-10MAY25.pdf"
+  },
+  "estado": "pendiente",
+  "motivo": "filas PDF 373, leídas 325"
+ },
+ "2025-04-05-iv-jornada-de-liga-espanola-de-clubes-cp": {
+  "huellas": {
+   "Circular": "7b03b806d1adea30",
+   "Dorsales": "e097749fb4eb0d43",
+   "Series": "620f334392382385",
+   "Resultados": "f7416b3b89e654a1"
+  },
+  "http": {
+   "Circular": {
+    "etag": "\"38e96d-630ec88c6e4c8\"",
+    "lm": null
+   },
+   "Dorsales": {
+    "etag": "\"f6034-631e53640612e\"",
+    "lm": null
+   },
+   "Series": {
+    "etag": "\"68d935-631e53882650b\"",
+    "lm": null
+   },
+   "Resultados": {
+    "etag": "\"359a42-6320be79be472\"",
+    "lm": null
+   }
+  },
+  "urls": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2025/03/5o-CIRCULAR-MAYORES-1.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2025/03/Dorsales-Cpt.Autonom.-abs-IV-Jornada-liga-master-05042025.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2025/03/Series-Cpt.Autonom.-abs-IV-Jornada-liga-master-05042025.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2025/03/Resultados-Cpt.Autonom.IVLigamaster-05042025.pdf"
+  },
+  "estado": "pendiente",
+  "motivo": "filas PDF 961, leídas 926"
+ },
+ "2025-03-23-iv-jornada-de-liga-espanola-de-clubes-cp": {
+  "huellas": {
+   "Circular": "cf8350b84f71887e",
+   "Dorsales": "5f1a88bf6e137574",
+   "Series": "e4d904eef5343b5a",
+   "Resultados": "730f8df18e979578"
+  },
+  "http": {
+   "Circular": {
+    "etag": "\"3c8d9e-62febbb42b936\"",
+    "lm": null
+   },
+   "Dorsales": {
+    "etag": "\"1271e7-630cc58b2be4e\"",
+    "lm": null
+   },
+   "Series": {
+    "etag": "\"579f35-630cc5a5a636e\"",
+    "lm": null
+   },
+   "Resultados": {
+    "etag": "\"2e645d-63107813cb966\"",
+    "lm": null
+   }
+  },
+  "urls": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2025/03/4o-CIRCULAR-INF-Y-CAD.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2025/03/Dorsales-Autonomico-infcad-23022025.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2025/03/Series-Autonomico-infcad-23022025.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2025/03/Resultados-Cpto-Autonomico-INF_CAD-23MAR25.pdf"
+  },
+  "estado": "pendiente",
+  "motivo": "filas PDF 565, leídas 504"
+ },
+ "2025-03-09-iii-jornada-de-liga-espanola-de-clubes-a": {
+  "huellas": {
+   "Circular": "1012bc0a7292a1bb",
+   "Dorsales": "725e43366cf715cd",
+   "Series": "147de4e06f07c183",
+   "Resultados": "2db325644eb0609d"
+  },
+  "http": {
+   "Circular": {
+    "etag": "\"368884-62eaf0c618ae6\"",
+    "lm": null
+   },
+   "Dorsales": {
+    "etag": "\"f47b8-62fb35091fa3c\"",
+    "lm": null
+   },
+   "Series": {
+    "etag": "\"5b6377-62fb34e0e8b7c\"",
+    "lm": null
+   },
+   "Resultados": {
+    "etag": "\"41a31e-62fedab31dcd1\"",
+    "lm": null
+   }
+  },
+  "urls": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2025/02/4o-CIRCULAR-MAYORES.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2025/02/Dorsales-III-Jornada-liga-abs-autonomico-master-09032025.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2025/02/Series-III-Jornada-liga-abs-autonomico-master-09032025.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2025/02/Resultados-III-JLEC-Cpto.-Autonomico-Master-9MAR25.pdf"
+  },
+  "estado": "ok",
+  "resultados": 506,
+  "fecha_proceso": "2026-12-01T19:05:28+00:00"
+ },
+ "2025-02-22-ii-jornada-de-liga-espanola-de-clubes-be": {
+  "huellas": {
+   "Circular": "42fc8d74f70616e5",
+   "Dorsales": "ea46a8d5d7a990cc",
+   "Series": "365f1b84bfeb27c5",
+   "Resultados": "a8f3cdb17a9d0d9e"
+  },
+  "http": {
+   "Circular": {
+    "etag": "\"3d0ce1-62c3e56b8ba6d\"",
+    "lm": null
+   },
+   "Dorsales": {
+    "etag": "\"b2709-62e9852c5df87\"",
+    "lm": null
+   },
+   "Series": {
+    "etag": "\"113bb9-62e98578526e3\"",
+    "lm": null
+   },
+   "Resultados": {
+    "etag": "\"3131dd-62ee51b340045\"",
+    "lm": null
+   }
+  },
+  "urls": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2025/01/2o-CIRCULAR-BENJ-Y-ALEV.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2025/02/Dorsales-II-Jornada-liga-alvebenj-22022025.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2025/02/Series-II-Jornada-liga-alevbenj-22022025.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2025/02/Resultados-II-JLEC-benjamin_alevin-22FEB25.pdf"
+  },
+  "estado": "pendiente",
+  "motivo": "filas PDF 369, leídas 312"
+ },
+ "2025-02-16-iii-jornada-de-liga-espanola-de-clubes-i": {
+  "huellas": {
+   "Circular": "6726b0fe644bccef",
+   "Dorsales": "93adafe4fc4b76fa",
+   "Series": "2186a274d6517fd5",
+   "Resultados": "6130387974720ef6"
+  },
+  "http": {
+   "Circular": {
+    "etag": "\"3cbbd8-62c3559d5d4e6\"",
+    "lm": null
+   },
+   "Dorsales": {
+    "etag": "\"f4388-62e0caa19f38f\"",
+    "lm": null
+   },
+   "Series": {
+    "etag": "\"64282d-62e0cac85178f\"",
+    "lm": null
+   },
+   "Resultados": {
+    "etag": "\"3a32b6-62e5b6ae867a5\"",
+    "lm": null
+   }
+  },
+  "urls": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2025/01/3o-CIRCULAR-INF-Y-CAD.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2025/01/Dorsales-III-Jornada-liga-infcad-16022025.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2025/01/Series-III-Jornada-liga-infcad-16022025.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2025/01/Resultados-III-JLEC-infantil_cadete-16FEB25.pdf"
+  },
+  "estado": "pendiente",
+  "motivo": "filas PDF 598, leídas 542"
+ },
+ "2025-02-08-iii-trofeo-de-distancias-cortas-juvenil-": {
+  "huellas": {
+   "Circular": "cd6a817e087b7588",
+   "Dorsales": "2997ccd8b54c6cd3",
+   "Series": "147f2a59290726bf",
+   "Resultados": "0e5ad369b10c56b0"
+  },
+  "http": {
+   "Circular": {
+    "etag": "\"36e294-62c3559506223\"",
+    "lm": null
+   },
+   "Dorsales": {
+    "etag": "\"f2e4c-62d7f9e35a01f\"",
+    "lm": null
+   },
+   "Series": {
+    "etag": "\"721f9b-62d7fa0c0429f\"",
+    "lm": null
+   },
+   "Resultados": {
+    "etag": "\"25f342-62da8f3ac3858\"",
+    "lm": null
+   }
+  },
+  "urls": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2025/01/3o-CIRCULAR-MAYORES-trofeo-distancias-cortas.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2025/01/Dorsales-distancias-cortas-08022025.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2025/01/Series-distancias-cortas-08022025.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2025/01/Resultados-III-Trofeo-Distancias-Cortas-8FEB25.pdf"
+  },
+  "estado": "pendiente",
+  "motivo": "filas PDF 739, leídas 0"
+ },
+ "2025-01-19-ii-jornada-de-liga-espanola-de-clubes-ab": {
+  "huellas": {
+   "Circular": "90b26e6452d6784a",
+   "Dorsales": "fc60b5daf49116fc",
+   "Series": "7aee4cc78188a5ca",
+   "Resultados": "999ec5d9e38b2e22"
+  },
+  "http": {
+   "Circular": {
+    "etag": "\"35e04e-62abcc1286732\"",
+    "lm": null
+   },
+   "Dorsales": {
+    "etag": "\"6dea7-62bd943b1f529\"",
+    "lm": null
+   },
+   "Series": {
+    "etag": "\"52d618-62bd94609a0c9\"",
+    "lm": null
+   },
+   "Resultados": {
+    "etag": "\"3c82ce-62c1447b16ac7\"",
+    "lm": null
+   }
+  },
+  "urls": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2025/01/2o-CIRCULAR-MAYORES.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2025/01/Dorsales-II-liga-absmaster-19012025.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2025/01/Series-II-liga-absmaster-19012025.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2025/01/Resultados-IIJLEC-Abs_Mas-19ENE25.pdf"
+  },
+  "estado": "pendiente",
+  "motivo": "filas PDF 506, leídas 475"
+ },
+ "2024-12-22-vii-trofeo-de-navidad-categorias-infanti": {
+  "huellas": {
+   "Circular": "61ee48591affa44a",
+   "Dorsales": "6153c941a7c1f76d",
+   "Series": "e204c7c94f187826",
+   "Resultados": "71d1973b7b68d112"
+  },
+  "http": {
+   "Circular": {
+    "etag": "\"39d5c7-627fff2f111ce\"",
+    "lm": null
+   },
+   "Dorsales": {
+    "etag": "\"f3fac-629a5dcfc9d1b\"",
+    "lm": null
+   },
+   "Series": {
+    "etag": "\"680c3e-629a5def3aa5b\"",
+    "lm": null
+   },
+   "Resultados": {
+    "etag": "\"325f28-629dfd1001111\"",
+    "lm": null
+   }
+  },
+  "urls": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2024/11/2o-CIRCULAR-INF-Y-CAD.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2024/11/Dorsales-VII-Trofeo-Navidad-22122024.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2024/11/Series-VII-Trofeo-Navidad-22122024.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2024/11/241222-Resultados-VII-Trofeo-Navidad-INF_CAD-DIC24.pdf"
+  },
+  "estado": "pendiente",
+  "motivo": "filas PDF 581, leídas 533"
+ },
+ "2024-12-15-ii-trofeo-de-navidad-categorias-benjamin": {
+  "huellas": {
+   "Circular": "0205415487006bc7",
+   "Dorsales": "3fb1e8ec0e0b3950",
+   "Series": "a3fadc8ab01640fe",
+   "Resultados": "57a55d49469ae7c4"
+  },
+  "http": {
+   "Circular": {
+    "etag": "\"39c207-627fff283d10e\"",
+    "lm": null
+   },
+   "Dorsales": {
+    "etag": "\"b235b-6291920384585\"",
+    "lm": null
+   },
+   "Series": {
+    "etag": "\"1089a1-6291923a56ac7\"",
+    "lm": null
+   },
+   "Resultados": {
+    "etag": "\"33cf7b-6294e67749795\"",
+    "lm": null
+   }
+  },
+  "urls": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2024/11/1o-CIRCULAR-BENJ-Y-ALEV.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2024/10/Dorsales-benjalv-15122024.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2024/10/Series-benjalv-15122024.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2024/10/20241215-Resultados-II-Trofeo-Navidad-I-JLEC-BEN_ALE.pdf"
+  },
+  "estado": "pendiente",
+  "motivo": "filas PDF 343, leídas 310"
+ },
+ "2024-12-01-i-jornada-de-liga-espanola-de-clubes-inf": {
+  "huellas": {
+   "Circular": "940b7ae2fc30c33f",
+   "Dorsales": "f4a90d6bb97cf503",
+   "Series": "44a5594f4e8616c7",
+   "Resultados": "72b02d40ec4547d4"
+  },
+  "http": {
+   "Circular": {
+    "etag": "\"3c008e-627996dbd3b9d\"",
+    "lm": null
+   },
+   "Dorsales": {
+    "etag": "\"f3ada-627ff02086c7b\"",
+    "lm": null
+   },
+   "Series": {
+    "etag": "\"680b32-627ff04337a3b\"",
+    "lm": null
+   },
+   "Resultados": {
+    "etag": "\"3787d4-62838869c13ee\"",
+    "lm": null
+   }
+  },
+  "urls": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2024/11/1o-CIRCULAR-INF-Y-CAD.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2024/10/Dorsales-I-Jornada-liga-infcad-01122024.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2024/10/Series-I-Jornada-liga-infcad-01122024.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2024/10/01122024-Resultados-I-JLEC-INF_CAD.pdf"
+  },
+  "estado": "pendiente",
+  "motivo": "filas PDF 632, leídas 560"
+ },
+ "2024-11-17-i-jornada-de-liga-espanola-de-clubes-abs": {
+  "huellas": {
+   "Circular": "bcdd6f764202587f",
+   "Dorsales": "67ddeb0cb26ea8ce",
+   "Series": "62b72202e83a3353",
+   "Resultados": "ce5dad472c3ed227"
+  },
+  "http": {
+   "Circular": {
+    "etag": "\"352c0d-6259e900847cd\"",
+    "lm": null
+   },
+   "Dorsales": {
+    "etag": "\"10860a-626e5a34cb9a4\"",
+    "lm": null
+   },
+   "Series": {
+    "etag": "\"11869f-626e5a4b978a4\"",
+    "lm": null
+   },
+   "Resultados": {
+    "etag": "\"36081e-6272c1344a14d\"",
+    "lm": null
+   }
+  },
+  "urls": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2024/10/1o-CIRCULAR-MAYORES-2.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2024/10/Dorsales-I-jornada-Absmaster-17112024.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2024/10/Series-I-Jornada-Absmaster-17112024.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2024/11/17112024-Resultados-I-JLEC-ABSMAS.pdf"
+  },
+  "estado": "pendiente",
+  "motivo": "filas PDF 561, leídas 514"
+ },
+ "2024-10-20-full-lifeguard-cup-beach": {
+  "huellas": {
+   "Circular": "98bf4ad3f14f4d48",
+   "Dorsales": "07dc1d1ff2d6cead",
+   "Series": "7af240b2e82a03f4",
+   "Resultados": "e824b7b07ada1732"
+  },
+  "http": {
+   "Circular": {
+    "etag": "\"2023b18-6249e6cf91d84\"",
+    "lm": null
+   },
+   "Dorsales": {
+    "etag": "\"1373ca-624b2392dc0fc\"",
+    "lm": null
+   },
+   "Series": {
+    "etag": "\"51c2c4-624b2365c41dc\"",
+    "lm": null
+   },
+   "Resultados": {
+    "etag": "\"427222-624eaba2a0394\"",
+    "lm": null
+   }
+  },
+  "urls": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2024/10/CIRCULAR-FLG-1.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2024/09/Dorsales-III-Open-Full-Life-Beach.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2024/10/Lista-de-salida-III-Open-Full-Life-Beach.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2024/09/Resultados-III-Open-Full-Life-Beach.pdf"
+  },
+  "estado": "pendiente",
+  "motivo": "filas PDF 23, leídas 0"
+ },
+ "2024-10-19-full-lifeguard-cup-pool": {
+  "huellas": {
+   "Circular": "98bf4ad3f14f4d48",
+   "Dorsales": "b8b8cb1b7d1a2f95",
+   "Series": "4f89cf5cd9ccd2b2",
+   "Resultados": "7e4daf65b85d1092"
+  },
+  "http": {
+   "Circular": {
+    "etag": "\"2023b18-6249e6cf91d84\"",
+    "lm": null
+   },
+   "Dorsales": {
+    "etag": "\"f3b68-624b1a425ca32\"",
+    "lm": null
+   },
+   "Series": {
+    "etag": "\"5a0d00-624b19d1d95bd\"",
+    "lm": null
+   },
+   "Resultados": {
+    "etag": "\"20dc60-624d6f8d512ef\"",
+    "lm": null
+   }
+  },
+  "urls": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2024/10/CIRCULAR-FLG-1.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2024/09/Dorsales-III-Open-Full-Life-Pool.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2024/10/Lista-de-salidas-III-Open-Full-Life-Pool.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2024/09/Resultados-III-Open-Full-Life-Pool.pdf"
+  },
+  "estado": "pendiente",
+  "motivo": "filas PDF 545, leídas 542"
+ },
+ "2024-01-14-jocs-esportius-ii-trofeo-de-distancias-c": {
+  "huellas": {
+   "Circular": "efc12a580e5b8bdc",
+   "Dorsales": "6fa6626753daad8a",
+   "Series": "1ad6f22491c2fac1",
+   "Resultados": "4494c4a03f61f089"
+  },
+  "http": {
+   "Circular": {
+    "etag": "\"25dd79-622eeaaeec59e\"",
+    "lm": null
+   },
+   "Dorsales": {
+    "etag": "\"c6e5e-622ed57a4178d\"",
+    "lm": null
+   },
+   "Series": {
+    "etag": "\"166e78-622ed57d8d38d\"",
+    "lm": null
+   },
+   "Resultados": {
+    "etag": "\"2ad370-622ed57671e2d\"",
+    "lm": null
+   }
+  },
+  "urls": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2024/09/Jocs-Esportius-II-TROFEO-DE-DISTANCIAS-CORTAS-1.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2024/09/dorsales-distancias-cortas-14012024.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2024/09/Series-distancias-cortas-14012024.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2024/09/Resultados-Trofeo-Distancias-Cortas-14ENE24.pdf"
+  },
+  "estado": "pendiente",
+  "motivo": "filas PDF 732, leídas 0"
+ },
+ "2023-12-17-vi-trofeo-de-navidad-2023-categorias-inf": {
+  "huellas": {
+   "Circular": "72c33be6bb65f873",
+   "Dorsales": "eabf21e08f0c9cc5",
+   "Series": "d28f78dd99dd7d0a",
+   "Resultados": "a2b6c6684f5e083d"
+  },
+  "http": {
+   "Circular": {
+    "etag": "\"259e36-622eeab56881e\"",
+    "lm": null
+   },
+   "Dorsales": {
+    "etag": "\"3986b-622ee80c04363\"",
+    "lm": null
+   },
+   "Series": {
+    "etag": "\"4e0ced-622ee80acbb63\"",
+    "lm": null
+   },
+   "Resultados": {
+    "etag": "\"4107cd-622ee805d0523\"",
+    "lm": null
+   }
+  },
+  "urls": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2024/09/Jocs-Esportius-VI-T.-NAVIDAD-JUNTA-DE-MONTES-FSSCV-II-JOR.-LIGA-ESP-DE-CLUBES.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2024/09/Dorsales-VI-Trofeo-navidad-infcad-17122023.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2024/09/Series-VI-Trofeo-navidad-infcad-17122023.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2024/09/Resultados-Trofeo-navidad-infcad-17122023-.pdf"
+  },
+  "estado": "pendiente",
+  "motivo": "filas PDF 675, leídas 0"
+ },
+ "2023-12-03-ii-trofeo-de-navidad-2023-categorias-ben": {
+  "huellas": {
+   "Circular": "6276646759fc77a5",
+   "Dorsales": "27880b2c3fa595dc",
+   "Series": "a30beecf1ae176be",
+   "Resultados": "9a39b9b7b11da10d"
+  },
+  "http": {
+   "Circular": {
+    "etag": "\"256a5d-622eeab67fcde\"",
+    "lm": null
+   },
+   "Dorsales": {
+    "etag": "\"4f12a-622eea9309ade\"",
+    "lm": null
+   },
+   "Series": {
+    "etag": "\"4964f9-622eea919b77e\"",
+    "lm": null
+   },
+   "Resultados": {
+    "etag": "\"2e7246-622ee823128e3\"",
+    "lm": null
+   }
+  },
+  "urls": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2024/09/Jocs-Esportius-II-TROFEO-DE-NAVIDAD-FSSCV-I-JOR.-LIGA-ESP-DE-CLUBES.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2024/09/Dorsales-II-Trofeo-navidad-bejalev-1.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2024/09/Series-II-Trofeo-navidad-bejalev-1.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2024/09/Resultados-II-Trofeo-Navidad-3DIC23.pdf"
+  },
+  "estado": "pendiente",
+  "motivo": "filas PDF 295, leídas 0"
+ },
+ "2023-11-12-i-jornada-de-liga-espanola-de-clubes-cat": {
+  "huellas": {
+   "Circular": "9a777d49a6076841",
+   "Dorsales": "2e5c2dbe60d7e3b5",
+   "Series": "0dfed8746327ec30",
+   "Resultados": "4a5af0a0af164593"
+  },
+  "http": {
+   "Circular": {
+    "etag": "\"1e0155-623df048ca2c0\"",
+    "lm": null
+   },
+   "Dorsales": {
+    "etag": "\"3b026-623df06018f80\"",
+    "lm": null
+   },
+   "Series": {
+    "etag": "\"28bc2a-623df07b6ffe0\"",
+    "lm": null
+   },
+   "Resultados": {
+    "etag": "\"373a7a-623df08f67520\"",
+    "lm": null
+   }
+  },
+  "urls": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2024/10/CIRCULAR-I-JOR.-DE-LIGA-ESPANOLA-DE-CLUBES-1-2.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2024/10/Dorsales-I-jornada-liga-absmaster-12112023.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2024/10/Series-I-jornada-liga-absmaster-12112023.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2024/10/Resultados-I-JL-abs-mas-12NOV23.pdf"
+  },
+  "estado": "pendiente",
+  "motivo": "filas PDF 585, leídas 568"
+ },
+ "2023-11-04-jocs-esportius-i-jornada-de-liga-espanol": {
+  "huellas": {
+   "Circular": "c208f6d115d810f0",
+   "Dorsales": "31427e7db6550264",
+   "Series": "0ee71fc11146f02f",
+   "Resultados": "922fbe45c742060a"
+  },
+  "http": {
+   "Circular": {
+    "etag": "\"1ef087-623dee2c694d3\"",
+    "lm": null
+   },
+   "Dorsales": {
+    "etag": "\"6635f-623dee9f84706\"",
+    "lm": null
+   },
+   "Series": {
+    "etag": "\"317089-623deeb4b4446\"",
+    "lm": null
+   },
+   "Resultados": {
+    "etag": "\"21bba0-623deec6d0026\"",
+    "lm": null
+   }
+  },
+  "urls": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2024/10/CIRCULAR-Jocs-Esportius-I-JOR.-DE-LIGA-ESPANOLA-DE-CLUBES.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2024/10/Dorsales-I-Jornada-liga-infcad-04112023.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2024/10/Series-I-Jornada-liga-infcad-04112023.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2024/10/ResultadosIJornadaligainfcad04112023.pdf"
+  },
+  "estado": "pendiente",
+  "motivo": "filas PDF 762, leídas 0"
+ },
+ "2023-10-22-ii-open-full-life-guard-cup-beach-2023": {
+  "huellas": {
+   "Circular": "bf66691199e45336",
+   "Dorsales": "bd8d2fcd7b98718c",
+   "Series": "f2e65deb7fb8cac0",
+   "Resultados": "7f3eb1db746794e8"
+  },
+  "http": {
+   "Circular": {
+    "etag": "\"248f8e-623de6a3273af\"",
+    "lm": null
+   },
+   "Dorsales": {
+    "etag": "\"a5a3a-623de6db971e1\"",
+    "lm": null
+   },
+   "Series": {
+    "etag": "\"edd3f-623de9d87b825\"",
+    "lm": null
+   },
+   "Resultados": {
+    "etag": "\"2e84e1-623de9ebbbdcf\"",
+    "lm": null
+   }
+  },
+  "urls": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2024/10/CIRCULAR-FLG.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2024/10/DORSALES-FULL-22102023.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2024/10/Series-full-life-guard-playa.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2024/10/Resultados-Full-Life-Guard-Beach-22102023.pdf"
+  },
+  "estado": "pendiente",
+  "motivo": "filas PDF 111, leídas 0"
+ },
+ "2023-10-21-ii-open-full-life-guard-cup-pool-2023": {
+  "huellas": {
+   "Circular": "bf66691199e45336",
+   "Dorsales": "bd8d2fcd7b98718c",
+   "Series": "2a6447e26bae7fef",
+   "Resultados": "577519b163c181d1"
+  },
+  "http": {
+   "Circular": {
+    "etag": "\"248f8e-623de6a3273af\"",
+    "lm": null
+   },
+   "Dorsales": {
+    "etag": "\"a5a3a-623de6db971e1\"",
+    "lm": null
+   },
+   "Series": {
+    "etag": "\"f755d-623de6b90e4c1\"",
+    "lm": null
+   },
+   "Resultados": {
+    "etag": "\"21bbc6-623de8172f8d9\"",
+    "lm": null
+   }
+  },
+  "urls": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2024/10/CIRCULAR-FLG.pdf",
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2024/10/DORSALES-FULL-22102023.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2024/10/Series-full-life-guard-piscina.pdf",
+   "Resultados": "https://fsscv.es/wp-content/uploads/2024/10/Resultados-Full-Life-Guard-Pool-21102023.pdf"
+  },
+  "estado": "pendiente",
+  "motivo": "filas PDF 972, leídas 962"
+ }
+}

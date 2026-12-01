@@ -1,0 +1,7494 @@
+{
+ "nombre": "Benifaió",
+ "lugar": "Página 1 de 26",
+ "fecha": "26 abril 2026",
+ "piscina": 25,
+ "pruebas": [
+  {
+   "num": 1,
+   "nombre": "50 m. natación con obstáculos alevín femenina",
+   "categoria": "alevín",
+   "sexo": "F",
+   "relevo": false,
+   "resultados": [
+    {
+     "puesto": 1,
+     "nombre": "URBANO ROBLEDO, GADEA",
+     "anio": 2016,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "URBANO ROBLEDO, GADEA|2016",
+     "tiempo": "00:38:00",
+     "segundos": 38.0,
+     "estado": "OK",
+     "puntos": 20
+    },
+    {
+     "puesto": 2,
+     "nombre": "ALMONACID MATA, ALMA",
+     "anio": 2016,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "ALMONACID MATA, ALMA|2016",
+     "tiempo": "00:38:36",
+     "segundos": 38.36,
+     "estado": "OK",
+     "puntos": 18
+    },
+    {
+     "puesto": 3,
+     "nombre": "FRESNEDA BERBEGAL, MIA",
+     "anio": 2017,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "FRESNEDA BERBEGAL, MIA|2017",
+     "tiempo": "00:38:68",
+     "segundos": 38.68,
+     "estado": "OK",
+     "puntos": 16
+    },
+    {
+     "puesto": 4,
+     "nombre": "HERVÁS CASTILLO, CAYETANA",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "HERVAS CASTILLO, CAYETANA|2017",
+     "tiempo": "00:39:15",
+     "segundos": 39.15,
+     "estado": "OK",
+     "puntos": 14
+    },
+    {
+     "puesto": 5,
+     "nombre": "SARABIA ARIZA, MIRIAM",
+     "anio": 2016,
+     "club": "Club Natación SOS Bétera",
+     "id": "SARABIA ARIZA, MIRIAM|2016",
+     "tiempo": "00:40:44",
+     "segundos": 40.44,
+     "estado": "OK",
+     "puntos": 13
+    },
+    {
+     "puesto": 6,
+     "nombre": "ENCARNACION NAVARRO, ALBA",
+     "anio": 2016,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "ENCARNACION NAVARRO, ALBA|2016",
+     "tiempo": "00:41:88",
+     "segundos": 41.88,
+     "estado": "OK",
+     "puntos": 12
+    },
+    {
+     "puesto": 7,
+     "nombre": "PRATS MARTINEZ, ELENA",
+     "anio": 2016,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "PRATS MARTINEZ, ELENA|2016",
+     "tiempo": "00:42:35",
+     "segundos": 42.35,
+     "estado": "OK",
+     "puntos": 11
+    },
+    {
+     "puesto": 8,
+     "nombre": "REQUENA ROMEU, TELMA",
+     "anio": 2016,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "REQUENA ROMEU, TELMA|2016",
+     "tiempo": "00:43:82",
+     "segundos": 43.82,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 9,
+     "nombre": "PARDO CASANY, MARTA",
+     "anio": 2016,
+     "club": "Club Natación SOS Bétera",
+     "id": "PARDO CASANY, MARTA|2016",
+     "tiempo": "00:44:70",
+     "segundos": 44.7,
+     "estado": "OK",
+     "puntos": 8
+    },
+    {
+     "puesto": 10,
+     "nombre": "GARCÍA RAMOS, ADRIANA",
+     "anio": 2016,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "GARCIA RAMOS, ADRIANA|2016",
+     "tiempo": "00:45:27",
+     "segundos": 45.27,
+     "estado": "OK",
+     "puntos": 7
+    },
+    {
+     "puesto": 11,
+     "nombre": "ELIETT ESTRADA, FLAVIA NICOLE",
+     "anio": 2016,
+     "club": "Club Natación SOS Bétera",
+     "id": "ELIETT ESTRADA, FLAVIA NICOLE|2016",
+     "tiempo": "00:45:92",
+     "segundos": 45.92,
+     "estado": "OK",
+     "puntos": 6
+    },
+    {
+     "puesto": 12,
+     "nombre": "BRAVO RUIZ, LOLA",
+     "anio": 2017,
+     "club": "Club Natación SOS Bétera",
+     "id": "BRAVO RUIZ, LOLA|2017",
+     "tiempo": "00:47:10",
+     "segundos": 47.1,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 13,
+     "nombre": "BOX OLMEDO, MARTINA",
+     "anio": 2016,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "BOX OLMEDO, MARTINA|2016",
+     "tiempo": "00:47:26",
+     "segundos": 47.26,
+     "estado": "OK",
+     "puntos": 4
+    },
+    {
+     "puesto": 14,
+     "nombre": "ROMERO PONS, SARA",
+     "anio": 2017,
+     "club": "Club Natación SOS Bétera",
+     "id": "ROMERO PONS, SARA|2017",
+     "tiempo": "00:47:37",
+     "segundos": 47.37,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 15,
+     "nombre": "VAQUERA VILA, JÚLIA",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "VAQUERA VILA, JULIA|2017",
+     "tiempo": "00:47:45",
+     "segundos": 47.45,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 16,
+     "nombre": "CERVERA ROMERO, ALICIA",
+     "anio": 2016,
+     "club": "Club Natación SOS Bétera",
+     "id": "CERVERA ROMERO, ALICIA|2016",
+     "tiempo": "00:47:48",
+     "segundos": 47.48,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 17,
+     "nombre": "ROMERO COYLE, GEORGINA",
+     "anio": 2017,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "ROMERO COYLE, GEORGINA|2017",
+     "tiempo": "00:48:35",
+     "segundos": 48.35,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 18,
+     "nombre": "DIEZ IBAÑEZ, ADRIANA",
+     "anio": 2017,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "DIEZ IBANEZ, ADRIANA|2017",
+     "tiempo": "00:48:47",
+     "segundos": 48.47,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 19,
+     "nombre": "GRANCHA ESCRIBANO, ANA",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "GRANCHA ESCRIBANO, ANA|2017",
+     "tiempo": "00:48:53",
+     "segundos": 48.53,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 20,
+     "nombre": "MINAYA AGUADO, INÉS",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "MINAYA AGUADO, INES|2017",
+     "tiempo": "00:48:55",
+     "segundos": 48.55,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 21,
+     "nombre": "ZAGORODNIUK, MILA",
+     "anio": 2017,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "ZAGORODNIUK, MILA|2017",
+     "tiempo": "00:48:93",
+     "segundos": 48.93,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 22,
+     "nombre": "BRAVO RODRIGUEZ, GALA",
+     "anio": 2016,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "BRAVO RODRIGUEZ, GALA|2016",
+     "tiempo": "00:49:38",
+     "segundos": 49.38,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 23,
+     "nombre": "SARABIA ARIZA, RUTH",
+     "anio": 2017,
+     "club": "Club Natación SOS Bétera",
+     "id": "SARABIA ARIZA, RUTH|2017",
+     "tiempo": "00:49:93",
+     "segundos": 49.93,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 24,
+     "nombre": "SOTO GARCÍA, EMMA",
+     "anio": 2016,
+     "club": "Club Salvamento y Natación Silla",
+     "id": "SOTO GARCIA, EMMA|2016",
+     "tiempo": "00:50:18",
+     "segundos": 50.18,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 25,
+     "nombre": "ABELLA LOPEZ, AINHOA",
+     "anio": 2016,
+     "club": "Salvament i Natació Rafelbunyol",
+     "id": "ABELLA LOPEZ, AINHOA|2016",
+     "tiempo": "00:50:94",
+     "segundos": 50.94,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 26,
+     "nombre": "GARCIA SANTOS, LUCIA",
+     "anio": 2017,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "GARCIA SANTOS, LUCIA|2017",
+     "tiempo": "00:51:24",
+     "segundos": 51.24,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 27,
+     "nombre": "MENDOZA MORALES, KATE",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "MENDOZA MORALES, KATE|2017",
+     "tiempo": "00:51:89",
+     "segundos": 51.89,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 28,
+     "nombre": "CABALLER BENLLOCH, AITANA",
+     "anio": 2016,
+     "club": "Salvament i Natació Rafelbunyol",
+     "id": "CABALLER BENLLOCH, AITANA|2016",
+     "tiempo": "00:52:33",
+     "segundos": 52.33,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 29,
+     "nombre": "VALDUEZA BORREGUERO, YAIZA",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "VALDUEZA BORREGUERO, YAIZA|2017",
+     "tiempo": "00:53:40",
+     "segundos": 53.4,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 30,
+     "nombre": "MARTINEZ PEREZ, DANIELA",
+     "anio": 2017,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "MARTINEZ PEREZ, DANIELA|2017",
+     "tiempo": "00:54:48",
+     "segundos": 54.48,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 31,
+     "nombre": "RUIZ CASTELLS, HELENA",
+     "anio": 2016,
+     "club": "Salvament i Natació Rafelbunyol",
+     "id": "RUIZ CASTELLS, HELENA|2016",
+     "tiempo": "00:56:31",
+     "segundos": 56.31,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 32,
+     "nombre": "ABELLAN GIL, MIA",
+     "anio": 2017,
+     "club": "Club Natación SOS Bétera",
+     "id": "ABELLAN GIL, MIA|2017",
+     "tiempo": "00:56:34",
+     "segundos": 56.34,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 33,
+     "nombre": "CARTAGENA BUSQUIEL, LUCIA",
+     "anio": 2017,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "CARTAGENA BUSQUIEL, LUCIA|2017",
+     "tiempo": "01:00:17",
+     "segundos": 60.17,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 34,
+     "nombre": "GONZÁLEZ COLMÁN, CHLOE",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "GONZALEZ COLMAN, CHLOE|2017",
+     "tiempo": "01:00:52",
+     "segundos": 60.52,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 35,
+     "nombre": "ANCELLE, ORNELLA",
+     "anio": 2017,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "ANCELLE, ORNELLA|2017",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "Baja",
+     "puntos": 0
+    }
+   ],
+   "hora": "10:00",
+   "series": [
+    {
+     "serie": 1,
+     "calle": 1,
+     "nombre": "ANCELLE, ORNELLA",
+     "anio": 2017,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "ANCELLE, ORNELLA|2017",
+     "marca": null,
+     "marca_seg": null,
+     "marca_piscina": null
+    },
+    {
+     "serie": 1,
+     "calle": 2,
+     "nombre": "ABELLAN GIL, MIA",
+     "anio": 2017,
+     "club": "Club Natación SOS Bétera",
+     "id": "ABELLAN GIL, MIA|2017",
+     "marca": "01:04:20",
+     "marca_seg": 64.2,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 1,
+     "calle": 3,
+     "nombre": "ABELLA LOPEZ, AINHOA",
+     "anio": 2016,
+     "club": "Salvament i Natació Rafelbunyol",
+     "id": "ABELLA LOPEZ, AINHOA|2016",
+     "marca": "01:01:95",
+     "marca_seg": 61.95,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 1,
+     "calle": 4,
+     "nombre": "CABALLER BENLLOCH, AITANA",
+     "anio": 2016,
+     "club": "Salvament i Natació Rafelbunyol",
+     "id": "CABALLER BENLLOCH, AITANA|2016",
+     "marca": "01:03:67",
+     "marca_seg": 63.67,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 1,
+     "calle": 5,
+     "nombre": "RUIZ CASTELLS, HELENA",
+     "anio": 2016,
+     "club": "Salvament i Natació Rafelbunyol",
+     "id": "RUIZ CASTELLS, HELENA|2016",
+     "marca": null,
+     "marca_seg": null,
+     "marca_piscina": null
+    },
+    {
+     "serie": 2,
+     "calle": 1,
+     "nombre": "CARTAGENA BUSQUIEL, LUCIA",
+     "anio": 2017,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "CARTAGENA BUSQUIEL, LUCIA|2017",
+     "marca": "01:00:04",
+     "marca_seg": 60.04,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 2,
+     "calle": 2,
+     "nombre": "MENDOZA MORALES, KATE",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "MENDOZA MORALES, KATE|2017",
+     "marca": "00:56:96",
+     "marca_seg": 56.96,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 2,
+     "calle": 3,
+     "nombre": "SOTO GARCÍA, EMMA",
+     "anio": 2016,
+     "club": "Club Salvamento y Natación Silla",
+     "id": "SOTO GARCIA, EMMA|2016",
+     "marca": "00:56:31",
+     "marca_seg": 56.31,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 2,
+     "calle": 4,
+     "nombre": "VALDUEZA BORREGUERO, YAIZA",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "VALDUEZA BORREGUERO, YAIZA|2017",
+     "marca": "00:56:78",
+     "marca_seg": 56.78,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 2,
+     "calle": 5,
+     "nombre": "GONZÁLEZ COLMÁN, CHLOE",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "GONZALEZ COLMAN, CHLOE|2017",
+     "marca": "00:59:95",
+     "marca_seg": 59.95,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 2,
+     "calle": 6,
+     "nombre": "MARTINEZ PEREZ, DANIELA",
+     "anio": 2017,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "MARTINEZ PEREZ, DANIELA|2017",
+     "marca": "01:00:29",
+     "marca_seg": 60.29,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 3,
+     "calle": 1,
+     "nombre": "GARCIA SANTOS, LUCIA",
+     "anio": 2017,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "GARCIA SANTOS, LUCIA|2017",
+     "marca": "00:55:74",
+     "marca_seg": 55.74,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 3,
+     "calle": 2,
+     "nombre": "ROMERO PONS, SARA",
+     "anio": 2017,
+     "club": "Club Natación SOS Bétera",
+     "id": "ROMERO PONS, SARA|2017",
+     "marca": "00:54:41",
+     "marca_seg": 54.41,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 3,
+     "calle": 3,
+     "nombre": "PARDO CASANY, MARTA",
+     "anio": 2016,
+     "club": "Club Natación SOS Bétera",
+     "id": "PARDO CASANY, MARTA|2016",
+     "marca": "00:52:68",
+     "marca_seg": 52.68,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 3,
+     "calle": 4,
+     "nombre": "SARABIA ARIZA, RUTH",
+     "anio": 2017,
+     "club": "Club Natación SOS Bétera",
+     "id": "SARABIA ARIZA, RUTH|2017",
+     "marca": "00:52:69",
+     "marca_seg": 52.69,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 3,
+     "calle": 5,
+     "nombre": "GRANCHA ESCRIBANO, ANA",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "GRANCHA ESCRIBANO, ANA|2017",
+     "marca": "00:55:50",
+     "marca_seg": 55.5,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 3,
+     "calle": 6,
+     "nombre": "MINAYA AGUADO, INÉS",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "MINAYA AGUADO, INES|2017",
+     "marca": "00:56:23",
+     "marca_seg": 56.23,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 4,
+     "calle": 1,
+     "nombre": "CERVERA ROMERO, ALICIA",
+     "anio": 2016,
+     "club": "Club Natación SOS Bétera",
+     "id": "CERVERA ROMERO, ALICIA|2016",
+     "marca": "00:51:04",
+     "marca_seg": 51.04,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 4,
+     "calle": 2,
+     "nombre": "BOX OLMEDO, MARTINA",
+     "anio": 2016,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "BOX OLMEDO, MARTINA|2016",
+     "marca": "00:50:74",
+     "marca_seg": 50.74,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 4,
+     "calle": 3,
+     "nombre": "VAQUERA VILA, JÚLIA",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "VAQUERA VILA, JULIA|2017",
+     "marca": "00:49:43",
+     "marca_seg": 49.43,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 4,
+     "calle": 4,
+     "nombre": "GARCÍA RAMOS, ADRIANA",
+     "anio": 2016,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "GARCIA RAMOS, ADRIANA|2016",
+     "marca": "00:49:64",
+     "marca_seg": 49.64,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 4,
+     "calle": 5,
+     "nombre": "BRAVO RODRIGUEZ, GALA",
+     "anio": 2016,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "BRAVO RODRIGUEZ, GALA|2016",
+     "marca": "00:50:88",
+     "marca_seg": 50.88,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 4,
+     "calle": 6,
+     "nombre": "BRAVO RUIZ, LOLA",
+     "anio": 2017,
+     "club": "Club Natación SOS Bétera",
+     "id": "BRAVO RUIZ, LOLA|2017",
+     "marca": "00:51:85",
+     "marca_seg": 51.85,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 5,
+     "calle": 1,
+     "nombre": "ROMERO COYLE, GEORGINA",
+     "anio": 2017,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "ROMERO COYLE, GEORGINA|2017",
+     "marca": "00:49:16",
+     "marca_seg": 49.16,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 5,
+     "calle": 2,
+     "nombre": "ELIETT ESTRADA, FLAVIA NICOLE",
+     "anio": 2016,
+     "club": "Club Natación SOS Bétera",
+     "id": "ELIETT ESTRADA, FLAVIA NICOLE|2016",
+     "marca": "00:47:66",
+     "marca_seg": 47.66,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 5,
+     "calle": 3,
+     "nombre": "PRATS MARTINEZ, ELENA",
+     "anio": 2016,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "PRATS MARTINEZ, ELENA|2016",
+     "marca": "00:42:67",
+     "marca_seg": 42.67,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 5,
+     "calle": 4,
+     "nombre": "REQUENA ROMEU, TELMA",
+     "anio": 2016,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "REQUENA ROMEU, TELMA|2016",
+     "marca": "00:45:92",
+     "marca_seg": 45.92,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 5,
+     "calle": 5,
+     "nombre": "DIEZ IBAÑEZ, ADRIANA",
+     "anio": 2017,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "DIEZ IBANEZ, ADRIANA|2017",
+     "marca": "00:48:37",
+     "marca_seg": 48.37,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 5,
+     "calle": 6,
+     "nombre": "ZAGORODNIUK, MILA",
+     "anio": 2017,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "ZAGORODNIUK, MILA|2017",
+     "marca": "00:49:32",
+     "marca_seg": 49.32,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 6,
+     "calle": 1,
+     "nombre": "SARABIA ARIZA, MIRIAM",
+     "anio": 2016,
+     "club": "Club Natación SOS Bétera",
+     "id": "SARABIA ARIZA, MIRIAM|2016",
+     "marca": "00:42:19",
+     "marca_seg": 42.19,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 6,
+     "calle": 2,
+     "nombre": "HERVÁS CASTILLO, CAYETANA",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "HERVAS CASTILLO, CAYETANA|2017",
+     "marca": "00:40:65",
+     "marca_seg": 40.65,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 6,
+     "calle": 3,
+     "nombre": "ALMONACID MATA, ALMA",
+     "anio": 2016,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "ALMONACID MATA, ALMA|2016",
+     "marca": "00:39:76",
+     "marca_seg": 39.76,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 6,
+     "calle": 4,
+     "nombre": "FRESNEDA BERBEGAL, MIA",
+     "anio": 2017,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "FRESNEDA BERBEGAL, MIA|2017",
+     "marca": "00:40:42",
+     "marca_seg": 40.42,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 6,
+     "calle": 5,
+     "nombre": "URBANO ROBLEDO, GADEA",
+     "anio": 2016,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "URBANO ROBLEDO, GADEA|2016",
+     "marca": "00:41:05",
+     "marca_seg": 41.05,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 6,
+     "calle": 6,
+     "nombre": "ENCARNACION NAVARRO, ALBA",
+     "anio": 2016,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "ENCARNACION NAVARRO, ALBA|2016",
+     "marca": "00:42:27",
+     "marca_seg": 42.27,
+     "marca_piscina": "25M"
+    }
+   ]
+  },
+  {
+   "num": 2,
+   "nombre": "50 m. natación con obstáculos alevín masculina",
+   "categoria": "alevín",
+   "sexo": "M",
+   "relevo": false,
+   "resultados": [
+    {
+     "puesto": 1,
+     "nombre": "REDONDO ROSALENY, LEO",
+     "anio": 2016,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "REDONDO ROSALENY, LEO|2016",
+     "tiempo": "00:37:47",
+     "segundos": 37.47,
+     "estado": "OK",
+     "puntos": 20
+    },
+    {
+     "puesto": 2,
+     "nombre": "CONTRERAS HORTA, ISRAEL",
+     "anio": 2016,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "CONTRERAS HORTA, ISRAEL|2016",
+     "tiempo": "00:37:61",
+     "segundos": 37.61,
+     "estado": "OK",
+     "puntos": 18
+    },
+    {
+     "puesto": 3,
+     "nombre": "FERNÁNDEZ SANCHEZ, ARON",
+     "anio": 2016,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "FERNANDEZ SANCHEZ, ARON|2016",
+     "tiempo": "00:37:86",
+     "segundos": 37.86,
+     "estado": "OK",
+     "puntos": 16
+    },
+    {
+     "puesto": 4,
+     "nombre": "LIMONGE GARCÍA, NEIZAN",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "LIMONGE GARCIA, NEIZAN|2017",
+     "tiempo": "00:38:28",
+     "segundos": 38.28,
+     "estado": "OK",
+     "puntos": 14
+    },
+    {
+     "puesto": 5,
+     "nombre": "SOLER MARTÍNEZ, JORDI",
+     "anio": 2016,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "SOLER MARTINEZ, JORDI|2016",
+     "tiempo": "00:39:18",
+     "segundos": 39.18,
+     "estado": "OK",
+     "puntos": 13
+    },
+    {
+     "puesto": 6,
+     "nombre": "CARRASQUER RÓDENAS, JULIO",
+     "anio": 2016,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "CARRASQUER RODENAS, JULIO|2016",
+     "tiempo": "00:39:87",
+     "segundos": 39.87,
+     "estado": "OK",
+     "puntos": 12
+    },
+    {
+     "puesto": 7,
+     "nombre": "MONTES MAÑOGIL, CARLOS",
+     "anio": 2017,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "MONTES MANOGIL, CARLOS|2017",
+     "tiempo": "00:40:23",
+     "segundos": 40.23,
+     "estado": "OK",
+     "puntos": 11
+    },
+    {
+     "puesto": 8,
+     "nombre": "ALCARRIA LÓPEZ, MIKEL",
+     "anio": 2017,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "ALCARRIA LOPEZ, MIKEL|2017",
+     "tiempo": "00:40:59",
+     "segundos": 40.59,
+     "estado": "OK",
+     "puntos": 10
+    },
+    {
+     "puesto": 9,
+     "nombre": "PLASENCIA MONROY, DORIAN MANUEL",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "PLASENCIA MONROY, DORIAN MANUEL|2017",
+     "tiempo": "00:40:71",
+     "segundos": 40.71,
+     "estado": "OK",
+     "puntos": 8
+    },
+    {
+     "puesto": 10,
+     "nombre": "LUNA GOMEZ, JUANFRAN",
+     "anio": 2016,
+     "club": "Club Salvamento y Natación Silla",
+     "id": "LUNA GOMEZ, JUANFRAN|2016",
+     "tiempo": "00:41:72",
+     "segundos": 41.72,
+     "estado": "OK",
+     "puntos": 7
+    },
+    {
+     "puesto": 11,
+     "nombre": "PASTOR IONANOV, LUCAS",
+     "anio": 2017,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "PASTOR IONANOV, LUCAS|2017",
+     "tiempo": "00:42:34",
+     "segundos": 42.34,
+     "estado": "OK",
+     "puntos": 6
+    },
+    {
+     "puesto": 12,
+     "nombre": "GARCÍA MARTÍNEZ, ANDREU",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "GARCIA MARTINEZ, ANDREU|2017",
+     "tiempo": "00:42:60",
+     "segundos": 42.6,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 13,
+     "nombre": "MORILLA ALAPONT, XAVI",
+     "anio": 2016,
+     "club": "Club Salvamento y Natación Silla",
+     "id": "MORILLA ALAPONT, XAVI|2016",
+     "tiempo": "00:42:91",
+     "segundos": 42.91,
+     "estado": "OK",
+     "puntos": 4
+    },
+    {
+     "puesto": 14,
+     "nombre": "SHAMSHYN, KYRYLL",
+     "anio": 2017,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "SHAMSHYN, KYRYLL|2017",
+     "tiempo": "00:43:65",
+     "segundos": 43.65,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 15,
+     "nombre": "VAZQUEZ CARRILLO, RODRIGO",
+     "anio": 2017,
+     "club": "Club Natación SOS Bétera",
+     "id": "VAZQUEZ CARRILLO, RODRIGO|2017",
+     "tiempo": "00:43:68",
+     "segundos": 43.68,
+     "estado": "OK",
+     "puntos": 2
+    },
+    {
+     "puesto": 16,
+     "nombre": "RAMOS SANCHEZ, HECTOR",
+     "anio": 2016,
+     "club": "Club Natación SOS Bétera",
+     "id": "RAMOS SANCHEZ, HECTOR|2016",
+     "tiempo": "00:45:20",
+     "segundos": 45.2,
+     "estado": "OK",
+     "puntos": 1
+    },
+    {
+     "puesto": 17,
+     "nombre": "VARÓN URUEÑA, SANTIAGO",
+     "anio": 2016,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "VARON URUENA, SANTIAGO|2016",
+     "tiempo": "00:46:49",
+     "segundos": 46.49,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 18,
+     "nombre": "SOTOS CUQUERELLA, SAUL",
+     "anio": 2017,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "SOTOS CUQUERELLA, SAUL|2017",
+     "tiempo": "00:46:61",
+     "segundos": 46.61,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 19,
+     "nombre": "BUENDÍA RODRIGUEZ, JOSE",
+     "anio": 2017,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "BUENDIA RODRIGUEZ, JOSE|2017",
+     "tiempo": "00:47:61",
+     "segundos": 47.61,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 20,
+     "nombre": "BENEDITO GABARRI, IZAN",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "BENEDITO GABARRI, IZAN|2017",
+     "tiempo": "00:47:94",
+     "segundos": 47.94,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 21,
+     "nombre": "JOVER ACEBES, PEDRO",
+     "anio": 2017,
+     "club": "Club Salvamento y Natación Silla",
+     "id": "JOVER ACEBES, PEDRO|2017",
+     "tiempo": "00:48:43",
+     "segundos": 48.43,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 22,
+     "nombre": "VERA VAILLANT, MAEL",
+     "anio": 2016,
+     "club": "Club Leucante",
+     "id": "VERA VAILLANT, MAEL|2016",
+     "tiempo": "00:48:71",
+     "segundos": 48.71,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 23,
+     "nombre": "MOLINA VILA, MARC",
+     "anio": 2016,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "MOLINA VILA, MARC|2016",
+     "tiempo": "00:48:88",
+     "segundos": 48.88,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 24,
+     "nombre": "BENEDICTO BONET, MARTI",
+     "anio": 2017,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "BENEDICTO BONET, MARTI|2017",
+     "tiempo": "00:49:36",
+     "segundos": 49.36,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 25,
+     "nombre": "SANCHEZ SANTOS, OLIVER",
+     "anio": 2016,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "SANCHEZ SANTOS, OLIVER|2016",
+     "tiempo": "00:49:69",
+     "segundos": 49.69,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 26,
+     "nombre": "GIL GONZÁLEZ, ARTURO",
+     "anio": 2016,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "GIL GONZALEZ, ARTURO|2016",
+     "tiempo": "00:49:70",
+     "segundos": 49.7,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 27,
+     "nombre": "LEÓN ALBIÑANA, JESUS",
+     "anio": 2017,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "LEON ALBINANA, JESUS|2017",
+     "tiempo": "00:50:89",
+     "segundos": 50.89,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 28,
+     "nombre": "PINEDA NIETO, EDGAR",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "PINEDA NIETO, EDGAR|2017",
+     "tiempo": "00:50:90",
+     "segundos": 50.9,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 29,
+     "nombre": "GIL ROSALEÑ, LLUÍS",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "GIL ROSALEN, LLUIS|2017",
+     "tiempo": "00:51:44",
+     "segundos": 51.44,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 30,
+     "nombre": "BADICA, ALEXEI",
+     "anio": 2016,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "BADICA, ALEXEI|2016",
+     "tiempo": "00:51:64",
+     "segundos": 51.64,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 31,
+     "nombre": "GARCIA VERDET, HUGO",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "GARCIA VERDET, HUGO|2017",
+     "tiempo": "00:53:09",
+     "segundos": 53.09,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 32,
+     "nombre": "SENCHENKO, ALEXEY",
+     "anio": 2017,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "SENCHENKO, ALEXEY|2017",
+     "tiempo": "00:55:22",
+     "segundos": 55.22,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 33,
+     "nombre": "JOVER ACEBES, JUAN CARLOS",
+     "anio": 2016,
+     "club": "Club Salvamento y Natación Silla",
+     "id": "JOVER ACEBES, JUAN CARLOS|2016",
+     "tiempo": "00:56:27",
+     "segundos": 56.27,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 34,
+     "nombre": "CARINGELLA ACOSTA, MARCO",
+     "anio": 2017,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "CARINGELLA ACOSTA, MARCO|2017",
+     "tiempo": "00:58:17",
+     "segundos": 58.17,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 35,
+     "nombre": "HUERTAS PINILLA, ANGEL",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "HUERTAS PINILLA, ANGEL|2017",
+     "tiempo": "01:03:89",
+     "segundos": 63.89,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 36,
+     "nombre": "PENADÈS ESPINOSA, DAVID",
+     "anio": 2017,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "PENADES ESPINOSA, DAVID|2017",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "Baja",
+     "puntos": 0
+    }
+   ],
+   "hora": "10:09",
+   "series": [
+    {
+     "serie": 1,
+     "calle": 1,
+     "nombre": "PENADÈS ESPINOSA, DAVID",
+     "anio": 2017,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "PENADES ESPINOSA, DAVID|2017",
+     "marca": "01:07:86",
+     "marca_seg": 67.86,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 1,
+     "calle": 2,
+     "nombre": "GARCIA VERDET, HUGO",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "GARCIA VERDET, HUGO|2017",
+     "marca": "00:59:24",
+     "marca_seg": 59.24,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 1,
+     "calle": 3,
+     "nombre": "JOVER ACEBES, JUAN CARLOS",
+     "anio": 2016,
+     "club": "Club Salvamento y Natación Silla",
+     "id": "JOVER ACEBES, JUAN CARLOS|2016",
+     "marca": "00:57:64",
+     "marca_seg": 57.64,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 1,
+     "calle": 4,
+     "nombre": "CARINGELLA ACOSTA, MARCO",
+     "anio": 2017,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "CARINGELLA ACOSTA, MARCO|2017",
+     "marca": "00:58:35",
+     "marca_seg": 58.35,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 1,
+     "calle": 5,
+     "nombre": "GIL ROSALEÑ, LLUÍS",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "GIL ROSALEN, LLUIS|2017",
+     "marca": "01:01:54",
+     "marca_seg": 61.54,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 1,
+     "calle": 6,
+     "nombre": "HUERTAS PINILLA, ANGEL",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "HUERTAS PINILLA, ANGEL|2017",
+     "marca": "01:08:97",
+     "marca_seg": 68.97,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 2,
+     "calle": 1,
+     "nombre": "BENEDICTO BONET, MARTI",
+     "anio": 2017,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "BENEDICTO BONET, MARTI|2017",
+     "marca": "00:56:46",
+     "marca_seg": 56.46,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 2,
+     "calle": 2,
+     "nombre": "BADICA, ALEXEI",
+     "anio": 2016,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "BADICA, ALEXEI|2016",
+     "marca": "00:54:61",
+     "marca_seg": 54.61,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 2,
+     "calle": 3,
+     "nombre": "SENCHENKO, ALEXEY",
+     "anio": 2017,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "SENCHENKO, ALEXEY|2017",
+     "marca": "00:52:23",
+     "marca_seg": 52.23,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 2,
+     "calle": 4,
+     "nombre": "LEÓN ALBIÑANA, JESUS",
+     "anio": 2017,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "LEON ALBINANA, JESUS|2017",
+     "marca": "00:53:44",
+     "marca_seg": 53.44,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 2,
+     "calle": 5,
+     "nombre": "PINEDA NIETO, EDGAR",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "PINEDA NIETO, EDGAR|2017",
+     "marca": "00:54:61",
+     "marca_seg": 54.61,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 2,
+     "calle": 6,
+     "nombre": "JOVER ACEBES, PEDRO",
+     "anio": 2017,
+     "club": "Club Salvamento y Natación Silla",
+     "id": "JOVER ACEBES, PEDRO|2017",
+     "marca": "00:56:42",
+     "marca_seg": 56.42,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 3,
+     "calle": 1,
+     "nombre": "VERA VAILLANT, MAEL",
+     "anio": 2016,
+     "club": "Club Leucante",
+     "id": "VERA VAILLANT, MAEL|2016",
+     "marca": "00:50:36",
+     "marca_seg": 50.36,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 3,
+     "calle": 2,
+     "nombre": "MOLINA VILA, MARC",
+     "anio": 2016,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "MOLINA VILA, MARC|2016",
+     "marca": "00:49:93",
+     "marca_seg": 49.93,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 3,
+     "calle": 3,
+     "nombre": "BUENDÍA RODRIGUEZ, JOSE",
+     "anio": 2017,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "BUENDIA RODRIGUEZ, JOSE|2017",
+     "marca": "00:48:65",
+     "marca_seg": 48.65,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 3,
+     "calle": 4,
+     "nombre": "SANCHEZ SANTOS, OLIVER",
+     "anio": 2016,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "SANCHEZ SANTOS, OLIVER|2016",
+     "marca": "00:49:13",
+     "marca_seg": 49.13,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 3,
+     "calle": 5,
+     "nombre": "GIL GONZÁLEZ, ARTURO",
+     "anio": 2016,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "GIL GONZALEZ, ARTURO|2016",
+     "marca": "00:50:14",
+     "marca_seg": 50.14,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 3,
+     "calle": 6,
+     "nombre": "SOTOS CUQUERELLA, SAUL",
+     "anio": 2017,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "SOTOS CUQUERELLA, SAUL|2017",
+     "marca": "00:51:04",
+     "marca_seg": 51.04,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 4,
+     "calle": 1,
+     "nombre": "VARÓN URUEÑA, SANTIAGO",
+     "anio": 2016,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "VARON URUENA, SANTIAGO|2016",
+     "marca": "00:46:51",
+     "marca_seg": 46.51,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 4,
+     "calle": 2,
+     "nombre": "RAMOS SANCHEZ, HECTOR",
+     "anio": 2016,
+     "club": "Club Natación SOS Bétera",
+     "id": "RAMOS SANCHEZ, HECTOR|2016",
+     "marca": "00:46:32",
+     "marca_seg": 46.32,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 4,
+     "calle": 3,
+     "nombre": "SHAMSHYN, KYRYLL",
+     "anio": 2017,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "SHAMSHYN, KYRYLL|2017",
+     "marca": "00:46:03",
+     "marca_seg": 46.03,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 4,
+     "calle": 4,
+     "nombre": "MORILLA ALAPONT, XAVI",
+     "anio": 2016,
+     "club": "Club Salvamento y Natación Silla",
+     "id": "MORILLA ALAPONT, XAVI|2016",
+     "marca": "00:46:12",
+     "marca_seg": 46.12,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 4,
+     "calle": 5,
+     "nombre": "LUNA GOMEZ, JUANFRAN",
+     "anio": 2016,
+     "club": "Club Salvamento y Natación Silla",
+     "id": "LUNA GOMEZ, JUANFRAN|2016",
+     "marca": "00:46:36",
+     "marca_seg": 46.36,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 4,
+     "calle": 6,
+     "nombre": "BENEDITO GABARRI, IZAN",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "BENEDITO GABARRI, IZAN|2017",
+     "marca": "00:47:85",
+     "marca_seg": 47.85,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 5,
+     "calle": 1,
+     "nombre": "PLASENCIA MONROY, DORIAN MANUEL",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "PLASENCIA MONROY, DORIAN MANUEL|2017",
+     "marca": "00:45:05",
+     "marca_seg": 45.05,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 5,
+     "calle": 2,
+     "nombre": "GARCÍA MARTÍNEZ, ANDREU",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "GARCIA MARTINEZ, ANDREU|2017",
+     "marca": "00:44:34",
+     "marca_seg": 44.34,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 5,
+     "calle": 3,
+     "nombre": "PASTOR IONANOV, LUCAS",
+     "anio": 2017,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "PASTOR IONANOV, LUCAS|2017",
+     "marca": "00:42:27",
+     "marca_seg": 42.27,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 5,
+     "calle": 4,
+     "nombre": "SOLER MARTÍNEZ, JORDI",
+     "anio": 2016,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "SOLER MARTINEZ, JORDI|2016",
+     "marca": "00:42:85",
+     "marca_seg": 42.85,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 5,
+     "calle": 5,
+     "nombre": "VAZQUEZ CARRILLO, RODRIGO",
+     "anio": 2017,
+     "club": "Club Natación SOS Bétera",
+     "id": "VAZQUEZ CARRILLO, RODRIGO|2017",
+     "marca": "00:44:55",
+     "marca_seg": 44.55,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 5,
+     "calle": 6,
+     "nombre": "ALCARRIA LÓPEZ, MIKEL",
+     "anio": 2017,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "ALCARRIA LOPEZ, MIKEL|2017",
+     "marca": "00:45:01",
+     "marca_seg": 45.01,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 6,
+     "calle": 1,
+     "nombre": "MONTES MAÑOGIL, CARLOS",
+     "anio": 2017,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "MONTES MANOGIL, CARLOS|2017",
+     "marca": "00:41:08",
+     "marca_seg": 41.08,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 6,
+     "calle": 2,
+     "nombre": "CONTRERAS HORTA, ISRAEL",
+     "anio": 2016,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "CONTRERAS HORTA, ISRAEL|2016",
+     "marca": "00:38:85",
+     "marca_seg": 38.85,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 6,
+     "calle": 3,
+     "nombre": "REDONDO ROSALENY, LEO",
+     "anio": 2016,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "REDONDO ROSALENY, LEO|2016",
+     "marca": "00:38:39",
+     "marca_seg": 38.39,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 6,
+     "calle": 4,
+     "nombre": "LIMONGE GARCÍA, NEIZAN",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "LIMONGE GARCIA, NEIZAN|2017",
+     "marca": "00:38:77",
+     "marca_seg": 38.77,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 6,
+     "calle": 5,
+     "nombre": "FERNÁNDEZ SANCHEZ, ARON",
+     "anio": 2016,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "FERNANDEZ SANCHEZ, ARON|2016",
+     "marca": "00:40:21",
+     "marca_seg": 40.21,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 6,
+     "calle": 6,
+     "nombre": "CARRASQUER RÓDENAS, JULIO",
+     "anio": 2016,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "CARRASQUER RODENAS, JULIO|2016",
+     "marca": "00:42:37",
+     "marca_seg": 42.37,
+     "marca_piscina": "25E"
+    }
+   ]
+  },
+  {
+   "num": 3,
+   "nombre": "50 m. natación con obstáculos benjamín femenina",
+   "categoria": "benjamín",
+   "sexo": "F",
+   "relevo": false,
+   "resultados": [
+    {
+     "puesto": 1,
+     "nombre": "MILLAN LOPEZ, LAURA",
+     "anio": 2018,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "MILLAN LOPEZ, LAURA|2018",
+     "tiempo": "00:48:26",
+     "segundos": 48.26,
+     "estado": "OK",
+     "puntos": 20
+    },
+    {
+     "puesto": 2,
+     "nombre": "ENCARNACIÒN NAVARRO, VERA",
+     "anio": 2019,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "ENCARNACION NAVARRO, VERA|2019",
+     "tiempo": "00:53:45",
+     "segundos": 53.45,
+     "estado": "OK",
+     "puntos": 18
+    },
+    {
+     "puesto": 3,
+     "nombre": "YOUSEF PÉREZ, JADE",
+     "anio": 2018,
+     "club": "Club Leucante",
+     "id": "YOUSEF PEREZ, JADE|2018",
+     "tiempo": "00:55:97",
+     "segundos": 55.97,
+     "estado": "OK",
+     "puntos": 16
+    },
+    {
+     "puesto": 4,
+     "nombre": "CASTELLANOS DAPENA, RAQUEL",
+     "anio": 2019,
+     "club": "Club Natación SOS Bétera",
+     "id": "CASTELLANOS DAPENA, RAQUEL|2019",
+     "tiempo": "00:56:65",
+     "segundos": 56.65,
+     "estado": "OK",
+     "puntos": 14
+    },
+    {
+     "puesto": 5,
+     "nombre": "ANTÓN IVORRA, NEREA",
+     "anio": 2018,
+     "club": "Club Leucante",
+     "id": "ANTON IVORRA, NEREA|2018",
+     "tiempo": "00:56:67",
+     "segundos": 56.67,
+     "estado": "OK",
+     "puntos": 13
+    },
+    {
+     "puesto": 6,
+     "nombre": "AGUILERA GUTIÉRREZ, LAIA",
+     "anio": 2018,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "AGUILERA GUTIERREZ, LAIA|2018",
+     "tiempo": "01:03:48",
+     "segundos": 63.48,
+     "estado": "OK",
+     "puntos": 12
+    },
+    {
+     "puesto": 7,
+     "nombre": "GARCÍA VERDET, IVETTE",
+     "anio": 2018,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "GARCIA VERDET, IVETTE|2018",
+     "tiempo": "01:17:84",
+     "segundos": 77.84,
+     "estado": "OK",
+     "puntos": 11
+    },
+    {
+     "puesto": 8,
+     "nombre": "BRAVO RODRIGUEZ, MARTINA",
+     "anio": 2018,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "BRAVO RODRIGUEZ, MARTINA|2018",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "Baja",
+     "puntos": 0
+    }
+   ],
+   "hora": "10:18",
+   "series": [
+    {
+     "serie": 1,
+     "calle": 2,
+     "nombre": "ANTÓN IVORRA, NEREA",
+     "anio": 2018,
+     "club": "Club Leucante",
+     "id": "ANTON IVORRA, NEREA|2018",
+     "marca": null,
+     "marca_seg": null,
+     "marca_piscina": null
+    },
+    {
+     "serie": 1,
+     "calle": 3,
+     "nombre": "CASTELLANOS DAPENA, RAQUEL",
+     "anio": 2019,
+     "club": "Club Natación SOS Bétera",
+     "id": "CASTELLANOS DAPENA, RAQUEL|2019",
+     "marca": "01:03:88",
+     "marca_seg": 63.88,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 1,
+     "calle": 4,
+     "nombre": "GARCÍA VERDET, IVETTE",
+     "anio": 2018,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "GARCIA VERDET, IVETTE|2018",
+     "marca": "01:21:69",
+     "marca_seg": 81.69,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 2,
+     "calle": 1,
+     "nombre": "AGUILERA GUTIÉRREZ, LAIA",
+     "anio": 2018,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "AGUILERA GUTIERREZ, LAIA|2018",
+     "marca": "01:03:28",
+     "marca_seg": 63.28,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 2,
+     "calle": 2,
+     "nombre": "YOUSEF PÉREZ, JADE",
+     "anio": 2018,
+     "club": "Club Leucante",
+     "id": "YOUSEF PEREZ, JADE|2018",
+     "marca": "01:00:56",
+     "marca_seg": 60.56,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 2,
+     "calle": 3,
+     "nombre": "MILLAN LOPEZ, LAURA",
+     "anio": 2018,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "MILLAN LOPEZ, LAURA|2018",
+     "marca": "00:49:82",
+     "marca_seg": 49.82,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 2,
+     "calle": 4,
+     "nombre": "ENCARNACIÒN NAVARRO, VERA",
+     "anio": 2019,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "ENCARNACION NAVARRO, VERA|2019",
+     "marca": "00:58:72",
+     "marca_seg": 58.72,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 2,
+     "calle": 5,
+     "nombre": "BRAVO RODRIGUEZ, MARTINA",
+     "anio": 2018,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "BRAVO RODRIGUEZ, MARTINA|2018",
+     "marca": "01:00:95",
+     "marca_seg": 60.95,
+     "marca_piscina": "25M"
+    }
+   ]
+  },
+  {
+   "num": 4,
+   "nombre": "50 m. natación con obstáculos benjamín masculina",
+   "categoria": "benjamín",
+   "sexo": "M",
+   "relevo": false,
+   "resultados": [],
+   "hora": "10:21",
+   "series": [
+    {
+     "serie": 1,
+     "calle": 1,
+     "nombre": "PEIRÓ ALFONSO, NICOLÁS",
+     "anio": 2018,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "PEIRO ALFONSO, NICOLAS|2018",
+     "marca": null,
+     "marca_seg": null,
+     "marca_piscina": null
+    },
+    {
+     "serie": 1,
+     "calle": 2,
+     "nombre": "RAZVIN RASTETSKI, VIKTOR",
+     "anio": 2019,
+     "club": "Salvament i Natació Rafelbunyol",
+     "id": "RAZVIN RASTETSKI, VIKTOR|2019",
+     "marca": null,
+     "marca_seg": null,
+     "marca_piscina": null
+    },
+    {
+     "serie": 1,
+     "calle": 3,
+     "nombre": "ALABAU CHINER, CESC",
+     "anio": 2019,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "ALABAU CHINER, CESC|2019",
+     "marca": null,
+     "marca_seg": null,
+     "marca_piscina": null
+    },
+    {
+     "serie": 1,
+     "calle": 4,
+     "nombre": "BURGOS ANDREU, MARTIN",
+     "anio": 2019,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "BURGOS ANDREU, MARTIN|2019",
+     "marca": null,
+     "marca_seg": null,
+     "marca_piscina": null
+    },
+    {
+     "serie": 1,
+     "calle": 5,
+     "nombre": "BALLESTER CALLES, PEPE",
+     "anio": 2019,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "BALLESTER CALLES, PEPE|2019",
+     "marca": null,
+     "marca_seg": null,
+     "marca_piscina": null
+    },
+    {
+     "serie": 1,
+     "calle": 6,
+     "nombre": "MORENO HERREROS, MARC",
+     "anio": 2019,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "MORENO HERREROS, MARC|2019",
+     "marca": null,
+     "marca_seg": null,
+     "marca_piscina": null
+    },
+    {
+     "serie": 2,
+     "calle": 1,
+     "nombre": "ALCARAZ LOZANO, LEO",
+     "anio": 2018,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "ALCARAZ LOZANO, LEO|2018",
+     "marca": "01:05:73",
+     "marca_seg": 65.73,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 2,
+     "calle": 2,
+     "nombre": "FUENTES TABERO, AARÓN",
+     "anio": 2018,
+     "club": "Club Natación SOS Bétera",
+     "id": "FUENTES TABERO, AARON|2018",
+     "marca": "01:01:58",
+     "marca_seg": 61.58,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 2,
+     "calle": 3,
+     "nombre": "BENEYTO PONS, RODRIGO",
+     "anio": 2018,
+     "club": "Club Natación SOS Bétera",
+     "id": "BENEYTO PONS, RODRIGO|2018",
+     "marca": "00:51:29",
+     "marca_seg": 51.29,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 2,
+     "calle": 4,
+     "nombre": "MARÍ AZNAR, LUCAS",
+     "anio": 2018,
+     "club": "Club Natación SOS Bétera",
+     "id": "MARI AZNAR, LUCAS|2018",
+     "marca": "00:56:85",
+     "marca_seg": 56.85,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 2,
+     "calle": 5,
+     "nombre": "PASTOR HERRADOR, ZENIT",
+     "anio": 2018,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "PASTOR HERRADOR, ZENIT|2018",
+     "marca": "01:03:61",
+     "marca_seg": 63.61,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 2,
+     "calle": 6,
+     "nombre": "BLANCO SZASZ, DYLAN ENZO",
+     "anio": 2018,
+     "club": "Club Natación SOS Bétera",
+     "id": "BLANCO SZASZ, DYLAN ENZO|2018",
+     "marca": "01:10:38",
+     "marca_seg": 70.38,
+     "marca_piscina": "25M"
+    }
+   ]
+  },
+  {
+   "num": 5,
+   "nombre": "4x25 m. relevo natación con obstáculos alevín femenina",
+   "categoria": "alevín",
+   "sexo": "F",
+   "relevo": true,
+   "resultados": [
+    {
+     "puesto": 1,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "equipo": "alevín",
+     "integrantes": [
+      "ALMONACID MATA, ALMA",
+      "HERVÁS CASTILLO, CAYETANA",
+      "URBANO ROBLEDO, GADEA",
+      "REQUENA ROMEU, TELMA"
+     ],
+     "tiempo": "01:14:12",
+     "segundos": 74.12,
+     "estado": "OK",
+     "puntos": 20
+    },
+    {
+     "puesto": 2,
+     "club": "Club Natación Top Ten Alicante",
+     "equipo": "alevín",
+     "integrantes": [
+      "BOX OLMEDO, MARTINA",
+      "ENCARNACION NAVARRO, ALBA",
+      "PRATS MARTINEZ, ELENA",
+      "DIEZ IBAÑEZ, ADRIANA"
+     ],
+     "tiempo": "01:19:27",
+     "segundos": 79.27,
+     "estado": "OK",
+     "puntos": 18
+    },
+    {
+     "puesto": 3,
+     "club": "Club Natación SOS Bétera",
+     "equipo": "alevín",
+     "integrantes": [
+      "ELIETT ESTRADA, FLAVIA NICOLE",
+      "CERVERA ROMERO, ALICIA",
+      "BRAVO RUIZ, LOLA",
+      "SARABIA ARIZA, MIRIAM"
+     ],
+     "tiempo": "01:23:39",
+     "segundos": 83.39,
+     "estado": "OK",
+     "puntos": 16
+    },
+    {
+     "puesto": 4,
+     "club": "Club Deportivo Natación Aldaia",
+     "equipo": "alevín",
+     "integrantes": [
+      "ANCELLE, ORNELLA",
+      "FRESNEDA BERBEGAL, MIA",
+      "GARCÍA RAMOS, ADRIANA",
+      "GARCIA SANTOS, LUCIA"
+     ],
+     "tiempo": null,
+     "segundos": null,
+     "estado": "Baja",
+     "puntos": 0
+    }
+   ],
+   "hora": "10:24",
+   "series": [
+    {
+     "serie": 1,
+     "calle": 2,
+     "club": "Club Natación Top Ten Alicante",
+     "equipo": "alevín - F",
+     "marca": "01:18:24",
+     "marca_seg": 78.24,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 1,
+     "calle": 3,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "equipo": "alevín - F",
+     "marca": "01:10:89",
+     "marca_seg": 70.89,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 1,
+     "calle": 4,
+     "club": "Club Natación SOS Bétera",
+     "equipo": "alevín - F",
+     "marca": "01:13:97",
+     "marca_seg": 73.97,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 1,
+     "calle": 5,
+     "club": "Club Deportivo Natación Aldaia",
+     "equipo": "alevín - F",
+     "marca": "01:20:75",
+     "marca_seg": 80.75,
+     "marca_piscina": "25E"
+    }
+   ]
+  },
+  {
+   "num": 6,
+   "nombre": "4x25 m. relevo natación con obstáculos alevín masculina",
+   "categoria": "alevín",
+   "sexo": "M",
+   "relevo": true,
+   "resultados": [
+    {
+     "puesto": 1,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "equipo": "alevín",
+     "integrantes": [
+      "LIMONGE GARCÍA, NEIZAN",
+      "CARRASQUER RÓDENAS, JULIO",
+      "GARCÍA MARTÍNEZ, ANDREU",
+      "PLASENCIA MONROY, DORIAN MANUEL"
+     ],
+     "tiempo": "01:15:42",
+     "segundos": 75.42,
+     "estado": "OK",
+     "puntos": 20
+    },
+    {
+     "puesto": 2,
+     "club": "Club Deportivo Natación Aldaia",
+     "equipo": "alevín",
+     "integrantes": [
+      "ALCARRIA LÓPEZ, MIKEL",
+      "SOTOS CUQUERELLA, SAUL",
+      "REDONDO ROSALENY, LEO",
+      "BUENDÍA RODRIGUEZ, JOSE"
+     ],
+     "tiempo": "01:18:42",
+     "segundos": 78.42,
+     "estado": "OK",
+     "puntos": 18
+    },
+    {
+     "puesto": 3,
+     "club": "Club Natación SOS Bétera",
+     "equipo": "alevín",
+     "integrantes": [
+      "FUENTES TABERO, AARÓN",
+      "RAMOS SANCHEZ, HECTOR",
+      "BENEYTO PONS, RODRIGO",
+      "VAZQUEZ CARRILLO, RODRIGO"
+     ],
+     "tiempo": "01:24:47",
+     "segundos": 84.47,
+     "estado": "OK",
+     "puntos": 16
+    },
+    {
+     "puesto": 4,
+     "club": "Club Salvamento y Natación Silla",
+     "equipo": "alevín",
+     "integrantes": [
+      "JOVER ACEBES, JUAN CARLOS",
+      "JOVER ACEBES, PEDRO",
+      "LUNA GOMEZ, JUANFRAN",
+      "MORILLA ALAPONT, XAVI"
+     ],
+     "tiempo": "01:27:27",
+     "segundos": 87.27,
+     "estado": "OK",
+     "puntos": 14
+    },
+    {
+     "puesto": 5,
+     "club": "Club Natación Top Ten Alicante",
+     "equipo": "alevín",
+     "integrantes": [
+      "CARINGELLA ACOSTA, MARCO",
+      "MONTES MAÑOGIL, CARLOS",
+      "PASTOR IONANOV, LUCAS",
+      "SANCHEZ SANTOS, OLIVER"
+     ],
+     "tiempo": "01:27:79",
+     "segundos": 87.79,
+     "estado": "OK",
+     "puntos": 13
+    },
+    {
+     "puesto": 6,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "equipo": "alevín",
+     "integrantes": [
+      "BADICA, ALEXEI",
+      "VARÓN URUEÑA, SANTIAGO",
+      "SENCHENKO, ALEXEY",
+      "LEÓN ALBIÑANA, JESUS"
+     ],
+     "tiempo": "01:28:79",
+     "segundos": 88.79,
+     "estado": "OK",
+     "puntos": 12
+    }
+   ],
+   "hora": "10:29",
+   "series": [
+    {
+     "serie": 1,
+     "calle": 1,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "equipo": "alevín - M",
+     "marca": "01:16:43",
+     "marca_seg": 76.43,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 1,
+     "calle": 2,
+     "club": "Club Natación Top Ten Alicante",
+     "equipo": "alevín - M",
+     "marca": "01:09:86",
+     "marca_seg": 69.86,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 1,
+     "calle": 3,
+     "club": "Club Deportivo Natación Aldaia",
+     "equipo": "alevín - M",
+     "marca": "01:06:38",
+     "marca_seg": 66.38,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 1,
+     "calle": 4,
+     "club": "Club Salvamento y Natación Silla",
+     "equipo": "alevín - M",
+     "marca": "01:09:51",
+     "marca_seg": 69.51,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 1,
+     "calle": 5,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "equipo": "alevín - M",
+     "marca": "01:12:58",
+     "marca_seg": 72.58,
+     "marca_piscina": "25E"
+    }
+   ]
+  },
+  {
+   "num": 7,
+   "nombre": "4x25 m. relevo natación con obstáculos benjamín masculina",
+   "categoria": "benjamín",
+   "sexo": "M",
+   "relevo": true,
+   "resultados": [
+    {
+     "puesto": 1,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "equipo": "benjamín",
+     "integrantes": [
+      "ALCARAZ LOZANO, LEO",
+      "PASTOR HERRADOR, ZENIT",
+      "ALABAU CHINER, CESC",
+      "PEIRÓ ALFONSO, NICOLÁS"
+     ],
+     "tiempo": "02:01:24",
+     "segundos": 121.24,
+     "estado": "OK",
+     "puntos": 20
+    },
+    {
+     "puesto": 2,
+     "club": "Club Deportivo Natación Aldaia",
+     "equipo": "benjamín",
+     "integrantes": [
+      "BURGOS ANDREU, MARTIN",
+      "BALLESTER CALLES, PEPE",
+      "MORENO ATIENZA, RODRIGO",
+      "CERVERA HERREROS, MARC"
+     ],
+     "tiempo": "02:24:69",
+     "segundos": 144.69,
+     "estado": "OK",
+     "puntos": 18
+    }
+   ],
+   "hora": "10:34",
+   "series": [
+    {
+     "serie": 1,
+     "calle": 3,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "equipo": "benjamín - M",
+     "marca": "01:29:19",
+     "marca_seg": 89.19,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 1,
+     "calle": 4,
+     "club": "Club Natación SOS Bétera",
+     "equipo": "benjamín - M",
+     "marca": "01:44:62",
+     "marca_seg": 104.62,
+     "marca_piscina": "25E"
+    }
+   ]
+  },
+  {
+   "num": 8,
+   "nombre": "50 m. remolque de maniquí pequeño con aletas alevín femenina",
+   "categoria": "alevín",
+   "sexo": "F",
+   "relevo": false,
+   "resultados": [
+    {
+     "puesto": 1,
+     "nombre": "ENCARNACION NAVARRO, ALBA",
+     "anio": 2016,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "ENCARNACION NAVARRO, ALBA|2016",
+     "tiempo": "00:34:01",
+     "segundos": 34.01,
+     "estado": "OK",
+     "puntos": 20
+    },
+    {
+     "puesto": 2,
+     "nombre": "ALMONACID MATA, ALMA",
+     "anio": 2016,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "ALMONACID MATA, ALMA|2016",
+     "tiempo": "00:34:09",
+     "segundos": 34.09,
+     "estado": "OK",
+     "puntos": 18
+    },
+    {
+     "puesto": 3,
+     "nombre": "HERVÁS CASTILLO, CAYETANA",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "HERVAS CASTILLO, CAYETANA|2017",
+     "tiempo": "00:34:80",
+     "segundos": 34.8,
+     "estado": "OK",
+     "puntos": 16
+    },
+    {
+     "puesto": 4,
+     "nombre": "PRATS MARTINEZ, ELENA",
+     "anio": 2016,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "PRATS MARTINEZ, ELENA|2016",
+     "tiempo": "00:34:81",
+     "segundos": 34.81,
+     "estado": "OK",
+     "puntos": 14
+    },
+    {
+     "puesto": 5,
+     "nombre": "URBANO ROBLEDO, GADEA",
+     "anio": 2016,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "URBANO ROBLEDO, GADEA|2016",
+     "tiempo": "00:35:84",
+     "segundos": 35.84,
+     "estado": "OK",
+     "puntos": 13
+    },
+    {
+     "puesto": 6,
+     "nombre": "VAQUERA VILA, JÚLIA",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "VAQUERA VILA, JULIA|2017",
+     "tiempo": "00:37:13",
+     "segundos": 37.13,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 7,
+     "nombre": "PARDO CASANY, MARTA",
+     "anio": 2016,
+     "club": "Club Natación SOS Bétera",
+     "id": "PARDO CASANY, MARTA|2016",
+     "tiempo": "00:37:80",
+     "segundos": 37.8,
+     "estado": "OK",
+     "puntos": 11
+    },
+    {
+     "puesto": 8,
+     "nombre": "REQUENA ROMEU, TELMA",
+     "anio": 2016,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "REQUENA ROMEU, TELMA|2016",
+     "tiempo": "00:37:94",
+     "segundos": 37.94,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 9,
+     "nombre": "DIEZ IBAÑEZ, ADRIANA",
+     "anio": 2017,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "DIEZ IBANEZ, ADRIANA|2017",
+     "tiempo": "00:38:14",
+     "segundos": 38.14,
+     "estado": "OK",
+     "puntos": 8
+    },
+    {
+     "puesto": 10,
+     "nombre": "GARCÍA RAMOS, ADRIANA",
+     "anio": 2016,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "GARCIA RAMOS, ADRIANA|2016",
+     "tiempo": "00:38:21",
+     "segundos": 38.21,
+     "estado": "OK",
+     "puntos": 7
+    },
+    {
+     "puesto": 11,
+     "nombre": "ZAGORODNIUK, MILA",
+     "anio": 2017,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "ZAGORODNIUK, MILA|2017",
+     "tiempo": "00:38:35",
+     "segundos": 38.35,
+     "estado": "OK",
+     "puntos": 6
+    },
+    {
+     "puesto": 12,
+     "nombre": "SARABIA ARIZA, MIRIAM",
+     "anio": 2016,
+     "club": "Club Natación SOS Bétera",
+     "id": "SARABIA ARIZA, MIRIAM|2016",
+     "tiempo": "00:39:28",
+     "segundos": 39.28,
+     "estado": "OK",
+     "puntos": 5
+    },
+    {
+     "puesto": 13,
+     "nombre": "ELIETT ESTRADA, FLAVIA NICOLE",
+     "anio": 2016,
+     "club": "Club Natación SOS Bétera",
+     "id": "ELIETT ESTRADA, FLAVIA NICOLE|2016",
+     "tiempo": "00:39:49",
+     "segundos": 39.49,
+     "estado": "OK",
+     "puntos": 4
+    },
+    {
+     "puesto": 14,
+     "nombre": "FRESNEDA BERBEGAL, MIA",
+     "anio": 2017,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "FRESNEDA BERBEGAL, MIA|2017",
+     "tiempo": "00:39:53",
+     "segundos": 39.53,
+     "estado": "OK",
+     "puntos": 3
+    },
+    {
+     "puesto": 15,
+     "nombre": "BOX OLMEDO, MARTINA",
+     "anio": 2016,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "BOX OLMEDO, MARTINA|2016",
+     "tiempo": "00:39:55",
+     "segundos": 39.55,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 16,
+     "nombre": "SOTO GARCÍA, EMMA",
+     "anio": 2016,
+     "club": "Club Salvamento y Natación Silla",
+     "id": "SOTO GARCIA, EMMA|2016",
+     "tiempo": "00:40:03",
+     "segundos": 40.03,
+     "estado": "OK",
+     "puntos": 1
+    },
+    {
+     "puesto": 17,
+     "nombre": "MENDOZA MORALES, KATE",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "MENDOZA MORALES, KATE|2017",
+     "tiempo": "00:40:17",
+     "segundos": 40.17,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 18,
+     "nombre": "BRAVO RUIZ, LOLA",
+     "anio": 2017,
+     "club": "Club Natación SOS Bétera",
+     "id": "BRAVO RUIZ, LOLA|2017",
+     "tiempo": "00:40:31",
+     "segundos": 40.31,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 19,
+     "nombre": "GONZÁLEZ COLMÁN, CHLOE",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "GONZALEZ COLMAN, CHLOE|2017",
+     "tiempo": "00:41:08",
+     "segundos": 41.08,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 20,
+     "nombre": "SARABIA ARIZA, RUTH",
+     "anio": 2017,
+     "club": "Club Natación SOS Bétera",
+     "id": "SARABIA ARIZA, RUTH|2017",
+     "tiempo": "00:41:31",
+     "segundos": 41.31,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 21,
+     "nombre": "MINAYA AGUADO, INÉS",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "MINAYA AGUADO, INES|2017",
+     "tiempo": "00:41:66",
+     "segundos": 41.66,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 22,
+     "nombre": "VALDUEZA BORREGUERO, YAIZA",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "VALDUEZA BORREGUERO, YAIZA|2017",
+     "tiempo": "00:42:50",
+     "segundos": 42.5,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 23,
+     "nombre": "CABALLER BENLLOCH, AITANA",
+     "anio": 2016,
+     "club": "Salvament i Natació Rafelbunyol",
+     "id": "CABALLER BENLLOCH, AITANA|2016",
+     "tiempo": "00:43:27",
+     "segundos": 43.27,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 24,
+     "nombre": "ROMERO COYLE, GEORGINA",
+     "anio": 2017,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "ROMERO COYLE, GEORGINA|2017",
+     "tiempo": "00:43:47",
+     "segundos": 43.47,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 25,
+     "nombre": "ABELLA LOPEZ, AINHOA",
+     "anio": 2016,
+     "club": "Salvament i Natació Rafelbunyol",
+     "id": "ABELLA LOPEZ, AINHOA|2016",
+     "tiempo": "00:43:77",
+     "segundos": 43.77,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 26,
+     "nombre": "GRANCHA ESCRIBANO, ANA",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "GRANCHA ESCRIBANO, ANA|2017",
+     "tiempo": "00:44:02",
+     "segundos": 44.02,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 27,
+     "nombre": "ABELLAN GIL, MIA",
+     "anio": 2017,
+     "club": "Club Natación SOS Bétera",
+     "id": "ABELLAN GIL, MIA|2017",
+     "tiempo": "00:44:28",
+     "segundos": 44.28,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 28,
+     "nombre": "CERVERA ROMERO, ALICIA",
+     "anio": 2016,
+     "club": "Club Natación SOS Bétera",
+     "id": "CERVERA ROMERO, ALICIA|2016",
+     "tiempo": "00:44:29",
+     "segundos": 44.29,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 29,
+     "nombre": "RUIZ CASTELLS, HELENA",
+     "anio": 2016,
+     "club": "Salvament i Natació Rafelbunyol",
+     "id": "RUIZ CASTELLS, HELENA|2016",
+     "tiempo": "00:44:29",
+     "segundos": 44.29,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 30,
+     "nombre": "BRAVO RODRIGUEZ, GALA",
+     "anio": 2016,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "BRAVO RODRIGUEZ, GALA|2016",
+     "tiempo": "00:44:42",
+     "segundos": 44.42,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 31,
+     "nombre": "MARTINEZ PEREZ, DANIELA",
+     "anio": 2017,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "MARTINEZ PEREZ, DANIELA|2017",
+     "tiempo": "00:44:82",
+     "segundos": 44.82,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 32,
+     "nombre": "GARCIA SANTOS, LUCIA",
+     "anio": 2017,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "GARCIA SANTOS, LUCIA|2017",
+     "tiempo": "00:44:90",
+     "segundos": 44.9,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 33,
+     "nombre": "ROMERO PONS, SARA",
+     "anio": 2017,
+     "club": "Club Natación SOS Bétera",
+     "id": "ROMERO PONS, SARA|2017",
+     "tiempo": "00:45:29",
+     "segundos": 45.29,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 34,
+     "nombre": "CARTAGENA BUSQUIEL, LUCIA",
+     "anio": 2017,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "CARTAGENA BUSQUIEL, LUCIA|2017",
+     "tiempo": "00:45:45",
+     "segundos": 45.45,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 35,
+     "nombre": "ANCELLE, ORNELLA",
+     "anio": 2017,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "ANCELLE, ORNELLA|2017",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "Baja",
+     "puntos": 0
+    }
+   ],
+   "hora": "10:39",
+   "series": [
+    {
+     "serie": 1,
+     "calle": 1,
+     "nombre": "ANCELLE, ORNELLA",
+     "anio": 2017,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "ANCELLE, ORNELLA|2017",
+     "marca": null,
+     "marca_seg": null,
+     "marca_piscina": null
+    },
+    {
+     "serie": 1,
+     "calle": 2,
+     "nombre": "ABELLA LOPEZ, AINHOA",
+     "anio": 2016,
+     "club": "Salvament i Natació Rafelbunyol",
+     "id": "ABELLA LOPEZ, AINHOA|2016",
+     "marca": "00:48:28",
+     "marca_seg": 48.28,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 1,
+     "calle": 3,
+     "nombre": "CABALLER BENLLOCH, AITANA",
+     "anio": 2016,
+     "club": "Salvament i Natació Rafelbunyol",
+     "id": "CABALLER BENLLOCH, AITANA|2016",
+     "marca": "00:47:36",
+     "marca_seg": 47.36,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 1,
+     "calle": 4,
+     "nombre": "ABELLAN GIL, MIA",
+     "anio": 2017,
+     "club": "Club Natación SOS Bétera",
+     "id": "ABELLAN GIL, MIA|2017",
+     "marca": "00:48:14",
+     "marca_seg": 48.14,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 1,
+     "calle": 5,
+     "nombre": "RUIZ CASTELLS, HELENA",
+     "anio": 2016,
+     "club": "Salvament i Natació Rafelbunyol",
+     "id": "RUIZ CASTELLS, HELENA|2016",
+     "marca": null,
+     "marca_seg": null,
+     "marca_piscina": null
+    },
+    {
+     "serie": 2,
+     "calle": 1,
+     "nombre": "GRANCHA ESCRIBANO, ANA",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "GRANCHA ESCRIBANO, ANA|2017",
+     "marca": "00:47:33",
+     "marca_seg": 47.33,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 2,
+     "calle": 2,
+     "nombre": "MARTINEZ PEREZ, DANIELA",
+     "anio": 2017,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "MARTINEZ PEREZ, DANIELA|2017",
+     "marca": "00:46:04",
+     "marca_seg": 46.04,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 2,
+     "calle": 3,
+     "nombre": "ROMERO COYLE, GEORGINA",
+     "anio": 2017,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "ROMERO COYLE, GEORGINA|2017",
+     "marca": "00:44:76",
+     "marca_seg": 44.76,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 2,
+     "calle": 4,
+     "nombre": "PARDO CASANY, MARTA",
+     "anio": 2016,
+     "club": "Club Natación SOS Bétera",
+     "id": "PARDO CASANY, MARTA|2016",
+     "marca": "00:45:72",
+     "marca_seg": 45.72,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 2,
+     "calle": 5,
+     "nombre": "GARCIA SANTOS, LUCIA",
+     "anio": 2017,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "GARCIA SANTOS, LUCIA|2017",
+     "marca": "00:47:29",
+     "marca_seg": 47.29,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 2,
+     "calle": 6,
+     "nombre": "CERVERA ROMERO, ALICIA",
+     "anio": 2016,
+     "club": "Club Natación SOS Bétera",
+     "id": "CERVERA ROMERO, ALICIA|2016",
+     "marca": "00:47:35",
+     "marca_seg": 47.35,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 3,
+     "calle": 1,
+     "nombre": "ROMERO PONS, SARA",
+     "anio": 2017,
+     "club": "Club Natación SOS Bétera",
+     "id": "ROMERO PONS, SARA|2017",
+     "marca": "00:43:73",
+     "marca_seg": 43.73,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 3,
+     "calle": 2,
+     "nombre": "VALDUEZA BORREGUERO, YAIZA",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "VALDUEZA BORREGUERO, YAIZA|2017",
+     "marca": "00:43:38",
+     "marca_seg": 43.38,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 3,
+     "calle": 3,
+     "nombre": "ZAGORODNIUK, MILA",
+     "anio": 2017,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "ZAGORODNIUK, MILA|2017",
+     "marca": "00:41:57",
+     "marca_seg": 41.57,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 3,
+     "calle": 4,
+     "nombre": "SOTO GARCÍA, EMMA",
+     "anio": 2016,
+     "club": "Club Salvamento y Natación Silla",
+     "id": "SOTO GARCIA, EMMA|2016",
+     "marca": "00:41:64",
+     "marca_seg": 41.64,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 3,
+     "calle": 5,
+     "nombre": "SARABIA ARIZA, RUTH",
+     "anio": 2017,
+     "club": "Club Natación SOS Bétera",
+     "id": "SARABIA ARIZA, RUTH|2017",
+     "marca": "00:43:40",
+     "marca_seg": 43.4,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 3,
+     "calle": 6,
+     "nombre": "CARTAGENA BUSQUIEL, LUCIA",
+     "anio": 2017,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "CARTAGENA BUSQUIEL, LUCIA|2017",
+     "marca": "00:44:10",
+     "marca_seg": 44.1,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 4,
+     "calle": 1,
+     "nombre": "MINAYA AGUADO, INÉS",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "MINAYA AGUADO, INES|2017",
+     "marca": "00:41:41",
+     "marca_seg": 41.41,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 4,
+     "calle": 2,
+     "nombre": "FRESNEDA BERBEGAL, MIA",
+     "anio": 2017,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "FRESNEDA BERBEGAL, MIA|2017",
+     "marca": "00:39:84",
+     "marca_seg": 39.84,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 4,
+     "calle": 3,
+     "nombre": "VAQUERA VILA, JÚLIA",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "VAQUERA VILA, JULIA|2017",
+     "marca": "00:39:10",
+     "marca_seg": 39.1,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 4,
+     "calle": 4,
+     "nombre": "DIEZ IBAÑEZ, ADRIANA",
+     "anio": 2017,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "DIEZ IBANEZ, ADRIANA|2017",
+     "marca": "00:39:39",
+     "marca_seg": 39.39,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 4,
+     "calle": 5,
+     "nombre": "GONZÁLEZ COLMÁN, CHLOE",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "GONZALEZ COLMAN, CHLOE|2017",
+     "marca": "00:40:59",
+     "marca_seg": 40.59,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 4,
+     "calle": 6,
+     "nombre": "BRAVO RODRIGUEZ, GALA",
+     "anio": 2016,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "BRAVO RODRIGUEZ, GALA|2016",
+     "marca": "00:41:47",
+     "marca_seg": 41.47,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 5,
+     "calle": 1,
+     "nombre": "MENDOZA MORALES, KATE",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "MENDOZA MORALES, KATE|2017",
+     "marca": "00:38:96",
+     "marca_seg": 38.96,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 5,
+     "calle": 2,
+     "nombre": "GARCÍA RAMOS, ADRIANA",
+     "anio": 2016,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "GARCIA RAMOS, ADRIANA|2016",
+     "marca": "00:38:59",
+     "marca_seg": 38.59,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 5,
+     "calle": 3,
+     "nombre": "ELIETT ESTRADA, FLAVIA NICOLE",
+     "anio": 2016,
+     "club": "Club Natación SOS Bétera",
+     "id": "ELIETT ESTRADA, FLAVIA NICOLE|2016",
+     "marca": "00:36:90",
+     "marca_seg": 36.9,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 5,
+     "calle": 4,
+     "nombre": "REQUENA ROMEU, TELMA",
+     "anio": 2016,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "REQUENA ROMEU, TELMA|2016",
+     "marca": "00:37:04",
+     "marca_seg": 37.04,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 5,
+     "calle": 5,
+     "nombre": "BOX OLMEDO, MARTINA",
+     "anio": 2016,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "BOX OLMEDO, MARTINA|2016",
+     "marca": "00:38:62",
+     "marca_seg": 38.62,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 5,
+     "calle": 6,
+     "nombre": "BRAVO RUIZ, LOLA",
+     "anio": 2017,
+     "club": "Club Natación SOS Bétera",
+     "id": "BRAVO RUIZ, LOLA|2017",
+     "marca": "00:39:00",
+     "marca_seg": 39.0,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 6,
+     "calle": 1,
+     "nombre": "PRATS MARTINEZ, ELENA",
+     "anio": 2016,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "PRATS MARTINEZ, ELENA|2016",
+     "marca": "00:34:79",
+     "marca_seg": 34.79,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 6,
+     "calle": 2,
+     "nombre": "URBANO ROBLEDO, GADEA",
+     "anio": 2016,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "URBANO ROBLEDO, GADEA|2016",
+     "marca": "00:34:41",
+     "marca_seg": 34.41,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 6,
+     "calle": 3,
+     "nombre": "ENCARNACION NAVARRO, ALBA",
+     "anio": 2016,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "ENCARNACION NAVARRO, ALBA|2016",
+     "marca": "00:33:80",
+     "marca_seg": 33.8,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 6,
+     "calle": 4,
+     "nombre": "ALMONACID MATA, ALMA",
+     "anio": 2016,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "ALMONACID MATA, ALMA|2016",
+     "marca": "00:34:15",
+     "marca_seg": 34.15,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 6,
+     "calle": 5,
+     "nombre": "HERVÁS CASTILLO, CAYETANA",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "HERVAS CASTILLO, CAYETANA|2017",
+     "marca": "00:34:65",
+     "marca_seg": 34.65,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 6,
+     "calle": 6,
+     "nombre": "SARABIA ARIZA, MIRIAM",
+     "anio": 2016,
+     "club": "Club Natación SOS Bétera",
+     "id": "SARABIA ARIZA, MIRIAM|2016",
+     "marca": "00:36:00",
+     "marca_seg": 36.0,
+     "marca_piscina": "25M"
+    }
+   ]
+  },
+  {
+   "num": 9,
+   "nombre": "50 m. remolque de maniquí pequeño con aletas alevín masculina",
+   "categoria": "alevín",
+   "sexo": "M",
+   "relevo": false,
+   "resultados": [
+    {
+     "puesto": 1,
+     "nombre": "FERNÁNDEZ SANCHEZ, ARON",
+     "anio": 2016,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "FERNANDEZ SANCHEZ, ARON|2016",
+     "tiempo": "00:31:32",
+     "segundos": 31.32,
+     "estado": "OK",
+     "puntos": 20
+    },
+    {
+     "puesto": 2,
+     "nombre": "CONTRERAS HORTA, ISRAEL",
+     "anio": 2016,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "CONTRERAS HORTA, ISRAEL|2016",
+     "tiempo": "00:34:05",
+     "segundos": 34.05,
+     "estado": "OK",
+     "puntos": 18
+    },
+    {
+     "puesto": 3,
+     "nombre": "GARCÍA MARTÍNEZ, ANDREU",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "GARCIA MARTINEZ, ANDREU|2017",
+     "tiempo": "00:34:15",
+     "segundos": 34.15,
+     "estado": "OK",
+     "puntos": 16
+    },
+    {
+     "puesto": 4,
+     "nombre": "SOLER MARTÍNEZ, JORDI",
+     "anio": 2016,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "SOLER MARTINEZ, JORDI|2016",
+     "tiempo": "00:34:53",
+     "segundos": 34.53,
+     "estado": "OK",
+     "puntos": 14
+    },
+    {
+     "puesto": 5,
+     "nombre": "PASTOR IONANOV, LUCAS",
+     "anio": 2017,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "PASTOR IONANOV, LUCAS|2017",
+     "tiempo": "00:34:85",
+     "segundos": 34.85,
+     "estado": "OK",
+     "puntos": 13
+    },
+    {
+     "puesto": 6,
+     "nombre": "LIMONGE GARCÍA, NEIZAN",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "LIMONGE GARCIA, NEIZAN|2017",
+     "tiempo": "00:34:90",
+     "segundos": 34.9,
+     "estado": "OK",
+     "puntos": 12
+    },
+    {
+     "puesto": 7,
+     "nombre": "MONTES MAÑOGIL, CARLOS",
+     "anio": 2017,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "MONTES MANOGIL, CARLOS|2017",
+     "tiempo": "00:35:13",
+     "segundos": 35.13,
+     "estado": "OK",
+     "puntos": 11
+    },
+    {
+     "puesto": 8,
+     "nombre": "CARRASQUER RÓDENAS, JULIO",
+     "anio": 2016,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "CARRASQUER RODENAS, JULIO|2016",
+     "tiempo": "00:35:82",
+     "segundos": 35.82,
+     "estado": "OK",
+     "puntos": 10
+    },
+    {
+     "puesto": 9,
+     "nombre": "PLASENCIA MONROY, DORIAN MANUEL",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "PLASENCIA MONROY, DORIAN MANUEL|2017",
+     "tiempo": "00:36:23",
+     "segundos": 36.23,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 10,
+     "nombre": "VAZQUEZ CARRILLO, RODRIGO",
+     "anio": 2017,
+     "club": "Club Natación SOS Bétera",
+     "id": "VAZQUEZ CARRILLO, RODRIGO|2017",
+     "tiempo": "00:36:54",
+     "segundos": 36.54,
+     "estado": "OK",
+     "puntos": 7
+    },
+    {
+     "puesto": 11,
+     "nombre": "REDONDO ROSALENY, LEO",
+     "anio": 2016,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "REDONDO ROSALENY, LEO|2016",
+     "tiempo": "00:36:61",
+     "segundos": 36.61,
+     "estado": "OK",
+     "puntos": 6
+    },
+    {
+     "puesto": 12,
+     "nombre": "ALCARRIA LÓPEZ, MIKEL",
+     "anio": 2017,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "ALCARRIA LOPEZ, MIKEL|2017",
+     "tiempo": "00:37:31",
+     "segundos": 37.31,
+     "estado": "OK",
+     "puntos": 5
+    },
+    {
+     "puesto": 13,
+     "nombre": "BUENDÍA RODRIGUEZ, JOSE",
+     "anio": 2017,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "BUENDIA RODRIGUEZ, JOSE|2017",
+     "tiempo": "00:37:55",
+     "segundos": 37.55,
+     "estado": "OK",
+     "puntos": 4
+    },
+    {
+     "puesto": 14,
+     "nombre": "LEÓN ALBIÑANA, JESUS",
+     "anio": 2017,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "LEON ALBINANA, JESUS|2017",
+     "tiempo": "00:37:79",
+     "segundos": 37.79,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 15,
+     "nombre": "MOLINA VILA, MARC",
+     "anio": 2016,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "MOLINA VILA, MARC|2016",
+     "tiempo": "00:37:93",
+     "segundos": 37.93,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 16,
+     "nombre": "SOTOS CUQUERELLA, SAUL",
+     "anio": 2017,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "SOTOS CUQUERELLA, SAUL|2017",
+     "tiempo": "00:38:65",
+     "segundos": 38.65,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 17,
+     "nombre": "GIL ROSALEÑ, LLUÍS",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "GIL ROSALEN, LLUIS|2017",
+     "tiempo": "00:38:66",
+     "segundos": 38.66,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 18,
+     "nombre": "VARÓN URUEÑA, SANTIAGO",
+     "anio": 2016,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "VARON URUENA, SANTIAGO|2016",
+     "tiempo": "00:38:67",
+     "segundos": 38.67,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 19,
+     "nombre": "SHAMSHYN, KYRYLL",
+     "anio": 2017,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "SHAMSHYN, KYRYLL|2017",
+     "tiempo": "00:39:00",
+     "segundos": 39.0,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 20,
+     "nombre": "BENEDICTO BONET, MARTI",
+     "anio": 2017,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "BENEDICTO BONET, MARTI|2017",
+     "tiempo": "00:39:01",
+     "segundos": 39.01,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 21,
+     "nombre": "GIL GONZÁLEZ, ARTURO",
+     "anio": 2016,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "GIL GONZALEZ, ARTURO|2016",
+     "tiempo": "00:39:14",
+     "segundos": 39.14,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 22,
+     "nombre": "LUNA GOMEZ, JUANFRAN",
+     "anio": 2016,
+     "club": "Club Salvamento y Natación Silla",
+     "id": "LUNA GOMEZ, JUANFRAN|2016",
+     "tiempo": "00:39:19",
+     "segundos": 39.19,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 23,
+     "nombre": "SENCHENKO, ALEXEY",
+     "anio": 2017,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "SENCHENKO, ALEXEY|2017",
+     "tiempo": "00:39:97",
+     "segundos": 39.97,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 24,
+     "nombre": "SANCHEZ SANTOS, OLIVER",
+     "anio": 2016,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "SANCHEZ SANTOS, OLIVER|2016",
+     "tiempo": "00:40:22",
+     "segundos": 40.22,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 25,
+     "nombre": "BADICA, ALEXEI",
+     "anio": 2016,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "BADICA, ALEXEI|2016",
+     "tiempo": "00:41:15",
+     "segundos": 41.15,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 26,
+     "nombre": "RAMOS SANCHEZ, HECTOR",
+     "anio": 2016,
+     "club": "Club Natación SOS Bétera",
+     "id": "RAMOS SANCHEZ, HECTOR|2016",
+     "tiempo": "00:41:35",
+     "segundos": 41.35,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 27,
+     "nombre": "MORILLA ALAPONT, XAVI",
+     "anio": 2016,
+     "club": "Club Salvamento y Natación Silla",
+     "id": "MORILLA ALAPONT, XAVI|2016",
+     "tiempo": "00:42:12",
+     "segundos": 42.12,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 28,
+     "nombre": "GARCIA VERDET, HUGO",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "GARCIA VERDET, HUGO|2017",
+     "tiempo": "00:42:48",
+     "segundos": 42.48,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 29,
+     "nombre": "BENEDITO GABARRI, IZAN",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "BENEDITO GABARRI, IZAN|2017",
+     "tiempo": "00:42:51",
+     "segundos": 42.51,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 30,
+     "nombre": "JOVER ACEBES, JUAN CARLOS",
+     "anio": 2016,
+     "club": "Club Salvamento y Natación Silla",
+     "id": "JOVER ACEBES, JUAN CARLOS|2016",
+     "tiempo": "00:45:25",
+     "segundos": 45.25,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 31,
+     "nombre": "VERA VAILLANT, MAEL",
+     "anio": 2016,
+     "club": "Club Leucante",
+     "id": "VERA VAILLANT, MAEL|2016",
+     "tiempo": "00:46:41",
+     "segundos": 46.41,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 32,
+     "nombre": "CARINGELLA ACOSTA, MARCO",
+     "anio": 2017,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "CARINGELLA ACOSTA, MARCO|2017",
+     "tiempo": "00:48:11",
+     "segundos": 48.11,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 33,
+     "nombre": "HUERTAS PINILLA, ANGEL",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "HUERTAS PINILLA, ANGEL|2017",
+     "tiempo": "00:48:13",
+     "segundos": 48.13,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 34,
+     "nombre": "PINEDA NIETO, EDGAR",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "PINEDA NIETO, EDGAR|2017",
+     "tiempo": "00:49:06",
+     "segundos": 49.06,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 35,
+     "nombre": "JOVER ACEBES, PEDRO",
+     "anio": 2017,
+     "club": "Club Salvamento y Natación Silla",
+     "id": "JOVER ACEBES, PEDRO|2017",
+     "tiempo": "00:49:86",
+     "segundos": 49.86,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 36,
+     "nombre": "PENADÈS ESPINOSA, DAVID",
+     "anio": 2017,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "PENADES ESPINOSA, DAVID|2017",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "Baja",
+     "puntos": 0
+    }
+   ],
+   "hora": "10:49",
+   "series": [
+    {
+     "serie": 1,
+     "calle": 1,
+     "nombre": "HUERTAS PINILLA, ANGEL",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "HUERTAS PINILLA, ANGEL|2017",
+     "marca": "00:48:06",
+     "marca_seg": 48.06,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 1,
+     "calle": 2,
+     "nombre": "BADICA, ALEXEI",
+     "anio": 2016,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "BADICA, ALEXEI|2016",
+     "marca": "00:46:85",
+     "marca_seg": 46.85,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 1,
+     "calle": 3,
+     "nombre": "CARINGELLA ACOSTA, MARCO",
+     "anio": 2017,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "CARINGELLA ACOSTA, MARCO|2017",
+     "marca": "00:46:17",
+     "marca_seg": 46.17,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 1,
+     "calle": 4,
+     "nombre": "VARÓN URUEÑA, SANTIAGO",
+     "anio": 2016,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "VARON URUENA, SANTIAGO|2016",
+     "marca": "00:46:29",
+     "marca_seg": 46.29,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 1,
+     "calle": 5,
+     "nombre": "VERA VAILLANT, MAEL",
+     "anio": 2016,
+     "club": "Club Leucante",
+     "id": "VERA VAILLANT, MAEL|2016",
+     "marca": "00:47:32",
+     "marca_seg": 47.32,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 1,
+     "calle": 6,
+     "nombre": "PENADÈS ESPINOSA, DAVID",
+     "anio": 2017,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "PENADES ESPINOSA, DAVID|2017",
+     "marca": "00:54:30",
+     "marca_seg": 54.3,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 2,
+     "calle": 1,
+     "nombre": "GIL ROSALEÑ, LLUÍS",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "GIL ROSALEN, LLUIS|2017",
+     "marca": "00:44:93",
+     "marca_seg": 44.93,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 2,
+     "calle": 2,
+     "nombre": "SOTOS CUQUERELLA, SAUL",
+     "anio": 2017,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "SOTOS CUQUERELLA, SAUL|2017",
+     "marca": "00:43:24",
+     "marca_seg": 43.24,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 2,
+     "calle": 3,
+     "nombre": "JOVER ACEBES, PEDRO",
+     "anio": 2017,
+     "club": "Club Salvamento y Natación Silla",
+     "id": "JOVER ACEBES, PEDRO|2017",
+     "marca": "00:42:32",
+     "marca_seg": 42.32,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 2,
+     "calle": 4,
+     "nombre": "MORILLA ALAPONT, XAVI",
+     "anio": 2016,
+     "club": "Club Salvamento y Natación Silla",
+     "id": "MORILLA ALAPONT, XAVI|2016",
+     "marca": "00:42:62",
+     "marca_seg": 42.62,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 2,
+     "calle": 5,
+     "nombre": "JOVER ACEBES, JUAN CARLOS",
+     "anio": 2016,
+     "club": "Club Salvamento y Natación Silla",
+     "id": "JOVER ACEBES, JUAN CARLOS|2016",
+     "marca": "00:43:93",
+     "marca_seg": 43.93,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 2,
+     "calle": 6,
+     "nombre": "PINEDA NIETO, EDGAR",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "PINEDA NIETO, EDGAR|2017",
+     "marca": "00:44:71",
+     "marca_seg": 44.71,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 3,
+     "calle": 1,
+     "nombre": "LUNA GOMEZ, JUANFRAN",
+     "anio": 2016,
+     "club": "Club Salvamento y Natación Silla",
+     "id": "LUNA GOMEZ, JUANFRAN|2016",
+     "marca": "00:41:53",
+     "marca_seg": 41.53,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 3,
+     "calle": 2,
+     "nombre": "BENEDITO GABARRI, IZAN",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "BENEDITO GABARRI, IZAN|2017",
+     "marca": "00:40:86",
+     "marca_seg": 40.86,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 3,
+     "calle": 3,
+     "nombre": "BUENDÍA RODRIGUEZ, JOSE",
+     "anio": 2017,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "BUENDIA RODRIGUEZ, JOSE|2017",
+     "marca": "00:40:32",
+     "marca_seg": 40.32,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 3,
+     "calle": 4,
+     "nombre": "LEÓN ALBIÑANA, JESUS",
+     "anio": 2017,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "LEON ALBINANA, JESUS|2017",
+     "marca": "00:40:78",
+     "marca_seg": 40.78,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 3,
+     "calle": 5,
+     "nombre": "GARCIA VERDET, HUGO",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "GARCIA VERDET, HUGO|2017",
+     "marca": "00:41:31",
+     "marca_seg": 41.31,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 3,
+     "calle": 6,
+     "nombre": "RAMOS SANCHEZ, HECTOR",
+     "anio": 2016,
+     "club": "Club Natación SOS Bétera",
+     "id": "RAMOS SANCHEZ, HECTOR|2016",
+     "marca": "00:41:79",
+     "marca_seg": 41.79,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 4,
+     "calle": 1,
+     "nombre": "BENEDICTO BONET, MARTI",
+     "anio": 2017,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "BENEDICTO BONET, MARTI|2017",
+     "marca": "00:39:43",
+     "marca_seg": 39.43,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 4,
+     "calle": 2,
+     "nombre": "SANCHEZ SANTOS, OLIVER",
+     "anio": 2016,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "SANCHEZ SANTOS, OLIVER|2016",
+     "marca": "00:38:58",
+     "marca_seg": 38.58,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 4,
+     "calle": 3,
+     "nombre": "MOLINA VILA, MARC",
+     "anio": 2016,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "MOLINA VILA, MARC|2016",
+     "marca": "00:37:63",
+     "marca_seg": 37.63,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 4,
+     "calle": 4,
+     "nombre": "SENCHENKO, ALEXEY",
+     "anio": 2017,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "SENCHENKO, ALEXEY|2017",
+     "marca": "00:38:35",
+     "marca_seg": 38.35,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 4,
+     "calle": 5,
+     "nombre": "SHAMSHYN, KYRYLL",
+     "anio": 2017,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "SHAMSHYN, KYRYLL|2017",
+     "marca": "00:38:63",
+     "marca_seg": 38.63,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 4,
+     "calle": 6,
+     "nombre": "GIL GONZÁLEZ, ARTURO",
+     "anio": 2016,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "GIL GONZALEZ, ARTURO|2016",
+     "marca": "00:39:67",
+     "marca_seg": 39.67,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 5,
+     "calle": 1,
+     "nombre": "REDONDO ROSALENY, LEO",
+     "anio": 2016,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "REDONDO ROSALENY, LEO|2016",
+     "marca": "00:36:71",
+     "marca_seg": 36.71,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 5,
+     "calle": 2,
+     "nombre": "GARCÍA MARTÍNEZ, ANDREU",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "GARCIA MARTINEZ, ANDREU|2017",
+     "marca": "00:34:99",
+     "marca_seg": 34.99,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 5,
+     "calle": 3,
+     "nombre": "SOLER MARTÍNEZ, JORDI",
+     "anio": 2016,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "SOLER MARTINEZ, JORDI|2016",
+     "marca": "00:34:82",
+     "marca_seg": 34.82,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 5,
+     "calle": 4,
+     "nombre": "PASTOR IONANOV, LUCAS",
+     "anio": 2017,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "PASTOR IONANOV, LUCAS|2017",
+     "marca": "00:34:90",
+     "marca_seg": 34.9,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 5,
+     "calle": 5,
+     "nombre": "ALCARRIA LÓPEZ, MIKEL",
+     "anio": 2017,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "ALCARRIA LOPEZ, MIKEL|2017",
+     "marca": "00:35:80",
+     "marca_seg": 35.8,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 5,
+     "calle": 6,
+     "nombre": "VAZQUEZ CARRILLO, RODRIGO",
+     "anio": 2017,
+     "club": "Club Natación SOS Bétera",
+     "id": "VAZQUEZ CARRILLO, RODRIGO|2017",
+     "marca": "00:37:39",
+     "marca_seg": 37.39,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 6,
+     "calle": 1,
+     "nombre": "LIMONGE GARCÍA, NEIZAN",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "LIMONGE GARCIA, NEIZAN|2017",
+     "marca": "00:34:47",
+     "marca_seg": 34.47,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 6,
+     "calle": 2,
+     "nombre": "MONTES MAÑOGIL, CARLOS",
+     "anio": 2017,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "MONTES MANOGIL, CARLOS|2017",
+     "marca": "00:33:87",
+     "marca_seg": 33.87,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 6,
+     "calle": 3,
+     "nombre": "FERNÁNDEZ SANCHEZ, ARON",
+     "anio": 2016,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "FERNANDEZ SANCHEZ, ARON|2016",
+     "marca": "00:31:36",
+     "marca_seg": 31.36,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 6,
+     "calle": 4,
+     "nombre": "CONTRERAS HORTA, ISRAEL",
+     "anio": 2016,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "CONTRERAS HORTA, ISRAEL|2016",
+     "marca": "00:33:33",
+     "marca_seg": 33.33,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 6,
+     "calle": 5,
+     "nombre": "PLASENCIA MONROY, DORIAN MANUEL",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "PLASENCIA MONROY, DORIAN MANUEL|2017",
+     "marca": "00:34:33",
+     "marca_seg": 34.33,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 6,
+     "calle": 6,
+     "nombre": "CARRASQUER RÓDENAS, JULIO",
+     "anio": 2016,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "CARRASQUER RODENAS, JULIO|2016",
+     "marca": "00:34:67",
+     "marca_seg": 34.67,
+     "marca_piscina": "25M"
+    }
+   ]
+  },
+  {
+   "num": 10,
+   "nombre": "50 m. remolque de maniquí pequeño con aletas benjamín femenina",
+   "categoria": "benjamín",
+   "sexo": "F",
+   "relevo": false,
+   "resultados": [
+    {
+     "puesto": 1,
+     "nombre": "MILLAN LOPEZ, LAURA",
+     "anio": 2018,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "MILLAN LOPEZ, LAURA|2018",
+     "tiempo": "00:41:56",
+     "segundos": 41.56,
+     "estado": "OK",
+     "puntos": 20
+    },
+    {
+     "puesto": 2,
+     "nombre": "ENCARNACIÒN NAVARRO, VERA",
+     "anio": 2019,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "ENCARNACION NAVARRO, VERA|2019",
+     "tiempo": "00:43:89",
+     "segundos": 43.89,
+     "estado": "OK",
+     "puntos": 18
+    },
+    {
+     "puesto": 3,
+     "nombre": "YOUSEF PÉREZ, JADE",
+     "anio": 2018,
+     "club": "Club Leucante",
+     "id": "YOUSEF PEREZ, JADE|2018",
+     "tiempo": "00:44:87",
+     "segundos": 44.87,
+     "estado": "OK",
+     "puntos": 16
+    },
+    {
+     "puesto": 4,
+     "nombre": "GARCÍA VERDET, IVETTE",
+     "anio": 2018,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "GARCIA VERDET, IVETTE|2018",
+     "tiempo": "00:48:33",
+     "segundos": 48.33,
+     "estado": "OK",
+     "puntos": 14
+    },
+    {
+     "puesto": 5,
+     "nombre": "ANTÓN IVORRA, NEREA",
+     "anio": 2018,
+     "club": "Club Leucante",
+     "id": "ANTON IVORRA, NEREA|2018",
+     "tiempo": "00:49:02",
+     "segundos": 49.02,
+     "estado": "OK",
+     "puntos": 13
+    },
+    {
+     "puesto": 6,
+     "nombre": "CASTELLANOS DAPENA, RAQUEL",
+     "anio": 2019,
+     "club": "Club Natación SOS Bétera",
+     "id": "CASTELLANOS DAPENA, RAQUEL|2019",
+     "tiempo": "00:51:94",
+     "segundos": 51.94,
+     "estado": "OK",
+     "puntos": 12
+    },
+    {
+     "puesto": 7,
+     "nombre": "AGUILERA GUTIÉRREZ, LAIA",
+     "anio": 2018,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "AGUILERA GUTIERREZ, LAIA|2018",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "Baja",
+     "puntos": 0
+    },
+    {
+     "puesto": 8,
+     "nombre": "BRAVO RODRIGUEZ, MARTINA",
+     "anio": 2018,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "BRAVO RODRIGUEZ, MARTINA|2018",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "Baja",
+     "puntos": 0
+    }
+   ],
+   "hora": "10:58",
+   "series": [
+    {
+     "serie": 1,
+     "calle": 2,
+     "nombre": "ANTÓN IVORRA, NEREA",
+     "anio": 2018,
+     "club": "Club Leucante",
+     "id": "ANTON IVORRA, NEREA|2018",
+     "marca": null,
+     "marca_seg": null,
+     "marca_piscina": null
+    },
+    {
+     "serie": 1,
+     "calle": 3,
+     "nombre": "AGUILERA GUTIÉRREZ, LAIA",
+     "anio": 2018,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "AGUILERA GUTIERREZ, LAIA|2018",
+     "marca": "00:54:91",
+     "marca_seg": 54.91,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 1,
+     "calle": 4,
+     "nombre": "BRAVO RODRIGUEZ, MARTINA",
+     "anio": 2018,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "BRAVO RODRIGUEZ, MARTINA|2018",
+     "marca": "01:09:10",
+     "marca_seg": 69.1,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 2,
+     "calle": 1,
+     "nombre": "CASTELLANOS DAPENA, RAQUEL",
+     "anio": 2019,
+     "club": "Club Natación SOS Bétera",
+     "id": "CASTELLANOS DAPENA, RAQUEL|2019",
+     "marca": "00:53:53",
+     "marca_seg": 53.53,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 2,
+     "calle": 2,
+     "nombre": "ENCARNACIÒN NAVARRO, VERA",
+     "anio": 2019,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "ENCARNACION NAVARRO, VERA|2019",
+     "marca": "00:48:92",
+     "marca_seg": 48.92,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 2,
+     "calle": 3,
+     "nombre": "MILLAN LOPEZ, LAURA",
+     "anio": 2018,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "MILLAN LOPEZ, LAURA|2018",
+     "marca": "00:39:43",
+     "marca_seg": 39.43,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 2,
+     "calle": 4,
+     "nombre": "YOUSEF PÉREZ, JADE",
+     "anio": 2018,
+     "club": "Club Leucante",
+     "id": "YOUSEF PEREZ, JADE|2018",
+     "marca": "00:47:87",
+     "marca_seg": 47.87,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 2,
+     "calle": 5,
+     "nombre": "GARCÍA VERDET, IVETTE",
+     "anio": 2018,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "GARCIA VERDET, IVETTE|2018",
+     "marca": "00:50:08",
+     "marca_seg": 50.08,
+     "marca_piscina": "25M"
+    }
+   ]
+  },
+  {
+   "num": 11,
+   "nombre": "50 m. remolque de maniquí pequeño con aletas benjamín masculina",
+   "categoria": "benjamín",
+   "sexo": "M",
+   "relevo": false,
+   "resultados": [],
+   "hora": "11:07",
+   "series": [
+    {
+     "serie": 1,
+     "calle": 1,
+     "nombre": "PEIRÓ ALFONSO, NICOLÁS",
+     "anio": 2018,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "PEIRO ALFONSO, NICOLAS|2018",
+     "marca": null,
+     "marca_seg": null,
+     "marca_piscina": null
+    },
+    {
+     "serie": 1,
+     "calle": 2,
+     "nombre": "RAZVIN RASTETSKI, VIKTOR",
+     "anio": 2019,
+     "club": "Salvament i Natació Raffelbunyol",
+     "id": "RAZVIN RASTETSKI, VIKTOR|2019",
+     "marca": null,
+     "marca_seg": null,
+     "marca_piscina": null
+    },
+    {
+     "serie": 1,
+     "calle": 3,
+     "nombre": "ALABAU CHINER, CESC",
+     "anio": 2019,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "ALABAU CHINER, CESC|2019",
+     "marca": null,
+     "marca_seg": null,
+     "marca_piscina": null
+    },
+    {
+     "serie": 1,
+     "calle": 4,
+     "nombre": "BURGOS ANDREU, MARTIN",
+     "anio": 2019,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "BURGOS ANDREU, MARTIN|2019",
+     "marca": null,
+     "marca_seg": null,
+     "marca_piscina": null
+    },
+    {
+     "serie": 1,
+     "calle": 5,
+     "nombre": "BALLESTER CALLES, PEPE",
+     "anio": 2019,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "BALLESTER CALLES, PEPE|2019",
+     "marca": null,
+     "marca_seg": null,
+     "marca_piscina": null
+    },
+    {
+     "serie": 1,
+     "calle": 6,
+     "nombre": "MORENO HERREROS, MARC",
+     "anio": 2019,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "MORENO HERREROS, MARC|2019",
+     "marca": null,
+     "marca_seg": null,
+     "marca_piscina": null
+    },
+    {
+     "serie": 2,
+     "calle": 1,
+     "nombre": "FUENTES TABERO, AARÓN",
+     "anio": 2018,
+     "club": "Club Natación SOS Bétera",
+     "id": "FUENTES TABERO, AARON|2018",
+     "marca": "00:49:41",
+     "marca_seg": 49.41,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 2,
+     "calle": 2,
+     "nombre": "PASTOR HERRADOR, ZENIT",
+     "anio": 2018,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "PASTOR HERRADOR, ZENIT|2018",
+     "marca": "00:44:65",
+     "marca_seg": 44.65,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 2,
+     "calle": 3,
+     "nombre": "BENEYTO PONS, RODRIGO",
+     "anio": 2018,
+     "club": "Club Natación SOS Bétera",
+     "id": "BENEYTO PONS, RODRIGO|2018",
+     "marca": "00:39:57",
+     "marca_seg": 39.57,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 2,
+     "calle": 4,
+     "nombre": "ALCARAZ LOZANO, LEO",
+     "anio": 2018,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "ALCARAZ LOZANO, LEO|2018",
+     "marca": "00:42:54",
+     "marca_seg": 42.54,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 2,
+     "calle": 5,
+     "nombre": "MARÍ AZNAR, LUCAS",
+     "anio": 2018,
+     "club": "Club Natación SOS Bétera",
+     "id": "MARI AZNAR, LUCAS|2018",
+     "marca": "00:45:69",
+     "marca_seg": 45.69,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 2,
+     "calle": 6,
+     "nombre": "BLANCO SZASZ, DYLAN ENZO",
+     "anio": 2018,
+     "club": "Club Natación SOS Bétera",
+     "id": "BLANCO SZASZ, DYLAN ENZO|2018",
+     "marca": "00:55:35",
+     "marca_seg": 55.35,
+     "marca_piscina": "25M"
+    }
+   ]
+  },
+  {
+   "num": 12,
+   "nombre": "4x50 m. relevo natación con aletas alevín femenina",
+   "categoria": "alevín",
+   "sexo": "F",
+   "relevo": true,
+   "resultados": [
+    {
+     "puesto": 1,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "equipo": "alevín",
+     "integrantes": [
+      "ALMONACID MATA, ALMA",
+      "URBANO ROBLEDO, GADEA",
+      "HERVÁS CASTILLO, CAYETANA",
+      "REQUENA ROMEU, TELMA"
+     ],
+     "tiempo": "02:16:23",
+     "segundos": 136.23,
+     "estado": "OK",
+     "puntos": 20
+    },
+    {
+     "puesto": 2,
+     "club": "Club Natación Top Ten Alicante",
+     "equipo": "alevín",
+     "integrantes": [
+      "BOX OLMEDO, MARTINA",
+      "ENCARNACION NAVARRO, ALBA",
+      "PRATS MARTINEZ, ELENA",
+      "DIEZ IBAÑEZ, ADRIANA"
+     ],
+     "tiempo": "02:21:07",
+     "segundos": 141.07,
+     "estado": "OK",
+     "puntos": 18
+    },
+    {
+     "puesto": 3,
+     "club": "Club Natación SOS Bétera",
+     "equipo": "alevín",
+     "integrantes": [
+      "ROMERO PONS, SARA",
+      "ABELLAN GIL, MIA",
+      "BRAVO RUIZ, LOLA",
+      "PARDO CASANY, MARTA"
+     ],
+     "tiempo": "02:39:73",
+     "segundos": 159.73,
+     "estado": "OK",
+     "puntos": 16
+    },
+    {
+     "puesto": 4,
+     "club": "Club Deportivo Natación Aldaia",
+     "equipo": "alevín",
+     "integrantes": [
+      "ANCELLE, ORNELLA",
+      "FRESNEDA BERBEGAL, MIA",
+      "GARCÍA RAMOS, ADRIANA",
+      "GARCIA SANTOS, LUCIA"
+     ],
+     "tiempo": null,
+     "segundos": null,
+     "estado": "Baja",
+     "puntos": 0
+    }
+   ],
+   "hora": "11:10",
+   "series": [
+    {
+     "serie": 1,
+     "calle": 2,
+     "club": "Club Natación SOS Bétera",
+     "equipo": "alevín - F",
+     "marca": "02:16:57",
+     "marca_seg": 136.57,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 1,
+     "calle": 3,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "equipo": "alevín - F",
+     "marca": "02:02:20",
+     "marca_seg": 122.2,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 1,
+     "calle": 4,
+     "club": "Club Natación Top Ten Alicante",
+     "equipo": "alevín - F",
+     "marca": "02:14:59",
+     "marca_seg": 134.59,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 1,
+     "calle": 5,
+     "club": "Club Deportivo Natación Aldaia",
+     "equipo": "alevín - F",
+     "marca": "02:26:64",
+     "marca_seg": 146.64,
+     "marca_piscina": "25E"
+    }
+   ]
+  },
+  {
+   "num": 13,
+   "nombre": "4x50 m. relevo natación con aletas alevín masculina",
+   "categoria": "alevín",
+   "sexo": "M",
+   "relevo": true,
+   "resultados": [
+    {
+     "puesto": 1,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "equipo": "alevín",
+     "integrantes": [
+      "PLASENCIA MONROY, DORIAN MANUEL",
+      "LIMONGE GARCÍA, NEIZAN",
+      "CARRASQUER RÓDENAS, JULIO",
+      "GARCÍA MARTÍNEZ, ANDREU"
+     ],
+     "tiempo": "02:16:48",
+     "segundos": 136.48,
+     "estado": "OK",
+     "puntos": 20
+    },
+    {
+     "puesto": 2,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "equipo": "alevín",
+     "integrantes": [
+      "BENEDICTO BONET, MARTI",
+      "CONTRERAS HORTA, ISRAEL",
+      "LEÓN ALBIÑANA, JESUS",
+      "SHAMSHYN, KYRYLL"
+     ],
+     "tiempo": "02:17:52",
+     "segundos": 137.52,
+     "estado": "OK",
+     "puntos": 18
+    },
+    {
+     "puesto": 3,
+     "club": "Club Deportivo Natación Aldaia",
+     "equipo": "alevín",
+     "integrantes": [
+      "ALCARRIA LÓPEZ, MIKEL",
+      "BUENDÍA RODRIGUEZ, JOSE",
+      "REDONDO ROSALENY, LEO",
+      "SOTOS CUQUERELLA, SAUL"
+     ],
+     "tiempo": "02:20:00",
+     "segundos": 140.0,
+     "estado": "OK",
+     "puntos": 16
+    },
+    {
+     "puesto": 4,
+     "club": "Club Natación Top Ten Alicante",
+     "equipo": "alevín",
+     "integrantes": [
+      "CARINGELLA ACOSTA, MARCO",
+      "MONTES MAÑOGIL, CARLOS",
+      "PASTOR IONANOV, LUCAS",
+      "SANCHEZ SANTOS, OLIVER"
+     ],
+     "tiempo": "02:28:03",
+     "segundos": 148.03,
+     "estado": "OK",
+     "puntos": 14
+    },
+    {
+     "puesto": 5,
+     "club": "Club Salvamento y Natación Silla",
+     "equipo": "alevín",
+     "integrantes": [
+      "JOVER ACEBES, JUAN CARLOS",
+      "JOVER ACEBES, PEDRO",
+      "LUNA GOMEZ, JUANFRAN",
+      "MORILLA ALAPONT, XAVI"
+     ],
+     "tiempo": "02:37:09",
+     "segundos": 157.09,
+     "estado": "OK",
+     "puntos": 13
+    },
+    {
+     "puesto": 6,
+     "club": "Club Natación SOS Bétera",
+     "equipo": "alevín",
+     "integrantes": [
+      "FUENTES TABERO, AARÓN",
+      "RAMOS SANCHEZ, HECTOR",
+      "BENEYTO PONS, RODRIGO",
+      "VAZQUEZ CARRILLO, RODRIGO"
+     ],
+     "tiempo": "02:40:07",
+     "segundos": 160.07,
+     "estado": "OK",
+     "puntos": 12
+    }
+   ],
+   "hora": "11:13",
+   "series": [
+    {
+     "serie": 1,
+     "calle": 1,
+     "club": "Club Salvamento y Natación Silla",
+     "equipo": "alevín - M",
+     "marca": "02:09:23",
+     "marca_seg": 129.23,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 1,
+     "calle": 2,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "equipo": "alevín - M",
+     "marca": "02:03:99",
+     "marca_seg": 123.99,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 1,
+     "calle": 3,
+     "club": "Club Deportivo Natación Aldaia",
+     "equipo": "alevín - M",
+     "marca": "01:59:41",
+     "marca_seg": 119.41,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 1,
+     "calle": 4,
+     "club": "Club Natación Top Ten Alicante",
+     "equipo": "alevín - M",
+     "marca": "02:00:83",
+     "marca_seg": 120.83,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 1,
+     "calle": 5,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "equipo": "alevín - M",
+     "marca": "02:05:25",
+     "marca_seg": 125.25,
+     "marca_piscina": "25M"
+    }
+   ]
+  },
+  {
+   "num": 14,
+   "nombre": "4x50 m. relevo natación con aletas benjamín masculina",
+   "categoria": "benjamín",
+   "sexo": "M",
+   "relevo": true,
+   "resultados": [
+    {
+     "puesto": 1,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "equipo": "benjamín",
+     "integrantes": [
+      "ALCARAZ LOZANO, LEO",
+      "PASTOR HERRADOR, ZENIT",
+      "ALABAU CHINER, CESC",
+      "PEIRÓ ALFONSO, NICOLÁS"
+     ],
+     "tiempo": "03:09:84",
+     "segundos": 189.84,
+     "estado": "OK",
+     "puntos": 20
+    },
+    {
+     "puesto": 2,
+     "club": "Club Deportivo Natación Aldaia",
+     "equipo": "benjamín",
+     "integrantes": [
+      "MORENO ATIENZA, RODRIGO",
+      "BURGOS ANDREU, MARTIN",
+      "BALLESTER CALLES, PEPE",
+      "CERVERA HERREROS, MARC"
+     ],
+     "tiempo": "03:35:76",
+     "segundos": 215.76,
+     "estado": "OK",
+     "puntos": 18
+    }
+   ],
+   "hora": "11:18",
+   "series": [
+    {
+     "serie": 1,
+     "calle": 3,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "equipo": "benjamín - M",
+     "marca": "02:30:46",
+     "marca_seg": 150.46,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 1,
+     "calle": 4,
+     "club": "Club Natación SOS Bétera",
+     "equipo": "benjamín - M",
+     "marca": "02:40:12",
+     "marca_seg": 160.12,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 1,
+     "calle": 5,
+     "club": "Club Deportivo Natación Aldaia",
+     "equipo": "benjamín - M",
+     "marca": null,
+     "marca_seg": null,
+     "marca_piscina": null
+    }
+   ]
+  },
+  {
+   "num": 15,
+   "nombre": "25 m. remolque de maniquí pequeño alevín femenina",
+   "categoria": "alevín",
+   "sexo": "F",
+   "relevo": false,
+   "resultados": [
+    {
+     "puesto": 1,
+     "nombre": "ALMONACID MATA, ALMA",
+     "anio": 2016,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "ALMONACID MATA, ALMA|2016",
+     "tiempo": "00:23:15",
+     "segundos": 23.15,
+     "estado": "OK",
+     "puntos": 20
+    },
+    {
+     "puesto": 2,
+     "nombre": "FRESNEDA BERBEGAL, MIA",
+     "anio": 2017,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "FRESNEDA BERBEGAL, MIA|2017",
+     "tiempo": "00:23:86",
+     "segundos": 23.86,
+     "estado": "OK",
+     "puntos": 18
+    },
+    {
+     "puesto": 3,
+     "nombre": "URBANO ROBLEDO, GADEA",
+     "anio": 2016,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "URBANO ROBLEDO, GADEA|2016",
+     "tiempo": "00:24:10",
+     "segundos": 24.1,
+     "estado": "OK",
+     "puntos": 16
+    },
+    {
+     "puesto": 4,
+     "nombre": "SARABIA ARIZA, MIRIAM",
+     "anio": 2016,
+     "club": "Club Natación SOS Bétera",
+     "id": "SARABIA ARIZA, MIRIAM|2016",
+     "tiempo": "00:24:52",
+     "segundos": 24.52,
+     "estado": "OK",
+     "puntos": 14
+    },
+    {
+     "puesto": 5,
+     "nombre": "ENCARNACION NAVARRO, ALBA",
+     "anio": 2016,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "ENCARNACION NAVARRO, ALBA|2016",
+     "tiempo": "00:25:57",
+     "segundos": 25.57,
+     "estado": "OK",
+     "puntos": 13
+    },
+    {
+     "puesto": 6,
+     "nombre": "HERVÁS CASTILLO, CAYETANA",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "HERVAS CASTILLO, CAYETANA|2017",
+     "tiempo": "00:25:69",
+     "segundos": 25.69,
+     "estado": "OK",
+     "puntos": 12
+    },
+    {
+     "puesto": 7,
+     "nombre": "BRAVO RODRIGUEZ, GALA",
+     "anio": 2016,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "BRAVO RODRIGUEZ, GALA|2016",
+     "tiempo": "00:26:08",
+     "segundos": 26.08,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 8,
+     "nombre": "ELIETT ESTRADA, FLAVIA NICOLE",
+     "anio": 2016,
+     "club": "Club Natación SOS Bétera",
+     "id": "ELIETT ESTRADA, FLAVIA NICOLE|2016",
+     "tiempo": "00:26:56",
+     "segundos": 26.56,
+     "estado": "OK",
+     "puntos": 10
+    },
+    {
+     "puesto": 9,
+     "nombre": "PARDO CASANY, MARTA",
+     "anio": 2016,
+     "club": "Club Natación SOS Bétera",
+     "id": "PARDO CASANY, MARTA|2016",
+     "tiempo": "00:26:71",
+     "segundos": 26.71,
+     "estado": "OK",
+     "puntos": 8
+    },
+    {
+     "puesto": 10,
+     "nombre": "PRATS MARTINEZ, ELENA",
+     "anio": 2016,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "PRATS MARTINEZ, ELENA|2016",
+     "tiempo": "00:26:76",
+     "segundos": 26.76,
+     "estado": "OK",
+     "puntos": 7
+    },
+    {
+     "puesto": 11,
+     "nombre": "REQUENA ROMEU, TELMA",
+     "anio": 2016,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "REQUENA ROMEU, TELMA|2016",
+     "tiempo": "00:27:77",
+     "segundos": 27.77,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 12,
+     "nombre": "GARCÍA RAMOS, ADRIANA",
+     "anio": 2016,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "GARCIA RAMOS, ADRIANA|2016",
+     "tiempo": "00:27:93",
+     "segundos": 27.93,
+     "estado": "OK",
+     "puntos": 5
+    },
+    {
+     "puesto": 13,
+     "nombre": "VAQUERA VILA, JÚLIA",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "VAQUERA VILA, JULIA|2017",
+     "tiempo": "00:28:92",
+     "segundos": 28.92,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 14,
+     "nombre": "CERVERA ROMERO, ALICIA",
+     "anio": 2016,
+     "club": "Club Natación SOS Bétera",
+     "id": "CERVERA ROMERO, ALICIA|2016",
+     "tiempo": "00:28:96",
+     "segundos": 28.96,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 15,
+     "nombre": "SARABIA ARIZA, RUTH",
+     "anio": 2017,
+     "club": "Club Natación SOS Bétera",
+     "id": "SARABIA ARIZA, RUTH|2017",
+     "tiempo": "00:29:21",
+     "segundos": 29.21,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 16,
+     "nombre": "BOX OLMEDO, MARTINA",
+     "anio": 2016,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "BOX OLMEDO, MARTINA|2016",
+     "tiempo": "00:29:76",
+     "segundos": 29.76,
+     "estado": "OK",
+     "puntos": 1
+    },
+    {
+     "puesto": 17,
+     "nombre": "ABELLA LOPEZ, AINHOA",
+     "anio": 2016,
+     "club": "Salvament i Natació Rafelbunyol",
+     "id": "ABELLA LOPEZ, AINHOA|2016",
+     "tiempo": "00:29:99",
+     "segundos": 29.99,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 18,
+     "nombre": "DIEZ IBAÑEZ, ADRIANA",
+     "anio": 2017,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "DIEZ IBANEZ, ADRIANA|2017",
+     "tiempo": "00:30:30",
+     "segundos": 30.3,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 19,
+     "nombre": "MINAYA AGUADO, INÉS",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "MINAYA AGUADO, INES|2017",
+     "tiempo": "00:30:31",
+     "segundos": 30.31,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 20,
+     "nombre": "SOTO GARCÍA, EMMA",
+     "anio": 2016,
+     "club": "Club Salvamento y Natación Silla",
+     "id": "SOTO GARCIA, EMMA|2016",
+     "tiempo": "00:30:49",
+     "segundos": 30.49,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 21,
+     "nombre": "ZAGORODNIUK, MILA",
+     "anio": 2017,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "ZAGORODNIUK, MILA|2017",
+     "tiempo": "00:31:15",
+     "segundos": 31.15,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 22,
+     "nombre": "BRAVO RUIZ, LOLA",
+     "anio": 2017,
+     "club": "Club Natación SOS Bétera",
+     "id": "BRAVO RUIZ, LOLA|2017",
+     "tiempo": "00:31:53",
+     "segundos": 31.53,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 23,
+     "nombre": "VALDUEZA BORREGUERO, YAIZA",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "VALDUEZA BORREGUERO, YAIZA|2017",
+     "tiempo": "00:31:86",
+     "segundos": 31.86,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 24,
+     "nombre": "GRANCHA ESCRIBANO, ANA",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "GRANCHA ESCRIBANO, ANA|2017",
+     "tiempo": "00:33:51",
+     "segundos": 33.51,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 25,
+     "nombre": "RUIZ CASTELLS, HELENA",
+     "anio": 2016,
+     "club": "Salvament i Natació Rafelbunyol",
+     "id": "RUIZ CASTELLS, HELENA|2016",
+     "tiempo": "00:34:32",
+     "segundos": 34.32,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 26,
+     "nombre": "MENDOZA MORALES, KATE",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "MENDOZA MORALES, KATE|2017",
+     "tiempo": "00:34:39",
+     "segundos": 34.39,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 27,
+     "nombre": "CARTAGENA BUSQUIEL, LUCIA",
+     "anio": 2017,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "CARTAGENA BUSQUIEL, LUCIA|2017",
+     "tiempo": "00:34:79",
+     "segundos": 34.79,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 28,
+     "nombre": "CABALLER BENLLOCH, AITANA",
+     "anio": 2016,
+     "club": "Salvament i Natació Rafelbunyol",
+     "id": "CABALLER BENLLOCH, AITANA|2016",
+     "tiempo": "00:35:77",
+     "segundos": 35.77,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 29,
+     "nombre": "GARCIA SANTOS, LUCIA",
+     "anio": 2017,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "GARCIA SANTOS, LUCIA|2017",
+     "tiempo": "00:36:15",
+     "segundos": 36.15,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 30,
+     "nombre": "ROMERO PONS, SARA",
+     "anio": 2017,
+     "club": "Club Natación SOS Bétera",
+     "id": "ROMERO PONS, SARA|2017",
+     "tiempo": "00:36:71",
+     "segundos": 36.71,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 31,
+     "nombre": "MARTINEZ PEREZ, DANIELA",
+     "anio": 2017,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "MARTINEZ PEREZ, DANIELA|2017",
+     "tiempo": "00:37:60",
+     "segundos": 37.6,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 32,
+     "nombre": "ROMERO COYLE, GEORGINA",
+     "anio": 2017,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "ROMERO COYLE, GEORGINA|2017",
+     "tiempo": "00:37:89",
+     "segundos": 37.89,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 33,
+     "nombre": "GONZÁLEZ COLMÁN, CHLOE",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "GONZALEZ COLMAN, CHLOE|2017",
+     "tiempo": "00:45:72",
+     "segundos": 45.72,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 34,
+     "nombre": "ABELLAN GIL, MIA",
+     "anio": 2017,
+     "club": "Club Natación SOS Bétera",
+     "id": "ABELLAN GIL, MIA|2017",
+     "tiempo": "00:45:95",
+     "segundos": 45.95,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 35,
+     "nombre": "ANCELLE, ORNELLA",
+     "anio": 2017,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "ANCELLE, ORNELLA|2017",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "Baja",
+     "puntos": 0
+    }
+   ],
+   "hora": "11:23",
+   "series": [
+    {
+     "serie": 1,
+     "calle": 1,
+     "nombre": "ANCELLE, ORNELLA",
+     "anio": 2017,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "ANCELLE, ORNELLA|2017",
+     "marca": null,
+     "marca_seg": null,
+     "marca_piscina": null
+    },
+    {
+     "serie": 1,
+     "calle": 2,
+     "nombre": "ABELLAN GIL, MIA",
+     "anio": 2017,
+     "club": "Club Natación SOS Bétera",
+     "id": "ABELLAN GIL, MIA|2017",
+     "marca": "00:39:42",
+     "marca_seg": 39.42,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 1,
+     "calle": 3,
+     "nombre": "ABELLA LOPEZ, AINHOA",
+     "anio": 2016,
+     "club": "Salvament i Natació Rafelbunyol",
+     "id": "ABELLA LOPEZ, AINHOA|2016",
+     "marca": "00:36:25",
+     "marca_seg": 36.25,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 1,
+     "calle": 4,
+     "nombre": "MARTINEZ PEREZ, DANIELA",
+     "anio": 2017,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "MARTINEZ PEREZ, DANIELA|2017",
+     "marca": "00:37:10",
+     "marca_seg": 37.1,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 1,
+     "calle": 5,
+     "nombre": "RUIZ CASTELLS, HELENA",
+     "anio": 2016,
+     "club": "Salvament i Natació Rafelbunyol",
+     "id": "RUIZ CASTELLS, HELENA|2016",
+     "marca": null,
+     "marca_seg": null,
+     "marca_piscina": null
+    },
+    {
+     "serie": 2,
+     "calle": 1,
+     "nombre": "CABALLER BENLLOCH, AITANA",
+     "anio": 2016,
+     "club": "Salvament i Natació Rafelbunyol",
+     "id": "CABALLER BENLLOCH, AITANA|2016",
+     "marca": "00:35:82",
+     "marca_seg": 35.82,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 2,
+     "calle": 2,
+     "nombre": "CARTAGENA BUSQUIEL, LUCIA",
+     "anio": 2017,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "CARTAGENA BUSQUIEL, LUCIA|2017",
+     "marca": "00:33:28",
+     "marca_seg": 33.28,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 2,
+     "calle": 3,
+     "nombre": "ROMERO PONS, SARA",
+     "anio": 2017,
+     "club": "Club Natación SOS Bétera",
+     "id": "ROMERO PONS, SARA|2017",
+     "marca": "00:32:81",
+     "marca_seg": 32.81,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 2,
+     "calle": 4,
+     "nombre": "VALDUEZA BORREGUERO, YAIZA",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "VALDUEZA BORREGUERO, YAIZA|2017",
+     "marca": "00:33:16",
+     "marca_seg": 33.16,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 2,
+     "calle": 5,
+     "nombre": "GRANCHA ESCRIBANO, ANA",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "GRANCHA ESCRIBANO, ANA|2017",
+     "marca": "00:35:11",
+     "marca_seg": 35.11,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 2,
+     "calle": 6,
+     "nombre": "GARCIA SANTOS, LUCIA",
+     "anio": 2017,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "GARCIA SANTOS, LUCIA|2017",
+     "marca": "00:36:05",
+     "marca_seg": 36.05,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 3,
+     "calle": 1,
+     "nombre": "ROMERO COYLE, GEORGINA",
+     "anio": 2017,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "ROMERO COYLE, GEORGINA|2017",
+     "marca": "00:32:69",
+     "marca_seg": 32.69,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 3,
+     "calle": 2,
+     "nombre": "DIEZ IBAÑEZ, ADRIANA",
+     "anio": 2017,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "DIEZ IBANEZ, ADRIANA|2017",
+     "marca": "00:32:44",
+     "marca_seg": 32.44,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 3,
+     "calle": 3,
+     "nombre": "MINAYA AGUADO, INÉS",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "MINAYA AGUADO, INES|2017",
+     "marca": "00:30:98",
+     "marca_seg": 30.98,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 3,
+     "calle": 4,
+     "nombre": "MENDOZA MORALES, KATE",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "MENDOZA MORALES, KATE|2017",
+     "marca": "00:31:17",
+     "marca_seg": 31.17,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 3,
+     "calle": 5,
+     "nombre": "BRAVO RUIZ, LOLA",
+     "anio": 2017,
+     "club": "Club Natación SOS Bétera",
+     "id": "BRAVO RUIZ, LOLA|2017",
+     "marca": "00:32:56",
+     "marca_seg": 32.56,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 3,
+     "calle": 6,
+     "nombre": "GONZÁLEZ COLMÁN, CHLOE",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "GONZALEZ COLMAN, CHLOE|2017",
+     "marca": "00:32:80",
+     "marca_seg": 32.8,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 4,
+     "calle": 1,
+     "nombre": "PARDO CASANY, MARTA",
+     "anio": 2016,
+     "club": "Club Natación SOS Bétera",
+     "id": "PARDO CASANY, MARTA|2016",
+     "marca": "00:30:35",
+     "marca_seg": 30.35,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 4,
+     "calle": 2,
+     "nombre": "ZAGORODNIUK, MILA",
+     "anio": 2017,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "ZAGORODNIUK, MILA|2017",
+     "marca": "00:29:29",
+     "marca_seg": 29.29,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 4,
+     "calle": 3,
+     "nombre": "SOTO GARCÍA, EMMA",
+     "anio": 2016,
+     "club": "Club Salvamento y Natación Silla",
+     "id": "SOTO GARCIA, EMMA|2016",
+     "marca": "00:29:03",
+     "marca_seg": 29.03,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 4,
+     "calle": 4,
+     "nombre": "ELIETT ESTRADA, FLAVIA NICOLE",
+     "anio": 2016,
+     "club": "Club Natación SOS Bétera",
+     "id": "ELIETT ESTRADA, FLAVIA NICOLE|2016",
+     "marca": "00:29:19",
+     "marca_seg": 29.19,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 4,
+     "calle": 5,
+     "nombre": "SARABIA ARIZA, RUTH",
+     "anio": 2017,
+     "club": "Club Natación SOS Bétera",
+     "id": "SARABIA ARIZA, RUTH|2017",
+     "marca": "00:29:91",
+     "marca_seg": 29.91,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 4,
+     "calle": 6,
+     "nombre": "CERVERA ROMERO, ALICIA",
+     "anio": 2016,
+     "club": "Club Natación SOS Bétera",
+     "id": "CERVERA ROMERO, ALICIA|2016",
+     "marca": "00:30:44",
+     "marca_seg": 30.44,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 5,
+     "calle": 1,
+     "nombre": "VAQUERA VILA, JÚLIA",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "VAQUERA VILA, JULIA|2017",
+     "marca": "00:28:09",
+     "marca_seg": 28.09,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 5,
+     "calle": 2,
+     "nombre": "REQUENA ROMEU, TELMA",
+     "anio": 2016,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "REQUENA ROMEU, TELMA|2016",
+     "marca": "00:27:21",
+     "marca_seg": 27.21,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 5,
+     "calle": 3,
+     "nombre": "PRATS MARTINEZ, ELENA",
+     "anio": 2016,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "PRATS MARTINEZ, ELENA|2016",
+     "marca": "00:26:65",
+     "marca_seg": 26.65,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 5,
+     "calle": 4,
+     "nombre": "BRAVO RODRIGUEZ, GALA",
+     "anio": 2016,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "BRAVO RODRIGUEZ, GALA|2016",
+     "marca": "00:26:87",
+     "marca_seg": 26.87,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 5,
+     "calle": 5,
+     "nombre": "GARCÍA RAMOS, ADRIANA",
+     "anio": 2016,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "GARCIA RAMOS, ADRIANA|2016",
+     "marca": "00:27:51",
+     "marca_seg": 27.51,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 5,
+     "calle": 6,
+     "nombre": "BOX OLMEDO, MARTINA",
+     "anio": 2016,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "BOX OLMEDO, MARTINA|2016",
+     "marca": "00:28:67",
+     "marca_seg": 28.67,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 6,
+     "calle": 1,
+     "nombre": "ENCARNACION NAVARRO, ALBA",
+     "anio": 2016,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "ENCARNACION NAVARRO, ALBA|2016",
+     "marca": "00:25:77",
+     "marca_seg": 25.77,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 6,
+     "calle": 2,
+     "nombre": "FRESNEDA BERBEGAL, MIA",
+     "anio": 2017,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "FRESNEDA BERBEGAL, MIA|2017",
+     "marca": "00:25:20",
+     "marca_seg": 25.2,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 6,
+     "calle": 3,
+     "nombre": "ALMONACID MATA, ALMA",
+     "anio": 2016,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "ALMONACID MATA, ALMA|2016",
+     "marca": "00:22:53",
+     "marca_seg": 22.53,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 6,
+     "calle": 4,
+     "nombre": "URBANO ROBLEDO, GADEA",
+     "anio": 2016,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "URBANO ROBLEDO, GADEA|2016",
+     "marca": "00:24:56",
+     "marca_seg": 24.56,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 6,
+     "calle": 5,
+     "nombre": "HERVÁS CASTILLO, CAYETANA",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "HERVAS CASTILLO, CAYETANA|2017",
+     "marca": "00:25:73",
+     "marca_seg": 25.73,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 6,
+     "calle": 6,
+     "nombre": "SARABIA ARIZA, MIRIAM",
+     "anio": 2016,
+     "club": "Club Natación SOS Bétera",
+     "id": "SARABIA ARIZA, MIRIAM|2016",
+     "marca": "00:25:92",
+     "marca_seg": 25.92,
+     "marca_piscina": "25M"
+    }
+   ]
+  },
+  {
+   "num": 16,
+   "nombre": "25 m. remolque de maniquí pequeño alevín masculina",
+   "categoria": "alevín",
+   "sexo": "M",
+   "relevo": false,
+   "resultados": [
+    {
+     "puesto": 1,
+     "nombre": "SOLER MARTÍNEZ, JORDI",
+     "anio": 2016,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "SOLER MARTINEZ, JORDI|2016",
+     "tiempo": "00:22:63",
+     "segundos": 22.63,
+     "estado": "OK",
+     "puntos": 20
+    },
+    {
+     "puesto": 2,
+     "nombre": "REDONDO ROSALENY, LEO",
+     "anio": 2016,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "REDONDO ROSALENY, LEO|2016",
+     "tiempo": "00:22:66",
+     "segundos": 22.66,
+     "estado": "OK",
+     "puntos": 18
+    },
+    {
+     "puesto": 3,
+     "nombre": "GARCÍA MARTÍNEZ, ANDREU",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "GARCIA MARTINEZ, ANDREU|2017",
+     "tiempo": "00:22:98",
+     "segundos": 22.98,
+     "estado": "OK",
+     "puntos": 16
+    },
+    {
+     "puesto": 4,
+     "nombre": "FERNÁNDEZ SANCHEZ, ARON",
+     "anio": 2016,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "FERNANDEZ SANCHEZ, ARON|2016",
+     "tiempo": "00:23:29",
+     "segundos": 23.29,
+     "estado": "OK",
+     "puntos": 14
+    },
+    {
+     "puesto": 5,
+     "nombre": "CONTRERAS HORTA, ISRAEL",
+     "anio": 2016,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "CONTRERAS HORTA, ISRAEL|2016",
+     "tiempo": "00:23:55",
+     "segundos": 23.55,
+     "estado": "OK",
+     "puntos": 13
+    },
+    {
+     "puesto": 6,
+     "nombre": "LIMONGE GARCÍA, NEIZAN",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "LIMONGE GARCIA, NEIZAN|2017",
+     "tiempo": "00:23:60",
+     "segundos": 23.6,
+     "estado": "OK",
+     "puntos": 12
+    },
+    {
+     "puesto": 7,
+     "nombre": "PLASENCIA MONROY, DORIAN MANUEL",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "PLASENCIA MONROY, DORIAN MANUEL|2017",
+     "tiempo": "00:24:54",
+     "segundos": 24.54,
+     "estado": "OK",
+     "puntos": 11
+    },
+    {
+     "puesto": 8,
+     "nombre": "CARRASQUER RÓDENAS, JULIO",
+     "anio": 2016,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "CARRASQUER RODENAS, JULIO|2016",
+     "tiempo": "00:24:97",
+     "segundos": 24.97,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 9,
+     "nombre": "ALCARRIA LÓPEZ, MIKEL",
+     "anio": 2017,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "ALCARRIA LOPEZ, MIKEL|2017",
+     "tiempo": "00:25:35",
+     "segundos": 25.35,
+     "estado": "OK",
+     "puntos": 8
+    },
+    {
+     "puesto": 10,
+     "nombre": "LUNA GOMEZ, JUANFRAN",
+     "anio": 2016,
+     "club": "Club Salvamento y Natación Silla",
+     "id": "LUNA GOMEZ, JUANFRAN|2016",
+     "tiempo": "00:25:55",
+     "segundos": 25.55,
+     "estado": "OK",
+     "puntos": 7
+    },
+    {
+     "puesto": 11,
+     "nombre": "MONTES MAÑOGIL, CARLOS",
+     "anio": 2017,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "MONTES MANOGIL, CARLOS|2017",
+     "tiempo": "00:25:80",
+     "segundos": 25.8,
+     "estado": "OK",
+     "puntos": 6
+    },
+    {
+     "puesto": 12,
+     "nombre": "VAZQUEZ CARRILLO, RODRIGO",
+     "anio": 2017,
+     "club": "Club Natación SOS Bétera",
+     "id": "VAZQUEZ CARRILLO, RODRIGO|2017",
+     "tiempo": "00:27:13",
+     "segundos": 27.13,
+     "estado": "OK",
+     "puntos": 5
+    },
+    {
+     "puesto": 13,
+     "nombre": "MOLINA VILA, MARC",
+     "anio": 2016,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "MOLINA VILA, MARC|2016",
+     "tiempo": "00:27:13",
+     "segundos": 27.13,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 14,
+     "nombre": "GIL GONZÁLEZ, ARTURO",
+     "anio": 2016,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "GIL GONZALEZ, ARTURO|2016",
+     "tiempo": "00:27:42",
+     "segundos": 27.42,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 15,
+     "nombre": "PASTOR IONANOV, LUCAS",
+     "anio": 2017,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "PASTOR IONANOV, LUCAS|2017",
+     "tiempo": "00:27:64",
+     "segundos": 27.64,
+     "estado": "OK",
+     "puntos": 2
+    },
+    {
+     "puesto": 16,
+     "nombre": "VARÓN URUEÑA, SANTIAGO",
+     "anio": 2016,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "VARON URUENA, SANTIAGO|2016",
+     "tiempo": "00:27:68",
+     "segundos": 27.68,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 17,
+     "nombre": "RAMOS SANCHEZ, HECTOR",
+     "anio": 2016,
+     "club": "Club Natación SOS Bétera",
+     "id": "RAMOS SANCHEZ, HECTOR|2016",
+     "tiempo": "00:28:27",
+     "segundos": 28.27,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 18,
+     "nombre": "SHAMSHYN, KYRYLL",
+     "anio": 2017,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "SHAMSHYN, KYRYLL|2017",
+     "tiempo": "00:28:28",
+     "segundos": 28.28,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 19,
+     "nombre": "MORILLA ALAPONT, XAVI",
+     "anio": 2016,
+     "club": "Club Salvamento y Natación Silla",
+     "id": "MORILLA ALAPONT, XAVI|2016",
+     "tiempo": "00:28:64",
+     "segundos": 28.64,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 20,
+     "nombre": "BADICA, ALEXEI",
+     "anio": 2016,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "BADICA, ALEXEI|2016",
+     "tiempo": "00:29:47",
+     "segundos": 29.47,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 21,
+     "nombre": "SANCHEZ SANTOS, OLIVER",
+     "anio": 2016,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "SANCHEZ SANTOS, OLIVER|2016",
+     "tiempo": "00:29:86",
+     "segundos": 29.86,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 22,
+     "nombre": "JOVER ACEBES, JUAN CARLOS",
+     "anio": 2016,
+     "club": "Club Salvamento y Natación Silla",
+     "id": "JOVER ACEBES, JUAN CARLOS|2016",
+     "tiempo": "00:30:30",
+     "segundos": 30.3,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 23,
+     "nombre": "BENEDITO GABARRI, IZAN",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "BENEDITO GABARRI, IZAN|2017",
+     "tiempo": "00:30:76",
+     "segundos": 30.76,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 24,
+     "nombre": "LEÓN ALBIÑANA, JESUS",
+     "anio": 2017,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "LEON ALBINANA, JESUS|2017",
+     "tiempo": "00:30:91",
+     "segundos": 30.91,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 25,
+     "nombre": "BUENDÍA RODRIGUEZ, JOSE",
+     "anio": 2017,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "BUENDIA RODRIGUEZ, JOSE|2017",
+     "tiempo": "00:31:58",
+     "segundos": 31.58,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 26,
+     "nombre": "SOTOS CUQUERELLA, SAUL",
+     "anio": 2017,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "SOTOS CUQUERELLA, SAUL|2017",
+     "tiempo": "00:31:72",
+     "segundos": 31.72,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 27,
+     "nombre": "BENEDICTO BONET, MARTI",
+     "anio": 2017,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "BENEDICTO BONET, MARTI|2017",
+     "tiempo": "00:32:67",
+     "segundos": 32.67,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 28,
+     "nombre": "JOVER ACEBES, PEDRO",
+     "anio": 2017,
+     "club": "Club Salvamento y Natación Silla",
+     "id": "JOVER ACEBES, PEDRO|2017",
+     "tiempo": "00:32:68",
+     "segundos": 32.68,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 29,
+     "nombre": "PINEDA NIETO, EDGAR",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "PINEDA NIETO, EDGAR|2017",
+     "tiempo": "00:33:75",
+     "segundos": 33.75,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 30,
+     "nombre": "VERA VAILLANT, MAEL",
+     "anio": 2016,
+     "club": "Club Leucante",
+     "id": "VERA VAILLANT, MAEL|2016",
+     "tiempo": "00:34:13",
+     "segundos": 34.13,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 31,
+     "nombre": "GIL ROSALEÑ, LLUÍS",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "GIL ROSALEN, LLUIS|2017",
+     "tiempo": "00:34:31",
+     "segundos": 34.31,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 32,
+     "nombre": "SENCHENKO, ALEXEY",
+     "anio": 2017,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "SENCHENKO, ALEXEY|2017",
+     "tiempo": "00:35:47",
+     "segundos": 35.47,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 33,
+     "nombre": "GARCIA VERDET, HUGO",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "GARCIA VERDET, HUGO|2017",
+     "tiempo": "00:36:15",
+     "segundos": 36.15,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 34,
+     "nombre": "CARINGELLA ACOSTA, MARCO",
+     "anio": 2017,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "CARINGELLA ACOSTA, MARCO|2017",
+     "tiempo": "00:42:52",
+     "segundos": 42.52,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 35,
+     "nombre": "HUERTAS PINILLA, ANGEL",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "HUERTAS PINILLA, ANGEL|2017",
+     "tiempo": "00:45:18",
+     "segundos": 45.18,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 36,
+     "nombre": "PENADÈS ESPINOSA, DAVID",
+     "anio": 2017,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "PENADES ESPINOSA, DAVID|2017",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "Baja",
+     "puntos": 0
+    }
+   ],
+   "hora": "11:28",
+   "series": [
+    {
+     "serie": 1,
+     "calle": 1,
+     "nombre": "GIL ROSALEÑ, LLUÍS",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "GIL ROSALEN, LLUIS|2017",
+     "marca": "00:39:04",
+     "marca_seg": 39.04,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 1,
+     "calle": 2,
+     "nombre": "CARINGELLA ACOSTA, MARCO",
+     "anio": 2017,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "CARINGELLA ACOSTA, MARCO|2017",
+     "marca": "00:38:16",
+     "marca_seg": 38.16,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 1,
+     "calle": 3,
+     "nombre": "PINEDA NIETO, EDGAR",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "PINEDA NIETO, EDGAR|2017",
+     "marca": "00:36:18",
+     "marca_seg": 36.18,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 1,
+     "calle": 4,
+     "nombre": "PENADÈS ESPINOSA, DAVID",
+     "anio": 2017,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "PENADES ESPINOSA, DAVID|2017",
+     "marca": "00:38:12",
+     "marca_seg": 38.12,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 1,
+     "calle": 5,
+     "nombre": "HUERTAS PINILLA, ANGEL",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "HUERTAS PINILLA, ANGEL|2017",
+     "marca": "00:38:20",
+     "marca_seg": 38.2,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 1,
+     "calle": 6,
+     "nombre": "JOVER ACEBES, PEDRO",
+     "anio": 2017,
+     "club": "Club Salvamento y Natación Silla",
+     "id": "JOVER ACEBES, PEDRO|2017",
+     "marca": "00:39:76",
+     "marca_seg": 39.76,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 2,
+     "calle": 1,
+     "nombre": "BENEDICTO BONET, MARTI",
+     "anio": 2017,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "BENEDICTO BONET, MARTI|2017",
+     "marca": "00:34:51",
+     "marca_seg": 34.51,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 2,
+     "calle": 2,
+     "nombre": "BENEDITO GABARRI, IZAN",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "BENEDITO GABARRI, IZAN|2017",
+     "marca": "00:33:61",
+     "marca_seg": 33.61,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 2,
+     "calle": 3,
+     "nombre": "SOTOS CUQUERELLA, SAUL",
+     "anio": 2017,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "SOTOS CUQUERELLA, SAUL|2017",
+     "marca": "00:32:84",
+     "marca_seg": 32.84,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 2,
+     "calle": 4,
+     "nombre": "VERA VAILLANT, MAEL",
+     "anio": 2016,
+     "club": "Club Leucante",
+     "id": "VERA VAILLANT, MAEL|2016",
+     "marca": "00:33:47",
+     "marca_seg": 33.47,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 2,
+     "calle": 5,
+     "nombre": "JOVER ACEBES, JUAN CARLOS",
+     "anio": 2016,
+     "club": "Club Salvamento y Natación Silla",
+     "id": "JOVER ACEBES, JUAN CARLOS|2016",
+     "marca": "00:33:77",
+     "marca_seg": 33.77,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 2,
+     "calle": 6,
+     "nombre": "GARCIA VERDET, HUGO",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "GARCIA VERDET, HUGO|2017",
+     "marca": "00:35:92",
+     "marca_seg": 35.92,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 3,
+     "calle": 1,
+     "nombre": "SENCHENKO, ALEXEY",
+     "anio": 2017,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "SENCHENKO, ALEXEY|2017",
+     "marca": "00:30:87",
+     "marca_seg": 30.87,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 3,
+     "calle": 2,
+     "nombre": "BUENDÍA RODRIGUEZ, JOSE",
+     "anio": 2017,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "BUENDIA RODRIGUEZ, JOSE|2017",
+     "marca": "00:30:24",
+     "marca_seg": 30.24,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 3,
+     "calle": 3,
+     "nombre": "MORILLA ALAPONT, XAVI",
+     "anio": 2016,
+     "club": "Club Salvamento y Natación Silla",
+     "id": "MORILLA ALAPONT, XAVI|2016",
+     "marca": "00:30:06",
+     "marca_seg": 30.06,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 3,
+     "calle": 4,
+     "nombre": "LEÓN ALBIÑANA, JESUS",
+     "anio": 2017,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "LEON ALBINANA, JESUS|2017",
+     "marca": "00:30:24",
+     "marca_seg": 30.24,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 3,
+     "calle": 5,
+     "nombre": "SANCHEZ SANTOS, OLIVER",
+     "anio": 2016,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "SANCHEZ SANTOS, OLIVER|2016",
+     "marca": "00:30:40",
+     "marca_seg": 30.4,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 3,
+     "calle": 6,
+     "nombre": "BADICA, ALEXEI",
+     "anio": 2016,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "BADICA, ALEXEI|2016",
+     "marca": "00:31:33",
+     "marca_seg": 31.33,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 4,
+     "calle": 1,
+     "nombre": "SHAMSHYN, KYRYLL",
+     "anio": 2017,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "SHAMSHYN, KYRYLL|2017",
+     "marca": "00:29:23",
+     "marca_seg": 29.23,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 4,
+     "calle": 2,
+     "nombre": "MOLINA VILA, MARC",
+     "anio": 2016,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "MOLINA VILA, MARC|2016",
+     "marca": "00:27:15",
+     "marca_seg": 27.15,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 4,
+     "calle": 3,
+     "nombre": "VAZQUEZ CARRILLO, RODRIGO",
+     "anio": 2017,
+     "club": "Club Natación SOS Bétera",
+     "id": "VAZQUEZ CARRILLO, RODRIGO|2017",
+     "marca": "00:26:67",
+     "marca_seg": 26.67,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 4,
+     "calle": 4,
+     "nombre": "RAMOS SANCHEZ, HECTOR",
+     "anio": 2016,
+     "club": "Club Natación SOS Bétera",
+     "id": "RAMOS SANCHEZ, HECTOR|2016",
+     "marca": "00:26:68",
+     "marca_seg": 26.68,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 4,
+     "calle": 5,
+     "nombre": "GIL GONZÁLEZ, ARTURO",
+     "anio": 2016,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "GIL GONZALEZ, ARTURO|2016",
+     "marca": "00:28:34",
+     "marca_seg": 28.34,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 4,
+     "calle": 6,
+     "nombre": "VARÓN URUEÑA, SANTIAGO",
+     "anio": 2016,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "VARON URUENA, SANTIAGO|2016",
+     "marca": "00:29:40",
+     "marca_seg": 29.4,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 5,
+     "calle": 1,
+     "nombre": "PLASENCIA MONROY, DORIAN MANUEL",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "PLASENCIA MONROY, DORIAN MANUEL|2017",
+     "marca": "00:25:21",
+     "marca_seg": 25.21,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 5,
+     "calle": 2,
+     "nombre": "PASTOR IONANOV, LUCAS",
+     "anio": 2017,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "PASTOR IONANOV, LUCAS|2017",
+     "marca": "00:25:03",
+     "marca_seg": 25.03,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 5,
+     "calle": 3,
+     "nombre": "LIMONGE GARCÍA, NEIZAN",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "LIMONGE GARCIA, NEIZAN|2017",
+     "marca": "00:24:59",
+     "marca_seg": 24.59,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 5,
+     "calle": 4,
+     "nombre": "MONTES MAÑOGIL, CARLOS",
+     "anio": 2017,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "MONTES MANOGIL, CARLOS|2017",
+     "marca": "00:24:79",
+     "marca_seg": 24.79,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 5,
+     "calle": 5,
+     "nombre": "ALCARRIA LÓPEZ, MIKEL",
+     "anio": 2017,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "ALCARRIA LOPEZ, MIKEL|2017",
+     "marca": "00:25:09",
+     "marca_seg": 25.09,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 5,
+     "calle": 6,
+     "nombre": "LUNA GOMEZ, JUANFRAN",
+     "anio": 2016,
+     "club": "Club Salvamento y Natación Silla",
+     "id": "LUNA GOMEZ, JUANFRAN|2016",
+     "marca": "00:26:41",
+     "marca_seg": 26.41,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 6,
+     "calle": 1,
+     "nombre": "CARRASQUER RÓDENAS, JULIO",
+     "anio": 2016,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "CARRASQUER RODENAS, JULIO|2016",
+     "marca": "00:23:96",
+     "marca_seg": 23.96,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 6,
+     "calle": 2,
+     "nombre": "GARCÍA MARTÍNEZ, ANDREU",
+     "anio": 2017,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "GARCIA MARTINEZ, ANDREU|2017",
+     "marca": "00:23:53",
+     "marca_seg": 23.53,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 6,
+     "calle": 3,
+     "nombre": "CONTRERAS HORTA, ISRAEL",
+     "anio": 2016,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "CONTRERAS HORTA, ISRAEL|2016",
+     "marca": "00:22:39",
+     "marca_seg": 22.39,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 6,
+     "calle": 4,
+     "nombre": "SOLER MARTÍNEZ, JORDI",
+     "anio": 2016,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "SOLER MARTINEZ, JORDI|2016",
+     "marca": "00:23:23",
+     "marca_seg": 23.23,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 6,
+     "calle": 5,
+     "nombre": "FERNÁNDEZ SANCHEZ, ARON",
+     "anio": 2016,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "FERNANDEZ SANCHEZ, ARON|2016",
+     "marca": "00:23:64",
+     "marca_seg": 23.64,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 6,
+     "calle": 6,
+     "nombre": "REDONDO ROSALENY, LEO",
+     "anio": 2016,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "REDONDO ROSALENY, LEO|2016",
+     "marca": "00:24:51",
+     "marca_seg": 24.51,
+     "marca_piscina": "25M"
+    }
+   ]
+  },
+  {
+   "num": 17,
+   "nombre": "25 m. remolque de maniquí pequeño benjamín femenina",
+   "categoria": "benjamín",
+   "sexo": "F",
+   "relevo": false,
+   "resultados": [
+    {
+     "puesto": 1,
+     "nombre": "MILLAN LOPEZ, LAURA",
+     "anio": 2018,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "MILLAN LOPEZ, LAURA|2018",
+     "tiempo": "00:31:99",
+     "segundos": 31.99,
+     "estado": "OK",
+     "puntos": 20
+    },
+    {
+     "puesto": 2,
+     "nombre": "YOUSEF PÉREZ, JADE",
+     "anio": 2018,
+     "club": "Club Leucante",
+     "id": "YOUSEF PEREZ, JADE|2018",
+     "tiempo": "00:33:64",
+     "segundos": 33.64,
+     "estado": "OK",
+     "puntos": 18
+    },
+    {
+     "puesto": 3,
+     "nombre": "ENCARNACIÒN NAVARRO, VERA",
+     "anio": 2019,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "ENCARNACION NAVARRO, VERA|2019",
+     "tiempo": "00:34:53",
+     "segundos": 34.53,
+     "estado": "OK",
+     "puntos": 16
+    },
+    {
+     "puesto": 4,
+     "nombre": "ANTÓN IVORRA, NEREA",
+     "anio": 2018,
+     "club": "Club Leucante",
+     "id": "ANTON IVORRA, NEREA|2018",
+     "tiempo": "00:37:91",
+     "segundos": 37.91,
+     "estado": "OK",
+     "puntos": 14
+    },
+    {
+     "puesto": 5,
+     "nombre": "CASTELLANOS DAPENA, RAQUEL",
+     "anio": 2019,
+     "club": "Club Natación SOS Bétera",
+     "id": "CASTELLANOS DAPENA, RAQUEL|2019",
+     "tiempo": "00:41:33",
+     "segundos": 41.33,
+     "estado": "OK",
+     "puntos": 13
+    },
+    {
+     "puesto": 6,
+     "nombre": "GARCÍA VERDET, IVETTE",
+     "anio": 2018,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "GARCIA VERDET, IVETTE|2018",
+     "tiempo": "00:47:67",
+     "segundos": 47.67,
+     "estado": "OK",
+     "puntos": 12
+    },
+    {
+     "puesto": 7,
+     "nombre": "AGUILERA GUTIÉRREZ, LAIA",
+     "anio": 2018,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "AGUILERA GUTIERREZ, LAIA|2018",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "Baja",
+     "puntos": 0
+    },
+    {
+     "puesto": 8,
+     "nombre": "BRAVO RODRIGUEZ, MARTINA",
+     "anio": 2018,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "BRAVO RODRIGUEZ, MARTINA|2018",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "Baja",
+     "puntos": 0
+    }
+   ],
+   "hora": "11:28",
+   "series": [
+    {
+     "serie": 1,
+     "calle": 2,
+     "nombre": "ANTÓN IVORRA, NEREA",
+     "anio": 2018,
+     "club": "Club Leucante",
+     "id": "ANTON IVORRA, NEREA|2018",
+     "marca": null,
+     "marca_seg": null,
+     "marca_piscina": null
+    },
+    {
+     "serie": 1,
+     "calle": 3,
+     "nombre": "AGUILERA GUTIÉRREZ, LAIA",
+     "anio": 2018,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "AGUILERA GUTIERREZ, LAIA|2018",
+     "marca": "00:41:80",
+     "marca_seg": 41.8,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 1,
+     "calle": 4,
+     "nombre": "GARCÍA VERDET, IVETTE",
+     "anio": 2018,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "GARCIA VERDET, IVETTE|2018",
+     "marca": "00:53:01",
+     "marca_seg": 53.01,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 2,
+     "calle": 1,
+     "nombre": "CASTELLANOS DAPENA, RAQUEL",
+     "anio": 2019,
+     "club": "Club Natación SOS Bétera",
+     "id": "CASTELLANOS DAPENA, RAQUEL|2019",
+     "marca": "00:37:77",
+     "marca_seg": 37.77,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 2,
+     "calle": 2,
+     "nombre": "BRAVO RODRIGUEZ, MARTINA",
+     "anio": 2018,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "BRAVO RODRIGUEZ, MARTINA|2018",
+     "marca": "00:33:24",
+     "marca_seg": 33.24,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 2,
+     "calle": 3,
+     "nombre": "MILLAN LOPEZ, LAURA",
+     "anio": 2018,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "MILLAN LOPEZ, LAURA|2018",
+     "marca": "00:30:33",
+     "marca_seg": 30.33,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 2,
+     "calle": 4,
+     "nombre": "ENCARNACIÒN NAVARRO, VERA",
+     "anio": 2019,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "ENCARNACION NAVARRO, VERA|2019",
+     "marca": "00:32:29",
+     "marca_seg": 32.29,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 2,
+     "calle": 5,
+     "nombre": "YOUSEF PÉREZ, JADE",
+     "anio": 2018,
+     "club": "Club Leucante",
+     "id": "YOUSEF PEREZ, JADE|2018",
+     "marca": "00:34:48",
+     "marca_seg": 34.48,
+     "marca_piscina": "25M"
+    }
+   ]
+  },
+  {
+   "num": 18,
+   "nombre": "25 m. remolque de maniquí pequeño benjamín masculina",
+   "categoria": "benjamín",
+   "sexo": "M",
+   "relevo": false,
+   "resultados": [],
+   "hora": "11:34",
+   "series": [
+    {
+     "serie": 1,
+     "calle": 1,
+     "nombre": "PEIRÓ ALFONSO, NICOLÁS",
+     "anio": 2018,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "PEIRO ALFONSO, NICOLAS|2018",
+     "marca": null,
+     "marca_seg": null,
+     "marca_piscina": null
+    },
+    {
+     "serie": 1,
+     "calle": 2,
+     "nombre": "RAZVIN RASTETSKI, VIKTOR",
+     "anio": 2019,
+     "club": "Salvament i Natació Raffelbunyol",
+     "id": "RAZVIN RASTETSKI, VIKTOR|2019",
+     "marca": null,
+     "marca_seg": null,
+     "marca_piscina": null
+    },
+    {
+     "serie": 1,
+     "calle": 3,
+     "nombre": "ALABAU CHINER, CESC",
+     "anio": 2019,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "ALABAU CHINER, CESC|2019",
+     "marca": null,
+     "marca_seg": null,
+     "marca_piscina": null
+    },
+    {
+     "serie": 1,
+     "calle": 4,
+     "nombre": "BURGOS ANDREU, MARTIN",
+     "anio": 2019,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "BURGOS ANDREU, MARTIN|2019",
+     "marca": null,
+     "marca_seg": null,
+     "marca_piscina": null
+    },
+    {
+     "serie": 1,
+     "calle": 5,
+     "nombre": "BALLESTER CALLES, PEPE",
+     "anio": 2019,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "BALLESTER CALLES, PEPE|2019",
+     "marca": null,
+     "marca_seg": null,
+     "marca_piscina": null
+    },
+    {
+     "serie": 1,
+     "calle": 6,
+     "nombre": "MORENO HERREROS, MARC",
+     "anio": 2019,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "MORENO HERREROS, MARC|2019",
+     "marca": null,
+     "marca_seg": null,
+     "marca_piscina": null
+    },
+    {
+     "serie": 2,
+     "calle": 1,
+     "nombre": "PASTOR HERRADOR, ZENIT",
+     "anio": 2018,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "PASTOR HERRADOR, ZENIT|2018",
+     "marca": "00:36:12",
+     "marca_seg": 36.12,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 2,
+     "calle": 2,
+     "nombre": "MARÍ AZNAR, LUCAS",
+     "anio": 2018,
+     "club": "Club Natación SOS Bétera",
+     "id": "MARI AZNAR, LUCAS|2018",
+     "marca": "00:35:66",
+     "marca_seg": 35.66,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 2,
+     "calle": 3,
+     "nombre": "BENEYTO PONS, RODRIGO",
+     "anio": 2018,
+     "club": "Club Natación SOS Bétera",
+     "id": "BENEYTO PONS, RODRIGO|2018",
+     "marca": "00:30:20",
+     "marca_seg": 30.2,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 2,
+     "calle": 4,
+     "nombre": "ALCARAZ LOZANO, LEO",
+     "anio": 2018,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "ALCARAZ LOZANO, LEO|2018",
+     "marca": "00:32:33",
+     "marca_seg": 32.33,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 2,
+     "calle": 5,
+     "nombre": "BLANCO SZASZ, DYLAN ENZO",
+     "anio": 2018,
+     "club": "Club Natación SOS Bétera",
+     "id": "BLANCO SZASZ, DYLAN ENZO|2018",
+     "marca": "00:35:67",
+     "marca_seg": 35.67,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 2,
+     "calle": 6,
+     "nombre": "FUENTES TABERO, AARÓN",
+     "anio": 2018,
+     "club": "Club Natación SOS Bétera",
+     "id": "FUENTES TABERO, AARON|2018",
+     "marca": "00:41:20",
+     "marca_seg": 41.2,
+     "marca_piscina": "25E"
+    }
+   ]
+  },
+  {
+   "num": 19,
+   "nombre": "4x12,5 m. relevo remolque de maniquí pequeño alevín femenina",
+   "categoria": "alevín",
+   "sexo": "F",
+   "relevo": true,
+   "resultados": [
+    {
+     "puesto": 1,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "equipo": "alevín",
+     "integrantes": [
+      "BRAVO RODRIGUEZ, GALA",
+      "URBANO ROBLEDO, GADEA",
+      "ALMONACID MATA, ALMA",
+      "HERVÁS CASTILLO, CAYETANA"
+     ],
+     "tiempo": "00:55:02",
+     "segundos": 55.02,
+     "estado": "OK",
+     "puntos": 20
+    },
+    {
+     "puesto": 2,
+     "club": "Club Natación SOS Bétera",
+     "equipo": "alevín",
+     "integrantes": [
+      "CERVERA ROMERO, ALICIA",
+      "SARABIA ARIZA, RUTH",
+      "SARABIA ARIZA, MIRIAM",
+      "ELIETT ESTRADA, FLAVIA NICOLE"
+     ],
+     "tiempo": "01:00:61",
+     "segundos": 60.61,
+     "estado": "OK",
+     "puntos": 18
+    },
+    {
+     "puesto": 3,
+     "club": "Club Natación Top Ten Alicante",
+     "equipo": "alevín",
+     "integrantes": [
+      "BOX OLMEDO, MARTINA",
+      "ENCARNACION NAVARRO, ALBA",
+      "DIEZ IBAÑEZ, ADRIANA",
+      "PRATS MARTINEZ, ELENA"
+     ],
+     "tiempo": "01:01:23",
+     "segundos": 61.23,
+     "estado": "OK",
+     "puntos": 16
+    },
+    {
+     "puesto": 4,
+     "club": "Club Deportivo Natación Aldaia",
+     "equipo": "alevín",
+     "integrantes": [
+      "ANCELLE, ORNELLA",
+      "FRESNEDA BERBEGAL, MIA",
+      "GARCÍA RAMOS, ADRIANA",
+      "GARCIA SANTOS, LUCIA"
+     ],
+     "tiempo": null,
+     "segundos": null,
+     "estado": "Baja",
+     "puntos": 0
+    }
+   ],
+   "hora": "11:40",
+   "series": [
+    {
+     "serie": 1,
+     "calle": 2,
+     "club": "Club Deportivo Natación Aldaia",
+     "equipo": "alevín - F",
+     "marca": "00:58:12",
+     "marca_seg": 58.12,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 1,
+     "calle": 3,
+     "club": "Club Natación SOS Bétera",
+     "equipo": "alevín - F",
+     "marca": "00:48:96",
+     "marca_seg": 48.96,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 1,
+     "calle": 4,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "equipo": "alevín - F",
+     "marca": "00:49:71",
+     "marca_seg": 49.71,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 1,
+     "calle": 5,
+     "club": "Club Natación Top Ten Alicante",
+     "equipo": "alevín - F",
+     "marca": "00:58:49",
+     "marca_seg": 58.49,
+     "marca_piscina": "25M"
+    }
+   ]
+  },
+  {
+   "num": 20,
+   "nombre": "4x12,5 m. relevo remolque de maniquí pequeño alevín masculina",
+   "categoria": "alevín",
+   "sexo": "M",
+   "relevo": true,
+   "resultados": [
+    {
+     "puesto": 1,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "equipo": "alevín",
+     "integrantes": [
+      "CONTRERAS HORTA, ISRAEL",
+      "FERNÁNDEZ SANCHEZ, ARON",
+      "SHAMSHYN, KYRYLL",
+      "SOLER MARTÍNEZ, JORDI"
+     ],
+     "tiempo": "00:50:02",
+     "segundos": 50.02,
+     "estado": "OK",
+     "puntos": 20
+    },
+    {
+     "puesto": 2,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "equipo": "alevín",
+     "integrantes": [
+      "LIMONGE GARCÍA, NEIZAN",
+      "GARCÍA MARTÍNEZ, ANDREU",
+      "CARRASQUER RÓDENAS, JULIO",
+      "PLASENCIA MONROY, DORIAN MANUEL"
+     ],
+     "tiempo": "00:53:20",
+     "segundos": 53.2,
+     "estado": "OK",
+     "puntos": 18
+    },
+    {
+     "puesto": 3,
+     "club": "Club Deportivo Natación Aldaia",
+     "equipo": "alevín",
+     "integrantes": [
+      "ALCARRIA LÓPEZ, MIKEL",
+      "BUENDÍA RODRIGUEZ, JOSE",
+      "REDONDO ROSALENY, LEO",
+      "SOTOS CUQUERELLA, SAUL"
+     ],
+     "tiempo": "00:56:73",
+     "segundos": 56.73,
+     "estado": "OK",
+     "puntos": 16
+    },
+    {
+     "puesto": 4,
+     "club": "Club Natación SOS Bétera",
+     "equipo": "alevín",
+     "integrantes": [
+      "FUENTES TABERO, AARÓN",
+      "RAMOS SANCHEZ, HECTOR",
+      "BENEYTO PONS, RODRIGO",
+      "VAZQUEZ CARRILLO, RODRIGO"
+     ],
+     "tiempo": "01:02:91",
+     "segundos": 62.91,
+     "estado": "OK",
+     "puntos": 14
+    },
+    {
+     "puesto": 5,
+     "club": "Club Natación Top Ten Alicante",
+     "equipo": "alevín",
+     "integrantes": [
+      "MONTES MAÑOGIL, CARLOS",
+      "PASTOR IONANOV, LUCAS",
+      "PENADÈS ESPINOSA, DAVID",
+      "SANCHEZ SANTOS, OLIVER"
+     ],
+     "tiempo": "01:02:92",
+     "segundos": 62.92,
+     "estado": "OK",
+     "puntos": 13
+    },
+    {
+     "puesto": 6,
+     "club": "Club Salvamento y Natación Silla",
+     "equipo": "alevín",
+     "integrantes": [
+      "JOVER ACEBES, JUAN CARLOS",
+      "JOVER ACEBES, PEDRO",
+      "LUNA GOMEZ, JUANFRAN",
+      "MORILLA ALAPONT, XAVI"
+     ],
+     "tiempo": "01:04:16",
+     "segundos": 64.16,
+     "estado": "OK",
+     "puntos": 12
+    }
+   ],
+   "hora": "11:42",
+   "series": [
+    {
+     "serie": 1,
+     "calle": 1,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "equipo": "alevín - M",
+     "marca": "00:50:55",
+     "marca_seg": 50.55,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 1,
+     "calle": 2,
+     "club": "Club Salvamento y Natación Silla",
+     "equipo": "alevín - M",
+     "marca": "00:48:95",
+     "marca_seg": 48.95,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 1,
+     "calle": 3,
+     "club": "Club Deportivo Natación Aldaia",
+     "equipo": "alevín - M",
+     "marca": "00:47:13",
+     "marca_seg": 47.13,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 1,
+     "calle": 4,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "equipo": "alevín - M",
+     "marca": "00:47:88",
+     "marca_seg": 47.88,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 1,
+     "calle": 5,
+     "club": "Club Natación SOS Bétera",
+     "equipo": "alevín - M",
+     "marca": "00:50:79",
+     "marca_seg": 50.79,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 1,
+     "calle": 6,
+     "club": "Club Natación Top Ten Alicante",
+     "equipo": "alevín - M",
+     "marca": "00:50:84",
+     "marca_seg": 50.84,
+     "marca_piscina": "25E"
+    }
+   ]
+  },
+  {
+   "num": 21,
+   "nombre": "4x12,5 m. relevo remolque de maniquí pequeño benjamín masculina",
+   "categoria": "benjamín",
+   "sexo": "M",
+   "relevo": true,
+   "resultados": [
+    {
+     "puesto": 1,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "equipo": "benjamín",
+     "integrantes": [
+      "ALCARAZ LOZANO, LEO",
+      "PASTOR HERRADOR, ZENIT",
+      "ALABAU CHINER, CESC",
+      "PEIRÓ ALFONSO, NICOLÁS"
+     ],
+     "tiempo": "01:27:14",
+     "segundos": 87.14,
+     "estado": "OK",
+     "puntos": 20
+    },
+    {
+     "puesto": 2,
+     "club": "Club Deportivo Natación Aldaia",
+     "equipo": "benjamín",
+     "integrantes": [
+      "MORENO ATIENZA, RODRIGO",
+      "CERVERA HERREROS, MARC",
+      "BALLESTER CALLES, PEPE",
+      "BURGOS ANDREU, MARTIN"
+     ],
+     "tiempo": "01:35:11",
+     "segundos": 95.11,
+     "estado": "OK",
+     "puntos": 18
+    }
+   ],
+   "hora": "11:44",
+   "series": [
+    {
+     "serie": 1,
+     "calle": 3,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "equipo": "benjamín - M",
+     "marca": "01:02:28",
+     "marca_seg": 62.28,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 1,
+     "calle": 4,
+     "club": "Club Deportivo Natación Aldaia",
+     "equipo": "benjamín - M",
+     "marca": null,
+     "marca_seg": null,
+     "marca_piscina": null
+    }
+   ]
+  },
+  {
+   "num": 22,
+   "nombre": "4x50 m. relevo socorrista mixto alevín mixta",
+   "categoria": "alevín",
+   "sexo": "X",
+   "relevo": true,
+   "resultados": [
+    {
+     "puesto": 1,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "equipo": "alevín",
+     "integrantes": [
+      "LIMONGE GARCÍA, NEIZAN",
+      "URBANO ROBLEDO, GADEA",
+      "ALMONACID MATA, ALMA",
+      "PLASENCIA MONROY, DORIAN MANUEL"
+     ],
+     "tiempo": "02:46:77",
+     "segundos": 166.77,
+     "estado": "OK",
+     "puntos": 20
+    },
+    {
+     "puesto": 2,
+     "club": "Club Deportivo Natación Aldaia",
+     "equipo": "alevín",
+     "integrantes": [
+      "ALCARRIA LÓPEZ, MIKEL",
+      "FRESNEDA BERBEGAL, MIA",
+      "GARCÍA RAMOS, ADRIANA",
+      "REDONDO ROSALENY, LEO"
+     ],
+     "tiempo": "02:49:80",
+     "segundos": 169.8,
+     "estado": "OK",
+     "puntos": 18
+    },
+    {
+     "puesto": 3,
+     "club": "Club Natación Top Ten Alicante",
+     "equipo": "alevín",
+     "integrantes": [
+      "ENCARNACION NAVARRO, ALBA",
+      "PRATS MARTINEZ, ELENA",
+      "MONTES MAÑOGIL, CARLOS",
+      "PASTOR IONANOV, LUCAS"
+     ],
+     "tiempo": "02:55:30",
+     "segundos": 175.3,
+     "estado": "OK",
+     "puntos": 16
+    },
+    {
+     "puesto": 4,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "equipo": "alevín",
+     "integrantes": [
+      "ROMERO COYLE, GEORGINA",
+      "FERNÁNDEZ SANCHEZ, ARON",
+      "SOLER MARTÍNEZ, JORDI",
+      "ZAGORODNIUK, MILA"
+     ],
+     "tiempo": "03:02:40",
+     "segundos": 182.4,
+     "estado": "OK",
+     "puntos": 14
+    },
+    {
+     "puesto": 5,
+     "club": "Club Natación SOS Bétera",
+     "equipo": "alevín",
+     "integrantes": [
+      "SARABIA ARIZA, MIRIAM",
+      "ELIETT ESTRADA, FLAVIA NICOLE",
+      "RAMOS SANCHEZ, HECTOR",
+      "VAZQUEZ CARRILLO, RODRIGO"
+     ],
+     "tiempo": "03:09:87",
+     "segundos": 189.87,
+     "estado": "OK",
+     "puntos": 13
+    }
+   ],
+   "hora": "11:49",
+   "series": [
+    {
+     "serie": 1,
+     "calle": 1,
+     "club": "Club Deportivo Natación Aldaia",
+     "equipo": "alevín - X",
+     "marca": "02:47:62",
+     "marca_seg": 167.62,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 1,
+     "calle": 2,
+     "club": "Club Natación SOS Bétera",
+     "equipo": "alevín - X",
+     "marca": "02:36:94",
+     "marca_seg": 156.94,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 1,
+     "calle": 3,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "equipo": "alevín - X",
+     "marca": "02:34:31",
+     "marca_seg": 154.31,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 1,
+     "calle": 4,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "equipo": "alevín - X",
+     "marca": "02:35:52",
+     "marca_seg": 155.52,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 1,
+     "calle": 5,
+     "club": "Club Natación Top Ten Alicante",
+     "equipo": "alevín - X",
+     "marca": "02:41:24",
+     "marca_seg": 161.24,
+     "marca_piscina": "25E"
+    }
+   ]
+  },
+  {
+   "num": 23,
+   "nombre": "4x50 m. relevo socorrista mixto benjamín mixta",
+   "categoria": "benjamín",
+   "sexo": "X",
+   "relevo": true,
+   "resultados": [
+    {
+     "puesto": 1,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "equipo": "benjamín",
+     "integrantes": [
+      "AGUILERA GUTIÉRREZ, LAIA",
+      "GARCÍA VERDET, IVETTE",
+      "PASTOR HERRADOR, ZENIT",
+      "ALCARAZ LOZANO, LEO"
+     ],
+     "tiempo": "04:04:96",
+     "segundos": 244.96,
+     "estado": "OK",
+     "puntos": 20
+    }
+   ],
+   "hora": "11:54",
+   "series": [
+    {
+     "serie": 1,
+     "calle": 3,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "equipo": "benjamín - X",
+     "marca": "03:17:11",
+     "marca_seg": 197.11,
+     "marca_piscina": "25M"
+    }
+   ]
+  }
+ ],
+ "dorsales": [
+  {
+   "dorsal": 1,
+   "nombre": "ALMONACID MATA, ALMA",
+   "anio": 2016,
+   "club": "Club Deportivo Sirenas de Catarroja",
+   "id": "ALMONACID MATA, ALMA|2016"
+  },
+  {
+   "dorsal": 2,
+   "nombre": "URBANO ROBLEDO, GADEA",
+   "anio": 2016,
+   "club": "Club Deportivo Sirenas de Catarroja",
+   "id": "URBANO ROBLEDO, GADEA|2016"
+  },
+  {
+   "dorsal": 3,
+   "nombre": "CARRASQUER RÓDENAS, JULIO",
+   "anio": 2016,
+   "club": "Club Deportivo Sirenas de Catarroja",
+   "id": "CARRASQUER RODENAS, JULIO|2016"
+  },
+  {
+   "dorsal": 4,
+   "nombre": "REQUENA ROMEU, TELMA",
+   "anio": 2016,
+   "club": "Club Deportivo Sirenas de Catarroja",
+   "id": "REQUENA ROMEU, TELMA|2016"
+  },
+  {
+   "dorsal": 5,
+   "nombre": "GARCÍA MARTÍNEZ, ANDREU",
+   "anio": 2017,
+   "club": "Club Deportivo Sirenas de Catarroja",
+   "id": "GARCIA MARTINEZ, ANDREU|2017"
+  },
+  {
+   "dorsal": 6,
+   "nombre": "LIMONGE GARCÍA, NEIZAN",
+   "anio": 2017,
+   "club": "Club Deportivo Sirenas de Catarroja",
+   "id": "LIMONGE GARCIA, NEIZAN|2017"
+  },
+  {
+   "dorsal": 7,
+   "nombre": "VALDUEZA BORREGUERO, YAIZA",
+   "anio": 2017,
+   "club": "Club Deportivo Sirenas de Catarroja",
+   "id": "VALDUEZA BORREGUERO, YAIZA|2017"
+  },
+  {
+   "dorsal": 8,
+   "nombre": "VAQUERA VILA, JÚLIA",
+   "anio": 2017,
+   "club": "Club Deportivo Sirenas de Catarroja",
+   "id": "VAQUERA VILA, JULIA|2017"
+  },
+  {
+   "dorsal": 9,
+   "nombre": "HERVÁS CASTILLO, CAYETANA",
+   "anio": 2017,
+   "club": "Club Deportivo Sirenas de Catarroja",
+   "id": "HERVAS CASTILLO, CAYETANA|2017"
+  },
+  {
+   "dorsal": 10,
+   "nombre": "PLASENCIA MONROY, DORIAN MANUEL",
+   "anio": 2017,
+   "club": "Club Deportivo Sirenas de Catarroja",
+   "id": "PLASENCIA MONROY, DORIAN MANUEL|2017"
+  },
+  {
+   "dorsal": 11,
+   "nombre": "PASTOR HERRADOR, ZENIT",
+   "anio": 2018,
+   "club": "Club Deportivo Sirenas de Catarroja",
+   "id": "PASTOR HERRADOR, ZENIT|2018"
+  },
+  {
+   "dorsal": 12,
+   "nombre": "GARCIA VERDET, HUGO",
+   "anio": 2017,
+   "club": "Club Deportivo Sirenas de Catarroja",
+   "id": "GARCIA VERDET, HUGO|2017"
+  },
+  {
+   "dorsal": 13,
+   "nombre": "MOLINA VILA, MARC",
+   "anio": 2016,
+   "club": "Club Deportivo Sirenas de Catarroja",
+   "id": "MOLINA VILA, MARC|2016"
+  },
+  {
+   "dorsal": 14,
+   "nombre": "HUERTAS PINILLA, ANGEL",
+   "anio": 2017,
+   "club": "Club Deportivo Sirenas de Catarroja",
+   "id": "HUERTAS PINILLA, ANGEL|2017"
+  },
+  {
+   "dorsal": 15,
+   "nombre": "GRANCHA ESCRIBANO, ANA",
+   "anio": 2017,
+   "club": "Club Deportivo Sirenas de Catarroja",
+   "id": "GRANCHA ESCRIBANO, ANA|2017"
+  },
+  {
+   "dorsal": 16,
+   "nombre": "AGUILERA GUTIÉRREZ, LAIA",
+   "anio": 2018,
+   "club": "Club Deportivo Sirenas de Catarroja",
+   "id": "AGUILERA GUTIERREZ, LAIA|2018"
+  },
+  {
+   "dorsal": 17,
+   "nombre": "GIL ROSALEÑ, LLUÍS",
+   "anio": 2017,
+   "club": "Club Deportivo Sirenas de Catarroja",
+   "id": "GIL ROSALEN, LLUIS|2017"
+  },
+  {
+   "dorsal": 18,
+   "nombre": "PINEDA NIETO, EDGAR",
+   "anio": 2017,
+   "club": "Club Deportivo Sirenas de Catarroja",
+   "id": "PINEDA NIETO, EDGAR|2017"
+  },
+  {
+   "dorsal": 19,
+   "nombre": "MENDOZA MORALES, KATE",
+   "anio": 2017,
+   "club": "Club Deportivo Sirenas de Catarroja",
+   "id": "MENDOZA MORALES, KATE|2017"
+  },
+  {
+   "dorsal": 20,
+   "nombre": "MINAYA AGUADO, INÉS",
+   "anio": 2017,
+   "club": "Club Deportivo Sirenas de Catarroja",
+   "id": "MINAYA AGUADO, INES|2017"
+  },
+  {
+   "dorsal": 21,
+   "nombre": "BENEDITO GABARRI, IZAN",
+   "anio": 2017,
+   "club": "Club Deportivo Sirenas de Catarroja",
+   "id": "BENEDITO GABARRI, IZAN|2017"
+  },
+  {
+   "dorsal": 22,
+   "nombre": "GONZÁLEZ COLMÁN, CHLOE",
+   "anio": 2017,
+   "club": "Club Deportivo Sirenas de Catarroja",
+   "id": "GONZALEZ COLMAN, CHLOE|2017"
+  },
+  {
+   "dorsal": 23,
+   "nombre": "ALCARAZ LOZANO, LEO",
+   "anio": 2018,
+   "club": "Club Deportivo Sirenas de Catarroja",
+   "id": "ALCARAZ LOZANO, LEO|2018"
+  },
+  {
+   "dorsal": 24,
+   "nombre": "BRAVO RODRIGUEZ, MARTINA",
+   "anio": 2018,
+   "club": "Club Deportivo Sirenas de Catarroja",
+   "id": "BRAVO RODRIGUEZ, MARTINA|2018"
+  },
+  {
+   "dorsal": 25,
+   "nombre": "GARCÍA VERDET, IVETTE",
+   "anio": 2018,
+   "club": "Club Deportivo Sirenas de Catarroja",
+   "id": "GARCIA VERDET, IVETTE|2018"
+  },
+  {
+   "dorsal": 26,
+   "nombre": "GIL GONZÁLEZ, ARTURO",
+   "anio": 2016,
+   "club": "Club Deportivo Sirenas de Catarroja",
+   "id": "GIL GONZALEZ, ARTURO|2016"
+  },
+  {
+   "dorsal": 27,
+   "nombre": "BRAVO RODRIGUEZ, GALA",
+   "anio": 2016,
+   "club": "Club Deportivo Sirenas de Catarroja",
+   "id": "BRAVO RODRIGUEZ, GALA|2016"
+  },
+  {
+   "dorsal": 28,
+   "nombre": "SARABIA ARIZA, MIRIAM",
+   "anio": 2016,
+   "club": "Club Natación SOS Bétera",
+   "id": "SARABIA ARIZA, MIRIAM|2016"
+  },
+  {
+   "dorsal": 29,
+   "nombre": "VAZQUEZ CARRILLO, RODRIGO",
+   "anio": 2017,
+   "club": "Club Natación SOS Bétera",
+   "id": "VAZQUEZ CARRILLO, RODRIGO|2017"
+  },
+  {
+   "dorsal": 30,
+   "nombre": "BRAVO RUIZ, LOLA",
+   "anio": 2017,
+   "club": "Club Natación SOS Bétera",
+   "id": "BRAVO RUIZ, LOLA|2017"
+  },
+  {
+   "dorsal": 31,
+   "nombre": "SARABIA ARIZA, RUTH",
+   "anio": 2017,
+   "club": "Club Natación SOS Bétera",
+   "id": "SARABIA ARIZA, RUTH|2017"
+  },
+  {
+   "dorsal": 32,
+   "nombre": "ROMERO PONS, SARA",
+   "anio": 2017,
+   "club": "Club Natación SOS Bétera",
+   "id": "ROMERO PONS, SARA|2017"
+  },
+  {
+   "dorsal": 33,
+   "nombre": "ABELLAN GIL, MIA",
+   "anio": 2017,
+   "club": "Club Natación SOS Bétera",
+   "id": "ABELLAN GIL, MIA|2017"
+  },
+  {
+   "dorsal": 34,
+   "nombre": "CERVERA ROMERO, ALICIA",
+   "anio": 2016,
+   "club": "Club Natación SOS Bétera",
+   "id": "CERVERA ROMERO, ALICIA|2016"
+  },
+  {
+   "dorsal": 35,
+   "nombre": "ELIETT ESTRADA, FLAVIA NICOLE",
+   "anio": 2016,
+   "club": "Club Natación SOS Bétera",
+   "id": "ELIETT ESTRADA, FLAVIA NICOLE|2016"
+  },
+  {
+   "dorsal": 36,
+   "nombre": "PARDO CASANY, MARTA",
+   "anio": 2016,
+   "club": "Club Natación SOS Bétera",
+   "id": "PARDO CASANY, MARTA|2016"
+  },
+  {
+   "dorsal": 37,
+   "nombre": "FUENTES TABERO, AARÓN",
+   "anio": 2018,
+   "club": "Club Natación SOS Bétera",
+   "id": "FUENTES TABERO, AARON|2018"
+  },
+  {
+   "dorsal": 38,
+   "nombre": "BENEYTO PONS, RODRIGO",
+   "anio": 2018,
+   "club": "Club Natación SOS Bétera",
+   "id": "BENEYTO PONS, RODRIGO|2018"
+  },
+  {
+   "dorsal": 39,
+   "nombre": "MARÍ AZNAR, LUCAS",
+   "anio": 2018,
+   "club": "Club Natación SOS Bétera",
+   "id": "MARI AZNAR, LUCAS|2018"
+  },
+  {
+   "dorsal": 40,
+   "nombre": "CASTELLANOS DAPENA, RAQUEL",
+   "anio": 2019,
+   "club": "Club Natación SOS Bétera",
+   "id": "CASTELLANOS DAPENA, RAQUEL|2019"
+  },
+  {
+   "dorsal": 41,
+   "nombre": "RAMOS SANCHEZ, HECTOR",
+   "anio": 2016,
+   "club": "Club Natación SOS Bétera",
+   "id": "RAMOS SANCHEZ, HECTOR|2016"
+  },
+  {
+   "dorsal": 42,
+   "nombre": "BLANCO SZASZ, DYLAN ENZO",
+   "anio": 2018,
+   "club": "Club Natación SOS Bétera",
+   "id": "BLANCO SZASZ, DYLAN ENZO|2018"
+  },
+  {
+   "dorsal": 43,
+   "nombre": "FERNÁNDEZ SANCHEZ, ARON",
+   "anio": 2016,
+   "club": "Club Deportivo Neptuno Benidorm",
+   "id": "FERNANDEZ SANCHEZ, ARON|2016"
+  },
+  {
+   "dorsal": 44,
+   "nombre": "SENCHENKO, ALEXEY",
+   "anio": 2017,
+   "club": "Club Deportivo Neptuno Benidorm",
+   "id": "SENCHENKO, ALEXEY|2017"
+  },
+  {
+   "dorsal": 45,
+   "nombre": "CONTRERAS HORTA, ISRAEL",
+   "anio": 2016,
+   "club": "Club Deportivo Neptuno Benidorm",
+   "id": "CONTRERAS HORTA, ISRAEL|2016"
+  },
+  {
+   "dorsal": 46,
+   "nombre": "SHAMSHYN, KYRYLL",
+   "anio": 2017,
+   "club": "Club Deportivo Neptuno Benidorm",
+   "id": "SHAMSHYN, KYRYLL|2017"
+  },
+  {
+   "dorsal": 47,
+   "nombre": "SOLER MARTÍNEZ, JORDI",
+   "anio": 2016,
+   "club": "Club Deportivo Neptuno Benidorm",
+   "id": "SOLER MARTINEZ, JORDI|2016"
+  },
+  {
+   "dorsal": 48,
+   "nombre": "ROMERO COYLE, GEORGINA",
+   "anio": 2017,
+   "club": "Club Deportivo Neptuno Benidorm",
+   "id": "ROMERO COYLE, GEORGINA|2017"
+  },
+  {
+   "dorsal": 49,
+   "nombre": "BENEDICTO BONET, MARTI",
+   "anio": 2017,
+   "club": "Club Deportivo Neptuno Benidorm",
+   "id": "BENEDICTO BONET, MARTI|2017"
+  },
+  {
+   "dorsal": 50,
+   "nombre": "LEÓN ALBIÑANA, JESUS",
+   "anio": 2017,
+   "club": "Club Deportivo Neptuno Benidorm",
+   "id": "LEON ALBINANA, JESUS|2017"
+  },
+  {
+   "dorsal": 51,
+   "nombre": "BADICA, ALEXEI",
+   "anio": 2016,
+   "club": "Club Deportivo Neptuno Benidorm",
+   "id": "BADICA, ALEXEI|2016"
+  },
+  {
+   "dorsal": 52,
+   "nombre": "VARÓN URUEÑA, SANTIAGO",
+   "anio": 2016,
+   "club": "Club Deportivo Neptuno Benidorm",
+   "id": "VARON URUENA, SANTIAGO|2016"
+  },
+  {
+   "dorsal": 53,
+   "nombre": "ZAGORODNIUK, MILA",
+   "anio": 2017,
+   "club": "Club Deportivo Neptuno Benidorm",
+   "id": "ZAGORODNIUK, MILA|2017"
+  },
+  {
+   "dorsal": 54,
+   "nombre": "CABALLER BENLLOCH, AITANA",
+   "anio": 2016,
+   "club": "Salvament i Natació Rafelbunyol",
+   "id": "CABALLER BENLLOCH, AITANA|2016"
+  },
+  {
+   "dorsal": 55,
+   "nombre": "ABELLA LOPEZ, AINHOA",
+   "anio": 2016,
+   "club": "Salvament i Natació Rafelbunyol",
+   "id": "ABELLA LOPEZ, AINHOA|2016"
+  },
+  {
+   "dorsal": 56,
+   "nombre": "RUIZ CASTELLS, HELENA",
+   "anio": 2016,
+   "club": "Salvament i Natació Rafelbunyol",
+   "id": "RUIZ CASTELLS, HELENA|2016"
+  },
+  {
+   "dorsal": 59,
+   "nombre": "RAZVIN RASTETSKI, VIKTOR",
+   "anio": 2019,
+   "club": "Salvament i Natació Rafelbunyol",
+   "id": "RAZVIN RASTETSKI, VIKTOR|2019"
+  },
+  {
+   "dorsal": 60,
+   "nombre": "MORILLA ALAPONT, XAVI",
+   "anio": 2016,
+   "club": "Club Salvamento y Natación Silla",
+   "id": "MORILLA ALAPONT, XAVI|2016"
+  },
+  {
+   "dorsal": 61,
+   "nombre": "JOVER ACEBES, JUAN CARLOS",
+   "anio": 2016,
+   "club": "Club Salvamento y Natación Silla",
+   "id": "JOVER ACEBES, JUAN CARLOS|2016"
+  },
+  {
+   "dorsal": 62,
+   "nombre": "LUNA GOMEZ, JUANFRAN",
+   "anio": 2016,
+   "club": "Club Salvamento y Natación Silla",
+   "id": "LUNA GOMEZ, JUANFRAN|2016"
+  },
+  {
+   "dorsal": 63,
+   "nombre": "SOTO GARCÍA, EMMA",
+   "anio": 2016,
+   "club": "Club Salvamento y Natación Silla",
+   "id": "SOTO GARCIA, EMMA|2016"
+  },
+  {
+   "dorsal": 64,
+   "nombre": "JOVER ACEBES, PEDRO",
+   "anio": 2017,
+   "club": "Club Salvamento y Natación Silla",
+   "id": "JOVER ACEBES, PEDRO|2017"
+  },
+  {
+   "dorsal": 65,
+   "nombre": "ALCARRIA LÓPEZ, MIKEL",
+   "anio": 2017,
+   "club": "Club Deportivo Natación Aldaia",
+   "id": "ALCARRIA LOPEZ, MIKEL|2017"
+  },
+  {
+   "dorsal": 66,
+   "nombre": "REDONDO ROSALENY, LEO",
+   "anio": 2016,
+   "club": "Club Deportivo Natación Aldaia",
+   "id": "REDONDO ROSALENY, LEO|2016"
+  },
+  {
+   "dorsal": 67,
+   "nombre": "SOTOS CUQUERELLA, SAUL",
+   "anio": 2017,
+   "club": "Club Deportivo Natación Aldaia",
+   "id": "SOTOS CUQUERELLA, SAUL|2017"
+  },
+  {
+   "dorsal": 68,
+   "nombre": "FRESNEDA BERBEGAL, MIA",
+   "anio": 2017,
+   "club": "Club Deportivo Natación Aldaia",
+   "id": "FRESNEDA BERBEGAL, MIA|2017"
+  },
+  {
+   "dorsal": 69,
+   "nombre": "BUENDÍA RODRIGUEZ, JOSE",
+   "anio": 2017,
+   "club": "Club Deportivo Natación Aldaia",
+   "id": "BUENDIA RODRIGUEZ, JOSE|2017"
+  },
+  {
+   "dorsal": 70,
+   "nombre": "GARCIA SANTOS, LUCIA",
+   "anio": 2017,
+   "club": "Club Deportivo Natación Aldaia",
+   "id": "GARCIA SANTOS, LUCIA|2017"
+  },
+  {
+   "dorsal": 71,
+   "nombre": "GARCÍA RAMOS, ADRIANA",
+   "anio": 2016,
+   "club": "Club Deportivo Natación Aldaia",
+   "id": "GARCIA RAMOS, ADRIANA|2016"
+  },
+  {
+   "dorsal": 72,
+   "nombre": "ANCELLE, ORNELLA",
+   "anio": 2017,
+   "club": "Club Deportivo Natación Aldaia",
+   "id": "ANCELLE, ORNELLA|2017"
+  },
+  {
+   "dorsal": 73,
+   "nombre": "PRATS MARTINEZ, ELENA",
+   "anio": 2016,
+   "club": "Club Natación Top Ten Alicante",
+   "id": "PRATS MARTINEZ, ELENA|2016"
+  },
+  {
+   "dorsal": 74,
+   "nombre": "BOX OLMEDO, MARTINA",
+   "anio": 2016,
+   "club": "Club Natación Top Ten Alicante",
+   "id": "BOX OLMEDO, MARTINA|2016"
+  },
+  {
+   "dorsal": 75,
+   "nombre": "MONTES MAÑOGIL, CARLOS",
+   "anio": 2017,
+   "club": "Club Natación Top Ten Alicante",
+   "id": "MONTES MANOGIL, CARLOS|2017"
+  },
+  {
+   "dorsal": 76,
+   "nombre": "SANCHEZ SANTOS, OLIVER",
+   "anio": 2016,
+   "club": "Club Natación Top Ten Alicante",
+   "id": "SANCHEZ SANTOS, OLIVER|2016"
+  },
+  {
+   "dorsal": 77,
+   "nombre": "DIEZ IBAÑEZ, ADRIANA",
+   "anio": 2017,
+   "club": "Club Natación Top Ten Alicante",
+   "id": "DIEZ IBANEZ, ADRIANA|2017"
+  },
+  {
+   "dorsal": 78,
+   "nombre": "PASTOR IONANOV, LUCAS",
+   "anio": 2017,
+   "club": "Club Natación Top Ten Alicante",
+   "id": "PASTOR IONANOV, LUCAS|2017"
+  },
+  {
+   "dorsal": 79,
+   "nombre": "ENCARNACION NAVARRO, ALBA",
+   "anio": 2016,
+   "club": "Club Natación Top Ten Alicante",
+   "id": "ENCARNACION NAVARRO, ALBA|2016"
+  },
+  {
+   "dorsal": 81,
+   "nombre": "CARTAGENA BUSQUIEL, LUCIA",
+   "anio": 2017,
+   "club": "Club Natación Top Ten Alicante",
+   "id": "CARTAGENA BUSQUIEL, LUCIA|2017"
+  },
+  {
+   "dorsal": 82,
+   "nombre": "MILLAN LOPEZ, LAURA",
+   "anio": 2018,
+   "club": "Club Natación Top Ten Alicante",
+   "id": "MILLAN LOPEZ, LAURA|2018"
+  },
+  {
+   "dorsal": 83,
+   "nombre": "MARTINEZ PEREZ, DANIELA",
+   "anio": 2017,
+   "club": "Club Natación Top Ten Alicante",
+   "id": "MARTINEZ PEREZ, DANIELA|2017"
+  },
+  {
+   "dorsal": 84,
+   "nombre": "CARINGELLA ACOSTA, MARCO",
+   "anio": 2017,
+   "club": "Club Natación Top Ten Alicante",
+   "id": "CARINGELLA ACOSTA, MARCO|2017"
+  },
+  {
+   "dorsal": 85,
+   "nombre": "PENADÈS ESPINOSA, DAVID",
+   "anio": 2017,
+   "club": "Club Natación Top Ten Alicante",
+   "id": "PENADES ESPINOSA, DAVID|2017"
+  },
+  {
+   "dorsal": 86,
+   "nombre": "ENCARNACIÒN NAVARRO, VERA",
+   "anio": 2019,
+   "club": "Club Natación Top Ten Alicante",
+   "id": "ENCARNACION NAVARRO, VERA|2019"
+  },
+  {
+   "dorsal": 87,
+   "nombre": "VERA VAILLANT, MAEL",
+   "anio": 2016,
+   "club": "Club Leucante",
+   "id": "VERA VAILLANT, MAEL|2016"
+  },
+  {
+   "dorsal": 88,
+   "nombre": "YOUSEF PÉREZ, JADE",
+   "anio": 2018,
+   "club": "Club Leucante",
+   "id": "YOUSEF PEREZ, JADE|2018"
+  },
+  {
+   "dorsal": 89,
+   "nombre": "ANTÓN IVORRA, NEREA",
+   "anio": 2018,
+   "club": "Club Leucante",
+   "id": "ANTON IVORRA, NEREA|2018"
+  }
+ ]
+}
