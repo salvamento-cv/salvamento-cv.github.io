@@ -9,6 +9,7 @@ const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const norm = s => String(s).normalize('NFD').replace(/[̀-ͯ]/g,'').toUpperCase().replace(/\s*,\s*/g,', ').replace(/\s+/g,' ').trim();
 const fmt = s => { if(s==null) return '—'; const m=Math.floor(s/60), r=(s-m*60).toFixed(2); return m ? `${m}:${r.padStart(5,'0').replace('.',',')}` : r.replace('.',','); };
+const tH = s => fmt(s).replace(/,(\d\d)$/,'<small class="dec">,$1</small>');
 const dif = d => (d<0?'−':'+') + Math.abs(d).toFixed(2).replace('.',',');
 const cap = s => s.toLowerCase().replace(/(^|[\s\-'])(\p{L})/gu,(m,a,b)=>a+b.toUpperCase());
 const person = n => { const [ap,no=''] = n.split(','); return {nombre:cap(no.trim()), apellidos:cap(ap.trim()), full:`${cap(no.trim())} ${cap(ap.trim())}`.trim()}; };
@@ -62,10 +63,17 @@ const I = {
   club:'<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 19c.8-3.2 3.1-5 6-5s5.2 1.8 6 5"/><circle cx="17" cy="9" r="2.6"/><path d="M16.5 14.2c2.4.2 4 1.8 4.5 4.3"/></svg>',
   trophy:'<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M8.5 20h7M10 17h4v3h-4z"/></svg>',
   gear:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1" stroke-linecap="round"/></svg>',
+  mail:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5.5" width="18" height="13" rx="3"/><path d="m4 7.5 8 6 8-6"/></svg>',
+  info:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5M12 7.6v.1"/></svg>',
+  shield:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><path d="M12 3 5 6v5.5c0 4.3 3 7.7 7 9.5 4-1.8 7-5.2 7-9.5V6z"/><path d="M9.5 12l1.8 1.8 3.4-3.6" stroke-linecap="round"/></svg>',
+  folder:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><path d="M3.5 7a2 2 0 0 1 2-2h4l2 2.5h7a2 2 0 0 1 2 2V17a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2z"/></svg>',
+  sun:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M5.6 18.4 7 17M17 7l1.4-1.4"/></svg>',
+  arrow:'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15M13 6l6 6-6 6"/></svg>',
+  pulse:'<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l2.5-6 4 12 2.5-6H21"/></svg>',
   ext:'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>'
 };
 const poster = (e, cls='thumb') => `<div class="${cls} ph"><span>${d8(e.inicio).getDate()}</span><small>${MES[d8(e.inicio).getMonth()]}</small>${e.cartel?`<img src="${esc(e.cartel)}" alt="" loading="lazy">`:''}</div>`;
-const timeCell = r => { if(!r) return ''; const t = r.tiempo ? `<span class="time">${fmt(r.segundos)}</span>` : `<span class="state">${esc(r.estado)}</span>`;
+const timeCell = r => { if(!r) return ''; const t = r.tiempo ? `<span class="time">${tH(r.segundos)}</span>` : `<span class="state">${esc(r.estado)}</span>`;
   return `<span class="tc">${t}${r.puntos?`<span class="pts">${r.puntos} ${r.puntos===1?'pt':'pts'}</span>`:''}</span>`; };
 const posCell = r => `<span class="pos ${r?.estado==='OK'&&r.puesto<=3?'p'+r.puesto:''}">${r?.estado==='OK'?r.puesto:''}</span>`;
 
@@ -214,28 +222,61 @@ function cardEvo(g, abierta){
 function vHome(){
   const prox = CAL.filter(e=>d8(e.fin)>=HOY).reverse();
   const pasadas = CAL.filter(e=>d8(e.fin)<HOY);
-  let h = `<button class="gear" id="gear" aria-label="Apariencia">${I.gear}</button><h1 class="lt" data-title="Competiciones">Competiciones<small>Salvamento y socorrismo en la Comunitat Valenciana</small></h1>
-    <p class="notice">App no oficial. Ordena la información que publica la FSSCV en <a href="https://fsscv.es/proximas-competiciones/" target="_blank" rel="noopener">fsscv.es</a>; si algo no cuadra, manda el documento oficial.</p>
-    <h2 class="sec" style="margin-top:8px">Próximas competiciones</h2>`;
+  const miClub = S.follows.map(id=>A.get(id)).find(Boolean)?.club;
+  let h = `<div class="topbar"><span class="pill">${I.pulse}Salvamento CV</span><a class="rbtn" href="#/ajustes" aria-label="Ajustes">${I.gear}</a></div>
+    <h1 class="lt" data-title="Competiciones">Competiciones<small>Salvamento y socorrismo en la Comunitat Valenciana</small></h1>`;
   if(!prox.length){
-    h += `<p class="hint">La federación aún no ha publicado la próxima competición. Aparecerá aquí en cuanto la suba.</p>`;
+    h += `<div class="card soft"><b>Sin próximas competiciones</b><p class="hint" style="margin:4px 0 0">La federación aún no ha publicado la siguiente. Aparecerá aquí en cuanto la suba.</p></div>`;
   } else {
     const e = prox[0], dias = Math.round((d8(e.inicio)-HOY)/864e5);
     const cuando = dias<=0 ? 'Hoy' : dias===1 ? 'Mañana' : `Dentro de ${dias} días`;
-    h += `<a class="hero" href="#/c/${e.id}">${poster(e,'')}
+    const c = compOf(e.id), vivo = c && enDirecto(c);
+    h += `<a class="hero" href="#/c/${e.id}">${poster(e,'')}<span class="tag ${vivo?'live':''}">${vivo?'En directo':'Próxima'}</span>
       <div class="glass"><div class="when">${cuando}, ${fecha(e,true)}${e.horario?`, ${esc(e.horario)}`:''}</div>
       <div class="ttl">${esc(e.titulo)}</div><div class="where">${esc([e.categorias,e.lugar].filter(Boolean).join('. ')) || 'Detalles en la web de la federación'}</div>
-      ${e.docs&&Object.keys(e.docs).length?`<div style="margin-top:10px"><span class="badge live">${Object.keys(e.docs).join(', ')} publicados</span></div>`:''}</div></a>`;
-    if(prox.length>1) h += `<div style="margin-top:12px">${list(prox.slice(1))}</div>`;
+      ${e.docs&&Object.keys(e.docs).length?`<div style="margin-top:10px"><span class="badge glassb">${Object.keys(e.docs).join(', ')} publicados</span></div>`:''}</div></a>`;
+    if(prox.length>1) h += `<div class="carr" aria-label="Más próximas competiciones">${prox.slice(1).map(e=>`<a class="ccard" href="#/c/${e.id}">${e.docs&&Object.keys(e.docs).length?'<span class="tag">Documentos</span>':''}${poster(e)}
+      <div class="main"><div class="dateb">${fecha(e)}</div><div class="t">${esc(e.titulo)}</div><div class="s">${esc(e.lugar||'')}</div></div></a>`).join('')}</div>`;
   }
+  const acc = [
+    ['#celebradas', I.trophy, 'Resultados'],
+    [miClub ? `#/club/${encodeURIComponent(miClub)}` : '#/clubes', I.club, miClub ? 'Mi club' : 'Clubes'],
+    ['#/siguiendo', I.star, 'Siguiendo'],
+    ['#/ajustes', I.gear, 'Ajustes'],
+  ];
+  h += `<nav class="acc" aria-label="Accesos">${acc.map(([href,ic,l])=>`<a href="${href}" ${href==='#celebradas'?'data-ancla="celebradas"':''}><span class="ico">${ic}</span>${l}</a>`).join('')}</nav>`;
   const temporadas = [...new Set(pasadas.map(e=>e.temporada||''))];
-  if(pasadas.length) h += `<h2 class="sec">Ya celebradas</h2>`;
+  if(pasadas.length) h += `<h2 class="sec" id="celebradas">Ya celebradas</h2>`;
   temporadas.forEach(t => {
     const es = pasadas.filter(e=>(e.temporada||'')===t);
     if(es.length) h += `<div class="subsec">${t?`Temporada ${t}`:'Otras'}</div>` + list(es);
   });
   return h;
 }
+
+// ---------- ajustes ----------
+const CONTACTO = '';   // dirección del buzón de sugerencias; vacía = aún sin configurar
+const fila = (ic, t, s, attrs) => `<${attrs.startsWith('href')?'a':'button'} class="cell bt srow" ${attrs}><span class="sico">${ic}</span><div class="main"><div class="t">${t}</div>${s?`<div class="s">${s}</div>`:''}</div><span class="arr">${I.arrow}</span></${attrs.startsWith('href')?'a':'button'}>`;
+function vAjustes(){
+  const t = store.get('tema','light');
+  const correo = asunto => CONTACTO ? `href="mailto:${CONTACTO}?subject=${encodeURIComponent(asunto)}"` : 'data-pronto="1"';
+  return `<h1 class="lt" data-title="Ajustes">Ajustes</h1>
+    <div class="group" style="padding:14px 16px 4px"><div class="cell" style="padding:0;min-height:0"><span class="sico">${I.sun}</span><div class="main"><div class="t">Apariencia</div></div></div>
+      <div class="seg" role="group" aria-label="Apariencia" style="margin:12px 0 12px">${[['light','Claro'],['dark','Oscuro'],['auto','Como el móvil']].map(([k,l])=>`<button data-tema="${k}" aria-pressed="${t===k}">${l}</button>`).join('')}</div></div>
+    <h2 class="gtitle">Información y contacto</h2>
+    <div class="group">
+      ${fila(I.mail,'Buzón de sugerencias','Cuéntanos qué mejorarías', correo('Sugerencia para Salvamento CV'))}
+      ${fila(I.info,'Sobre esta app','Qué es y de dónde salen los datos','data-sobre="1"')}
+      ${fila(I.ext,'Web de la federación','fsscv.es','href="https://fsscv.es/proximas-competiciones/" target="_blank" rel="noopener"')}
+    </div>
+    <h2 class="gtitle">Privacidad</h2>
+    <div class="group">
+      ${fila(I.shield,'Pedir que se retire un dato','Lo quitamos sin preguntas', correo('Retirar un dato de Salvamento CV'))}
+      ${fila(I.folder,'Aviso legal','App no oficial','data-legal="1"')}
+    </div>
+    <p class="foot" style="margin-top:22px">Salvamento CV. ${D.competiciones.length} competiciones con resultados.</p>`;
+}
+function hojaTexto(titulo, html){ $('#sheetBody').innerHTML = `<h2>${titulo}</h2>${html}`; document.body.classList.add('open'); }
 function list(es){
   return `<div class="group">` + es.map(e=>`<a class="cell indent" href="#/c/${e.id}">${poster(e)}
     <div class="main"><div class="dateb">${fecha(e)}</div><div class="t wrap">${esc(e.titulo)}</div><div class="s">${esc([e.categorias,e.lugar].filter(Boolean).join('. '))}</div>
@@ -320,7 +361,7 @@ function vDoc(cid, kind){
       h += `<h2 class="sec" style="font-size:17px;margin-top:24px"><span class="hora" style="width:auto;margin-right:6px">${p.hora||''}</span>${esc(pretty(p))}<span style="display:block;font:400 14px var(--font);color:var(--label2);margin-top:2px">${esc(subPrueba(p))}</span></h2>`;
       series.forEach(n => {
         h += `<div class="subsec">Serie ${n}</div><div class="group">` + p.series.filter(s=>s.serie===n).sort((a,b)=>a.calle-b.calle).map(s=>{
-          const inner = `<span class="calle">${s.calle}</span><div class="main"><div class="t">${esc(s.nombre?person(s.nombre).full:s.club)}</div><div class="s">${esc(s.nombre?s.club:'Equipo '+(s.equipo||''))}</div></div>${s.marca?`<span class="time" style="font-size:16px;color:var(--label2)">${fmt(s.marca_seg)}</span>`:''}`;
+          const inner = `<span class="calle">${s.calle}</span><div class="main"><div class="t">${esc(s.nombre?person(s.nombre).full:s.club)}</div><div class="s">${esc(s.nombre?s.club:'Equipo '+(s.equipo||''))}</div></div>${s.marca?`<span class="time" style="font-size:16px;color:var(--label2)">${tH(s.marca_seg)}</span>`:''}`;
           return s.id ? `<a class="cell ${isFollow(s.id)?'hl':''}" href="#/d/${encodeURIComponent(s.id)}">${inner}</a>` : `<div class="cell">${inner}</div>`;
         }).join('') + `</div>`;
       });
@@ -690,7 +731,7 @@ function vRanking(){
   if(!filas.length) return h + `<div class="empty"><b>Sin marcas todavía</b>Aparecerán cuando se carguen competiciones de esta categoría.</div>`;
   const comps = new Set(pool.map(x=>x.c.id)).size;
   h += `<p class="hint">${filas.length} deportistas. ${comps===1?'De momento solo hay una competición cargada.':`${comps} competiciones.`}</p><div class="group">` + filas.map((x,i)=>`<button class="cell bt ${isFollow(x.r.id)?'hl':''}" data-res="${x.c.id}|${x.p.num}|${esc(x.r.id)}">${posCell({estado:'OK',puesto:i+1})}
-    <div class="main"><div class="t">${esc(person(x.r.nombre).full)}</div><div class="s">${esc(x.r.club)}, ${esc(calOf(x.c.id).lugar)} ${fecha(calOf(x.c.id))}</div></div><span class="time">${fmt(x.r.segundos)}</span></button>`).join('') + `</div>`;
+    <div class="main"><div class="t">${esc(person(x.r.nombre).full)}</div><div class="s">${esc(x.r.club)}, ${esc(calOf(x.c.id).lugar)} ${fecha(calOf(x.c.id))}</div></div><span class="time">${tH(x.r.segundos)}</span></button>`).join('') + `</div>`;
   return h;
 }
 
@@ -770,7 +811,7 @@ function vClubHome(club){
   h += `<p class="hint">El mejor tiempo del club en cada prueba, por categoría.</p>`;
   orden.forEach(k => { const [cat,sx] = k.split('|');
     const porPrueba = {}; grupos[k].forEach(x => { const kk=`${base(x.p.nombre)}|${x.c.piscina}`; if(!porPrueba[kk] || x.r.segundos<porPrueba[kk].r.segundos) porPrueba[kk]=x; });
-    h += `<div class="subsec">${cap(cat)} ${sx}</div><div class="group">` + Object.values(porPrueba).map(x=>`<button class="cell bt ${isFollow(x.r.id)?'hl':''}" data-res="${x.c.id}|${x.p.num}|${esc(x.r.id)}"><div class="main"><div class="t wrap">${esc(base(x.p.nombre))}</div><div class="s">${esc(person(x.r.nombre).full)}, ${fecha(calOf(x.c.id))}</div></div><span class="time">${fmt(x.r.segundos)}</span></button>`).join('') + `</div>`;
+    h += `<div class="subsec">${cap(cat)} ${sx}</div><div class="group">` + Object.values(porPrueba).map(x=>`<button class="cell bt ${isFollow(x.r.id)?'hl':''}" data-res="${x.c.id}|${x.p.num}|${esc(x.r.id)}"><div class="main"><div class="t wrap">${esc(base(x.p.nombre))}</div><div class="s">${esc(person(x.r.nombre).full)}, ${fecha(calOf(x.c.id))}</div></div><span class="time">${tH(x.r.segundos)}</span></button>`).join('') + `</div>`;
   });
   return h;
 }
@@ -827,7 +868,7 @@ function vComparar(id1, id2){
   let ga=0, gb=0;
   h += `<div class="group">` + ks.map(k => { const x=A1[k].r.segundos, y=B1[k].r.segundos; if(x<y) ga++; else if(y<x) gb++;
     return `<div class="cell" style="display:block"><div class="s" style="margin-bottom:6px">${esc(k.split('|')[0])}, piscina de ${k.split('|')[1]} m</div>
-      <div class="cmprow"><span class="time ${x<=y?'win':''}">${fmt(x)}</span><span class="delta ${x<=y?'':'bad'}">${x===y?'=':dif(x-y)}</span><span class="time ${y<=x?'win':''}">${fmt(y)}</span></div></div>`; }).join('') + `</div>
+      <div class="cmprow"><span class="time ${x<=y?'win':''}">${tH(x)}</span><span class="delta ${x<=y?'':'bad'}">${x===y?'=':dif(x-y)}</span><span class="time ${y<=x?'win':''}">${tH(y)}</span></div></div>`; }).join('') + `</div>
     <p class="hint" style="margin-top:12px;text-align:center">Mejor tiempo de cada uno. ${esc(PA.nombre)} gana en ${ga} y ${esc(PB.nombre)} en ${gb}.</p>`;
   return h;
 }
@@ -846,6 +887,7 @@ function route(){
   else if(r==='clubes'){ html = vClubes(); tab='cl'; }
   else if(r==='club'){ html = vClubHome(x); back = 'history'; tab='cl'; }
   else if(r==='cmp'){ html = vComparar(x, y); back = 'history'; tab=null; }
+  else if(r==='ajustes'){ html = vAjustes(); back = 'history'; tab=null; }
   else if(r==='buscar'){ html = vBuscar(); tab='bus'; }
   else { html = vHome(); tab='home'; }
   const pg = $('#page');
@@ -934,6 +976,10 @@ document.addEventListener('click', e => {
     if(g){ const el = ev.closest('details'), id = el.id; el.outerHTML = cardEvo(g, true); animar(document.getElementById(id)); } return; }
   const tm = e.target.closest('[data-tema]'); if(tm){ setTema(tm.dataset.tema); return; }
   if(e.target.closest('#gear')){ openTema(); return; }
+  const an = e.target.closest('[data-ancla]'); if(an){ e.preventDefault(); document.getElementById(an.dataset.ancla)?.scrollIntoView({behavior:'smooth'}); return; }
+  if(e.target.closest('[data-pronto]')){ hojaTexto('Muy pronto', `<p class="hint">El buzón se está preparando. Mientras tanto, si conoces a quien mantiene la app, díselo directamente.</p>`); return; }
+  if(e.target.closest('[data-sobre]')){ hojaTexto('Sobre esta app', `<p>Salvamento CV ordena la información que publica la Federación de Salvamento y Socorrismo de la Comunitat Valenciana: circulares, dorsales, series y resultados.</p><p>Un programa revisa la web de la federación una vez al día y, los días de competición, cada 15 minutos. Solo lee los documentos públicos y siempre enlaza al original.</p><p class="hint">Si un dato no cuadra, manda el documento oficial: el que vale es el de la federación.</p>`); return; }
+  if(e.target.closest('[data-legal]')){ hojaTexto('Aviso legal', `<p>App no oficial, sin relación con la FSSCV ni con la RFESS. No usa logotipos de la federación.</p><p>Muestra solo datos que la federación ya publica, no los indexa en buscadores y retira cualquier dato a petición de la familia.</p><p>No pide datos personales ni pagos, no usa cookies y lo que sigues se guarda solo en tu móvil.</p>`); return; }
   const p = e.target.closest('[data-prueba]');
   if(p){ const [cid,num,club] = p.dataset.prueba.split('|'); openPrueba(cid,num,club); return; }
   const rs = e.target.closest('[data-res]');
