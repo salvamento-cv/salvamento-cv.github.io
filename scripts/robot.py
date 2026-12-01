@@ -298,6 +298,16 @@ def main():
             log["errores"].append({"url": url, "error": f"{type(ex).__name__}: {ex}"[:300]})
         guardar()
     guardar()
+    if modo == "diario":  # avisa si la federación sube otro calendario anual en PDF
+        try:
+            pag = bajar("https://fsscv.es/calendario-deportivo/")
+            pdfs = [html.unescape(u) for u in re.findall(r'href="([^"]+\.pdf)"', pag) if "calendario" in u.lower()]
+            prev_p = DATOS / "previstas.json"
+            actual = json.loads(prev_p.read_text(encoding="utf-8")).get("fuente") if prev_p.exists() else None
+            if pdfs and pdfs[0] != actual:
+                log["calendario_anual_nuevo"] = pdfs[0]
+        except Exception as ex:
+            log["errores"].append({"url": "calendario-deportivo", "error": f"{type(ex).__name__}: {ex}"[:300]})
     log["fin"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
     # el informe se guarda en la revisión diaria o cuando hay novedades, para no crear cambios cada 15 minutos
     if modo == "diario" or algo or log["errores"] or log["nuevas"]:

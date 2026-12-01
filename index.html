@@ -100,7 +100,7 @@ img{display:block}
 .ph{position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;font:700 22px/1 var(--round);color:var(--label2);background:var(--fill)}
 .ph small{font:600 12px var(--font);margin-top:3px;color:var(--accent)}
 .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top}
-.hero .ph{width:100%;height:100%;font-size:96px;color:rgba(255,255,255,.18);background:linear-gradient(160deg,#1f3a57,#0e1d2e)}
+.hero .ph{justify-content:flex-start;padding-top:16%;width:100%;height:100%;font-size:96px;color:rgba(255,255,255,.18);background:linear-gradient(160deg,#1f3a57,#0e1d2e)}
 .hero .ph small{font-size:22px;color:rgba(255,255,255,.35)}
 .chead .ph{font-size:56px;color:rgba(255,255,255,.4);background:rgba(255,255,255,.12)}
 .chead .ph small{font-size:16px;color:rgba(255,255,255,.6)}
@@ -308,6 +308,11 @@ img{display:block}
 .sico{width:28px;display:grid;place-items:center;color:var(--label);flex:none}
 .arr{color:var(--accent);display:grid;place-items:center}
 .dec{font-size:.72em;letter-spacing:0}
+.heros{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -16px;padding:2px 16px 16px;scrollbar-width:none}
+.heros::-webkit-scrollbar{display:none}
+.heros .hero{flex:0 0 88%;scroll-snap-align:center}
+.heros .hero:only-child{flex-basis:100%}
+.tag.soft{background:rgba(255,255,255,.9);color:#2556D9}
 .anim.reset *{transition:none!important}
 .foot{font-size:12.5px;color:var(--label3);text-align:center;margin:28px 12px 0}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}

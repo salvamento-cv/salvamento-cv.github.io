@@ -228,15 +228,19 @@ function vHome(){
   if(!prox.length){
     h += `<div class="card soft"><b>Sin próximas competiciones</b><p class="hint" style="margin:4px 0 0">La federación aún no ha publicado la siguiente. Aparecerá aquí en cuanto la suba.</p></div>`;
   } else {
-    const e = prox[0], dias = Math.round((d8(e.inicio)-HOY)/864e5);
-    const cuando = dias<=0 ? 'Hoy' : dias===1 ? 'Mañana' : `Dentro de ${dias} días`;
-    const c = compOf(e.id), vivo = c && enDirecto(c);
-    h += `<a class="hero" href="#/c/${e.id}">${poster(e,'')}<span class="tag ${vivo?'live':''}">${vivo?'En directo':'Próxima'}</span>
-      <div class="glass"><div class="when">${cuando}, ${fecha(e,true)}${e.horario?`, ${esc(e.horario)}`:''}</div>
-      <div class="ttl">${esc(e.titulo)}</div><div class="where">${esc([e.categorias,e.lugar].filter(Boolean).join('. ')) || 'Detalles en la web de la federación'}</div>
-      ${e.docs&&Object.keys(e.docs).length?`<div style="margin-top:10px"><span class="badge glassb">${Object.keys(e.docs).join(', ')} publicados</span></div>`:''}</div></a>`;
-    if(prox.length>1) h += `<div class="carr" aria-label="Más próximas competiciones">${prox.slice(1).map(e=>`<a class="ccard" href="#/c/${e.id}">${e.docs&&Object.keys(e.docs).length?'<span class="tag">Documentos</span>':''}${poster(e)}
-      <div class="main"><div class="dateb">${fecha(e)}</div><div class="t">${esc(e.titulo)}</div><div class="s">${esc(e.lugar||'')}</div></div></a>`).join('')}</div>`;
+    const tarjeta = (e, k) => {
+      const dias = Math.round((d8(e.inicio)-HOY)/864e5);
+      const cuando = dias<=0 ? 'Hoy' : dias===1 ? 'Mañana' : `Dentro de ${dias} días`;
+      const c = compOf(e.id), vivo = c && enDirecto(c);
+      const etiqueta = vivo ? '<span class="tag live">En directo</span>' : k===0 ? '<span class="tag">Próxima</span>' : e.prevista ? '<span class="tag soft">Prevista</span>' : '';
+      const insc = e.inscripcion && e.inscripcion >= ymd(HOY) ? `<div style="margin-top:8px"><span class="badge glassb">Inscripción hasta el ${fecha({inicio:e.inscripcion,fin:e.inscripcion},true).replace(/ \d{4}$/,'')}</span></div>` : '';
+      return `<a class="hero" href="#/c/${e.id}">${poster(e,'')}${etiqueta}
+        <div class="glass"><div class="when">${cuando}, ${fecha(e,true)}${e.horario?`, ${esc(e.horario)}`:''}</div>
+        <div class="ttl">${esc(e.titulo)}</div><div class="where">${esc([e.categorias,e.lugar].filter(Boolean).join('. ')) || 'Detalles en la web de la federación'}</div>
+        ${e.docs&&Object.keys(e.docs).length?`<div style="margin-top:10px"><span class="badge glassb">${Object.keys(e.docs).join(', ')} publicados</span></div>`:insc}</div></a>`;
+    };
+    h += `<div class="heros" aria-label="Próximas competiciones">${prox.map(tarjeta).join('')}</div>
+      ${prox.length>1?`<p class="hint" style="text-align:center;margin-top:-4px">Desliza para ver las siguientes, ${prox.length} en total</p>`:''}`;
   }
   const acc = [
     ['#celebradas', I.trophy, 'Resultados'],
@@ -289,11 +293,12 @@ function vComp(id){
   if(!e) return `<div class="empty"><b>No encuentro esta competición</b>Vuelve a la lista y elige otra.</div>`;
   let h = `<header class="chead" data-title="${esc(e.titulo)}">${e.cartel?`<div class="bgimg" style="background-image:url('${esc(e.cartel)}')"></div>`:''}
     ${poster(e,'poster')}<h1>${esc(e.titulo)}</h1>
-    <p>${fecha(e,true)}${e.horario?', '+esc(e.horario):''}</p><p>${esc([e.categorias,e.lugar].filter(Boolean).join('. '))}</p></header>`;
+    <p>${fecha(e,true)}${e.horario?', '+esc(e.horario):''}</p><p>${esc([e.categorias,e.lugar].filter(Boolean).join('. '))}</p>
+    ${e.inscripcion && e.inscripcion >= ymd(HOY) ? `<p><b>Inscripción hasta el ${fecha({inicio:e.inscripcion,fin:e.inscripcion},true)}</b></p>` : ''}</header>`;
   h += `<div class="actions">${Object.entries(e.docs||{}).map(([k,u])=> c && DOCS[k]
       ? `<a class="chip" href="#/c/${c.id}/doc/${DOCS[k]}">${I.doc}${esc(k)}</a>`
       : `<a class="chip" href="${esc(u)}" target="_blank" rel="noopener">${I.doc}${esc(k)}</a>`).join('')}
-    <a class="chip" href="${esc(e.url)}" target="_blank" rel="noopener">${I.ext}Web de la federación</a>
+    <a class="chip" href="${esc(e.url)}" target="_blank" rel="noopener">${I.ext}${e.prevista?'Calendario de la federación':'Web de la federación'}</a>
     ${d8(e.fin)>=HOY?`<button class="chip" data-ics="${e.id}">${I.cal.replace('width="24" height="24"','width="16" height="16"')}Añadir al calendario</button>`:''}</div>`;
   if(c){ const L = enDirecto(c);
     if(L?.antes) h += `<div class="livebar"><div class="dot"></div><div><b>Hoy se compite aquí</b><span>Primera prueba hacia las ${L.primera.hora}, ${faltan(L.primera.hora)}</span></div></div>`;
@@ -301,6 +306,7 @@ function vComp(id){
     const mias = misPruebas(c);
     if(mias.length) h += `<h2 class="sec">Tus pruebas</h2><div class="group">${mias.map(x=>filaMia(c,x,S.follows.length>1)).join('')}</div>`;
   }
+  if(e.prevista) return h + `<div class="empty"><b>Prevista en el calendario de la temporada</b>La federación aún no ha abierto su página. Cuando publique el cartel y la circular, aparecerán aquí solos.</div>`;
   if(!c) return h + `<div class="empty"><b>Sin resultados en la app todavía</b>Los documentos oficiales están en los botones de arriba.</div>`;
   h += `<div class="seg" role="group"><button data-seg="programa" aria-pressed="${S.seg==='programa'}">Programa</button><button data-seg="clubes" aria-pressed="${S.seg==='clubes'}">Clubes</button></div>`;
   if(S.seg==='programa'){

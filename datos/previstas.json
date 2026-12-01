@@ -1,0 +1,24 @@
+{
+ "fuente": "https://fsscv.es/wp-content/uploads/2026/11/CALENDARIO-COMPETICION.numbers-PUBLICAR.pdf",
+ "pagina": "https://fsscv.es/calendario-deportivo/",
+ "temporada": "2026/27",
+ "competiciones": [
+  {"inicio":"2026-10-24","fin":"2026-10-24","titulo":"V Open Full Life Guard Cup GVA Beach, I Jornada de playa Jocs Esportius","medio":"playa","categorias":"Todas","lugar":"Playa del Gurugú, Castelló de la Plana","organiza":"FSSCV","inscripcion":"2026-10-14","estado":"Confirmada"},
+  {"inicio":"2026-10-25","fin":"2026-10-25","titulo":"V Open Full Life Guard Cup GVA Pool, distancias cortas","medio":"piscina","categorias":"Absoluta","lugar":"Piscina La Salera, Castelló de la Plana","organiza":"FSSCV","inscripcion":"2026-10-14","estado":"Confirmada"},
+  {"inicio":"2026-11-15","fin":"2026-11-15","titulo":"I Jornada de Liga Española de Clubes","medio":"piscina","categorias":"Infantil y cadete","lugar":"Bétera","organiza":"FSSCV","inscripcion":"2026-11-05","estado":"Confirmada"},
+  {"inicio":"2026-11-22","fin":"2026-11-22","titulo":"I Jornada de Liga Española de Clubes, distancias cortas","medio":"piscina","categorias":"Absoluta y máster","lugar":"La Nucía","organiza":"FSSCV","inscripcion":"2026-11-12","estado":"Confirmada"},
+  {"inicio":"2026-11-29","fin":"2026-11-29","titulo":"Festival de Navidad, I Jornada de Liga Española de Clubes (Jocs Esportius)","medio":"piscina","categorias":"Benjamín y alevín","lugar":"Nazaret","organiza":"FSSCV","inscripcion":"2026-11-19","estado":"Confirmada"},
+  {"inicio":"2026-12-13","fin":"2026-12-13","titulo":"Festival de Navidad, II Jornada de Liga Española de Clubes (Jocs Esportius)","medio":"piscina","categorias":"Infantil y cadete","lugar":"La Nucía","organiza":"FSSCV","inscripcion":"2026-12-03","estado":"Confirmada"},
+  {"inicio":"2027-01-24","fin":"2027-01-24","titulo":"III Jornada de Liga Española de Clubes (Jocs Esportius)","medio":"piscina","categorias":"Infantil y cadete","lugar":"Cullera","organiza":"FSSCV","inscripcion":"2027-01-14","estado":"Confirmada"},
+  {"inicio":"2027-01-30","fin":"2027-01-30","titulo":"II Jornada de Liga Española de Clubes (Jocs Esportius)","medio":"piscina","categorias":"Benjamín y alevín","lugar":"Tossal","organiza":"FSSCV","inscripcion":"2027-01-20","estado":"Confirmada"},
+  {"inicio":"2027-02-14","fin":"2027-02-14","titulo":"Campeonato Autonómico de Piscina Máster, II Jornada de Liga Española de Clubes","medio":"piscina","categorias":"Absoluta y máster","lugar":"Bétera","organiza":"FSSCV","inscripcion":"2027-02-04","estado":"Confirmada"},
+  {"inicio":"2027-03-06","fin":"2027-03-07","titulo":"Campeonato Autonómico, II Héroes Open, III Jornada de Liga Española de Clubes (Jocs Esportius)","medio":"piscina","categorias":"Benjamín y alevín","lugar":"Aldaia","organiza":"FSSCV","inscripcion":"2027-02-24","estado":"Confirmada"},
+  {"inicio":"2027-03-14","fin":"2027-03-14","titulo":"Campeonato Autonómico de Piscina Infantil y Cadete, IV Jornada de Liga Española de Clubes (Jocs Esportius)","medio":"piscina","categorias":"Infantil y cadete","lugar":"Gandia","organiza":"FSSCV","inscripcion":"2027-03-04","estado":"Confirmada"},
+  {"inicio":"2027-04-10","fin":"2027-04-11","titulo":"Campeonato Autonómico de Piscina Absoluto, III Jornada de Liga Española de Clubes","medio":"piscina","categorias":"Absoluta","lugar":"","organiza":"FSSCV","inscripcion":"2027-03-31","estado":""},
+  {"inicio":"2027-05-22","fin":"2027-05-23","titulo":"II Jornada de playa Jocs Esportius","medio":"playa","categorias":"Todas","lugar":"Playa del Campello, Alicante","organiza":"FSSCV","inscripcion":"2027-05-12","estado":""},
+  {"inicio":"2027-06-05","fin":"2027-06-06","titulo":"Campeonato Autonómico de Playa Absoluto y Máster","medio":"playa","categorias":"Absoluta y máster","lugar":"La Vila Joiosa","organiza":"FSSCV","inscripcion":"2027-05-26","estado":"Confirmada"},
+  {"inicio":"2027-06-12","fin":"2027-06-12","titulo":"Campeonato Autonómico de Playa Infantil y Cadete (Jocs Esportius)","medio":"playa","categorias":"Infantil y cadete","lugar":"Cullera","organiza":"FSSCV","inscripcion":"2027-06-02","estado":"Confirmada"},
+  {"inicio":"2027-06-13","fin":"2027-06-13","titulo":"Campeonato Autonómico de Playa Benjamín y Alevín (Jocs Esportius)","medio":"playa","categorias":"Benjamín y alevín","lugar":"Cullera","organiza":"FSSCV","inscripcion":"2027-06-03","estado":"Confirmada"},
+  {"inicio":"2027-06-19","fin":"2027-06-20","titulo":"IV Jornada de Liga Española de Clubes","medio":"piscina","categorias":"Cadete, juvenil, júnior y absoluta","lugar":"","organiza":"FSSCV","inscripcion":"2027-06-09","estado":""}
+ ]
+}
