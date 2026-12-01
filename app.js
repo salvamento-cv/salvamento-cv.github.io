@@ -743,7 +743,8 @@ function vClubHome(club){
   const compsC = D.competiciones.filter(c=>c.dorsales.some(d=>d.club===club)).sort((x,y)=>calOf(y.id).inicio.localeCompare(calOf(x.id).inicio));
   const mode = S.chMode || 'marcas';
   let h = `<h1 class="lt" data-title="${esc(club)}">${esc(club)}<small>${miembros.length} deportistas, ${compsC.length} ${compsC.length===1?'competición':'competiciones'} en la app</small></h1>
-    <div class="seg" role="group"><button data-chm="marcas" aria-pressed="${mode==='marcas'}">Marcas</button><button data-chm="dep" aria-pressed="${mode==='dep'}">Deportistas</button><button data-chm="comp" aria-pressed="${mode==='comp'}">Competiciones</button></div>`;
+    <div class="seg seg4" role="group"><button data-chm="marcas" aria-pressed="${mode==='marcas'}">Marcas</button><button data-chm="dep" aria-pressed="${mode==='dep'}">Deportistas</button><button data-chm="mapa" aria-pressed="${mode==='mapa'}">Mapa</button><button data-chm="comp" aria-pressed="${mode==='comp'}">Competiciones</button></div>`;
+  if(mode==='mapa') return h + mapaClub(club);
   if(mode==='dep'){
     const F = S.cf ||= {cat:'todas', sx:'todos', orden:'nombre'};
     let xs = depClub(club);
@@ -771,6 +772,40 @@ function vClubHome(club){
     const porPrueba = {}; grupos[k].forEach(x => { const kk=`${base(x.p.nombre)}|${x.c.piscina}`; if(!porPrueba[kk] || x.r.segundos<porPrueba[kk].r.segundos) porPrueba[kk]=x; });
     h += `<div class="subsec">${cap(cat)} ${sx}</div><div class="group">` + Object.values(porPrueba).map(x=>`<button class="cell bt ${isFollow(x.r.id)?'hl':''}" data-res="${x.c.id}|${x.p.num}|${esc(x.r.id)}"><div class="main"><div class="t wrap">${esc(base(x.p.nombre))}</div><div class="s">${esc(person(x.r.nombre).full)}, ${fecha(calOf(x.c.id))}</div></div><span class="time">${fmt(x.r.segundos)}</span></button>`).join('') + `</div>`;
   });
+  return h;
+}
+
+// Mapa de calor del club: deportistas × pruebas, coloreado por percentil frente a toda su categoría y sexo.
+const HMC = ['#E6ECF3','#DCEBFA','#A8D8EA','#B5EAD7','#7FD1B0'];
+const hmNivel = q => q==null ? -1 : Math.min(4, Math.floor(q*5));
+function mapaClub(club){
+  const T = todas();
+  const mejores = new Map();                       // clave prueba -> [mejores por deportista, ordenados]
+  T.forEach(x => { const k = claveP(x); (mejores.get(k) || mejores.set(k,[]).get(k)).push(x); });
+  mejores.forEach((xs,k) => mejores.set(k, mejoresPor(xs)));
+  const delClub = [...mejores.entries()].flatMap(([k,xs]) => xs.map((x,i) => ({k, x, q: xs.length>1 ? 1 - i/(xs.length-1) : null, n: xs.length})).filter(o=>o.x.r.club===club));
+  if(!delClub.length) return `<div class="empty"><b>Sin marcas todavía</b></div>`;
+  const grupo = o => `${o.x.p.categoria}|${sexo(o.x.p.nombre)}`;
+  const gs = [...new Set(delClub.map(grupo))].sort((a,b)=>CATORD.indexOf(a.split('|')[0])-CATORD.indexOf(b.split('|')[0]) || a.localeCompare(b));
+  const H = S.hm ||= {};
+  if(!gs.includes(H.g)){ const mine = S.follows.map(id=>A.get(id)).filter(a=>a?.club===club).flatMap(a=>a.entradas.map(e=>`${e.p.categoria}|${sexo(e.p.nombre)}`)); H.g = gs.find(g=>mine.includes(g)) || gs[0]; }
+  const sel = delClub.filter(o=>grupo(o)===H.g);
+  // la mejor marca de cada deportista ya viene única por prueba; quedarse con la de mejor tiempo si hay varias competiciones
+  const cols = [...new Set(sel.map(o=>o.k))].sort((a,b)=>a.localeCompare(b,'es',{numeric:true}));
+  const filas = new Map(); sel.forEach(o => { (filas.get(o.x.r.id) || filas.set(o.x.r.id,{id:o.x.r.id, nombre:o.x.r.nombre, c:{}}).get(o.x.r.id)).c[o.k] = o; });
+  const rows = [...filas.values()].map(f => ({...f, media: Object.values(f.c).filter(o=>o.q!=null).reduce((t,o,_,a)=>t+o.q/a.length,0)})).sort((a,b)=>b.media-a.media);
+  const corto = n => n.replace(/natación con obstáculos/,'obstáculos').replace(/remolque de maniquí/,'remolque maniquí').replace(/ con aletas/,' + aletas').replace(/ pequeño/,' peq.').replace(/ con tubo de rescate/,' + tubo').replace(/ con tubo/,' + tubo');
+  const colTxt = k => { const [n,pis] = k.split('|'); return `<span title="${esc(n)}">${esc(corto(n))}</span><small>${pis} m</small>`; };
+  let h = `<div class="fchips">${gs.map(g=>{ const [c,sx]=g.split('|'); return `<button data-hm="${esc(g)}" aria-pressed="${H.g===g}">${catTxt(c)} ${sx}</button>`; }).join('')}</div>
+    <p class="hint">La mejor marca de cada deportista. El color dice cómo de buena es frente a toda su categoría en la Comunitat: cuanto más verde, mejor. Toca una celda para ver la prueba.</p>
+    <div class="hm-wrap"><table class="hm"><thead><tr><th class="hm-n">Deportista</th>${cols.map(k=>`<th>${colTxt(k)}</th>`).join('')}</tr></thead><tbody>`;
+  h += rows.map(f => { const P = person(f.nombre);
+    return `<tr class="${isFollow(f.id)?'hl':''}"><th class="hm-n"><a href="#/d/${encodeURIComponent(f.id)}">${esc(P.nombre)} <span>${esc(P.apellidos.split(' ')[0])}</span></a></th>${cols.map(k => { const o = f.c[k]; if(!o) return `<td class="hm-v"></td>`;
+      const lv = hmNivel(o.q), pos = o.q==null ? 'única marca' : `puesto ${Math.round((1-o.q)*(o.n-1))+1} de ${o.n}`;
+      return `<td><button class="hm-c" style="background:${lv<0?HMC[0]:HMC[lv]}" data-res="${o.x.c.id}|${o.x.p.num}|${esc(o.x.r.id)}" aria-label="${esc(P.full)}, ${esc(k.split('|')[0])}: ${fmt(o.x.r.segundos)}, ${pos}">${fmt(o.x.r.segundos)}<small>${o.q==null?'—':`${Math.round((1-o.q)*(o.n-1))+1}/${o.n}`}</small></button></td>`; }).join('')}</tr>`; }).join('');
+  h += `</tbody></table></div>
+    <div class="hm-ley"><span>Más lejos</span>${HMC.map(c=>`<i style="background:${c}"></i>`).join('')}<span>Mejores</span></div>
+    <p class="hint" style="text-align:center">Debajo de cada tiempo, su puesto entre todos los de su categoría que tienen marca en esa prueba.</p>`;
   return h;
 }
 
@@ -892,6 +927,7 @@ document.addEventListener('click', e => {
   const rk = e.target.closest('[data-rk]'); if(rk){ const [k,...v] = rk.dataset.rk.split('|'); S.rk[k] = v.join('|'); const y=scrollY; route(); scrollTo(0,y); return; }
   const chm = e.target.closest('[data-chm]'); if(chm){ S.chMode = chm.dataset.chm; route(); return; }
   const cl = e.target.closest('[data-cl]'); if(cl){ const [k,v] = cl.dataset.cl.split('|'); S.cl[k]=v; const y=scrollY; route(); scrollTo(0,y); return; }
+  const hm = e.target.closest('[data-hm]'); if(hm){ S.hm.g = hm.dataset.hm; const y=scrollY, x=hm.parentElement.scrollLeft; route(); scrollTo(0,y); const f=document.querySelector('[data-hm]')?.parentElement; if(f) f.scrollLeft=x; return; }
   const cf = e.target.closest('[data-cf]'); if(cf){ const [k,v] = cf.dataset.cf.split('|'); S.cf[k]=v; const y=scrollY; route(); scrollTo(0,y); return; }
   const ev = e.target.closest('[data-evo]'); if(ev){ e.preventDefault(); const k = ev.dataset.evo.slice(0,-2), m = ev.dataset.evo.slice(-1); (S.evo ||= {})[k] = m;
     const a = A.get(decodeURIComponent(location.hash.split('/')[2]||'')); const g = a && gruposEvo(a).find(x=>x.k===k);
