@@ -888,6 +888,15 @@ function vComparar(id1, id2){
 }
 
 // ---------- navegación ----------
+// Visitas anónimas con GoatCounter: un píxel por página, sin cookies. Nunca se envía el nombre de un deportista.
+const GOAT = 'salvamento-cv';
+function contarVisita(){
+  if(!GOAT || !/github\.io$/.test(location.hostname)) return;   // en pruebas locales no cuenta
+  const r = (location.hash.replace(/^#\/?/, '') || '').split('/');
+  const p = r[0]==='d' ? '/deportista' : r[0]==='cmp' ? '/comparar' : '/' + r.map(x=>decodeURIComponent(x)).join('/');
+  const q = new URLSearchParams({p, t: document.title, s: `${screen.width},${screen.height},${devicePixelRatio||1}`, rnd: Math.random().toString(36).slice(2)});
+  new Image().src = `https://${GOAT}.goatcounter.com/count?${q}`;
+}
 function route(){
   closeSheet();
   const [r,x,y,z] = location.hash.replace(/^#\/?/,'').split('/').map(decodeURIComponent);
@@ -914,6 +923,7 @@ function route(){
   const titled = pg.querySelector('[data-title]');
   $('#navTitle').textContent = titled?.dataset.title || '';
   bind();
+  contarVisita();
 }
 let io;
 // ---------- animaciones al aparecer en pantalla ----------
