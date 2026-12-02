@@ -135,7 +135,7 @@
    "Series": "https://fsscv.es/wp-content/uploads/2026/10/Series-Full-Playa-24102026.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2026/10/RESULTADOS-FULL-BEACH-24102026.pdf"
   },
-  "lector": "8bc5da00267a",
+  "lector": "e0f0480657f3",
   "estado": "pendiente",
   "motivo": "filas PDF 17, leídas 0",
   "muestra": {
@@ -251,7 +251,7 @@
    "Series": "https://fsscv.es/wp-content/uploads/2026/05/Lista-inscritos-cpto.-autonomico-benjalev-28062026.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2026/05/Resultados-autonomico-benjalev-28062026.pdf"
   },
-  "lector": "8bc5da00267a",
+  "lector": "e0f0480657f3",
   "estado": "pendiente",
   "motivo": "filas PDF 10, leídas 0",
   "muestra": {
@@ -301,7 +301,7 @@
    "Series": "https://fsscv.es/wp-content/uploads/2026/05/lista-inscitos-autonomico-infcad-27062026.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2026/05/Resultados-autonomico-infcad-27062026.pdf"
   },
-  "lector": "8bc5da00267a",
+  "lector": "e0f0480657f3",
   "estado": "pendiente",
   "motivo": "filas PDF 16, leídas 0",
   "muestra": {
@@ -356,7 +356,7 @@
    "Series": "https://fsscv.es/wp-content/uploads/2026/05/Lista-inscritos-Cpto.-autonomico-absmaster-13062026.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2026/05/Resultados-Cpto.-autonomico-abs-1314062026.pdf"
   },
-  "lector": "8bc5da00267a",
+  "lector": "e0f0480657f3",
   "estado": "pendiente",
   "motivo": "filas PDF 84, leídas 0",
   "muestra": {
@@ -447,7 +447,7 @@
    "Series": "https://fsscv.es/wp-content/uploads/2026/04/Lista-inscritos-III-Jornada-Copa-playa-16052026.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2026/04/Resultados-III-Jornada-I-Copa-playa-16052025.pdf"
   },
-  "lector": "8bc5da00267a",
+  "lector": "e0f0480657f3",
   "estado": "pendiente",
   "motivo": "filas PDF 49, leídas 0",
   "muestra": {
@@ -637,7 +637,7 @@
    "Dorsales": "https://fsscv.es/wp-content/uploads/2026/02/Dorsales-II-Jornada-Copa-Playa-28022026.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2026/02/Resultados-II-Jornada-Copa-playa-28022026.pdf"
   },
-  "lector": "8bc5da00267a",
+  "lector": "e0f0480657f3",
   "estado": "pendiente",
   "motivo": "filas PDF 15, leídas 0",
   "muestra": {
@@ -940,7 +940,7 @@
    "Series": "https://fsscv.es/wp-content/uploads/2025/10/Lista-inscritos-Full-Live-Beach-25102025-1.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2025/10/Resultados-Full-Life-Beach-25102025.pdf"
   },
-  "lector": "8bc5da00267a",
+  "lector": "e0f0480657f3",
   "estado": "pendiente",
   "motivo": "filas PDF 52, leídas 0",
   "muestra": {
@@ -995,7 +995,7 @@
    "Series": "https://fsscv.es/wp-content/uploads/2025/06/Series-autonomico-playa-absmaster-1415062025.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2025/06/Resultados-autonomico-absmaster-1415062025.pdf"
   },
-  "lector": "8bc5da00267a",
+  "lector": "e0f0480657f3",
   "estado": "pendiente",
   "motivo": "filas PDF 64, leídas 0",
   "muestra": {
@@ -1050,7 +1050,7 @@
    "Series": "https://fsscv.es/wp-content/uploads/2025/05/Series-autonomico-benjalv-08062025.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2025/05/Resultados-autonomico-benjalev-08062025.pdf"
   },
-  "lector": "8bc5da00267a",
+  "lector": "e0f0480657f3",
   "estado": "pendiente",
   "motivo": "filas PDF 25, leídas 0",
   "muestra": {
@@ -1105,7 +1105,7 @@
    "Series": "https://fsscv.es/wp-content/uploads/2025/05/Series-autonomico-infcad-07062025.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2025/05/Resultados-autonomico-infcad-07062025.pdf"
   },
-  "lector": "8bc5da00267a",
+  "lector": "e0f0480657f3",
   "estado": "pendiente",
   "motivo": "filas PDF 38, leídas 0",
   "muestra": {
@@ -1160,7 +1160,7 @@
    "Series": "https://fsscv.es/wp-content/uploads/2025/04/Series-II-Jornada-circuito-de-playa.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2025/04/Resultados-II-Jornada-circuito-playa-17052025.pdf"
   },
-  "lector": "8bc5da00267a",
+  "lector": "e0f0480657f3",
   "estado": "pendiente",
   "motivo": "filas PDF 48, leídas 0",
   "muestra": {
@@ -1474,29 +1474,10 @@
    "Series": "https://fsscv.es/wp-content/uploads/2025/01/Series-distancias-cortas-08022025.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2025/01/Resultados-III-Trofeo-Distancias-Cortas-8FEB25.pdf"
   },
-  "lector": "8bc5da00267a",
-  "estado": "pendiente",
-  "motivo": "filas PDF 739, leídas 0",
-  "muestra": {
-   "filas": [
-    "1 REMUZGO COSMOS, DAVID Club Salvamento y Natación Silla (absoluta) 00:56:79 20",
-    "2 LÓPEZ VICENTE, AMAIA Club Leucante (absoluta) 00:57:22 18",
-    "3 SERRANO TORREGROSA, EMMA Club Natación Red Mar Top Ten Alicante (absoluta) 00:59:89 16",
-    "4 CEBRIAN CABO, VICTOR Club Natación SOS Bétera (absoluta) 01:03:01 14",
-    "5 TARANCON MORENO, HECTOR Club Deportivo Natación Aldaia (absoluta) Descalificado 40",
-    "6 JUAN GOMEZ, AILA Club Deportivo Sirenas de Catarroja (absoluta) Descalificado 40",
-    "1 MURGUI ALCOY, HECTOR Club Salvamento y Natación Silla (absoluta) 00:45:87 20",
-    "2 IZQUIERDO PAMÍES, AARÓN Club Natación Red Mar Top Ten Alicante (absoluta) 00:46:10 18",
-    "3 MORA SECADES, BRUNO Club Leucante (absoluta) 00:46:69 16",
-    "4 GOMEZ CASILDA, RICARDO Club Deportivo Natación Aldaia (absoluta) 00:48:41 14",
-    "5 MEDINA MICO, RAUL Club Deportivo Sirenas de Catarroja (absoluta) 00:48:88 13",
-    "6 CABALLERO FUSET, JUAN Club Natación SOS Bétera (absoluta) 00:50:31 12",
-    "7 PLAMENOV HRISTOV, ANTONIO Club Inia Salvamento y Socorrismo (absoluta) 00:50:52",
-    "8 MARTINEZ PEREZ, PABLO PS Water Benidorm (absoluta) Descalificado 40",
-    "1 LÓPEZ VICENTE, AMAIA Club Leucante (absoluta) 00:52:21 20"
-   ],
-   "pruebas_leidas": []
-  }
+  "lector": "e0f0480657f3",
+  "estado": "ok",
+  "resultados": 739,
+  "fecha_proceso": "2026-12-02T15:49:16+00:00"
  },
  "2025-01-19-ii-jornada-de-liga-espanola-de-clubes-ab": {
   "huellas": {
@@ -1736,7 +1717,7 @@
    "Series": "https://fsscv.es/wp-content/uploads/2024/10/Lista-de-salida-III-Open-Full-Life-Beach.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2024/09/Resultados-III-Open-Full-Life-Beach.pdf"
   },
-  "lector": "8bc5da00267a",
+  "lector": "e0f0480657f3",
   "estado": "pendiente",
   "motivo": "filas PDF 23, leídas 0",
   "muestra": {
@@ -1827,29 +1808,10 @@
    "Series": "https://fsscv.es/wp-content/uploads/2024/09/Series-distancias-cortas-14012024.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2024/09/Resultados-Trofeo-Distancias-Cortas-14ENE24.pdf"
   },
-  "lector": "8bc5da00267a",
-  "estado": "pendiente",
-  "motivo": "filas PDF 732, leídas 0",
-  "muestra": {
-   "filas": [
-    "1 ALMENDROS DÍAZ, PEDRO Club Natación SOS Bétera (absoluta) 00:58:93 20",
-    "2 LOPEZ HERREROS, PAU Club Deportivo Natación Aldaia (absoluta) 00:58:94 18",
-    "3 CABANILLAS RODRIGUEZ, NATALIA Club Salvamento y Natación Silla (absoluta) 00:59:83 16",
-    "4 SIRVENT RUIZ, MARTA Club Leucante (absoluta) 01:00:92 14",
-    "5 HIDALGO LLINARES, IRENE Club Natación Benidorm (absoluta) 01:00:96 13",
-    "6 BULAT KARMAZ, VLADISLAVA Club Natación Red Mar Top Ten Alicante (absoluta) Baja",
-    "7 HUERTA GIMENO, DAVID Club Deportivo Sirenas de Catarroja (absoluta) Descalificado 51",
-    "1 CORONADO TEJEDA, CARLOS Club Deportivo Natación Aldaia (absoluta) 00:44:84 20",
-    "2 TELLO MARTINEZ, IAN Club Salvamento y Natación Silla (absoluta) 00:45:24 18",
-    "3 ALLES LLEDO, JUAN Club Leucante (absoluta) 00:47:06 16",
-    "4 BLANCO MIRZOYAN, ALVARO Club Natación Benidorm (absoluta) 00:49:02 14",
-    "5 ABRAHAM FUENTES, JAIME Club Natación SOS Bétera (absoluta) 00:53:32 13",
-    "6 ALABAU TORRES, DIEGO Club Deportivo Sirenas de Catarroja (absoluta) 01:05:91 12",
-    "7 BUTUC JANDIC, DAN Club Natación Red Mar Top Ten Alicante (absoluta) Baja",
-    "1 REMUZGO COSMOS, LAURA Club Salvamento y Natación Silla (absoluta) 00:52:02 20"
-   ],
-   "pruebas_leidas": []
-  }
+  "lector": "e0f0480657f3",
+  "estado": "ok",
+  "resultados": 732,
+  "fecha_proceso": "2026-12-02T15:51:49+00:00"
  },
  "2023-12-17-vi-trofeo-de-navidad-2023-categorias-inf": {
   "huellas": {
@@ -1882,29 +1844,10 @@
    "Series": "https://fsscv.es/wp-content/uploads/2024/09/Series-VI-Trofeo-navidad-infcad-17122023.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2024/09/Resultados-Trofeo-navidad-infcad-17122023-.pdf"
   },
-  "lector": "8bc5da00267a",
-  "estado": "pendiente",
-  "motivo": "filas PDF 675, leídas 0",
-  "muestra": {
-   "filas": [
-    "1 ALAGARDA CHIRIVELLA, PAU Club Deportivo Sirenas de Catarroja (infantil) 02:19:05 20",
-    "2 ARNAL ORON, JOSE Club Natación SOS Bétera (infantil) 02:21:97 18",
-    "3 AGUILAR ONTAÑON, NICOLAS Club Natación Red Mar Top Ten Alicante (infantil) 02:25:64 16",
-    "4 FERNÁNDEZ SÁNCHEZ, RAFA Club Natación Benidorm (infantil) 02:30:17 14",
-    "1 AUSÓ QUESADA, VICTORIA Club Natación Benidorm (infantil) 02:24:48 20",
-    "2 GARCIA NAVARRO, EMMA Club Deportivo Sirenas de Catarroja (infantil) 02:42:03 18",
-    "3 FERNANDEZ JUAN, CARMEN Club Natación Red Mar Top Ten Alicante (infantil) 03:00:62 16",
-    "4 CHARRO MADRID, JULIA Club Deportivo Natación Aldaia (infantil) Descalificado 46",
-    "5 DASI MOLINA, MARIA Club Natación SOS Bétera (infantil) Descalificado 47",
-    "1 CARDONA COLORADO, JOAQUIN Club Natación Red Mar Top Ten Alicante (cadete) 02:00:13 20",
-    "2 MESA ROCA, PAU Club Deportivo Natación Aldaia (cadete) 02:00:59 18",
-    "3 MEDINA MICO, RAUL Club Deportivo Sirenas de Catarroja (cadete) 02:00:92 16",
-    "4 DIAZ MARTIN, SAMUEL Club Natación Benidorm (cadete) 02:23:36 14",
-    "5 CABALLERO FUSET, JUAN Club Natación SOS Bétera (cadete) Descalificado 40",
-    "1 ABRAHAM FUENTES, LAURA Club Natación SOS Bétera (cadete) 02:01:74 20"
-   ],
-   "pruebas_leidas": []
-  }
+  "lector": "e0f0480657f3",
+  "estado": "ok",
+  "resultados": 675,
+  "fecha_proceso": "2026-12-02T15:52:20+00:00"
  },
  "2023-12-03-ii-trofeo-de-navidad-2023-categorias-ben": {
   "huellas": {
@@ -1937,29 +1880,10 @@
    "Series": "https://fsscv.es/wp-content/uploads/2024/09/Series-II-Trofeo-navidad-bejalev-1.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2024/09/Resultados-II-Trofeo-Navidad-3DIC23.pdf"
   },
-  "lector": "8bc5da00267a",
-  "estado": "pendiente",
-  "motivo": "filas PDF 295, leídas 0",
-  "muestra": {
-   "filas": [
-    "1 CARRASQUER RÓDENAS, JULIO Club Deportivo Sirenas de Catarroja (benjamín) 03:48:85 20",
-    "2 BOX OLMEDO, MARTINA Club Natación Red Mar Top Ten Alicante (benjamín) 04:22:17 18",
-    "3 FRESNEDA BERBEGAL, MIA Club Deportivo Natación Aldaia (benjamín) 04:51:57 16",
-    "4 CONTRERAS HORTA, ISRAEL Club Natación Benidorm (benjamín) Baja",
-    "1 BOCANCA, BOGDAN FABIÁN Club Natación Red Mar Top Ten Alicante (alevín) 02:58:43 20",
-    "2 ALVARADO COMPANY, SANTIAGO Club Natación Benidorm (alevín) 03:02:74 18",
-    "3 CHIRIVELLA SOLER, ALEXANDRE Club Deportivo Sirenas de Catarroja (alevín) 03:15:62 16",
-    "4 GARCIA RADUCANU, SARA Club Deportivo Natación Aldaia (alevín) 03:38:06 14",
-    "5 VAZQUEZ RODRIGUEZ, RAUL Salvament i Natació Rafelbunyol (alevín) 04:58:62 13",
-    "1 CONTRERAS HORTA, ISRAEL Club Natación Benidorm (benjamín) 01:24:88 20",
-    "2 GARCÍA MARTÍNEZ, ANDREU Club Deportivo Sirenas de Catarroja (benjamín) 01:27:92 18",
-    "1 NÁCHER BOTELLA, ÁNGELA Club Deportivo Sirenas de Catarroja (benjamín) 01:55:50 20",
-    "1 CERVERA MANCHA, MARC Club Deportivo Natación Aldaia (alevín) 00:59:76 20",
-    "2 QUINTANA LIJERON, GUSTAVO JESUS Club Deportivo Sirenas de Catarroja (alevín) 01:06:90 18",
-    "3 BOCANCA, BOGDAN FABIÁN Club Natación Red Mar Top Ten Alicante (alevín) 01:07:47 16"
-   ],
-   "pruebas_leidas": []
-  }
+  "lector": "e0f0480657f3",
+  "estado": "ok",
+  "resultados": 295,
+  "fecha_proceso": "2026-12-02T15:52:42+00:00"
  },
  "2023-11-12-i-jornada-de-liga-espanola-de-clubes-cat": {
   "huellas": {
@@ -2028,29 +1952,10 @@
    "Series": "https://fsscv.es/wp-content/uploads/2024/10/Series-I-Jornada-liga-infcad-04112023.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2024/10/ResultadosIJornadaligainfcad04112023.pdf"
   },
-  "lector": "8bc5da00267a",
-  "estado": "pendiente",
-  "motivo": "filas PDF 762, leídas 0",
-  "muestra": {
-   "filas": [
-    "1 URS, DENISA-MARIA 2010 Club Natación Benidorm 02:34:25 20",
-    "2 MELITON CAÑADAS, AITANA 2010 Club Natación SOS Bétera 02:36:31 18",
-    "3 IÑIGUEZ SEGUÍ, DANIELA 2010 Club Natación Red Mar Top Ten Alicante 02:41:40 16",
-    "4 ORTS JIMÉNEZ, MARTINA 2011 Club Natación Red Mar Top Ten Alicante 02:42:40 14",
-    "5 URBANO ROBLEDO, AITANA 2011 Club Deportivo Sirenas de Catarroja 02:43:65 13",
-    "6 BOVEDA LORENTE, LORENA 2010 Club Salvamento y Natación Silla 02:45:43 12",
-    "7 CAMPOS PALACIOS, MARTA 2011 Club Natación SOS Bétera 02:47:82 11",
-    "8 IBARS ABELLAN, CARMEN 2011 Club Natación Red Mar Top Ten Alicante 02:47:99 10",
-    "9 BARRAGAN DE HARO, CLAUDIA 2010 Club Deportivo Sirenas de Catarroja 02:48:59 8",
-    "10 ROMAN, CARLA-STEFANIA 2010 Club Deportivo Sirenas de Catarroja 02:49:59 7",
-    "11 JUAN GOMEZ, AILA 2011 Club Deportivo Sirenas de Catarroja 02:50:75 6",
-    "12 SANCHEZ PORTALES, SARA 2011 Club Deportivo Sirenas de Catarroja 02:52:69 5",
-    "13 TEJELO RODRIGUEZ, ANTIA 2011 Club Natación SOS Bétera 02:53:11 4",
-    "14 TIDO SOTO, NOEMI 2011 Club Deportivo Sirenas de Catarroja 02:53:88 3",
-    "15 ABRAHAM FUENTES, LAURA 2010 Club Natación SOS Bétera 02:54:46 2"
-   ],
-   "pruebas_leidas": []
-  }
+  "lector": "e0f0480657f3",
+  "estado": "ok",
+  "resultados": 762,
+  "fecha_proceso": "2026-12-02T15:53:27+00:00"
  },
  "2023-10-22-ii-open-full-life-guard-cup-beach-2023": {
   "huellas": {
@@ -2083,7 +1988,7 @@
    "Series": "https://fsscv.es/wp-content/uploads/2024/10/Series-full-life-guard-playa.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2024/10/Resultados-Full-Life-Guard-Beach-22102023.pdf"
   },
-  "lector": "8bc5da00267a",
+  "lector": "e0f0480657f3",
   "estado": "pendiente",
   "motivo": "filas PDF 111, leídas 0",
   "muestra": {
