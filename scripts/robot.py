@@ -230,6 +230,10 @@ def procesar(comp, cal_e, estado):
         return True
 
 
+HORAS_DIARIO = (7, 17)            # rastreos de cada día (hora de Madrid)
+HORA_DIRECTO = (9 * 60, 21 * 60)  # días de competición: de 9:00 a 21:00
+
+
 def en_horario(e, ahora):
     """¿Hoy es día de esta competición y estamos entre 1 h antes del inicio y 2 h después del final?"""
     hoy = ahora.strftime("%Y-%m-%d")
@@ -271,17 +275,27 @@ def main():
     por_url = {e["url"]: e for e in cal}
     log["modo"] = modo
 
+    ahora = datetime.now(ZoneInfo("Europe/Madrid"))
+    a_mano = "--ya" in sys.argv          # lanzado a mano: sin comprobar la hora
     if modo == "directo":
-        ahora = datetime.now(ZoneInfo("Europe/Madrid"))
-        hoy = [e for e in cal if en_horario(e, ahora)]
-        if not hoy:
+        # Día de competición (según la web o el calendario anual en PDF) y entre las 9:00 y las 21:00.
+        hoy_txt = ahora.strftime("%Y-%m-%d")
+        prev_p = DATOS / "previstas.json"
+        previstas = json.loads(prev_p.read_text(encoding="utf-8"))["competiciones"] if prev_p.exists() else []
+        es_dia = any(x["inicio"] <= hoy_txt <= x.get("fin", x["inicio"]) for x in cal + previstas)
+        en_hora = HORA_DIRECTO[0] <= ahora.hour * 60 + ahora.minute <= HORA_DIRECTO[1]
+        hoy = [e for e in cal if e.get("inicio", "") <= hoy_txt <= e.get("fin", e.get("inicio", ""))]
+        if not (es_dia and (en_hora or a_mano)) or not hoy:
             print("Hoy no hay competición en horario: no se consulta la web de la federación.")
             return
         urls = [e["url"] for e in hoy]
     else:
+        if not a_mano and ahora.hour not in HORAS_DIARIO:   # el aviso llega con dos horarios (invierno y verano): solo vale uno
+            print(f"Son las {ahora:%H:%M} en Madrid: el rastreo diario es a las {HORAS_DIARIO[0]}:00 y a las {HORAS_DIARIO[1]}:00.")
+            return
         todas = enlaces_competiciones(bajar(LISTADO))[:maximo]
-        hoy = datetime.now(ZoneInfo("Europe/Madrid"))
-        completo = "--completo" in sys.argv or hoy.weekday() == 0   # repaso completo solo los lunes
+        hoy = ahora
+        completo = "--completo" in sys.argv or (hoy.weekday() == 0 and hoy.hour == HORAS_DIARIO[0])   # repaso completo solo los lunes
         if completo:
             urls = todas
         else:
