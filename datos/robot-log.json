@@ -1,104 +1,12 @@
 {
- "inicio": "2026-12-02T15:38:24+00:00",
+ "inicio": "2026-12-02T17:07:57+00:00",
  "nuevas": [],
- "procesadas": [
-  {
-   "id": "2025-02-08-iii-trofeo-de-distancias-cortas-juvenil-",
-   "titulo": "III Trofeo de Distancias Cortas – Juvenil, Júnior y Absoluta",
-   "resultados": 739
-  },
-  {
-   "id": "2024-01-14-jocs-esportius-ii-trofeo-de-distancias-c",
-   "titulo": "Jocs Esportius II Trofeo de Distancias Cortas",
-   "resultados": 732
-  },
-  {
-   "id": "2023-12-17-vi-trofeo-de-navidad-2023-categorias-inf",
-   "titulo": "VI TROFEO DE NAVIDAD 2023 – Categorías Infantil y Cadete",
-   "resultados": 675
-  },
-  {
-   "id": "2023-12-03-ii-trofeo-de-navidad-2023-categorias-ben",
-   "titulo": "II TROFEO DE NAVIDAD 2023 – Categorías Benjamín y Alevín",
-   "resultados": 295
-  },
-  {
-   "id": "2023-11-04-jocs-esportius-i-jornada-de-liga-espanol",
-   "titulo": "Jocs Esportius I JORNADA DE LIGA ESPAÑOLA DE CLUBES – Categorías Infantil y Cadete",
-   "resultados": 762
-  }
- ],
- "pendientes": [
-  {
-   "id": "2026-10-24-flg-playa",
-   "titulo": "V Full Life Guard, playa",
-   "motivo": "filas PDF 17, leídas 0"
-  },
-  {
-   "id": "2026-06-28-playa-benale",
-   "titulo": "Campeonato Autonómico de Playa, Jocs Esportius",
-   "motivo": "filas PDF 10, leídas 0"
-  },
-  {
-   "id": "2026-06-27-playa-infcad",
-   "titulo": "Campeonato Autonómico de Playa, Jocs Esportius",
-   "motivo": "filas PDF 16, leídas 0"
-  },
-  {
-   "id": "2026-06-13-playa-abs",
-   "titulo": "Campeonato Autonómico de Playa",
-   "motivo": "filas PDF 84, leídas 0"
-  },
-  {
-   "id": "2026-05-16-copa-playa",
-   "titulo": "III Jornada, I Copa Autonómica de Playa de Clubes",
-   "motivo": "filas PDF 49, leídas 0"
-  },
-  {
-   "id": "2026-02-28-copa-playa",
-   "titulo": "II Jornada, I Copa Autonómica de Playa de Clubes",
-   "motivo": "filas PDF 15, leídas 0"
-  },
-  {
-   "id": "2025-10-25-flg-playa",
-   "titulo": "IV Open Full Lifeguard Cup, playa",
-   "motivo": "filas PDF 52, leídas 0"
-  },
-  {
-   "id": "2025-06-14-campeonato-autonomico-de-playa-jocs-espo",
-   "titulo": "Campeonato Autonómico de Playa – Jocs Esportius – Categorías Absoluta / Máster",
-   "motivo": "filas PDF 64, leídas 0"
-  },
-  {
-   "id": "2025-06-08-campeonato-autonomico-de-playa-jocs-espo",
-   "titulo": "Campeonato Autonómico de Playa – Jocs Esportius – Categorías Benjamín / Alevín",
-   "motivo": "filas PDF 25, leídas 0"
-  },
-  {
-   "id": "2025-06-07-campeonato-autonomico-de-playa-jocs-espo",
-   "titulo": "Campeonato Autonómico de Playa – Jocs Esportius – Categorías Infantil / Cadete",
-   "motivo": "filas PDF 38, leídas 0"
-  },
-  {
-   "id": "2025-05-17-ii-jornada-del-circuito-de-playa-de-la-c",
-   "titulo": "II Jornada del Circuito de Playa de la Comunidad Valenciana – Jocs Esportius",
-   "motivo": "filas PDF 48, leídas 0"
-  },
-  {
-   "id": "2024-10-20-full-lifeguard-cup-beach",
-   "titulo": "Full Lifeguard Cup, Beach",
-   "motivo": "filas PDF 23, leídas 0"
-  },
-  {
-   "id": "2023-10-22-ii-open-full-life-guard-cup-beach-2023",
-   "titulo": "II Open Full Life Guard Cup Beach 2023",
-   "motivo": "filas PDF 111, leídas 0"
-  }
- ],
+ "procesadas": [],
+ "pendientes": [],
  "errores": [],
- "sin_cambios": 30,
+ "sin_cambios": 3,
  "modo": "diario",
- "repaso": "completo",
- "competiciones_revisadas": 52,
- "fin": "2026-12-02T15:54:15+00:00"
+ "repaso": "4 de 52 (nuevas, próximas y recientes)",
+ "competiciones_revisadas": 4,
+ "fin": "2026-12-02T17:08:52+00:00"
 }
