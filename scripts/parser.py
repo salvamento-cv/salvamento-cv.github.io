@@ -63,7 +63,7 @@ def clean_event(name):
 
 def event_meta(name):
     n = name.lower()
-    cat = next((c for c, k in [("benjamín","benjam"), ("alevín","alev"), ("infantil","infantil"), ("cadete","cadete"), ("juvenil","juvenil"), ("junior","junior"), ("absoluto","absolut"), ("máster","máster")] if k in n), None)
+    cat = next((c for c, k in [("benjamín","benjam"), ("alevín","alev"), ("infantil","infantil"), ("cadete","cadete"), ("juvenil","juvenil"), ("junior","junior"), ("absoluto","absolut"), ("máster","máster")] if k in n), "absoluto")   # sin categoría (opens): absoluta
     sexo = "F" if "femenin" in n else "M" if "masculin" in n else "X"
     sexo = "X" if "mixt" in n else sexo
     return {"categoria": cat, "sexo": sexo, "relevo": bool(re.match(r"^\d+x", n))}

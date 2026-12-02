@@ -55,6 +55,9 @@ for c in comps:
 completados = 0
 for c in comps:
     for p in c.get("pruebas", []):
+        p["categoria"] = p.get("categoria") or "absoluto"   # opens sin categoría
+for c in comps:
+    for p in c.get("pruebas", []):
         for r in p.get("resultados", []):
             if r.get("nombre") and not r.get("anio"):
                 a = anios.get(_n(r["nombre"]))

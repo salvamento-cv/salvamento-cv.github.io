@@ -11,7 +11,7 @@ const norm = s => String(s).normalize('NFD').replace(/[̀-ͯ]/g,'').toUpperCase(
 const fmt = s => { if(s==null) return '—'; const m=Math.floor(s/60), r=(s-m*60).toFixed(2); return m ? `${m}:${r.padStart(5,'0').replace('.',',')}` : r.replace('.',','); };
 const tH = s => fmt(s).replace(/,(\d\d)$/,'<small class="dec">,$1</small>');
 const dif = d => (d<0?'−':'+') + Math.abs(d).toFixed(2).replace('.',',');
-const cap = s => s.toLowerCase().replace(/(^|[\s\-'])(\p{L})/gu,(m,a,b)=>a+b.toUpperCase());
+const cap = s => String(s??"").toLowerCase().replace(/(^|[\s\-'])(\p{L})/gu,(m,a,b)=>a+b.toUpperCase());
 const person = n => { const [ap,no=''] = n.split(','); return {nombre:cap(no.trim()), apellidos:cap(ap.trim()), full:`${cap(no.trim())} ${cap(ap.trim())}`.trim()}; };
 const initials = n => { const p = person(n); return (p.nombre[0]||'') + (p.apellidos[0]||''); };
 const MES = ['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
