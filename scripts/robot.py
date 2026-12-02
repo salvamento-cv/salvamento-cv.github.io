@@ -8,7 +8,7 @@ Uso: python scripts/robot.py --modo diario|directo [--max N]
 Se ejecuta en GitHub Actions (ver .github/workflows/robot.yml).
 Escribe datos/estado.json (qué PDF se procesó y su huella) y datos/robot-log.json (resumen de la última ejecución).
 """
-import hashlib, html, json, re, sys, tempfile, time, unicodedata
+import hashlib, html, json, os, re, sys, tempfile, time, unicodedata
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urljoin, urlparse
@@ -253,6 +253,29 @@ def en_horario(e, ahora):
     return ini - 60 <= m <= fin + 120
 
 
+def es_dia_competicion(cal, dia):
+    """¿Hay competición ese día según la web o el calendario anual en PDF de la federación?"""
+    prev_p = DATOS / "previstas.json"
+    previstas = json.loads(prev_p.read_text(encoding="utf-8"))["competiciones"] if prev_p.exists() else []
+    return any(x["inicio"] <= dia <= x.get("fin", x["inicio"]) for x in cal + previstas)
+
+
+def ajustar_directo(cal, ahora):
+    """Enciende el aviso de cada 15 min de cron-job.org solo los días de competición; el resto, lo apaga."""
+    clave, job = os.environ.get("CRONJOB_API_KEY"), os.environ.get("CRONJOB_DIRECTO")
+    if not (clave and job):
+        return
+    hoy = es_dia_competicion(cal, ahora.strftime("%Y-%m-%d"))
+    req = Request(f"https://api.cron-job.org/jobs/{job}", method="PATCH",
+                  data=json.dumps({"job": {"enabled": hoy}}).encode(),
+                  headers={"Authorization": f"Bearer {clave}", "Content-Type": "application/json"})
+    try:
+        with urlopen(req, timeout=20) as r:
+            log["aviso_directo"] = ("encendido" if hoy else "apagado") + f" (HTTP {r.status})"
+    except Exception as ex:
+        log["errores"].append({"url": "cron-job.org", "error": f"{type(ex).__name__}: {ex}"[:300]})
+
+
 def actualizar(url, cal, por_url, estado):
     comp = leer_competicion(url, bajar(url))
     e = por_url.get(url)
@@ -300,6 +323,7 @@ def main():
         if not a_mano and ahora.hour not in HORAS_DIARIO:   # el aviso llega con dos horarios (invierno y verano): solo vale uno
             print(f"Son las {ahora:%H:%M} en Madrid: el rastreo diario es a las {HORAS_DIARIO[0]}:00 y a las {HORAS_DIARIO[1]}:00.")
             return
+        ajustar_directo(cal, ahora)
         todas = enlaces_competiciones(bajar(LISTADO))[:maximo]
         hoy = ahora
         completo = "--completo" in sys.argv or (hoy.weekday() == 0 and hoy.hour == HORAS_DIARIO[0])   # repaso completo solo los lunes

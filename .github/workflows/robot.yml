@@ -38,6 +38,8 @@ jobs:
         env:
           EXTRA: ${{ inputs.extra }}
           MODO: ${{ inputs.modo }}
+          CRONJOB_API_KEY: ${{ secrets.CRONJOB_API_KEY }}   # clave guardada como secreto en GitHub
+          CRONJOB_DIRECTO: "8995241"                         # aviso "Robot directo" de cron-job.org
         run: |
           if [ "${{ github.event.schedule }}" = "*/15 7-20 * * *" ] || [ "$MODO" = "directo" ]; then
             python scripts/robot.py --modo directo
