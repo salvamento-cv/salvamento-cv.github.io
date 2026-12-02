@@ -5,7 +5,7 @@ on:
     # GitHub usa hora UTC: cada aviso va en dos horarios (invierno y verano) y el robot solo actúa en el que toca en Madrid.
     - cron: "3 5,6,15,16 * * *"   # rastreo diario a las 7:00 y a las 17:00 de Madrid
     - cron: "*/15 7-20 * * *"     # cada 15 min: solo rastrea si hoy es día de competición, de 9:00 a 21:00 de Madrid
-  workflow_dispatch:               # botón "Run workflow" para lanzarlo a mano
+  workflow_dispatch:               # botón "Run workflow" para lanzarlo a mano o desde el móvil
 
 permissions:
   contents: write                  # solo puede escribir en este repositorio
