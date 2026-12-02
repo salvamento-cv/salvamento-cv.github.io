@@ -1,12 +1,13 @@
 {
- "inicio": "2026-12-02T18:43:20+00:00",
+ "inicio": "2026-12-02T19:31:18+00:00",
  "nuevas": [],
  "procesadas": [],
  "pendientes": [],
  "errores": [],
  "sin_cambios": 3,
  "modo": "diario",
+ "aviso_directo": "apagado (HTTP 200)",
  "repaso": "4 de 52 (nuevas, próximas y recientes)",
  "competiciones_revisadas": 4,
- "fin": "2026-12-02T18:44:12+00:00"
+ "fin": "2026-12-02T19:32:13+00:00"
 }
