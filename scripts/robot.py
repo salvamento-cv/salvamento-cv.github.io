@@ -279,7 +279,21 @@ def main():
             return
         urls = [e["url"] for e in hoy]
     else:
-        urls = enlaces_competiciones(bajar(LISTADO))[:maximo]
+        todas = enlaces_competiciones(bajar(LISTADO))[:maximo]
+        hoy = datetime.now(ZoneInfo("Europe/Madrid"))
+        completo = "--completo" in sys.argv or hoy.weekday() == 0   # repaso completo solo los lunes
+        if completo:
+            urls = todas
+        else:
+            # a diario solo se abren las competiciones nuevas, las próximas y las de las últimas 3 semanas
+            desde = (hoy.date().toordinal() - 21)
+            def viva(u):
+                e = por_url.get(u)
+                if not e: return True
+                try: return datetime.strptime(e.get("fin") or e["inicio"], "%Y-%m-%d").date().toordinal() >= desde
+                except ValueError: return True
+            urls = [u for u in todas if viva(u)]
+        log["repaso"] = "completo" if completo else f"{len(urls)} de {len(todas)} (nuevas, próximas y recientes)"
     log["competiciones_revisadas"] = len(urls)
 
     def guardar():
