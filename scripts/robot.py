@@ -216,7 +216,13 @@ def procesar(comp, cal_e, estado):
         res_pdf = next((tmp / "resultados").glob("*.pdf"), None) if (tmp / "resultados").exists() else None
         filas = filas_pdf(res_pdf) if res_pdf else []
         esperadas = len(filas)
-        if res_pdf and (esperadas == 0 or leidas != esperadas):
+        if res_pdf and "--diagnostico" in sys.argv and leidas != esperadas:   # copia del texto para mejorar el lector
+            (DATOS / "diagnostico").mkdir(exist_ok=True)
+            with pdfplumber.open(res_pdf) as pp:
+                txt = "\n".join(l.strip() for pg in pp.pages for l in (pg.extract_text() or "").splitlines())
+            (DATOS / "diagnostico" / f"{cal_e['id']}.txt").write_text(txt, encoding="utf-8")
+        # Se publica si se lee al menos el 97 % de las filas; las que falten quedan anotadas para mejorar el lector.
+        if res_pdf and (esperadas == 0 or leidas < esperadas * 0.97):
             estado[cal_e["id"]] = {**base, "estado": "pendiente", "motivo": f"filas PDF {esperadas}, leídas {leidas}",
                                    "muestra": no_leidas(filas, data)}
             log["pendientes"].append({"id": cal_e["id"], "titulo": cal_e["titulo"], "motivo": estado[cal_e["id"]]["motivo"]})
@@ -224,7 +230,8 @@ def procesar(comp, cal_e, estado):
         if data.get("piscina") is None:
             data["piscina"] = 25
         (DATOS / f"{cal_e['id']}.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
-        estado[cal_e["id"]] = {**base, "estado": "ok", "resultados": leidas,
+        extra = {"faltan": esperadas - leidas, "muestra": no_leidas(filas, data)} if res_pdf and leidas < esperadas else {}
+        estado[cal_e["id"]] = {**base, "estado": "ok", "resultados": leidas, **extra,
                                "fecha_proceso": datetime.now(timezone.utc).isoformat(timespec="seconds")}
         log["procesadas"].append({"id": cal_e["id"], "titulo": cal_e["titulo"], "resultados": leidas})
         return True

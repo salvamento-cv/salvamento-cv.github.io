@@ -10,16 +10,20 @@ import pdfplumber
 TIME = r"\d{2}:\d{2}:\d{2}"
 STATUS = r"Baja|Descalificado|No presentado|Retirado|DNS|DSQ"
 UP = r"A-ZÁÉÍÓÚÜÑÀÈÌÒÙÇÏ"
-NAME = rf"[{UP}][{UP}'´`.\- ]*,\s*[{UP}][{UP}'´`.\- ]*"   # APELLIDOS, NOMBRE en mayúsculas
-CLUB = r"[A-ZÁÉÍÓÚ][a-záéíóúàèòçñü].*?"
+NAME = rf"[{UP}][{UP}'´`.ªº\- ]*,\s*[{UP}][{UP}'´`.ªº\- ]*?"   # APELLIDOS, NOMBRE en mayúsculas
+# Club: "Club Leucante", pero también siglas delante: "PS Water Benidorm", "ASD Gorizia Nuoto", "C. D. SOS La Bañeza"
+CLUB = r"(?:[A-ZÁÉÍÓÚ][a-záéíóúàèòçñü]|[A-Z]\. ?[A-Z]\.).*?"
+CLUB_A = r"(?:[A-ZÁÉÍÓÚ][a-záéíóúàèòçñü]|[A-Z]{2,5}\.? [A-ZÁÉÍÓÚ]|[A-Z]\. ?[A-Z]\.).*?"   # tras el año no hay duda: admite siglas
+TIEMPO2 = rf"(?: {TIME})?"   # algunas competiciones ponen dos tiempos (el bueno es el primero)
 
 EVENT_RE = re.compile(r"^(?:\d+x)?\d+(?:,\d+)? ?m\.? .+\b(femenin[ao]|masculin[ao]|mixt[ao]|absolut[ao]|benjam[ií]n|alev[ií]n|infantil|cadete|juvenil|junior|m[aá]ster)$", re.I)
-IND_RES = re.compile(rf"^(\d+) ({NAME}) (\d{{4}}) ({CLUB}) ({TIME}|{STATUS})(?: (\d+))?$")
-REL_RES = re.compile(rf"^(\d+) ({NAME}) ({CLUB}) \(([^)]+)\) ({TIME}|{STATUS})(?: (\d+))?$")
+IND_RES = re.compile(rf"^(\d+) ({NAME}),? (\d{{4}}) ({CLUB_A}) ({TIME}|{STATUS}){TIEMPO2}(?: (\d+))?$")
+REL_RES = re.compile(rf"^(\d+) ({NAME}) ({CLUB}) \(([^)]+)\) ({TIME}|{STATUS}){TIEMPO2}(?: (\d+))?$")
+REL_RES2 = re.compile(rf"^(\d+) ({CLUB})(?: \(([^)]+)\))? ({TIME}|{STATUS}){TIEMPO2}(?: (\d+))?$")   # relevo sin nombre delante
 MEMBER = re.compile(rf"^({NAME})$")
-IND_SER = re.compile(rf"^(\d+) ({NAME}) (\d{{4}}) ({CLUB})(?: ({TIME}) (\d+[A-Z]))?$")
+IND_SER = re.compile(rf"^(\d+) ({NAME}),? (\d{{4}}) ({CLUB_A})(?: ({TIME}) (\d+[A-Z]))?$")
 REL_SER = re.compile(rf"^(\d+) ({CLUB}) \(([^)]+)\)(?: ({TIME}) (\d+[A-Z]))?$")
-DORSAL = re.compile(rf"^(\d+) ({NAME}) (\d{{4}}) ({CLUB})$")
+DORSAL = re.compile(rf"^(\d+) ({NAME}) (\d{{4}}) ({CLUB_A})$")
 POOL = re.compile(r"^(\d{1,2} \w+ \d{4}) \(Piscina/Pool: (\d+) M\)")
 TIMING = re.compile(r"^(\d{1,2}:\d{2}) (\d{2}) (.+?) (\d{2}) \d{2}:\d{2}")
 
@@ -97,6 +101,20 @@ def parse_results(pdf):
             last = {"puesto": int(pos), "club": club.strip(), "equipo": cat, "integrantes": [clean_name(name)]}
             add_time(last, t, pts)
             cur["resultados"].append(last)
+            continue
+        m = REL_RES2.match(l)
+        if m and cur["relevo"]:
+            pos, club, cat, t, pts = m.groups()
+            last = {"puesto": int(pos), "club": club.strip(), "equipo": cat or "", "integrantes": []}
+            add_time(last, t, pts)
+            cur["resultados"].append(last)
+            continue
+        m = REL_RES.match(l)
+        if m and not cur["relevo"]:   # formato antiguo: individual sin año y con la categoría tras el club
+            pos, name, club, cat, t, pts = m.groups()
+            r = {"puesto": int(pos), "nombre": clean_name(name), "anio": None, "club": club.strip(), "id": athlete_id(name, "")}
+            add_time(r, t, pts)
+            cur["resultados"].append(r)
             continue
         m = MEMBER.match(l)
         if m and last is not None and len(last["integrantes"]) < 4:

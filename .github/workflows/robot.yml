@@ -6,6 +6,11 @@ on:
     - cron: "3 5,6,15,16 * * *"   # rastreo diario a las 7:00 y a las 17:00 de Madrid
     - cron: "*/15 7-20 * * *"     # cada 15 min: solo rastrea si hoy es día de competición, de 9:00 a 21:00 de Madrid
   workflow_dispatch:               # botón "Run workflow" para lanzarlo a mano o desde el móvil
+    inputs:
+      extra:
+        description: "Opciones (vacío, --completo o --completo --diagnostico)"
+        required: false
+        default: ""
 
 permissions:
   contents: write                  # solo puede escribir en este repositorio
@@ -26,11 +31,13 @@ jobs:
       - name: Instalar lector de PDF
         run: pip install pdfplumber==0.11.4
       - name: Revisar la web de la federación
+        env:
+          EXTRA: ${{ inputs.extra }}
         run: |
           if [ "${{ github.event.schedule }}" = "*/15 7-20 * * *" ]; then
             python scripts/robot.py --modo directo
           else
-            python scripts/robot.py --modo diario $([ "${{ github.event_name }}" = "workflow_dispatch" ] && echo --ya)
+            python scripts/robot.py --modo diario $([ "${{ github.event_name }}" = "workflow_dispatch" ] && echo --ya) $EXTRA
           fi
       - name: Regenerar los datos de la app
         run: python scripts/build_data.py datos data/data.js
