@@ -7,6 +7,10 @@ on:
     - cron: "*/15 7-20 * * *"     # cada 15 min: solo rastrea si hoy es día de competición, de 9:00 a 21:00 de Madrid
   workflow_dispatch:               # botón "Run workflow" para lanzarlo a mano o desde el móvil
     inputs:
+      modo:
+        description: "diario (rastreo de las 7 y las 17) o directo (cada 15 min, solo si hay competición)"
+        required: false
+        default: "diario"
       extra:
         description: "Opciones (vacío, --completo o --completo --diagnostico)"
         required: false
@@ -33,8 +37,9 @@ jobs:
       - name: Revisar la web de la federación
         env:
           EXTRA: ${{ inputs.extra }}
+          MODO: ${{ inputs.modo }}
         run: |
-          if [ "${{ github.event.schedule }}" = "*/15 7-20 * * *" ]; then
+          if [ "${{ github.event.schedule }}" = "*/15 7-20 * * *" ] || [ "$MODO" = "directo" ]; then
             python scripts/robot.py --modo directo
           else
             python scripts/robot.py --modo diario $([ "${{ github.event_name }}" = "workflow_dispatch" ] && echo --ya) $EXTRA
