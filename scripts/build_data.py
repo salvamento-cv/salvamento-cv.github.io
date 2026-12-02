@@ -40,10 +40,31 @@ if prev_p.exists():
                     "horario": "", "titulo": x["titulo"], "categorias": x["categorias"], "lugar": x["lugar"],
                     "url": prev["pagina"], "cartel": None, "prevista": True, "inscripcion": x.get("inscripcion"), "conDatos": False})
 out.parent.mkdir(parents=True, exist_ok=True)
+# Resultados antiguos sin año de nacimiento: se completa si el mismo nombre aparece con un único año en otras competiciones.
+import unicodedata, re as _re
+def _n(s):
+    s = unicodedata.normalize("NFD", (s or "").upper()); s = "".join(c for c in s if unicodedata.category(c) != "Mn")
+    return _re.sub(r"\s+", " ", _re.sub(r"\s*,\s*", ", ", s)).strip()
+anios = {}
+for c in comps:
+    for p in c.get("pruebas", []):
+        for r in p.get("resultados", []):
+            if r.get("anio"): anios.setdefault(_n(r.get("nombre")), set()).add(r["anio"])
+    for d in c.get("dorsales", []):
+        if d.get("anio") and d.get("nombre"): anios.setdefault(_n(d["nombre"]), set()).add(d["anio"])
+completados = 0
+for c in comps:
+    for p in c.get("pruebas", []):
+        for r in p.get("resultados", []):
+            if r.get("nombre") and not r.get("anio"):
+                a = anios.get(_n(r["nombre"]))
+                if a and len(a) == 1:
+                    r["anio"] = a.pop() if False else next(iter(a)); r["id"] = f"{_n(r['nombre'])}|{r['anio']}"; completados += 1
+
 robot = {}
 log_p = src / "robot-log.json"
 if log_p.exists():
     lg = json.loads(log_p.read_text(encoding="utf-8"))
     robot = {k: (len(v) if isinstance(v, list) else v) for k, v in lg.items() if k in ("fin", "modo", "competiciones_revisadas", "nuevas", "procesadas", "pendientes", "errores")}
 out.write_text("window.DATA = " + json.dumps({"calendario": cal, "competiciones": comps, "robot": robot}, ensure_ascii=False) + ";\n", encoding="utf-8")
-print(f"{len(cal)} en calendario, {len(comps)} con datos -> {out}")
+print(f"{completados} años completados; {len(cal)} en calendario, {len(comps)} con datos -> {out}")

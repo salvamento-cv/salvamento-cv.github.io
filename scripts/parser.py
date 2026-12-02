@@ -16,7 +16,7 @@ CLUB = r"(?:[A-ZÁÉÍÓÚ][a-záéíóúàèòçñü]|[A-Z]\. ?[A-Z]\.).*?"
 CLUB_A = r"(?:[A-ZÁÉÍÓÚ][a-záéíóúàèòçñü]|[A-Z]{2,5}\.? [A-ZÁÉÍÓÚ]|[A-Z]\. ?[A-Z]\.).*?"   # tras el año no hay duda: admite siglas
 TIEMPO2 = rf"(?: {TIME})?"   # algunas competiciones ponen dos tiempos (el bueno es el primero)
 
-EVENT_RE = re.compile(r"^(?:\d+x)?\d+(?:,\d+)? ?m\.? .+\b(femenin[ao]|masculin[ao]|mixt[ao]|absolut[ao]|benjam[ií]n|alev[ií]n|infantil|cadete|juvenil|junior|m[aá]ster)$", re.I)
+EVENT_RE = re.compile(r"^(?:\d+x)?\d+(?:,\d+)? ?m\.? .+\b(femenin[ao]|masculin[ao]|mixt[ao]|absolut[ao]|benjam[ií]n|alev[ií]n|infantil|cadete|juvenil|junior|m[aá]ster)(?: [FMX])?$", re.I)   # formato antiguo: sexo con una letra al final
 IND_RES = re.compile(rf"^(\d+) ({NAME}),? (\d{{4}}) ({CLUB_A}) ({TIME}|{STATUS}){TIEMPO2}(?: (\d+))?$")
 REL_RES = re.compile(rf"^(\d+) ({NAME}) ({CLUB}) \(([^)]+)\) ({TIME}|{STATUS}){TIEMPO2}(?: (\d+))?$")
 REL_RES2 = re.compile(rf"^(\d+) ({CLUB})(?: \(([^)]+)\))? ({TIME}|{STATUS}){TIEMPO2}(?: (\d+))?$")   # relevo sin nombre delante
@@ -56,7 +56,9 @@ def secs(t):
 def clean_event(name):
     words = name.split()
     out = [w for i, w in enumerate(words) if i == 0 or w.lower() != words[i - 1].lower()]
-    return " ".join(out).lower()  # mismo formato en todas las competiciones
+    n = " ".join(out).lower()  # mismo formato en todas las competiciones
+    # formato antiguo "... cadete F" -> "... cadete femenina", como el actual
+    return re.sub(r" ([fmx])$", lambda m: {"f": " femenina", "m": " masculina", "x": ""}[m.group(1)], n)
 
 
 def event_meta(name):
