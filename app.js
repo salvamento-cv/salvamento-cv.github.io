@@ -278,7 +278,15 @@ function vAjustes(){
       ${fila(I.shield,'Pedir que se retire un dato','Lo quitamos sin preguntas', correo('Retirar un dato de Salvamento CV'))}
       ${fila(I.folder,'Aviso legal','App no oficial','data-legal="1"')}
     </div>
+    ${robotTxt()}
     <p class="foot" style="margin-top:22px">Salvamento CV. ${D.competiciones.length} competiciones con resultados.</p>`;
+}
+function robotTxt(){
+  const r = D.robot; if(!r?.fin) return '';
+  const f = new Date(r.fin), dias = Math.round((new Date(ymd(HOY)) - new Date(ymd(f)))/864e5);
+  const cuando = (dias===0?'hoy':dias===1?'ayer':`hace ${dias} días`) + ' a las ' + f.toLocaleTimeString('es-ES',{hour:'2-digit',minute:'2-digit'});
+  return `<h2 class="gtitle">Robot</h2><div class="group"><div class="cell"><div class="main"><div class="t">Última revisión: ${cuando}</div>
+    <div class="s">${r.competiciones_revisadas||0} competiciones revisadas, ${r.nuevas||0} nuevas, ${r.procesadas||0} con resultados leídos${r.errores?`, ${r.errores} con error`:''}.</div></div></div></div>`;
 }
 function hojaTexto(titulo, html){ $('#sheetBody').innerHTML = `<h2>${titulo}</h2>${html}`; document.body.classList.add('open'); }
 function list(es){

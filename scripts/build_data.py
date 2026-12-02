@@ -40,5 +40,10 @@ if prev_p.exists():
                     "horario": "", "titulo": x["titulo"], "categorias": x["categorias"], "lugar": x["lugar"],
                     "url": prev["pagina"], "cartel": None, "prevista": True, "inscripcion": x.get("inscripcion"), "conDatos": False})
 out.parent.mkdir(parents=True, exist_ok=True)
-out.write_text("window.DATA = " + json.dumps({"calendario": cal, "competiciones": comps}, ensure_ascii=False) + ";\n", encoding="utf-8")
+robot = {}
+log_p = src / "robot-log.json"
+if log_p.exists():
+    lg = json.loads(log_p.read_text(encoding="utf-8"))
+    robot = {k: (len(v) if isinstance(v, list) else v) for k, v in lg.items() if k in ("fin", "modo", "competiciones_revisadas", "nuevas", "procesadas", "pendientes", "errores")}
+out.write_text("window.DATA = " + json.dumps({"calendario": cal, "competiciones": comps, "robot": robot}, ensure_ascii=False) + ";\n", encoding="utf-8")
 print(f"{len(cal)} en calendario, {len(comps)} con datos -> {out}")
