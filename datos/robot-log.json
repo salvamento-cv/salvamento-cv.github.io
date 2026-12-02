@@ -1,17 +1,108 @@
 {
- "inicio": "2026-12-01T22:08:12+00:00",
+ "inicio": "2026-12-02T15:19:02+00:00",
  "nuevas": [],
- "procesadas": [],
+ "procesadas": [
+  {
+   "id": "2026-10-24-flg-piscina",
+   "titulo": "V Full Life Guard, piscina",
+   "resultados": 668
+  },
+  {
+   "id": "2026-06-06-heroes",
+   "titulo": "I Heroes Open Rescue",
+   "resultados": 331
+  },
+  {
+   "id": "2026-03-22-castellon",
+   "titulo": "Campeonato Autonómico de Piscina, IV Jornada de Liga Española de Clubes",
+   "resultados": 661
+  },
+  {
+   "id": "2026-02-22-betera",
+   "titulo": "III Jornada de Liga Española de Clubes",
+   "resultados": 670
+  },
+  {
+   "id": "2026-01-18-gandia",
+   "titulo": "II Jornada de Liga Española de Clubes",
+   "resultados": 632
+  },
+  {
+   "id": "2025-11-23-betera",
+   "titulo": "I Jornada de Liga Española de Clubes",
+   "resultados": 773
+  },
+  {
+   "id": "2025-05-10-iii-jornada-de-liga-espanola-de-clubes-c",
+   "titulo": "III Jornada de Liga Española de Clubes – Cpto. Autonómico Benjamín y Alevín",
+   "resultados": 373
+  },
+  {
+   "id": "2025-04-05-iv-jornada-de-liga-espanola-de-clubes-cp",
+   "titulo": "IV Jornada de Liga Española de Clubes – Cpto. Autonómico Absoluto",
+   "resultados": 959
+  },
+  {
+   "id": "2025-03-23-iv-jornada-de-liga-espanola-de-clubes-cp",
+   "titulo": "IV Jornada de Liga Española de Clubes – Cpto. Autonómico Infantil y Cadete",
+   "resultados": 565
+  },
+  {
+   "id": "2025-02-22-ii-jornada-de-liga-espanola-de-clubes-be",
+   "titulo": "II Jornada de Liga Española de Clubes – Benjamin y Alevín",
+   "resultados": 369
+  },
+  {
+   "id": "2025-02-16-iii-jornada-de-liga-espanola-de-clubes-i",
+   "titulo": "III Jornada de Liga Española de Clubes Infantil y Cadete",
+   "resultados": 598
+  },
+  {
+   "id": "2025-01-19-ii-jornada-de-liga-espanola-de-clubes-ab",
+   "titulo": "II Jornada de Liga Española de Clubes – Absolutos y Máster",
+   "resultados": 506
+  },
+  {
+   "id": "2024-12-22-vii-trofeo-de-navidad-categorias-infanti",
+   "titulo": "VII TROFEO DE NAVIDAD – Categorías Infantil y Cadete",
+   "resultados": 581
+  },
+  {
+   "id": "2024-12-15-ii-trofeo-de-navidad-categorias-benjamin",
+   "titulo": "II TROFEO DE NAVIDAD – Categorías Benjamín y Alevín",
+   "resultados": 343
+  },
+  {
+   "id": "2024-12-01-i-jornada-de-liga-espanola-de-clubes-inf",
+   "titulo": "I Jornada de Liga Española de Clubes Infantil y Cadete",
+   "resultados": 632
+  },
+  {
+   "id": "2024-11-17-i-jornada-de-liga-espanola-de-clubes-abs",
+   "titulo": "I Jornada de Liga Española de Clubes Absoluto y Máster",
+   "resultados": 560
+  },
+  {
+   "id": "2024-10-19-full-lifeguard-cup-pool",
+   "titulo": "Full Lifeguard Cup, Pool",
+   "resultados": 545
+  },
+  {
+   "id": "2023-11-12-i-jornada-de-liga-espanola-de-clubes-cat",
+   "titulo": "I JORNADA DE LIGA ESPAÑOLA DE CLUBES – Categorías Absoluta y Másters",
+   "resultados": 585
+  },
+  {
+   "id": "2023-10-21-ii-open-full-life-guard-cup-pool-2023",
+   "titulo": "II Open Full Life Guard Cup Pool 2023",
+   "resultados": 972
+  }
+ ],
  "pendientes": [
   {
    "id": "2026-10-24-flg-playa",
    "titulo": "V Full Life Guard, playa",
    "motivo": "filas PDF 17, leídas 0"
-  },
-  {
-   "id": "2026-10-24-flg-piscina",
-   "titulo": "V Full Life Guard, piscina",
-   "motivo": "filas PDF 669, leídas 668"
   },
   {
    "id": "2026-06-28-playa-benale",
@@ -29,39 +120,14 @@
    "motivo": "filas PDF 84, leídas 0"
   },
   {
-   "id": "2026-06-06-heroes",
-   "titulo": "I Heroes Open Rescue",
-   "motivo": "filas PDF 331, leídas 288"
-  },
-  {
    "id": "2026-05-16-copa-playa",
    "titulo": "III Jornada, I Copa Autonómica de Playa de Clubes",
    "motivo": "filas PDF 49, leídas 0"
   },
   {
-   "id": "2026-03-22-castellon",
-   "titulo": "Campeonato Autonómico de Piscina, IV Jornada de Liga Española de Clubes",
-   "motivo": "filas PDF 661, leídas 647"
-  },
-  {
    "id": "2026-02-28-copa-playa",
    "titulo": "II Jornada, I Copa Autonómica de Playa de Clubes",
    "motivo": "filas PDF 15, leídas 0"
-  },
-  {
-   "id": "2026-02-22-betera",
-   "titulo": "III Jornada de Liga Española de Clubes",
-   "motivo": "filas PDF 670, leídas 649"
-  },
-  {
-   "id": "2026-01-18-gandia",
-   "titulo": "II Jornada de Liga Española de Clubes",
-   "motivo": "filas PDF 632, leídas 619"
-  },
-  {
-   "id": "2025-11-23-betera",
-   "titulo": "I Jornada de Liga Española de Clubes",
-   "motivo": "filas PDF 773, leídas 756"
   },
   {
    "id": "2025-10-25-flg-playa",
@@ -89,69 +155,14 @@
    "motivo": "filas PDF 48, leídas 0"
   },
   {
-   "id": "2025-05-10-iii-jornada-de-liga-espanola-de-clubes-c",
-   "titulo": "III Jornada de Liga Española de Clubes – Cpto. Autonómico Benjamín y Alevín",
-   "motivo": "filas PDF 373, leídas 325"
-  },
-  {
-   "id": "2025-04-05-iv-jornada-de-liga-espanola-de-clubes-cp",
-   "titulo": "IV Jornada de Liga Española de Clubes – Cpto. Autonómico Absoluto",
-   "motivo": "filas PDF 961, leídas 926"
-  },
-  {
-   "id": "2025-03-23-iv-jornada-de-liga-espanola-de-clubes-cp",
-   "titulo": "IV Jornada de Liga Española de Clubes – Cpto. Autonómico Infantil y Cadete",
-   "motivo": "filas PDF 565, leídas 504"
-  },
-  {
-   "id": "2025-02-22-ii-jornada-de-liga-espanola-de-clubes-be",
-   "titulo": "II Jornada de Liga Española de Clubes – Benjamin y Alevín",
-   "motivo": "filas PDF 369, leídas 312"
-  },
-  {
-   "id": "2025-02-16-iii-jornada-de-liga-espanola-de-clubes-i",
-   "titulo": "III Jornada de Liga Española de Clubes Infantil y Cadete",
-   "motivo": "filas PDF 598, leídas 542"
-  },
-  {
    "id": "2025-02-08-iii-trofeo-de-distancias-cortas-juvenil-",
    "titulo": "III Trofeo de Distancias Cortas – Juvenil, Júnior y Absoluta",
    "motivo": "filas PDF 739, leídas 0"
   },
   {
-   "id": "2025-01-19-ii-jornada-de-liga-espanola-de-clubes-ab",
-   "titulo": "II Jornada de Liga Española de Clubes – Absolutos y Máster",
-   "motivo": "filas PDF 506, leídas 475"
-  },
-  {
-   "id": "2024-12-22-vii-trofeo-de-navidad-categorias-infanti",
-   "titulo": "VII TROFEO DE NAVIDAD – Categorías Infantil y Cadete",
-   "motivo": "filas PDF 581, leídas 533"
-  },
-  {
-   "id": "2024-12-15-ii-trofeo-de-navidad-categorias-benjamin",
-   "titulo": "II TROFEO DE NAVIDAD – Categorías Benjamín y Alevín",
-   "motivo": "filas PDF 343, leídas 310"
-  },
-  {
-   "id": "2024-12-01-i-jornada-de-liga-espanola-de-clubes-inf",
-   "titulo": "I Jornada de Liga Española de Clubes Infantil y Cadete",
-   "motivo": "filas PDF 632, leídas 560"
-  },
-  {
-   "id": "2024-11-17-i-jornada-de-liga-espanola-de-clubes-abs",
-   "titulo": "I Jornada de Liga Española de Clubes Absoluto y Máster",
-   "motivo": "filas PDF 561, leídas 514"
-  },
-  {
    "id": "2024-10-20-full-lifeguard-cup-beach",
    "titulo": "Full Lifeguard Cup, Beach",
    "motivo": "filas PDF 23, leídas 0"
-  },
-  {
-   "id": "2024-10-19-full-lifeguard-cup-pool",
-   "titulo": "Full Lifeguard Cup, Pool",
-   "motivo": "filas PDF 545, leídas 542"
   },
   {
    "id": "2024-01-14-jocs-esportius-ii-trofeo-de-distancias-c",
@@ -169,11 +180,6 @@
    "motivo": "filas PDF 295, leídas 0"
   },
   {
-   "id": "2023-11-12-i-jornada-de-liga-espanola-de-clubes-cat",
-   "titulo": "I JORNADA DE LIGA ESPAÑOLA DE CLUBES – Categorías Absoluta y Másters",
-   "motivo": "filas PDF 585, leídas 568"
-  },
-  {
    "id": "2023-11-04-jocs-esportius-i-jornada-de-liga-espanol",
    "titulo": "Jocs Esportius I JORNADA DE LIGA ESPAÑOLA DE CLUBES – Categorías Infantil y Cadete",
    "motivo": "filas PDF 762, leídas 0"
@@ -182,16 +188,12 @@
    "id": "2023-10-22-ii-open-full-life-guard-cup-beach-2023",
    "titulo": "II Open Full Life Guard Cup Beach 2023",
    "motivo": "filas PDF 111, leídas 0"
-  },
-  {
-   "id": "2023-10-21-ii-open-full-life-guard-cup-pool-2023",
-   "titulo": "II Open Full Life Guard Cup Pool 2023",
-   "motivo": "filas PDF 972, leídas 962"
   }
  ],
  "errores": [],
  "sin_cambios": 11,
  "modo": "diario",
+ "repaso": "completo",
  "competiciones_revisadas": 52,
- "fin": "2026-12-01T22:24:56+00:00"
+ "fin": "2026-12-02T15:36:58+00:00"
 }
