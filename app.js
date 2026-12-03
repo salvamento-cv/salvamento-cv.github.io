@@ -748,18 +748,23 @@ function vRanking(){
   if(!cats.includes(R.cat)){ const mine = S.follows.map(id=>A.get(id)).filter(Boolean).flatMap(a=>a.entradas.map(e=>e.p.categoria)); R.cat = cats.find(c=>mine.includes(c)) || cats[0]; }
   const sx = ['femenina','masculina'];
   if(!sx.includes(R.sexo)){ const a = A.get(S.follows[0]); R.sexo = a && a.entradas.some(e=>/masculin/i.test(e.p.nombre)) ? 'masculina' : 'femenina'; }
-  const pool = T.filter(x=>x.p.categoria===R.cat && sexo(x.p.nombre)===R.sexo);
+  const pool0 = T.filter(x=>x.p.categoria===R.cat && sexo(x.p.nombre)===R.sexo);
+  // por defecto, la temporada más reciente con marcas en esta categoría; "todas" es el histórico
+  const temps = [...new Set(pool0.map(x=>tempOf(x.c)).filter(Boolean))].sort().reverse();
+  if(R.temp!=='todas' && !temps.includes(R.temp)) R.temp = temps[0] || 'todas';
+  const pool = pool0.filter(x=>R.temp==='todas' || tempOf(x.c)===R.temp);
   const pruebas = [...new Set(pool.map(x=>`${base(x.p.nombre)}|${x.c.piscina}`))];
   if(!pruebas.includes(R.prueba)) R.prueba = pruebas[0];
   const filas = mejoresPor(pool.filter(x=>`${base(x.p.nombre)}|${x.c.piscina}`===R.prueba));
-  let h = `<h1 class="lt" data-title="Ranking">Ranking<small>Mejor marca de cada deportista en las competiciones de la Comunitat cargadas en la app</small></h1>
+  let h = `<h1 class="lt" data-title="Ranking">Ranking<small>Mejor marca de cada deportista ${R.temp==='todas'?'desde que hay datos en la app (histórico)':`en la temporada ${R.temp}`}, en competiciones de la FSSCV</small></h1>
     <div class="fchips">${cats.map(c=>`<button data-rk="cat|${c}" aria-pressed="${R.cat===c}">${cap(c)}</button>`).join('')}</div>
+    ${temps.length?`<div class="fchips">${[...temps,'todas'].map(t=>`<button data-rk="temp|${t}" aria-pressed="${R.temp===t}">${t==='todas'?'Histórico':'Temporada '+t}</button>`).join('')}</div>`:''}
     <div class="seg" role="group">${sx.map(x=>`<button data-rk="sexo|${x}" aria-pressed="${R.sexo===x}">${cap(x)}</button>`).join('')}</div>
     <div class="fchips">${pruebas.map(k=>{ const [n,pl]=k.split('|'); return `<button data-rk="prueba|${esc(k)}" aria-pressed="${R.prueba===k}">${esc(n)}${pruebas.some(o=>o!==k&&o.startsWith(n+'|'))?` (${pl} m)`:''}</button>`; }).join('')}</div>`;
   if(!filas.length) return h + `<div class="empty"><b>Sin marcas todavía</b>Aparecerán cuando se carguen competiciones de esta categoría.</div>`;
   const comps = new Set(pool.map(x=>x.c.id)).size;
-  h += `<p class="hint">${filas.length} deportistas. ${comps===1?'De momento solo hay una competición cargada.':`${comps} competiciones.`}</p><div class="group">` + filas.map((x,i)=>`<button class="cell bt ${isFollow(x.r.id)?'hl':''}" data-res="${x.c.id}|${x.p.num}|${esc(x.r.id)}">${posCell({estado:'OK',puesto:i+1})}
-    <div class="main"><div class="t">${esc(person(x.r.nombre).full)}</div><div class="s">${esc(x.r.club)}, ${esc(calOf(x.c.id).lugar)} ${fecha(calOf(x.c.id))}</div></div><span class="time">${tH(x.r.segundos)}</span></button>`).join('') + `</div>`;
+  h += `<p class="hint">${filas.length} deportistas, ${comps===1?'1 competición':`${comps} competiciones`}. Solo tiempos oficiales de resultados, nadados en esta categoría${R.temp==='todas'?'. En el histórico puede salir gente que ya ha cambiado de categoría.':'.'}</p><div class="group">` + filas.map((x,i)=>`<button class="cell bt ${isFollow(x.r.id)?'hl':''}" data-res="${x.c.id}|${x.p.num}|${esc(x.r.id)}">${posCell({estado:'OK',puesto:i+1})}
+    <div class="main"><div class="t">${esc(person(x.r.nombre).full)}</div><div class="s">${esc(x.r.club)}. ${(e=>`${esc(e.lugar||e.titulo)}, ${fecha(e)} ${d8(e.fin).getFullYear()}`)(calOf(x.c.id))}</div></div><span class="time">${tH(x.r.segundos)}</span></button>`).join('') + `</div>`;
   return h;
 }
 
