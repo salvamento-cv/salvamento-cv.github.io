@@ -74,6 +74,17 @@ for c in comps:
         r["club"] = r["club"][:m.start()]; limpiados += 1
         if "serie" in r and not r.get("marca"):
             r["marca"] = m.group(0).strip(); r["marca_seg"] = round(int(m.group(1))*60 + int(m.group(2)) + int(m.group(3))/100, 2)
+# Clubes que solo cambiaron de nombre: se muestran con el nombre actual (confirmado por Juan).
+MISMO_CLUB = {
+    "Club Natación Red Mar Top Ten Alicante": "Club Natación Top Ten Alicante",
+}
+for c in comps:
+    filas = list(c.get("dorsales", []))
+    for p in c.get("pruebas", []):
+        filas += p.get("resultados", []) + p.get("series", [])
+    for r in filas:
+        if r.get("club") in MISMO_CLUB:
+            r["club"] = MISMO_CLUB[r["club"]]
 completados = 0
 for c in comps:
     for p in c.get("pruebas", []):
