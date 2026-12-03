@@ -760,10 +760,15 @@ function vRanking(){
     <div class="fchips">${cats.map(c=>`<button data-rk="cat|${c}" aria-pressed="${R.cat===c}">${cap(c)}</button>`).join('')}</div>
     ${temps.length?`<div class="fchips">${[...temps,'todas'].map(t=>`<button data-rk="temp|${t}" aria-pressed="${R.temp===t}">${t==='todas'?'Histórico':'Temporada '+t}</button>`).join('')}</div>`:''}
     <div class="seg" role="group">${sx.map(x=>`<button data-rk="sexo|${x}" aria-pressed="${R.sexo===x}">${cap(x)}</button>`).join('')}</div>
-    <div class="fchips">${pruebas.map(k=>{ const [n,pl]=k.split('|'); return `<button data-rk="prueba|${esc(k)}" aria-pressed="${R.prueba===k}">${esc(n)}${pruebas.some(o=>o!==k&&o.startsWith(n+'|'))?` (${pl} m)`:''}</button>`; }).join('')}</div>`;
+    ${(() => { const i = pruebas.indexOf(R.prueba), n = pruebas.length, nom = k => { const [x,pl]=k.split('|'); return x + (pruebas.some(o=>o!==k&&o.startsWith(x+'|'))?` (${pl} m)`:''); };
+      if(!n) return '';
+      return `<div class="rknav"><button class="rkarr" data-rk="prueba|${esc(pruebas[(i-1+n)%n])}" data-dir="-1" aria-label="Prueba anterior" ${n<2?'disabled':''}>‹</button>
+        <div class="rkname"><b>${esc(nom(R.prueba))}</b><small>Prueba ${i+1} de ${n}${n>1?'. Desliza para cambiar':''}</small><span class="rkdots">${pruebas.map((_,j)=>`<i class="${j===i?'on':''}"></i>`).join('')}</span></div>
+        <button class="rkarr" data-rk="prueba|${esc(pruebas[(i+1)%n])}" data-dir="1" aria-label="Prueba siguiente" ${n<2?'disabled':''}>›</button></div>`; })()}`;
   if(!filas.length) return h + `<div class="empty"><b>Sin marcas todavía</b>Aparecerán cuando se carguen competiciones de esta categoría.</div>`;
   const comps = new Set(pool.map(x=>x.c.id)).size;
   if(R.temp==='todas'){
+    h += `<div class="rkswipe ${S.rkDir>0?'in-r':S.rkDir<0?'in-l':''}">`; S.rkDir = 0; S.rkOpen = true;
     const quien = R.sexo==='femenina' ? 'La más rápida' : 'El más rápido';
     const cuando = x => { const e=calOf(x.c.id); return `${cap(MESL[d8(e.fin).getMonth()])} de ${d8(e.fin).getFullYear()}`; };
     const top = filas[0];
@@ -774,8 +779,9 @@ function vRanking(){
       <div class="main"><div class="s">Temporada ${esc(t)}</div><div class="t">${esc(person(x.r.nombre).full)}</div><div class="s">${esc(x.r.club)}. ${cuando(x)}</div></div><span class="time">${tH(x.r.segundos)}</span></button>`).join('') + `</div>`;
     h += `<h2 class="gtitle">Todas las marcas</h2>`;
   }
+  if(!S.rkOpen) h += `<div class="rkswipe ${S.rkDir>0?'in-r':S.rkDir<0?'in-l':''}">`; S.rkDir = 0; S.rkOpen = false;
   h += `<p class="hint">${filas.length} deportistas, ${comps===1?'1 competición':`${comps} competiciones`}. Solo tiempos oficiales de resultados, nadados en esta categoría${R.temp==='todas'?'. En el histórico puede salir gente que ya ha cambiado de categoría.':'.'}</p><div class="group">` + filas.map((x,i)=>`<button class="cell bt ${isFollow(x.r.id)?'hl':''}" data-res="${x.c.id}|${x.p.num}|${esc(x.r.id)}">${posCell({estado:'OK',puesto:i+1})}
-    <div class="main"><div class="t">${esc(person(x.r.nombre).full)}</div><div class="s">${esc(x.r.club)}. ${(e=>`${esc(e.lugar||e.titulo)}, ${fecha(e)} ${d8(e.fin).getFullYear()}`)(calOf(x.c.id))}</div></div><span class="time">${tH(x.r.segundos)}</span></button>`).join('') + `</div>`;
+    <div class="main"><div class="t">${esc(person(x.r.nombre).full)}</div><div class="s">${esc(x.r.club)}. ${(e=>`${esc(e.lugar||e.titulo)}, ${fecha(e)} ${d8(e.fin).getFullYear()}`)(calOf(x.c.id))}</div></div><span class="time">${tH(x.r.segundos)}</span></button>`).join('') + `</div></div>`;
   return h;
 }
 
@@ -1032,7 +1038,7 @@ document.addEventListener('click', e => {
   const ic = e.target.closest('[data-ics]'); if(ic){ calComp(ic.dataset.ics); return; }
   const sh = e.target.closest('[data-share]'); if(sh){ const [cid,num,...rest] = sh.dataset.share.split('|'); shareResult(cid,num,rest.join('|')); return; }
   const se = e.target.closest('[data-season]'); if(se){ shareSeason(se.dataset.season); return; }
-  const rk = e.target.closest('[data-rk]'); if(rk){ const [k,...v] = rk.dataset.rk.split('|'); S.rk[k] = v.join('|'); const y=scrollY; route(); scrollTo(0,y); return; }
+  const rk = e.target.closest('[data-rk]'); if(rk){ if(rk.dataset.dir) S.rkDir = +rk.dataset.dir; const [k,...v] = rk.dataset.rk.split('|'); S.rk[k] = v.join('|'); const y=scrollY; route(); scrollTo(0,y); return; }
   const ctb = e.target.closest('[data-ct]'); if(ctb){ S.ct.t = ctb.dataset.ct; const y=scrollY; route(); scrollTo(0,y); return; }
   const chm = e.target.closest('[data-chm]'); if(chm){ S.chMode = chm.dataset.chm; route(); return; }
   const cl = e.target.closest('[data-cl]'); if(cl){ const [k,v] = cl.dataset.cl.split('|'); S.cl[k]=v; const y=scrollY; route(); scrollTo(0,y); return; }
@@ -1057,3 +1063,11 @@ document.addEventListener('click', e => {
 addEventListener('hashchange', () => { route(); scrollTo(0,0); });
 route();
 if('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('sw.js').catch(()=>{});
+
+// Ranking: deslizar a izquierda o derecha sobre la lista cambia de prueba.
+(() => { let x0=null, y0=null;
+  document.addEventListener('touchstart', e => { if(!e.target.closest('.rkswipe, .rknav')) return; x0=e.touches[0].clientX; y0=e.touches[0].clientY; }, {passive:true});
+  document.addEventListener('touchend', e => { if(x0==null) return; const dx=e.changedTouches[0].clientX-x0, dy=e.changedTouches[0].clientY-y0; x0=null;
+    if(Math.abs(dx)<60 || Math.abs(dy)>Math.abs(dx)*0.7) return;
+    const b = document.querySelector(`.rkarr[data-dir="${dx<0?1:-1}"]`); if(b && !b.disabled) b.click(); }, {passive:true});
+})();
