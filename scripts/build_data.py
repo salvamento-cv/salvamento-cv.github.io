@@ -60,6 +60,20 @@ for c in comps:
             if r.get("anio"): anios.setdefault(_n(r.get("nombre")), set()).add(r["anio"])
     for d in c.get("dorsales", []):
         if d.get("anio") and d.get("nombre"): anios.setdefault(_n(d["nombre"]), set()).add(d["anio"])
+# Club con una marca pegada al final ("Club X 00:34:01"): la marca se separa del nombre del club.
+_T = _re.compile(r"\s+(\d{2}):(\d{2})[:.,](\d{2})$")
+limpiados = 0
+for c in comps:
+    filas = list(c.get("dorsales", []))
+    for p in c.get("pruebas", []):
+        filas += p.get("resultados", []) + p.get("series", [])
+    for r in filas:
+        m = _T.search(r.get("club") or "")
+        if not m:
+            continue
+        r["club"] = r["club"][:m.start()]; limpiados += 1
+        if "serie" in r and not r.get("marca"):
+            r["marca"] = m.group(0).strip(); r["marca_seg"] = round(int(m.group(1))*60 + int(m.group(2)) + int(m.group(3))/100, 2)
 completados = 0
 for c in comps:
     for p in c.get("pruebas", []):
@@ -78,4 +92,4 @@ if log_p.exists():
     lg = json.loads(log_p.read_text(encoding="utf-8"))
     robot = {k: (len(v) if isinstance(v, list) else v) for k, v in lg.items() if k in ("fin", "modo", "competiciones_revisadas", "nuevas", "procesadas", "pendientes", "errores")}
 out.write_text("window.DATA = " + json.dumps({"calendario": cal, "competiciones": comps, "robot": robot}, ensure_ascii=False) + ";\n", encoding="utf-8")
-print(f"{completados} años completados; {len(cal)} en calendario, {len(comps)} con datos -> {out}")
+print(f"{limpiados} clubes limpiados; {completados} años completados; {len(cal)} en calendario, {len(comps)} con datos -> {out}")

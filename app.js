@@ -37,17 +37,25 @@ document.addEventListener('error', e => { if(e.target.tagName==='IMG' && e.targe
 
 // ---------- índice de deportistas ----------
 const A = new Map();
-function ath(id,nombre,anio,club){ if(!A.has(id)) A.set(id,{id,nombre,anio,club,entradas:[],relevos:[],dorsales:{}}); return A.get(id); }
+// Cada deportista guarda el club con el que compitió en cada temporada (el de su última competición de esa temporada)
+// y su club actual (el de su última competición).
+function ath(id,nombre,anio,club,c){ if(!A.has(id)) A.set(id,{id,nombre,anio,club,entradas:[],relevos:[],dorsales:{},clubes:{},_f:{},_u:''});
+  const a=A.get(id), e=c&&calOf(c.id);
+  if(e && club){ const t=e.temporada||'', f=e.inicio||'';
+    if(!a._f[t] || f>=a._f[t]){ a._f[t]=f; a.clubes[t]=club; }
+    if(f>=a._u){ a._u=f; a.club=club; } }
+  return a; }
 D.competiciones.forEach(c => {
-  c.dorsales.forEach(d => ath(d.id,d.nombre,d.anio,d.club).dorsales[c.id]=d.dorsal);
+  c.dorsales.forEach(d => ath(d.id,d.nombre,d.anio,d.club,c).dorsales[c.id]=d.dorsal);
   c.pruebas.forEach(p => { if(p.relevo) return;
     new Set([...p.resultados.map(r=>r.id), ...p.series.map(s=>s.id)]).forEach(id => {
       const r=p.resultados.find(x=>x.id===id), s=p.series.find(x=>x.id===id), src=r||s;
-      ath(id,src.nombre,src.anio,src.club).entradas.push({c,p,r,s});
+      ath(id,src.nombre,src.anio,src.club,c).entradas.push({c,p,r,s});
     });
   });
 });
-const byKey = new Map([...A.values()].map(a=>[norm(a.nombre)+'|'+a.club,a]));
+const byKey = new Map([...A.values()].flatMap(a=>[...new Set(Object.values(a.clubes).concat(a.club))].map(cl=>[norm(a.nombre)+'|'+cl,a])));
+const enClub = (a, club, t) => t==='todas' ? Object.values(a.clubes).includes(club) : a.clubes[t]===club;
 D.competiciones.forEach(c => c.pruebas.filter(p=>p.relevo).forEach(p => p.resultados.forEach(r =>
   (r.integrantes||[]).forEach(n => { const a=byKey.get(norm(n)+'|'+r.club); if(a) a.relevos.push({c,p,r}); }))));
 const CLUBS = [...new Set([...A.values()].map(a=>a.club))].sort((a,b)=>a.localeCompare(b,'es'));
@@ -764,6 +772,8 @@ function statsClubes(temp){
     c.dorsales.forEach(d => { const x=get(d.club); x.dep.add(d.id); x.comps.add(c.id); });
     c.pruebas.forEach(p => p.resultados.forEach(r => { const x=get(r.club); x.pts += r.puntos||0; x.comps.add(c.id); if(r.estado==='OK' && r.puesto===1) x.oros++; if(r.id) x.dep.add(r.id); }));
   });
+  // deportistas: los mismos que en la página del club (cada uno en el club de esa temporada)
+  M.forEach(x => { x.dep = new Set([...A.values()].filter(a=>enClub(a,x.club,temp)).map(a=>a.id)); });
   return [...M.values()];
 }
 function vClubes(){
@@ -788,27 +798,37 @@ function listaClubes(xs, T){
     <div class="main"><div class="t wrap">${esc(x.club)}</div><div class="s">${x.dep.size} deportistas, ${x.comps.size} ${x.comps.size===1?'competición':'competiciones'}${x.oros?`, ${x.oros} ${x.oros===1?'victoria':'victorias'}`:''}</div></div>
     <span class="tc"><span class="time" style="font-size:17px">${x.pts}</span><span class="s">puntos</span></span>${I.chev}</a>`).join('') + `</div>`;
 }
-function depClub(club, filtro){
-  const A2 = [...A.values()].filter(a=>a.club===club).map(a => {
-    const ok = a.entradas.filter(e=>e.r?.estado==='OK');
-    const ult = a.entradas.slice().sort((x,y)=>(calOf(y.c.id)?.inicio||'').localeCompare(calOf(x.c.id)?.inicio||''))[0];
+function depClub(club, t){
+  const deT = x => t==='todas' || tempOf(x.c)===t;
+  const A2 = [...A.values()].filter(a=>enClub(a,club,t)).map(a => {
+    const ent = a.entradas.filter(e=>deT(e) && (e.r||e.s)?.club===club);
+    const ok = ent.filter(e=>e.r?.estado==='OK');
+    const ult = (ent.length?ent:a.entradas).slice().sort((x,y)=>(calOf(y.c.id)?.inicio||'').localeCompare(calOf(x.c.id)?.inicio||''))[0];
     return {a, cat: ult?.p.categoria || '', sx: a.entradas.some(e=>/masculin/i.test(e.p.nombre)) ? 'M' : a.entradas.some(e=>/femenin/i.test(e.p.nombre)) ? 'F' : '',
-      pts: ok.reduce((t,e)=>t+(e.r.puntos||0),0) + a.relevos.reduce((t,x)=>t+(x.r.puntos||0),0), pruebas: ok.length};
+      pts: ok.reduce((s,e)=>s+(e.r.puntos||0),0) + a.relevos.filter(x=>deT(x) && x.r.club===club).reduce((s,x)=>s+(x.r.puntos||0),0), pruebas: ok.length};
   });
   return A2;
 }
 
+const delClubC = (c, club) => c.dorsales.some(d=>d.club===club) || c.pruebas.some(p=>p.resultados.some(r=>r.club===club) || p.series.some(x=>x.club===club));
 function vClubHome(club){
-  const miembros = [...A.values()].filter(a=>a.club===club).sort((x,y)=>x.nombre.localeCompare(y.nombre,'es'));
-  const T = todas().filter(x=>x.r.club===club);
-  const compsC = D.competiciones.filter(c=>c.dorsales.some(d=>d.club===club)).sort((x,y)=>calOf(y.id).inicio.localeCompare(calOf(x.id).inicio));
+  const todasC = D.competiciones.filter(c=>delClubC(c,club)).sort((x,y)=>calOf(y.id).inicio.localeCompare(calOf(x.id).inicio));
+  const temps = [...new Set(todasC.map(tempOf).filter(Boolean))].sort().reverse();
+  const CT = S.ct ||= {};
+  if(CT.club!==club){ CT.club=club; CT.t = temps[0] || 'todas'; }
+  if(CT.t!=='todas' && !temps.includes(CT.t)) CT.t = temps[0] || 'todas';
+  const t = CT.t, deT = c => t==='todas' || tempOf(c)===t;
+  const miembros = [...A.values()].filter(a=>enClub(a,club,t));
+  const T = todas().filter(x=>x.r.club===club && deT(x.c));
+  const compsC = todasC.filter(deT);
   const mode = S.chMode || 'marcas';
-  let h = `<h1 class="lt" data-title="${esc(club)}">${esc(club)}<small>${miembros.length} deportistas, ${compsC.length} ${compsC.length===1?'competición':'competiciones'} en la app</small></h1>
+  let h = `<h1 class="lt" data-title="${esc(club)}">${esc(club)}<small>${miembros.length} deportistas, ${compsC.length} ${compsC.length===1?'competición':'competiciones'}${t==='todas'?' en la app':` en la temporada ${t}`}</small></h1>
+    ${temps.length>1?`<div class="fchips">${[...temps,'todas'].map(x=>`<button data-ct="${x}" aria-pressed="${t===x}">${x==='todas'?'Todas':'Temporada '+x}</button>`).join('')}</div>`:''}
     <div class="seg seg4" role="group"><button data-chm="marcas" aria-pressed="${mode==='marcas'}">Marcas</button><button data-chm="dep" aria-pressed="${mode==='dep'}">Deportistas</button><button data-chm="mapa" aria-pressed="${mode==='mapa'}">Mapa</button><button data-chm="comp" aria-pressed="${mode==='comp'}">Competiciones</button></div>`;
-  if(mode==='mapa') return h + mapaClub(club);
+  if(mode==='mapa') return h + mapaClub(club, t);
   if(mode==='dep'){
     const F = S.cf ||= {cat:'todas', sx:'todos', orden:'nombre'};
-    let xs = depClub(club);
+    let xs = depClub(club, t);
     const cats = [...new Set(xs.map(x=>x.cat).filter(Boolean))].sort((a,b)=>CATORD.indexOf(a)-CATORD.indexOf(b));
     if(F.cat!=='todas' && !cats.includes(F.cat)) F.cat='todas';
     xs = xs.filter(x => (F.cat==='todas' || x.cat===F.cat) && (F.sx==='todos' || x.sx===F.sx));
@@ -816,7 +836,7 @@ function vClubHome(club){
     h += `${cats.length>1?`<div class="fchips">${['todas',...cats].map(c=>`<button data-cf="cat|${c}" aria-pressed="${F.cat===c}">${c==='todas'?'Todas':catTxt(c)}</button>`).join('')}</div>`:''}
       <div class="fchips">${[['todos','Todos'],['F','Chicas'],['M','Chicos']].map(([k,l])=>`<button data-cf="sx|${k}" aria-pressed="${F.sx===k}">${l}</button>`).join('')}</div>
       <div class="seg" role="group" aria-label="Ordenar"><button data-cf="orden|nombre" aria-pressed="${F.orden==='nombre'}">Nombre</button><button data-cf="orden|pts" aria-pressed="${F.orden==='pts'}">Puntos</button><button data-cf="orden|pruebas" aria-pressed="${F.orden==='pruebas'}">Pruebas</button></div>
-      <p class="hint">${xs.length} deportistas. La categoría es la de su última competición.</p>`;
+      <p class="hint">${xs.length} deportistas${t==='todas'?' que han competido con el club alguna vez':` que compitieron con el club en la temporada ${t}`}. La categoría es la de su última competición${t==='todas'?'':' de esa temporada'}.${t==='todas'?'':' Quien cambió de club a mitad de temporada cuenta en el último.'}</p>`;
     if(!xs.length) return h + `<div class="empty"><b>Nadie con estos filtros</b></div>`;
     return h + `<div class="group">` + xs.map(x=>`<a class="cell ${isFollow(x.a.id)?'hl':''}" href="#/d/${encodeURIComponent(x.a.id)}"><div class="avatar" style="${avatarStyle(x.a.nombre)};width:36px;height:36px;font-size:14px;margin:0;box-shadow:none">${esc(initials(x.a.nombre))}</div>
       <div class="main"><div class="t">${esc(person(x.a.nombre).full)}</div><div class="s">${catTxt(x.cat)}, ${x.a.anio}. ${x.pruebas} ${x.pruebas===1?'prueba':'pruebas'}</div></div>
@@ -839,8 +859,8 @@ function vClubHome(club){
 // Mapa de calor del club: deportistas × pruebas, coloreado por percentil frente a toda su categoría y sexo.
 const HMC = ['#E6ECF3','#DCEBFA','#A8D8EA','#B5EAD7','#7FD1B0'];
 const hmNivel = q => q==null ? -1 : Math.min(4, Math.floor(q*5));
-function mapaClub(club){
-  const T = todas();
+function mapaClub(club, t='todas'){
+  const T = todas().filter(x => t==='todas' || tempOf(x.c)===t);
   const mejores = new Map();                       // clave prueba -> [mejores por deportista, ordenados]
   T.forEach(x => { const k = claveP(x); (mejores.get(k) || mejores.set(k,[]).get(k)).push(x); });
   mejores.forEach((xs,k) => mejores.set(k, mejoresPor(xs)));
@@ -849,7 +869,7 @@ function mapaClub(club){
   const grupo = o => `${o.x.p.categoria}|${sexo(o.x.p.nombre)}`;
   const gs = [...new Set(delClub.map(grupo))].sort((a,b)=>CATORD.indexOf(a.split('|')[0])-CATORD.indexOf(b.split('|')[0]) || a.localeCompare(b));
   const H = S.hm ||= {};
-  if(!gs.includes(H.g)){ const mine = S.follows.map(id=>A.get(id)).filter(a=>a?.club===club).flatMap(a=>a.entradas.map(e=>`${e.p.categoria}|${sexo(e.p.nombre)}`)); H.g = gs.find(g=>mine.includes(g)) || gs[0]; }
+  if(!gs.includes(H.g)){ const mine = S.follows.map(id=>A.get(id)).filter(a=>a && enClub(a,club,t)).flatMap(a=>a.entradas.map(e=>`${e.p.categoria}|${sexo(e.p.nombre)}`)); H.g = gs.find(g=>mine.includes(g)) || gs[0]; }
   const sel = delClub.filter(o=>grupo(o)===H.g);
   // la mejor marca de cada deportista ya viene única por prueba; quedarse con la de mejor tiempo si hay varias competiciones
   const cols = [...new Set(sel.map(o=>o.k))].sort((a,b)=>a.localeCompare(b,'es',{numeric:true}));
@@ -858,7 +878,7 @@ function mapaClub(club){
   const corto = n => n.replace(/natación con obstáculos/,'obstáculos').replace(/remolque de maniquí/,'remolque maniquí').replace(/ con aletas/,' + aletas').replace(/ pequeño/,' peq.').replace(/ con tubo de rescate/,' + tubo').replace(/ con tubo/,' + tubo');
   const colTxt = k => { const [n,pis] = k.split('|'); return `<span title="${esc(n)}">${esc(corto(n))}</span><small>${pis} m</small>`; };
   let h = `<div class="fchips">${gs.map(g=>{ const [c,sx]=g.split('|'); return `<button data-hm="${esc(g)}" aria-pressed="${H.g===g}">${catTxt(c)} ${sx}</button>`; }).join('')}</div>
-    <p class="hint">La mejor marca de cada deportista. El color dice cómo de buena es frente a toda su categoría en la Comunitat: cuanto más verde, mejor. Toca una celda para ver la prueba.</p>
+    <p class="hint">La mejor marca de cada deportista${t==='todas'?'':` en la temporada ${t}`}. El color dice cómo de buena es frente a toda su categoría en la Comunitat: cuanto más verde, mejor. Toca una celda para ver la prueba.</p>
     <div class="hm-wrap"><table class="hm"><thead><tr><th class="hm-n">Deportista</th>${cols.map(k=>`<th>${colTxt(k)}</th>`).join('')}</tr></thead><tbody>`;
   h += rows.map(f => { const P = person(f.nombre);
     return `<tr class="${isFollow(f.id)?'hl':''}"><th class="hm-n"><a href="#/d/${encodeURIComponent(f.id)}">${esc(P.nombre)} <span>${esc(P.apellidos.split(' ')[0])}</span></a></th>${cols.map(k => { const o = f.c[k]; if(!o) return `<td class="hm-v"></td>`;
@@ -997,6 +1017,7 @@ document.addEventListener('click', e => {
   const sh = e.target.closest('[data-share]'); if(sh){ const [cid,num,...rest] = sh.dataset.share.split('|'); shareResult(cid,num,rest.join('|')); return; }
   const se = e.target.closest('[data-season]'); if(se){ shareSeason(se.dataset.season); return; }
   const rk = e.target.closest('[data-rk]'); if(rk){ const [k,...v] = rk.dataset.rk.split('|'); S.rk[k] = v.join('|'); const y=scrollY; route(); scrollTo(0,y); return; }
+  const ctb = e.target.closest('[data-ct]'); if(ctb){ S.ct.t = ctb.dataset.ct; const y=scrollY; route(); scrollTo(0,y); return; }
   const chm = e.target.closest('[data-chm]'); if(chm){ S.chMode = chm.dataset.chm; route(); return; }
   const cl = e.target.closest('[data-cl]'); if(cl){ const [k,v] = cl.dataset.cl.split('|'); S.cl[k]=v; const y=scrollY; route(); scrollTo(0,y); return; }
   const hm = e.target.closest('[data-hm]'); if(hm){ S.hm.g = hm.dataset.hm; const y=scrollY, x=hm.parentElement.scrollLeft; route(); scrollTo(0,y); const f=document.querySelector('[data-hm]')?.parentElement; if(f) f.scrollLeft=x; return; }
