@@ -308,7 +308,8 @@ function vComp(id){
       ? `<a class="chip" href="#/c/${c.id}/doc/${DOCS[k]}">${I.doc}${esc(k)}</a>`
       : `<a class="chip" href="${esc(u)}" target="_blank" rel="noopener">${I.doc}${esc(k)}</a>`).join('')}
     ${e.directo?`<a class="chip vivo" href="${esc(e.directo)}" target="_blank" rel="noopener">${I.pulse.replace('width="26" height="26"','width="16" height="16"')}Ver en directo</a>`:''}
-    ${e.resultados?`<a class="chip" href="${esc(e.resultados)}" target="_blank" rel="noopener">${I.ext}Resultados oficiales</a>`:''}
+    ${e.directo2?`<a class="chip vivo" href="${esc(e.directo2.url)}" target="_blank" rel="noopener">${I.pulse.replace('width="26" height="26"','width="16" height="16"')}${esc(e.directo2.etiqueta)}</a>`:''}
+    ${e.resultados?`<a class="chip" href="${esc(e.resultados)}" target="_blank" rel="noopener">${I.ext}${e.resultados_vivo?'Resultados en directo':'Resultados oficiales'}</a>`:''}
     <a class="chip" href="${esc(e.url)}" target="_blank" rel="noopener">${I.ext}${e.ambito==='nacional'||e.ambito==='internacional'?'Web oficial':e.prevista?'Calendario de la federación':'Web de la federación'}</a>
     ${d8(e.fin)>=HOY?`<button class="chip" data-ics="${e.id}">${I.cal.replace('width="24" height="24"','width="16" height="16"')}Añadir al calendario</button>`:''}</div>`;
   if(c){ const L = enDirecto(c);
@@ -317,6 +318,7 @@ function vComp(id){
     const mias = misPruebas(c);
     if(mias.length) h += `<h2 class="sec">Tus pruebas</h2><div class="group">${mias.map(x=>filaMia(c,x,S.follows.length>1)).join('')}</div>`;
   }
+  if(e.horarios?.length) h += `<h2 class="gtitle">Horarios de emisión (hora de España)</h2><div class="group">${e.horarios.map(t=>`<div class="cell"><div class="main"><div class="t" style="font-weight:500;white-space:normal;overflow:visible">${esc(t)}</div></div></div>`).join('')}</div><p class="hint">Los horarios los publica la organización y pueden cambiar.</p>`;
   if(!c && e.ambito && e.ambito!=='autonomico') return h + `<div class="empty"><b>${e.ambito==='nacional'?'Campeonato de España':'Competición internacional'}</b>Lo organiza ${e.organiza?'la '+esc(e.organiza):'otra federación'}, no la FSSCV. Aparece aquí porque está en el calendario de la temporada de la federación valenciana.${e.directo||e.resultados?' Usa los botones de arriba para seguirla en directo o ver sus resultados.':''}</div>`;
   if(e.prevista) return h + `<div class="empty"><b>Prevista en el calendario de la temporada</b>La federación aún no ha abierto su página. Cuando publique el cartel y la circular, aparecerán aquí solos.</div>`;
   if(!c) return h + `<div class="empty"><b>Sin resultados en la app todavía</b>Los documentos oficiales están en los botones de arriba.</div>`;

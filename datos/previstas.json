@@ -78,7 +78,18 @@
    "ambito": "internacional",
    "web": "https://www.lifesaving2026.com",
    "resultados": "https://www.liveheats.com/ils",
-   "directo": "https://www.youtube.com/@LifesavingSouthAfrica"
+   "directo": "https://www.youtube.com/@LifesavingSouthAfrica",
+   "resultados_vivo": true,
+   "directo2": {
+    "etiqueta": "Directo ILS",
+    "url": "https://www.youtube.com/@IlsfOrgLifesaving"
+   },
+   "horarios": [
+    "Cada día, desde las 12:00: finales de selecciones e interclubes (Lifesaving South Africa)",
+    "5 dic, 7:00–9:45: series de OceanMan y OceanWoman (ILS)",
+    "5 dic, 12:30–15:45: relevos, surf, tabla, sprint y relevos de playa (ILS)",
+    "6 dic, 11:30–17:30: finales de OceanWoman, OceanMan y surf ski femenino (ILS)"
+   ]
   },
   {
    "inicio": "2026-11-29",
