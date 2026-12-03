@@ -58,6 +58,15 @@ const byKey = new Map([...A.values()].flatMap(a=>[...new Set(Object.values(a.clu
 const enClub = (a, club, t) => t==='todas' ? Object.values(a.clubes).includes(club) : a.clubes[t]===club;
 D.competiciones.forEach(c => c.pruebas.filter(p=>p.relevo).forEach(p => p.resultados.forEach(r =>
   (r.integrantes||[]).forEach(n => { const a=byKey.get(norm(n)+'|'+r.club); if(a) a.relevos.push({c,p,r}); }))));
+// ---------- ranking nacional de la RFESS ----------
+const RK = window.RFESS && window.RFESS.pruebas ? window.RFESS : null;
+const rkKey = (nombre, anio) => norm(nombre).replace(/[^A-Z0-9 ]/g,' ').split(' ').filter(Boolean).sort().join(' ') + '|' + anio;
+const AK = new Map([...A.values()].map(a=>[rkKey(a.nombre,a.anio),a]));   // deportistas de la app por nombre y año
+const RKI = new Map();                                                       // puestos de cada persona en el ranking
+if(RK) Object.entries(RK.pruebas).forEach(([k,rows]) => rows.forEach(f => { const kk=rkKey(f[1],f[2]); (RKI.get(kk)||RKI.set(kk,[]).get(kk)).push({k, puesto:f[0], total:rows.length, seg:f[4]}); }));
+const rkDe = a => (RKI.get(rkKey(a.nombre,a.anio)) || []).slice().sort((x,y)=>x.puesto/x.total-y.puesto/y.total);
+const rkPruebas = (cat, sx) => RK ? Object.keys(RK.pruebas).filter(k=>{ const [,c,s] = k.split('|'); return c===cat && s===sx; }) : [];
+const titulo = s => String(s).toLowerCase().replace(/(^|[\s(-])(\p{L})/gu, (m,a,b)=>a+b.toUpperCase());
 const CLUBS = [...new Set([...A.values()].map(a=>a.club))].sort((a,b)=>a.localeCompare(b,'es'));
 
 // ---------- piezas ----------
@@ -461,6 +470,14 @@ function vFicha(id){
     <div class="stats"><div class="stat"><b>${ok.length}</b><span>pruebas</span></div>
     <div class="stat"><b>${ok.reduce((t,e)=>t+(e.r.puntos||0),0)}</b><span>puntos</span></div>
     <div class="stat"><b style="color:var(--good)">${mej.filter(e=>e.r.segundos<e.s.marca_seg).length}/${mej.length}</b><span>baja su marca</span></div></div>`;
+  const ES = rkDe(a);
+  if(ES.length){
+    const cats = [...new Set(ES.map(x=>x.k.split('|')[1]))], f = RK.categorias[cats[0]]?.fecha;
+    h += `<h2 class="sec">En España</h2><p class="hint">Su puesto en el ranking nacional de la RFESS, temporada ${esc(RK.temporada)}${f?`, a ${d8(f).toLocaleDateString('es-ES')}`:''}. Cuenta marcas de toda España, así que puede incluir tiempos que no están en esta app.</p><div class="group">`
+      + ES.map(x => { const [n,c,sx,pl] = x.k.split('|'); return `<button class="cell bt" data-rkes="${esc(x.k)}"><div class="main"><div class="t wrap">${esc(n[0].toUpperCase()+n.slice(1))}</div><div class="s">${catTxt(c).replace('Junior','Júnior')} ${sx}, piscina de ${pl} m. ${tH(x.seg)}</div></div>
+        <span class="tc"><span class="time" style="font-size:20px">${x.puesto}.º</span><span class="s">de ${x.total}</span></span></button>`; }).join('')
+      + `</div><p class="hint"><a href="${esc(RK.categorias[cats[0]]?.url||RK.pagina)}" target="_blank" rel="noopener">Ver el ranking oficial en rfess.es</a></p>`;
+  }
   const GE = gruposEvo(a);
   if(GE.length){
     h += `<h2 class="sec">Sus pruebas</h2><p class="hint">Mejor marca y evolución de cada prueba. Arriba es más rápido; las líneas grises son el podio y la media de su categoría en cada competición.</p>` + GE.map((g,i)=>cardEvo(g, i<2)).join('');
@@ -504,7 +521,7 @@ function vSiguiendo(){
     const pend = d8(e.fin)>=HOY ? es.filter(x=>!x.r && x.s) : [];
     const mej = es.filter(x=>x.r?.segundos && x.s?.marca_seg).sort((x,y)=>(x.r.segundos-x.s.marca_seg)-(y.r.segundos-y.s.marca_seg))[0];
     h += `<article class="live"><a class="top" href="#/d/${encodeURIComponent(a.id)}"><div class="avatar" style="${avatarStyle(a.nombre)}">${esc(initials(a.nombre))}</div>
-      <div style="flex:1;min-width:0"><div class="name">${esc(p.full)}</div><div class="sub">${esc(a.club)}</div></div>${I.chev}</a>`;
+      <div style="flex:1;min-width:0"><div class="name">${esc(p.full)}</div><div class="sub">${esc(a.club)}</div>${(es=>es?`<span class="rkbadge">${es.puesto}.º de España en ${esc(es.k.split('|')[0].replace(/ m /,' m '))}</span>`:'')(rkDe(a)[0])}</div>${I.chev}</a>`;
     if(pend.length){
       const n = pend[0];
       h += `<div class="next"><div class="k">Próxima prueba</div><div class="v">${n.p.hora?`${n.p.hora}, `:''}${esc(pretty(n.p))}</div><div class="sub">Serie ${n.s.serie}, calle ${n.s.calle}. ${esc(e.lugar)}</div></div>`;
@@ -741,34 +758,46 @@ function todas(){ const out=[]; D.competiciones.forEach(c=>c.pruebas.forEach(p=>
 const mejoresPor = rows => { const m = new Map(); rows.forEach(x => { const k = x.r.id; if(!m.has(k) || x.r.segundos < m.get(k).r.segundos) m.set(k,x); }); return [...m.values()].sort((a,b)=>a.r.segundos-b.r.segundos); };
 const claveP = x => `${base(x.p.nombre)}|${x.c.piscina}|${x.p.categoria}|${sexo(x.p.nombre)}`;
 
+// Barra de prueba tipo carrusel (flechas, puntos y deslizar)
+function navPruebas(lista, sel, campo, nom){
+  const i = lista.indexOf(sel), n = lista.length;
+  if(!n) return '';
+  return `<div class="rknav"><button class="rkarr" data-rk="${campo}|${esc(lista[(i-1+n)%n])}" data-dir="-1" aria-label="Prueba anterior" ${n<2?'disabled':''}>‹</button>
+    <div class="rkname"><b>${esc(nom(sel))}</b><small>Prueba ${i+1} de ${n}${n>1?'. Desliza para cambiar':''}</small><span class="rkdots">${lista.map((_,j)=>`<i class="${j===i?'on':''}"></i>`).join('')}</span></div>
+    <button class="rkarr" data-rk="${campo}|${esc(lista[(i+1)%n])}" data-dir="1" aria-label="Prueba siguiente" ${n<2?'disabled':''}>›</button></div>`;
+}
+const swipeIn = () => { const c = S.rkDir>0?'in-r':S.rkDir<0?'in-l':''; S.rkDir = 0; return `<div class="rkswipe ${c}">`; };
 function vRanking(){
   const T = todas();
-  const cats = [...new Set(T.map(x=>x.p.categoria))].sort((a,b)=>CATORD.indexOf(a)-CATORD.indexOf(b));
+  // categorías con marcas en la app y, además, las que solo tienen ranking nacional (juvenil y júnior)
+  const cats = [...new Set([...T.map(x=>x.p.categoria), ...(RK?Object.keys(RK.pruebas).map(k=>k.split('|')[1]):[])])].filter(c=>CATORD.includes(c)).sort((a,b)=>CATORD.indexOf(a)-CATORD.indexOf(b));
   const R = S.rk ||= {};
   if(!cats.includes(R.cat)){ const mine = S.follows.map(id=>A.get(id)).filter(Boolean).flatMap(a=>a.entradas.map(e=>e.p.categoria)); R.cat = cats.find(c=>mine.includes(c)) || cats[0]; }
   const sx = ['femenina','masculina'];
   if(!sx.includes(R.sexo)){ const a = A.get(S.follows[0]); R.sexo = a && a.entradas.some(e=>/masculin/i.test(e.p.nombre)) ? 'masculina' : 'femenina'; }
   const pool0 = T.filter(x=>x.p.categoria===R.cat && sexo(x.p.nombre)===R.sexo);
-  // por defecto, la temporada más reciente con marcas en esta categoría; "todas" es el histórico
+  // por defecto, la temporada más reciente con marcas en esta categoría; "todas" es el histórico; "espana", el ranking de la RFESS
   const temps = [...new Set(pool0.map(x=>tempOf(x.c)).filter(Boolean))].sort().reverse();
-  if(R.temp!=='todas' && !temps.includes(R.temp)) R.temp = temps[0] || 'todas';
+  const hayEs = rkPruebas(R.cat, R.sexo).length > 0;
+  if(R.temp==='espana' && !hayEs) R.temp = temps[0] || 'todas';
+  if(R.temp!=='todas' && R.temp!=='espana' && !temps.includes(R.temp)) R.temp = temps[0] || 'todas';
+  if(!temps.length && hayEs) R.temp = 'espana';   // juvenil y júnior: la FSSCV no los separa, solo hay ranking nacional
+  const sub = R.temp==='espana' ? `Ranking nacional de la RFESS, temporada ${esc(RK.temporada)}, con marcas de toda España. Destacados, quienes han competido en la FSSCV`
+    : `Mejor marca de cada deportista ${R.temp==='todas'?'desde que hay datos en la app (histórico)':`en la temporada ${R.temp}`}, en competiciones de la FSSCV`;
+  let h = `<h1 class="lt" data-title="Ranking">Ranking<small>${sub}</small></h1>
+    <div class="fchips">${cats.map(c=>`<button data-rk="cat|${c}" aria-pressed="${R.cat===c}">${catTxt(c).replace('Junior','Júnior')}</button>`).join('')}</div>
+    <div class="fchips">${[...temps,...(temps.length?['todas']:[]),...(hayEs?['espana']:[])].map(t=>`<button data-rk="temp|${t}" aria-pressed="${R.temp===t}">${t==='todas'?'Histórico':t==='espana'?'España':'Temporada '+t}</button>`).join('')}</div>
+    <div class="seg" role="group">${sx.map(x=>`<button data-rk="sexo|${x}" aria-pressed="${R.sexo===x}">${cap(x)}</button>`).join('')}</div>`;
+  if(R.temp==='espana') return h + rankingEspana(R);
   const pool = pool0.filter(x=>R.temp==='todas' || tempOf(x.c)===R.temp);
   const pruebas = [...new Set(pool.map(x=>`${base(x.p.nombre)}|${x.c.piscina}`))];
   if(!pruebas.includes(R.prueba)) R.prueba = pruebas[0];
   const filas = mejoresPor(pool.filter(x=>`${base(x.p.nombre)}|${x.c.piscina}`===R.prueba));
-  let h = `<h1 class="lt" data-title="Ranking">Ranking<small>Mejor marca de cada deportista ${R.temp==='todas'?'desde que hay datos en la app (histórico)':`en la temporada ${R.temp}`}, en competiciones de la FSSCV</small></h1>
-    <div class="fchips">${cats.map(c=>`<button data-rk="cat|${c}" aria-pressed="${R.cat===c}">${cap(c)}</button>`).join('')}</div>
-    ${temps.length?`<div class="fchips">${[...temps,'todas'].map(t=>`<button data-rk="temp|${t}" aria-pressed="${R.temp===t}">${t==='todas'?'Histórico':'Temporada '+t}</button>`).join('')}</div>`:''}
-    <div class="seg" role="group">${sx.map(x=>`<button data-rk="sexo|${x}" aria-pressed="${R.sexo===x}">${cap(x)}</button>`).join('')}</div>
-    ${(() => { const i = pruebas.indexOf(R.prueba), n = pruebas.length, nom = k => { const [x,pl]=k.split('|'); return x + (pruebas.some(o=>o!==k&&o.startsWith(x+'|'))?` (${pl} m)`:''); };
-      if(!n) return '';
-      return `<div class="rknav"><button class="rkarr" data-rk="prueba|${esc(pruebas[(i-1+n)%n])}" data-dir="-1" aria-label="Prueba anterior" ${n<2?'disabled':''}>‹</button>
-        <div class="rkname"><b>${esc(nom(R.prueba))}</b><small>Prueba ${i+1} de ${n}${n>1?'. Desliza para cambiar':''}</small><span class="rkdots">${pruebas.map((_,j)=>`<i class="${j===i?'on':''}"></i>`).join('')}</span></div>
-        <button class="rkarr" data-rk="prueba|${esc(pruebas[(i+1)%n])}" data-dir="1" aria-label="Prueba siguiente" ${n<2?'disabled':''}>›</button></div>`; })()}`;
+  h += navPruebas(pruebas, R.prueba, 'prueba', k => { const [x,pl]=k.split('|'); return x + (pruebas.some(o=>o!==k&&o.startsWith(x+'|'))?` (${pl} m)`:''); });
   if(!filas.length) return h + `<div class="empty"><b>Sin marcas todavía</b>Aparecerán cuando se carguen competiciones de esta categoría.</div>`;
   const comps = new Set(pool.map(x=>x.c.id)).size;
+  h += swipeIn();
   if(R.temp==='todas'){
-    h += `<div class="rkswipe ${S.rkDir>0?'in-r':S.rkDir<0?'in-l':''}">`; S.rkDir = 0; S.rkOpen = true;
     const quien = R.sexo==='femenina' ? 'La más rápida' : 'El más rápido';
     const cuando = x => { const e=calOf(x.c.id); return `${cap(MESL[d8(e.fin).getMonth()])} de ${d8(e.fin).getFullYear()}`; };
     const top = filas[0];
@@ -779,9 +808,26 @@ function vRanking(){
       <div class="main"><div class="s">Temporada ${esc(t)}</div><div class="t">${esc(person(x.r.nombre).full)}</div><div class="s">${esc(x.r.club)}. ${cuando(x)}</div></div><span class="time">${tH(x.r.segundos)}</span></button>`).join('') + `</div>`;
     h += `<h2 class="gtitle">Todas las marcas</h2>`;
   }
-  if(!S.rkOpen) h += `<div class="rkswipe ${S.rkDir>0?'in-r':S.rkDir<0?'in-l':''}">`; S.rkDir = 0; S.rkOpen = false;
   h += `<p class="hint">${filas.length} deportistas, ${comps===1?'1 competición':`${comps} competiciones`}. Solo tiempos oficiales de resultados, nadados en esta categoría${R.temp==='todas'?'. En el histórico puede salir gente que ya ha cambiado de categoría.':'.'}</p><div class="group">` + filas.map((x,i)=>`<button class="cell bt ${isFollow(x.r.id)?'hl':''}" data-res="${x.c.id}|${x.p.num}|${esc(x.r.id)}">${posCell({estado:'OK',puesto:i+1})}
     <div class="main"><div class="t">${esc(person(x.r.nombre).full)}</div><div class="s">${esc(x.r.club)}. ${(e=>`${esc(e.lugar||e.titulo)}, ${fecha(e)} ${d8(e.fin).getFullYear()}`)(calOf(x.c.id))}</div></div><span class="time">${tH(x.r.segundos)}</span></button>`).join('') + `</div></div>`;
+  return h;
+}
+// Ranking nacional de la RFESS para la categoría y sexo elegidos
+function rankingEspana(R){
+  const lista = rkPruebas(R.cat, R.sexo);
+  if(!lista.includes(R.pe)) R.pe = lista[0];
+  const filas = RK.pruebas[R.pe] || [];
+  const soloCV = !!R.cv;
+  const vis = filas.filter(f => !soloCV || AK.has(rkKey(f[1],f[2])));
+  const cat = RK.categorias[R.cat] || {};
+  let h = navPruebas(lista, R.pe, 'pe', k => k.split('|')[0]);
+  h += `<div class="fchips"><button data-rk="cv|" aria-pressed="${!soloCV}">Toda España</button><button data-rk="cv|1" aria-pressed="${soloCV}">Solo quienes salen en la app</button></div>`;
+  h += swipeIn() + `<p class="hint">${filas.length} deportistas en el ranking${soloCV?`, ${vis.length} han competido en la FSSCV`:''}. Según la RFESS${cat.fecha?` a ${d8(cat.fecha).toLocaleDateString('es-ES')}`:''}. Los marcados han competido en la FSSCV (también clubes invitados de fuera): tócalos para ver su ficha.</p>`;
+  if(!vis.length) h += `<div class="empty"><b>Nadie de la app en esta prueba</b></div>`;
+  else h += `<div class="group">` + vis.map(f => { const a = AK.get(rkKey(f[1],f[2]));
+    const inner = `${posCell({estado:'OK',puesto:f[0]})}<div class="main"><div class="t wrap">${esc(titulo(f[1]))}${a&&!soloCV?' <span class="cvtag">FSSCV</span>':''}</div><div class="s">${esc(f[3])}${f[5]?`. ${esc(titulo(f[5]))}`:''}, ${f[2]}</div></div><span class="time">${tH(f[4])}</span>`;
+    return a ? `<a class="cell ${isFollow(a.id)?'hl':'cv'}" href="#/d/${encodeURIComponent(a.id)}">${inner}</a>` : `<div class="cell">${inner}</div>`; }).join('') + `</div>`;
+  h += `<p class="hint" style="text-align:center"><a href="${esc(cat.url||RK.pagina)}" target="_blank" rel="noopener">Ver el ranking oficial en rfess.es</a></p></div>`;
   return h;
 }
 
@@ -1039,6 +1085,7 @@ document.addEventListener('click', e => {
   const sh = e.target.closest('[data-share]'); if(sh){ const [cid,num,...rest] = sh.dataset.share.split('|'); shareResult(cid,num,rest.join('|')); return; }
   const se = e.target.closest('[data-season]'); if(se){ shareSeason(se.dataset.season); return; }
   const rk = e.target.closest('[data-rk]'); if(rk){ if(rk.dataset.dir) S.rkDir = +rk.dataset.dir; const [k,...v] = rk.dataset.rk.split('|'); S.rk[k] = v.join('|'); const y=scrollY; route(); scrollTo(0,y); return; }
+  const rke = e.target.closest('[data-rkes]'); if(rke){ const [,c,sx] = rke.dataset.rkes.split('|'); S.rk = {...(S.rk||{}), cat:c, sexo:sx, temp:'espana', pe:rke.dataset.rkes, cv:''}; location.hash = '#/ranking'; return; }
   const ctb = e.target.closest('[data-ct]'); if(ctb){ S.ct.t = ctb.dataset.ct; const y=scrollY; route(); scrollTo(0,y); return; }
   const chm = e.target.closest('[data-chm]'); if(chm){ S.chMode = chm.dataset.chm; route(); return; }
   const cl = e.target.closest('[data-cl]'); if(cl){ const [k,v] = cl.dataset.cl.split('|'); S.cl[k]=v; const y=scrollY; route(); scrollTo(0,y); return; }

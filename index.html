@@ -329,6 +329,9 @@ img{display:block}
 .rkswipe{touch-action:pan-y}
 @media (prefers-reduced-motion:no-preference){.rkswipe.in-r{animation:rkR .22s ease-out}.rkswipe.in-l{animation:rkL .22s ease-out}
 @keyframes rkR{from{opacity:0;transform:translateX(28px)}}@keyframes rkL{from{opacity:0;transform:translateX(-28px)}}}
+.rkbadge{display:inline-block;margin-top:5px;font:600 12px/1 var(--font);padding:5px 9px;border-radius:999px;background:var(--band);color:var(--accent)}
+.cvtag{display:inline-block;vertical-align:2px;margin-left:4px;font:700 10px/1 var(--font);padding:3px 6px;border-radius:6px;background:var(--accent);color:var(--surface)}
+.cell.cv{background:color-mix(in srgb,var(--accent) 9%,transparent)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 @media (prefers-reduced-motion:no-preference){.chart .line{stroke-dasharray:900;stroke-dashoffset:900;animation:draw 1s .1s cubic-bezier(.3,.8,.3,1) forwards}}
 @keyframes draw{to{stroke-dashoffset:0}}
@@ -341,7 +344,8 @@ img{display:block}
 <nav class="tabs" id="tabs" aria-label="Secciones"></nav>
 <div id="sheetWrap"><div class="scrim" id="scrim"></div><section class="sheet" id="sheet" role="dialog" aria-modal="true"><div class="grab"></div><button class="close" id="closeSheet" aria-label="Cerrar">✕</button><div class="body" id="sheetBody"></div></section></div>
 
-<script src="data/data.js?v=11"></script>
-<script src="app.js?v=11"></script>
+<script src="data/data.js?v=12"></script>
+<script src="data/rfess.js?v=12"></script>
+<script src="app.js?v=12"></script>
 </body>
 </html>

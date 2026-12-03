@@ -11,7 +11,7 @@ src, out = Path(sys.argv[1]), Path(sys.argv[2])
 cal = json.loads((src / "calendario.json").read_text(encoding="utf-8"))
 comps = []
 for p in sorted(src.glob("*.json")):
-    if p.name in ("calendario.json", "estado.json", "robot-log.json", "previstas.json"):
+    if p.name in ("calendario.json", "estado.json", "robot-log.json", "previstas.json", "ranking-rfess.json"):
         continue
     c = json.loads(p.read_text(encoding="utf-8"))
     c["id"] = p.stem
@@ -102,5 +102,8 @@ log_p = src / "robot-log.json"
 if log_p.exists():
     lg = json.loads(log_p.read_text(encoding="utf-8"))
     robot = {k: (len(v) if isinstance(v, list) else v) for k, v in lg.items() if k in ("fin", "modo", "competiciones_revisadas", "nuevas", "procesadas", "pendientes", "errores")}
+# Ranking Nacional de la RFESS, en su propio archivo (se carga aparte)
+rk_p = src / "ranking-rfess.json"
+(out.parent / "rfess.js").write_text("window.RFESS = " + (rk_p.read_text(encoding="utf-8") if rk_p.exists() else "null") + ";\n", encoding="utf-8")
 out.write_text("window.DATA = " + json.dumps({"calendario": cal, "competiciones": comps, "robot": robot}, ensure_ascii=False) + ";\n", encoding="utf-8")
 print(f"{limpiados} clubes limpiados; {completados} años completados; {len(cal)} en calendario, {len(comps)} con datos -> {out}")

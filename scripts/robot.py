@@ -20,6 +20,7 @@ import pdfplumber
 
 sys.path.insert(0, str(Path(__file__).parent))
 import parser as P  # noqa: E402
+import ranking_rfess as RK  # noqa: E402
 
 RAIZ = Path(__file__).resolve().parent.parent
 DATOS = RAIZ / "datos"
@@ -284,6 +285,39 @@ def ajustar_directo(cal, ahora):
         log["errores"].append({"url": "cron-job.org", "error": f"{type(ex).__name__}: {ex}"[:300]})
 
 
+def actualizar_ranking(estado, ahora):
+    """Una vez al día: el Ranking Nacional de la RFESS de la temporada en curso (solo los PDF que cambian)."""
+    y = ahora.year if ahora.month >= 9 else ahora.year - 1
+    temporada = f"{y}/{str(y + 1)[2:]}"
+    pag = bajar(RK.PAGINA)
+    pdfs = list(dict.fromkeys(urljoin(RK.PAGINA, html.unescape(u)) for u in re.findall(r'href="([^"]+\.pdf)"', pag, re.I) if "ranking" in u.lower()))
+    vistos = estado.setdefault("ranking_rfess", {})
+    hechos = []
+    for url in pdfs:
+        if vistos.get(url, {}).get("descartado"):
+            continue   # de otra temporada o sin pruebas que leer: no se vuelve a bajar
+        data, cab = bajar_si_cambia(url, vistos.get(url, {}))
+        if data is None:
+            continue
+        with tempfile.NamedTemporaryFile(suffix=".pdf") as tmp:
+            tmp.write(data); tmp.flush()
+            try:
+                t, _, _ = RK.leer(tmp.name)
+            except Exception:
+                t = None
+            if t != temporada:
+                vistos[url] = {**cab, "descartado": True}
+                continue
+            try:
+                hechos.append(RK.fusionar(DATOS / "ranking-rfess.json", tmp.name, url))
+                vistos[url] = cab
+            except ValueError:
+                vistos[url] = {**cab, "descartado": True}
+    if hechos:
+        log["ranking_rfess"] = [f"{', '.join(h[2])} ({h[1]})" for h in hechos]
+    return bool(hechos)
+
+
 def seguir_nacionales(cal, por_url, ahora):
     """Las del calendario anual con página en rfess.es pasan al calendario del robot desde una semana antes."""
     prev_p = DATOS / "previstas.json"
@@ -390,6 +424,12 @@ def main():
             log["errores"].append({"url": url, "error": f"{type(ex).__name__}: {ex}"[:300]})
         guardar()
     guardar()
+    if modo == "diario" and ahora.hour == HORAS_DIARIO[0] or "--ranking" in sys.argv:   # ranking nacional, una vez al día
+        try:
+            algo = actualizar_ranking(estado, ahora) or algo
+            guardar()
+        except Exception as ex:
+            log["errores"].append({"url": RK.PAGINA, "error": f"{type(ex).__name__}: {ex}"[:300]})
     if modo == "diario":  # avisa si la federación sube otro calendario anual en PDF
         try:
             pag = bajar("https://fsscv.es/calendario-deportivo/")
