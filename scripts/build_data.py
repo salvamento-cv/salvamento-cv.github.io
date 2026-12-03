@@ -74,6 +74,31 @@ for c in comps:
         r["club"] = r["club"][:m.start()]; limpiados += 1
         if "serie" in r and not r.get("marca"):
             r["marca"] = m.group(0).strip(); r["marca_seg"] = round(int(m.group(1))*60 + int(m.group(2)) + int(m.group(3))/100, 2)
+# Lanzamiento de cuerda pegado al final de la prueba anterior: filas sin año al final de una prueba individual
+# (tiempos de 10-30 s). Se separan en su propia prueba, que cuenta como prueba por parejas.
+separadas = 0
+for c in comps:
+    nuevas = []
+    for p in c.get("pruebas", []):
+        rs = p.get("resultados", [])
+        if p.get("relevo") or not rs:
+            continue
+        # punto de corte: la clasificación vuelve a empezar en 1 y los tiempos caen a menos del 60 % de los anteriores
+        cola = 0
+        for i in range(3, len(rs)):
+            prev = sorted(r["segundos"] for r in rs[:i] if r.get("segundos"))
+            r = rs[i]
+            if r.get("puesto") == 1 and rs[i - 1].get("puesto") != 1 and r.get("segundos") and prev and r["segundos"] < 0.6 * prev[len(prev) // 2]:
+                cola = len(rs) - i
+                break
+        if cola:
+            sueltas, p["resultados"] = rs[-cola:], rs[:-cola]
+            for r in sueltas:
+                r["integrantes"] = [r.pop("nombre")]; r.pop("anio", None); r.pop("id", None); r["equipo"] = ""
+            nuevas.append({"num": f"{p['num']}L", "nombre": f"Lanzamiento de cuerda {p.get('categoria') or ''}".strip(), "categoria": p.get("categoria"),
+                           "sexo": "mixta", "relevo": True, "resultados": sueltas, "hora": "", "series": []})
+            separadas += len(sueltas)
+    c["pruebas"] += nuevas
 # Clubes que solo cambiaron de nombre: se muestran con el nombre actual (confirmado por Juan).
 MISMO_CLUB = {
     "Club Natación Red Mar Top Ten Alicante": "Club Natación Top Ten Alicante",
@@ -106,4 +131,4 @@ if log_p.exists():
 rk_p = src / "ranking-rfess.json"
 (out.parent / "rfess.js").write_text("window.RFESS = " + (rk_p.read_text(encoding="utf-8") if rk_p.exists() else "null") + ";\n", encoding="utf-8")
 out.write_text("window.DATA = " + json.dumps({"calendario": cal, "competiciones": comps, "robot": robot}, ensure_ascii=False) + ";\n", encoding="utf-8")
-print(f"{limpiados} clubes limpiados; {completados} años completados; {len(cal)} en calendario, {len(comps)} con datos -> {out}")
+print(f"{limpiados} clubes limpiados; {separadas} filas de lanzamiento separadas; {completados} años completados; {len(cal)} en calendario, {len(comps)} con datos -> {out}")
