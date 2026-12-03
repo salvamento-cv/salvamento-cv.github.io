@@ -43,7 +43,7 @@ if prev_p.exists():
         slug = "".join(c if c.isalnum() else "-" for c in x["titulo"].lower())[:40].strip("-")
         cal.append({"id": f"prev-{x['inicio']}-{slug}", "temporada": prev["temporada"], "inicio": x["inicio"], "fin": x["fin"],
                     "horario": "", "titulo": x["titulo"], "categorias": x["categorias"], "lugar": x["lugar"],
-                    "url": x.get("web") or prev["pagina"], "cartel": None, "prevista": True, "inscripcion": x.get("inscripcion"), "conDatos": False,
+                    "url": x.get("web") or prev["pagina"], "cartel": x.get("cartel"), "prevista": True, "inscripcion": x.get("inscripcion"), "conDatos": False,
                     "ambito": x.get("ambito", "autonomico"), "organiza": x.get("organiza", ""),
                     "web": x.get("web"), "directo": x.get("directo"), "resultados": x.get("resultados"),
                     "directo2": x.get("directo2"), "horarios": x.get("horarios"), "resultados_vivo": x.get("resultados_vivo")})
