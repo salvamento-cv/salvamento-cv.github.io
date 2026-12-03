@@ -763,6 +763,17 @@ function vRanking(){
     <div class="fchips">${pruebas.map(k=>{ const [n,pl]=k.split('|'); return `<button data-rk="prueba|${esc(k)}" aria-pressed="${R.prueba===k}">${esc(n)}${pruebas.some(o=>o!==k&&o.startsWith(n+'|'))?` (${pl} m)`:''}</button>`; }).join('')}</div>`;
   if(!filas.length) return h + `<div class="empty"><b>Sin marcas todavía</b>Aparecerán cuando se carguen competiciones de esta categoría.</div>`;
   const comps = new Set(pool.map(x=>x.c.id)).size;
+  if(R.temp==='todas'){
+    const quien = R.sexo==='femenina' ? 'La más rápida' : 'El más rápido';
+    const cuando = x => { const e=calOf(x.c.id); return `${cap(MESL[d8(e.fin).getMonth()])} de ${d8(e.fin).getFullYear()}`; };
+    const top = filas[0];
+    const porTemp = temps.map(t => [t, mejoresPor(pool0.filter(x=>tempOf(x.c)===t && `${base(x.p.nombre)}|${x.c.piscina}`===R.prueba))[0]]).filter(([,x])=>x);
+    h += `<h2 class="gtitle">Mejor marca histórica en la app</h2><div class="group"><button class="cell bt ${isFollow(top.r.id)?'hl':''}" data-res="${top.c.id}|${top.p.num}|${esc(top.r.id)}">
+      <div class="main"><div class="t">${esc(person(top.r.nombre).full)}</div><div class="s">${esc(top.r.club)}. ${cuando(top)}, temporada ${esc(tempOf(top.c))}</div></div><span class="time">${tH(top.r.segundos)}</span></button></div>`;
+    if(porTemp.length>1) h += `<h2 class="gtitle">${quien} de cada temporada</h2><div class="group">` + porTemp.map(([t,x])=>`<button class="cell bt ${isFollow(x.r.id)?'hl':''}" data-res="${x.c.id}|${x.p.num}|${esc(x.r.id)}">
+      <div class="main"><div class="s">Temporada ${esc(t)}</div><div class="t">${esc(person(x.r.nombre).full)}</div><div class="s">${esc(x.r.club)}. ${cuando(x)}</div></div><span class="time">${tH(x.r.segundos)}</span></button>`).join('') + `</div>`;
+    h += `<h2 class="gtitle">Todas las marcas</h2>`;
+  }
   h += `<p class="hint">${filas.length} deportistas, ${comps===1?'1 competición':`${comps} competiciones`}. Solo tiempos oficiales de resultados, nadados en esta categoría${R.temp==='todas'?'. En el histórico puede salir gente que ya ha cambiado de categoría.':'.'}</p><div class="group">` + filas.map((x,i)=>`<button class="cell bt ${isFollow(x.r.id)?'hl':''}" data-res="${x.c.id}|${x.p.num}|${esc(x.r.id)}">${posCell({estado:'OK',puesto:i+1})}
     <div class="main"><div class="t">${esc(person(x.r.nombre).full)}</div><div class="s">${esc(x.r.club)}. ${(e=>`${esc(e.lugar||e.titulo)}, ${fecha(e)} ${d8(e.fin).getFullYear()}`)(calOf(x.c.id))}</div></div><span class="time">${tH(x.r.segundos)}</span></button>`).join('') + `</div>`;
   return h;
