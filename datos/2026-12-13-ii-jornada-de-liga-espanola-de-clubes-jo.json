@@ -1,0 +1,369 @@
+{
+ "nombre": "ReaFle deraEcsipóanñ ola",
+ "lugar": "deS alvameynS tooc orrismo La Nucía",
+ "fecha": "13 diciembre 2026",
+ "piscina": 25,
+ "pruebas": [
+  {
+   "num": 1,
+   "nombre": "200 m. supersocorrista cadete categoría cadete femenina",
+   "categoria": "cadete",
+   "sexo": "F",
+   "relevo": false,
+   "resultados": [],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 2,
+   "nombre": "200 m. supersocorrista cadete categoría cadete masculina",
+   "categoria": "cadete",
+   "sexo": "M",
+   "relevo": false,
+   "resultados": [],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 3,
+   "nombre": "100 m. remolque de maniquí pequeño con aletas categoría infantil femenina",
+   "categoria": "infantil",
+   "sexo": "F",
+   "relevo": false,
+   "resultados": [],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 4,
+   "nombre": "100 m. remolque de maniquí pequeño con aletas categoría infantil masculina",
+   "categoria": "infantil",
+   "sexo": "M",
+   "relevo": false,
+   "resultados": [],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 5,
+   "nombre": "50 m. remolque de maniquí categoría cadete femenina",
+   "categoria": "cadete",
+   "sexo": "F",
+   "relevo": false,
+   "resultados": [],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 6,
+   "nombre": "50 m. remolque de maniquí categoría cadete masculina",
+   "categoria": "cadete",
+   "sexo": "M",
+   "relevo": false,
+   "resultados": [],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 7,
+   "nombre": "50 m. remolque de maniquí pequeño categoría infantil femenina",
+   "categoria": "infantil",
+   "sexo": "F",
+   "relevo": false,
+   "resultados": [],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 8,
+   "nombre": "50 m. remolque de maniquí pequeño categoría infantil masculina",
+   "categoria": "infantil",
+   "sexo": "M",
+   "relevo": false,
+   "resultados": [],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 9,
+   "nombre": "100 m. combinada de salvamento cadete categoría cadete femenina",
+   "categoria": "cadete",
+   "sexo": "F",
+   "relevo": false,
+   "resultados": [],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 10,
+   "nombre": "100 m. combinada de salvamento cadete categoría cadete masculina",
+   "categoria": "cadete",
+   "sexo": "M",
+   "relevo": false,
+   "resultados": [],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 11,
+   "nombre": "200 m. natación con obstáculos categoría cadete femenina",
+   "categoria": "cadete",
+   "sexo": "F",
+   "relevo": false,
+   "resultados": [],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 12,
+   "nombre": "200 m. natación con obstáculos categoría cadete masculina",
+   "categoria": "cadete",
+   "sexo": "M",
+   "relevo": false,
+   "resultados": [],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 13,
+   "nombre": "100 m. natación con obstáculos categoría infantil femenina",
+   "categoria": "infantil",
+   "sexo": "F",
+   "relevo": false,
+   "resultados": [],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 14,
+   "nombre": "100 m. natación con obstáculos categoría infantil masculina",
+   "categoria": "infantil",
+   "sexo": "M",
+   "relevo": false,
+   "resultados": [],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 15,
+   "nombre": "100 m. remolque de maniquí con aletas de goma categoría cadete femenina",
+   "categoria": "cadete",
+   "sexo": "F",
+   "relevo": false,
+   "resultados": [],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 16,
+   "nombre": "100 m. remolque de maniquí con aletas de goma categoría cadete masculina",
+   "categoria": "cadete",
+   "sexo": "M",
+   "relevo": false,
+   "resultados": [],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 17,
+   "nombre": "100 m. socorrista infantil categoría infantil femenina",
+   "categoria": "infantil",
+   "sexo": "F",
+   "relevo": false,
+   "resultados": [],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 18,
+   "nombre": "100 m. socorrista infantil categoría infantil masculina",
+   "categoria": "infantil",
+   "sexo": "M",
+   "relevo": false,
+   "resultados": [],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 19,
+   "nombre": "4x50 m. relevo natación con aletas categoría infantil femenina",
+   "categoria": "infantil",
+   "sexo": "F",
+   "relevo": true,
+   "resultados": [],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 20,
+   "nombre": "4x50 m. relevo natación con aletas categoría infantil masculina",
+   "categoria": "infantil",
+   "sexo": "M",
+   "relevo": true,
+   "resultados": [],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 21,
+   "nombre": "4x50 m. relevo natación con aletas categoría cadete femenina",
+   "categoria": "cadete",
+   "sexo": "F",
+   "relevo": true,
+   "resultados": [],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 22,
+   "nombre": "4x50 m. relevo natación con aletas categoría cadete masculina",
+   "categoria": "cadete",
+   "sexo": "M",
+   "relevo": true,
+   "resultados": [],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 23,
+   "nombre": "4x25 m. relevo remolque de maniquí categoría infantil femenina",
+   "categoria": "infantil",
+   "sexo": "F",
+   "relevo": true,
+   "resultados": [],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 24,
+   "nombre": "4x25 m. relevo remolque de maniquí categoría infantil masculina",
+   "categoria": "infantil",
+   "sexo": "M",
+   "relevo": true,
+   "resultados": [],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 25,
+   "nombre": "4x25 m. relevo remolque de maniquí categoría cadete femenina",
+   "categoria": "cadete",
+   "sexo": "F",
+   "relevo": true,
+   "resultados": [],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 26,
+   "nombre": "4x25 m. relevo remolque de maniquí categoría cadete masculina",
+   "categoria": "cadete",
+   "sexo": "M",
+   "relevo": true,
+   "resultados": [],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 27,
+   "nombre": "4x50 m. relevo socorrista mixto categoría infantil mixta",
+   "categoria": "infantil",
+   "sexo": "X",
+   "relevo": true,
+   "resultados": [],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 28,
+   "nombre": "4x50 m. relevo socorrista mixto categoría cadete mixta",
+   "categoria": "cadete",
+   "sexo": "X",
+   "relevo": true,
+   "resultados": [],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 29,
+   "nombre": "4x50 m. relevo natación con obstáculos categoría cadete femenina",
+   "categoria": "cadete",
+   "sexo": "F",
+   "relevo": true,
+   "resultados": [],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 30,
+   "nombre": "4x50 m. relevo natación con obstáculos categoría cadete masculina",
+   "categoria": "cadete",
+   "sexo": "M",
+   "relevo": true,
+   "resultados": [],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 31,
+   "nombre": "4x50 m. relevo natación con obstáculos categoría infantil femenina",
+   "categoria": "infantil",
+   "sexo": "F",
+   "relevo": true,
+   "resultados": [],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 32,
+   "nombre": "4x50 m. relevo natación con obstáculos categoría infantil masculina",
+   "categoria": "infantil",
+   "sexo": "M",
+   "relevo": true,
+   "resultados": [],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 33,
+   "nombre": "4x50 m. relevo combinado categoría cadete femenina",
+   "categoria": "cadete",
+   "sexo": "F",
+   "relevo": true,
+   "resultados": [],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 34,
+   "nombre": "4x50 m. relevo combinado categoría cadete masculina",
+   "categoria": "cadete",
+   "sexo": "M",
+   "relevo": true,
+   "resultados": [],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 35,
+   "nombre": "4x50 m. relevo combinado categoría infantil femenina",
+   "categoria": "infantil",
+   "sexo": "F",
+   "relevo": true,
+   "resultados": [],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 36,
+   "nombre": "4x50 m. relevo combinado categoría infantil masculina",
+   "categoria": "infantil",
+   "sexo": "M",
+   "relevo": true,
+   "resultados": [],
+   "hora": null,
+   "series": []
+  }
+ ],
+ "dorsales": []
+}
