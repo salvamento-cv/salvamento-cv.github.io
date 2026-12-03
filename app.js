@@ -18,7 +18,7 @@ const MES = ['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','
 const MESL = ['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
 const d8 = s => { const [y,m,d]=s.split('-').map(Number); return new Date(y,m-1,d); };
 const fecha = (e,largo) => { const a=d8(e.inicio), b=d8(e.fin), M=largo?MESL:MES;
-  return e.inicio===e.fin ? `${a.getDate()} ${M[a.getMonth()]}${largo?' '+a.getFullYear():''}` : `${a.getDate()}–${b.getDate()} ${M[b.getMonth()]}${largo?' '+b.getFullYear():''}`; };
+  return e.inicio===e.fin ? `${a.getDate()} ${M[a.getMonth()]}${largo?' '+a.getFullYear():''}` : a.getMonth()===b.getMonth() ? `${a.getDate()}–${b.getDate()} ${M[b.getMonth()]}${largo?' '+b.getFullYear():''}` : `${a.getDate()} ${M[a.getMonth()]} – ${b.getDate()} ${M[b.getMonth()]}${largo?' '+b.getFullYear():''}`; };
 const sexo = n => /femenin/i.test(n)?'femenina':/masculin/i.test(n)?'masculina':'mixta';
 const base = n => n.replace(/ (femenin[ao]|masculin[ao]|mixt[ao])$/i,'').replace(/( (benjamín|alevín|infantil|cadete|juvenil|junior|absolut[ao]|máster|mixt[ao]))+$/i,'').replace(/ (mixt[ao])$/i,'').replace(' m. ',' m ');
 const pretty = p => `${base(p.nombre)}`;
@@ -230,13 +230,14 @@ function vHome(){
   } else {
     const tarjeta = (e, k) => {
       const dias = Math.round((d8(e.inicio)-HOY)/864e5);
-      const cuando = dias<=0 ? 'Hoy' : dias===1 ? 'Mañana' : `Dentro de ${dias} días`;
+      const enCurso = dias<0;
+      const cuando = enCurso ? 'En curso' : dias===0 ? 'Hoy' : dias===1 ? 'Mañana' : `Dentro de ${dias} días`;
       const c = compOf(e.id), vivo = c && enDirecto(c);
-      const etiqueta = vivo ? '<span class="tag live">En directo</span>' : k===0 ? '<span class="tag">Próxima</span>' : e.prevista ? '<span class="tag soft">Prevista</span>' : '';
+      const etiqueta = vivo ? '<span class="tag live">En directo</span>' : k===0 && !e.ambito ? '<span class="tag">Próxima</span>' : e.ambito==='nacional' ? '<span class="tag nac">Cto. de España</span>' : e.ambito==='internacional' ? '<span class="tag nac">Internacional</span>' : e.prevista ? '<span class="tag soft">Prevista</span>' : k===0 ? '<span class="tag">Próxima</span>' : '';
       const insc = e.inscripcion && e.inscripcion >= ymd(HOY) ? `<div style="margin-top:8px"><span class="badge glassb">Inscripción hasta el ${fecha({inicio:e.inscripcion,fin:e.inscripcion},true).replace(/ \d{4}$/,'')}</span></div>` : '';
       return `<a class="hero" href="#/c/${e.id}">${poster(e,'')}${etiqueta}
         <div class="glass"><div class="when">${cuando}, ${fecha(e,true)}${e.horario?`, ${esc(e.horario)}`:''}</div>
-        <div class="ttl">${esc(e.titulo)}</div><div class="where">${esc([e.categorias,e.lugar].filter(Boolean).join('. ')) || 'Detalles en la web de la federación'}</div>
+        <div class="ttl">${esc(e.titulo)}</div><div class="where">${esc([e.categorias,e.lugar||(e.prevista?'Sede por determinar':'')].filter(Boolean).join('. ')) || 'Detalles en la web de la federación'}</div>
         ${e.docs&&Object.keys(e.docs).length?`<div style="margin-top:10px"><span class="badge glassb">${Object.keys(e.docs).join(', ')} publicados</span></div>`:insc}</div></a>`;
     };
     h += `<div class="heros" aria-label="Próximas competiciones">${prox.map(tarjeta).join('')}</div>
@@ -314,6 +315,7 @@ function vComp(id){
     const mias = misPruebas(c);
     if(mias.length) h += `<h2 class="sec">Tus pruebas</h2><div class="group">${mias.map(x=>filaMia(c,x,S.follows.length>1)).join('')}</div>`;
   }
+  if(e.ambito && e.ambito!=='autonomico') return h + `<div class="empty"><b>${e.ambito==='nacional'?'Campeonato de España':'Competición internacional'}</b>Lo organiza ${e.organiza?'la '+esc(e.organiza):'otra federación'}, no la FSSCV. Aparece aquí porque está en el calendario de la temporada de la federación valenciana.</div>`;
   if(e.prevista) return h + `<div class="empty"><b>Prevista en el calendario de la temporada</b>La federación aún no ha abierto su página. Cuando publique el cartel y la circular, aparecerán aquí solos.</div>`;
   if(!c) return h + `<div class="empty"><b>Sin resultados en la app todavía</b>Los documentos oficiales están en los botones de arriba.</div>`;
   h += `<div class="seg" role="group"><button data-seg="programa" aria-pressed="${S.seg==='programa'}">Programa</button><button data-seg="clubes" aria-pressed="${S.seg==='clubes'}">Clubes</button></div>`;

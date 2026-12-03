@@ -29,7 +29,10 @@ if prev_p.exists():
     d = lambda s: date.fromisoformat(s)
     web = list(cal)  # solo las que tienen página en la federación
     for x in prev["competiciones"]:
-        gemela = next((e for e in web if abs((d(e["inicio"]) - d(x["inicio"])).days) <= 1
+        if x.get("ambito", "autonomico") != "autonomico":
+            gemela = None
+        else:
+          gemela = next((e for e in web if abs((d(e["inicio"]) - d(x["inicio"])).days) <= 1
                        and (x["medio"] == "playa") == ("playa" in e["titulo"].lower())), None)
         if gemela:
             if x.get("inscripcion"): gemela.setdefault("inscripcion", x["inscripcion"])
@@ -38,7 +41,8 @@ if prev_p.exists():
         slug = "".join(c if c.isalnum() else "-" for c in x["titulo"].lower())[:40].strip("-")
         cal.append({"id": f"prev-{x['inicio']}-{slug}", "temporada": prev["temporada"], "inicio": x["inicio"], "fin": x["fin"],
                     "horario": "", "titulo": x["titulo"], "categorias": x["categorias"], "lugar": x["lugar"],
-                    "url": prev["pagina"], "cartel": None, "prevista": True, "inscripcion": x.get("inscripcion"), "conDatos": False})
+                    "url": prev["pagina"], "cartel": None, "prevista": True, "inscripcion": x.get("inscripcion"), "conDatos": False,
+                    "ambito": x.get("ambito", "autonomico"), "organiza": x.get("organiza", "")})
 out.parent.mkdir(parents=True, exist_ok=True)
 # Resultados antiguos sin año de nacimiento: se completa si el mismo nombre aparece con un único año en otras competiciones.
 import unicodedata, re as _re

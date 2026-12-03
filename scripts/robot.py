@@ -257,6 +257,7 @@ def es_dia_competicion(cal, dia):
     """¿Hay competición ese día según la web o el calendario anual en PDF de la federación?"""
     prev_p = DATOS / "previstas.json"
     previstas = json.loads(prev_p.read_text(encoding="utf-8"))["competiciones"] if prev_p.exists() else []
+    previstas = [x for x in previstas if x.get("ambito", "autonomico") == "autonomico"]   # los nacionales no se leen de fsscv.es
     return any(x["inicio"] <= dia <= x.get("fin", x["inicio"]) for x in cal + previstas)
 
 
@@ -312,7 +313,7 @@ def main():
         hoy_txt = ahora.strftime("%Y-%m-%d")
         prev_p = DATOS / "previstas.json"
         previstas = json.loads(prev_p.read_text(encoding="utf-8"))["competiciones"] if prev_p.exists() else []
-        es_dia = any(x["inicio"] <= hoy_txt <= x.get("fin", x["inicio"]) for x in cal + previstas)
+        es_dia = es_dia_competicion(cal, hoy_txt)
         en_hora = HORA_DIRECTO[0] <= ahora.hour * 60 + ahora.minute <= HORA_DIRECTO[1]
         hoy = [e for e in cal if e.get("inicio", "") <= hoy_txt <= e.get("fin", e.get("inicio", ""))]
         if not (es_dia and (en_hora or a_mano)) or not hoy:
