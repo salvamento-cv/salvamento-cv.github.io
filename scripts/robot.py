@@ -35,9 +35,12 @@ log = {"inicio": datetime.now(timezone.utc).isoformat(timespec="seconds"), "nuev
 
 
 # ---------- red ----------
+PERMITIDOS = ("fsscv.es", "rfess.es")   # solo las webs de la federación valenciana y la española
+
+
 def es_fsscv(url):
     h = urlparse(url).hostname or ""
-    return urlparse(url).scheme == "https" and (h == "fsscv.es" or h.endswith(".fsscv.es"))
+    return urlparse(url).scheme == "https" and any(h == d or h.endswith("." + d) for d in PERMITIDOS)
 
 
 def bajar_si_cambia(url, previo):
@@ -125,6 +128,10 @@ def leer_competicion(url, h):
             continue
         etiqueta = texto(cuerpo).lower()
         nombre = Path(urlparse(u).path).name.lower()
+        if etiqueta.startswith("lista de salidas") and "Series" not in docs:   # así llama la RFESS a las series
+            docs["Series"] = u
+        if "rfess.es" in u and "resultados" in (etiqueta + nombre) and re.search(r"espa[ñn]a|nacional", etiqueta):
+            docs["Resultados"] = u   # la RFESS publica varios: preferimos el del Campeonato de España
         for d in DOCS:
             if d not in docs and (etiqueta.startswith(d.lower()) or nombre.startswith(d.lower())):
                 docs[d] = u
@@ -277,6 +284,29 @@ def ajustar_directo(cal, ahora):
         log["errores"].append({"url": "cron-job.org", "error": f"{type(ex).__name__}: {ex}"[:300]})
 
 
+def seguir_nacionales(cal, por_url, ahora):
+    """Las del calendario anual con página en rfess.es pasan al calendario del robot desde una semana antes."""
+    prev_p = DATOS / "previstas.json"
+    if not prev_p.exists():
+        return
+    hoy = ahora.date()
+    for x in json.loads(prev_p.read_text(encoding="utf-8"))["competiciones"]:
+        url = x.get("web") or ""
+        if "rfess.es" not in url or url in por_url:
+            continue
+        ini, fin = datetime.strptime(x["inicio"], "%Y-%m-%d").date(), datetime.strptime(x["fin"], "%Y-%m-%d").date()
+        if not (ini.toordinal() - 7 <= hoy.toordinal() <= fin.toordinal() + 21):
+            continue
+        y, m = ini.year, ini.month
+        e = {"id": f"{x['inicio']}-{slug(x['titulo'])}", "temporada": f"{y}/{str(y+1)[2:]}" if m >= 9 else f"{y-1}/{str(y)[2:]}",
+             "inicio": x["inicio"], "fin": x["fin"], "horario": "", "titulo": x["titulo"], "categorias": x.get("categorias", ""),
+             "lugar": x.get("lugar", ""), "url": url, "cartel": None, "ambito": x.get("ambito", "nacional"),
+             "organiza": x.get("organiza", "RFESS"), "inscripcion": x.get("inscripcion"), "directo": x.get("directo"),
+             "resultados": x.get("resultados")}
+        cal.append(e); por_url[url] = e
+        log["nuevas"].append({"id": e["id"], "titulo": e["titulo"]})
+
+
 def actualizar(url, cal, por_url, estado):
     comp = leer_competicion(url, bajar(url))
     e = por_url.get(url)
@@ -307,6 +337,7 @@ def main():
     log["modo"] = modo
 
     ahora = datetime.now(ZoneInfo("Europe/Madrid"))
+    seguir_nacionales(cal, por_url, ahora)
     a_mano = "--ya" in sys.argv          # lanzado a mano: sin comprobar la hora
     if modo == "directo":
         # Día de competición (según la web o el calendario anual en PDF) y entre las 9:00 y las 21:00.
@@ -339,6 +370,7 @@ def main():
                 try: return datetime.strptime(e.get("fin") or e["inicio"], "%Y-%m-%d").date().toordinal() >= desde
                 except ValueError: return True
             urls = [u for u in todas if viva(u)]
+        urls += [e["url"] for e in cal if "rfess.es" in e.get("url", "") and e["url"] not in urls]   # nacionales que seguimos
         log["repaso"] = "completo" if completo else f"{len(urls)} de {len(todas)} (nuevas, próximas y recientes)"
     log["competiciones_revisadas"] = len(urls)
 

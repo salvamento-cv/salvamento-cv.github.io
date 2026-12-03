@@ -307,7 +307,9 @@ function vComp(id){
   h += `<div class="actions">${Object.entries(e.docs||{}).map(([k,u])=> c && DOCS[k]
       ? `<a class="chip" href="#/c/${c.id}/doc/${DOCS[k]}">${I.doc}${esc(k)}</a>`
       : `<a class="chip" href="${esc(u)}" target="_blank" rel="noopener">${I.doc}${esc(k)}</a>`).join('')}
-    <a class="chip" href="${esc(e.url)}" target="_blank" rel="noopener">${I.ext}${e.prevista?'Calendario de la federación':'Web de la federación'}</a>
+    ${e.directo?`<a class="chip vivo" href="${esc(e.directo)}" target="_blank" rel="noopener">${I.pulse.replace('width="26" height="26"','width="16" height="16"')}Ver en directo</a>`:''}
+    ${e.resultados?`<a class="chip" href="${esc(e.resultados)}" target="_blank" rel="noopener">${I.ext}Resultados oficiales</a>`:''}
+    <a class="chip" href="${esc(e.url)}" target="_blank" rel="noopener">${I.ext}${e.ambito==='nacional'||e.ambito==='internacional'?'Web oficial':e.prevista?'Calendario de la federación':'Web de la federación'}</a>
     ${d8(e.fin)>=HOY?`<button class="chip" data-ics="${e.id}">${I.cal.replace('width="24" height="24"','width="16" height="16"')}Añadir al calendario</button>`:''}</div>`;
   if(c){ const L = enDirecto(c);
     if(L?.antes) h += `<div class="livebar"><div class="dot"></div><div><b>Hoy se compite aquí</b><span>Primera prueba hacia las ${L.primera.hora}, ${faltan(L.primera.hora)}</span></div></div>`;
@@ -315,7 +317,7 @@ function vComp(id){
     const mias = misPruebas(c);
     if(mias.length) h += `<h2 class="sec">Tus pruebas</h2><div class="group">${mias.map(x=>filaMia(c,x,S.follows.length>1)).join('')}</div>`;
   }
-  if(e.ambito && e.ambito!=='autonomico') return h + `<div class="empty"><b>${e.ambito==='nacional'?'Campeonato de España':'Competición internacional'}</b>Lo organiza ${e.organiza?'la '+esc(e.organiza):'otra federación'}, no la FSSCV. Aparece aquí porque está en el calendario de la temporada de la federación valenciana.</div>`;
+  if(!c && e.ambito && e.ambito!=='autonomico') return h + `<div class="empty"><b>${e.ambito==='nacional'?'Campeonato de España':'Competición internacional'}</b>Lo organiza ${e.organiza?'la '+esc(e.organiza):'otra federación'}, no la FSSCV. Aparece aquí porque está en el calendario de la temporada de la federación valenciana.${e.directo||e.resultados?' Usa los botones de arriba para seguirla en directo o ver sus resultados.':''}</div>`;
   if(e.prevista) return h + `<div class="empty"><b>Prevista en el calendario de la temporada</b>La federación aún no ha abierto su página. Cuando publique el cartel y la circular, aparecerán aquí solos.</div>`;
   if(!c) return h + `<div class="empty"><b>Sin resultados en la app todavía</b>Los documentos oficiales están en los botones de arriba.</div>`;
   h += `<div class="seg" role="group"><button data-seg="programa" aria-pressed="${S.seg==='programa'}">Programa</button><button data-seg="clubes" aria-pressed="${S.seg==='clubes'}">Clubes</button></div>`;
@@ -917,7 +919,7 @@ function route(){
   else { html = vHome(); tab='home'; }
   const pg = $('#page');
   pg.className = 'page' + (back ? ' has-back' : '');
-  pg.innerHTML = html + `<p class="foot">App no oficial, sin relación con la FSSCV ni la RFESS. Datos de los documentos públicos de fsscv.es. Dirección oficial de esta app: salvamento-cv.github.io. Nunca pide datos personales ni pagos.</p>`;
+  pg.innerHTML = html + `<p class="foot">App no oficial, sin relación con la FSSCV ni la RFESS. Datos de los documentos públicos de fsscv.es y rfess.es. Dirección oficial de esta app: salvamento-cv.github.io. Nunca pide datos personales ni pagos.</p>`;
   $('#backSlot').innerHTML = back ? `<button class="back" id="backBtn" aria-label="Atrás">${I.back}</button>` : '';
   $('#backBtn')?.addEventListener('click', () => back==='history' && history.length>1 ? history.back() : (location.hash = back==='history' ? '#/' : back));
   $('#tabs').innerHTML = [['home','#/','Competiciones',I.cal],['sig','#/siguiendo','Siguiendo',I.star],['cl','#/clubes','Clubes',I.club],['rk','#/ranking','Ranking',I.trophy],['bus','#/buscar','Buscar',I.search]]
@@ -1004,7 +1006,7 @@ document.addEventListener('click', e => {
   if(e.target.closest('#gear')){ openTema(); return; }
   const an = e.target.closest('[data-ancla]'); if(an){ e.preventDefault(); document.getElementById(an.dataset.ancla)?.scrollIntoView({behavior:'smooth'}); return; }
   if(e.target.closest('[data-pronto]')){ hojaTexto('Muy pronto', `<p class="hint">El buzón se está preparando. Mientras tanto, si conoces a quien mantiene la app, díselo directamente.</p>`); return; }
-  if(e.target.closest('[data-sobre]')){ hojaTexto('Sobre esta app', `<p>Salvamento CV ordena la información que publica la Federación de Salvamento y Socorrismo de la Comunitat Valenciana: circulares, dorsales, series y resultados.</p><p>Un programa revisa la web de la federación una vez al día y, los días de competición, cada 15 minutos. Solo lee los documentos públicos y siempre enlaza al original.</p><p class="hint">Si un dato no cuadra, manda el documento oficial: el que vale es el de la federación.</p>`); return; }
+  if(e.target.closest('[data-sobre]')){ hojaTexto('Sobre esta app', `<p>Salvamento CV ordena la información que publica la Federación de Salvamento y Socorrismo de la Comunitat Valenciana: circulares, dorsales, series y resultados.</p><p>Un programa revisa la web de la federación dos veces al día y, los días de competición, cada 15 minutos. En los Campeonatos de España lee también la web de la federación española (RFESS). Solo lee documentos públicos y siempre enlaza al original.</p><p class="hint">Si un dato no cuadra, manda el documento oficial: el que vale es el de la federación.</p>`); return; }
   if(e.target.closest('[data-legal]')){ hojaTexto('Aviso legal', `<p>App no oficial, sin relación con la FSSCV ni con la RFESS. No usa logotipos de la federación.</p><p>Muestra solo datos que la federación ya publica, no los indexa en buscadores y retira cualquier dato a petición de la familia.</p><p>No pide datos personales ni pagos, no usa cookies y lo que sigues se guarda solo en tu móvil.</p>`); return; }
   const p = e.target.closest('[data-prueba]');
   if(p){ const [cid,num,club] = p.dataset.prueba.split('|'); openPrueba(cid,num,club); return; }
