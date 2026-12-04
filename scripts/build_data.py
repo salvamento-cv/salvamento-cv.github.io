@@ -125,32 +125,63 @@ for c in comps:
 # Privacidad: se publica el primer apellido entero y solo la inicial del segundo ("GARCIA L., ANA").
 # Las partículas que van delante del segundo apellido (DE, LA...) se quitan. El id se rehace con el nombre corto.
 PARTICULAS = {"DE", "DEL", "LA", "LAS", "LOS", "Y", "I", "DA", "DO", "DOS", "VAN", "VON"}
-def _corta(tokens):
+def _corta(tokens, n=1):
     if len(tokens) < 2: return tokens
     ult = tokens[-1]; resto = tokens[:-1]
     while len(resto) > 1 and _n(resto[-1]) in PARTICULAS: resto = resto[:-1]
-    return resto + [ult[0] + "."]
-def abreviar(nombre):
+    return resto + [ult[:n] + "."]
+# Clave que no depende del orden (FSSCV pone "APELLIDOS, NOMBRE" y la RFESS "NOMBRE APELLIDOS")
+_clave = lambda nombre, anio: " ".join(sorted(_re.sub(r"[^A-Z0-9 ]", " ", _n(nombre)).split())) + f"|{anio}"
+LETRAS = {}   # clave del nombre completo -> letras del segundo apellido que hacen falta para no confundirlo
+def abreviar(nombre, anio=None):
     if not nombre: return nombre
+    n = LETRAS.get(_clave(nombre, anio), 1) if anio else 1
     if "," in nombre:                                   # FSSCV: "APELLIDO1 APELLIDO2, NOMBRE"
         ap, no = nombre.split(",", 1)
-        return " ".join(_corta(ap.split())) + ", " + no.strip()
-    return " ".join(_corta(nombre.split()))           # RFESS: "NOMBRE APELLIDO1 APELLIDO2"
-ids_cortos = {}
+        return " ".join(_corta(ap.split(), n)) + ", " + no.strip()
+    return " ".join(_corta(nombre.split(), n))        # RFESS: "NOMBRE APELLIDO1 APELLIDO2"
+# 1) Personas distintas que quedarían iguales (María Martínez Moreno y María Martínez Márquez, mismo año):
+#    a esas se les deja el segundo apellido con más letras hasta que se distingan ("Martínez Mor." / "Martínez Már.").
+#    Si los dos nombres son casi iguales es una errata del PDF y se tratan como la misma persona.
+from difflib import SequenceMatcher
+completos = {}
+for c in comps:
+    filas = list(c.get("dorsales", []))
+    for p in c.get("pruebas", []):
+        filas += p.get("resultados", []) + p.get("series", [])
+    for r in filas:
+        if r.get("nombre") and r.get("anio"):
+            completos.setdefault(f"{_n(abreviar(r['nombre']))}|{r['anio']}", {})[_n(r["nombre"])] = r["nombre"]
+distinguidos = 0
+for corto, grupo in completos.items():
+    nombres = list(grupo)
+    if len(nombres) < 2: continue
+    personas = []                                       # agrupa erratas
+    for x in nombres:
+        for g in personas:
+            if SequenceMatcher(None, x, g[0]).ratio() >= 0.9: g.append(x); break
+        else: personas.append([x])
+    if len(personas) < 2: continue
+    anio = corto.rsplit("|", 1)[1]
+    for n in range(2, 30):
+        cortos = {_n(" ".join(_corta(g[0].split(",")[0].split(), n))) for g in personas}
+        if len(cortos) == len(personas): break
+    for g in personas:
+        for x in g: LETRAS[_clave(grupo[x], anio)] = n
+    distinguidos += len(personas)
+# 2) Se aplica a todas las filas y se rehace el id con el nombre corto
 for c in comps:
     filas = list(c.get("dorsales", []))
     for p in c.get("pruebas", []):
         filas += p.get("resultados", []) + p.get("series", [])
     for r in filas:
         if r.get("nombre"):
-            r["nombre"] = abreviar(r["nombre"])
+            r["nombre"] = abreviar(r["nombre"], r.get("anio"))
             if r.get("id"):
-                viejo = r["id"]; r["id"] = f"{_n(r['nombre'])}|{viejo.rsplit('|', 1)[1]}"
-                ids_cortos.setdefault(r["id"], set()).add(viejo)
+                r["id"] = f"{_n(r['nombre'])}|{r['id'].rsplit('|', 1)[1]}"
         if r.get("integrantes"):
             r["integrantes"] = [abreviar(x) for x in r["integrantes"]]
-choques = {k: v for k, v in ids_cortos.items() if len(v) > 1}
-if choques: print("AVISO: nombres cortos que coinciden:", choques)
+print(f"{distinguidos} personas con el segundo apellido más largo para no confundirlas")
 
 robot = {}
 log_p = src / "robot-log.json"
@@ -165,7 +196,7 @@ def rfess_corto(f):
     if not f.exists(): return "null"
     rk = json.loads(f.read_text(encoding="utf-8"))
     for filas in rk.get("pruebas", {}).values():
-        for fila in filas: fila[1] = abreviar(fila[1])
+        for fila in filas: fila[1] = abreviar(fila[1], fila[2])
     return json.dumps(rk, ensure_ascii=False)
 (out.parent / "rfess.js").write_text("window.RFESS = " + rfess_corto(rk_p) + ";\nwindow.RECORDS = " + leer_js(rc_p) +
                                      ";\nwindow.MINIMAS = " + leer_js(mn_p) + ";\n", encoding="utf-8")
