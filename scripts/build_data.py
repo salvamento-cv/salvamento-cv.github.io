@@ -122,6 +122,36 @@ for c in comps:
                 if a and len(a) == 1:
                     r["anio"] = a.pop() if False else next(iter(a)); r["id"] = f"{_n(r['nombre'])}|{r['anio']}"; completados += 1
 
+# Privacidad: se publica el primer apellido entero y solo la inicial del segundo ("GARCIA L., ANA").
+# Las partículas que van delante del segundo apellido (DE, LA...) se quitan. El id se rehace con el nombre corto.
+PARTICULAS = {"DE", "DEL", "LA", "LAS", "LOS", "Y", "I", "DA", "DO", "DOS", "VAN", "VON"}
+def _corta(tokens):
+    if len(tokens) < 2: return tokens
+    ult = tokens[-1]; resto = tokens[:-1]
+    while len(resto) > 1 and _n(resto[-1]) in PARTICULAS: resto = resto[:-1]
+    return resto + [ult[0] + "."]
+def abreviar(nombre):
+    if not nombre: return nombre
+    if "," in nombre:                                   # FSSCV: "APELLIDO1 APELLIDO2, NOMBRE"
+        ap, no = nombre.split(",", 1)
+        return " ".join(_corta(ap.split())) + ", " + no.strip()
+    return " ".join(_corta(nombre.split()))           # RFESS: "NOMBRE APELLIDO1 APELLIDO2"
+ids_cortos = {}
+for c in comps:
+    filas = list(c.get("dorsales", []))
+    for p in c.get("pruebas", []):
+        filas += p.get("resultados", []) + p.get("series", [])
+    for r in filas:
+        if r.get("nombre"):
+            r["nombre"] = abreviar(r["nombre"])
+            if r.get("id"):
+                viejo = r["id"]; r["id"] = f"{_n(r['nombre'])}|{viejo.rsplit('|', 1)[1]}"
+                ids_cortos.setdefault(r["id"], set()).add(viejo)
+        if r.get("integrantes"):
+            r["integrantes"] = [abreviar(x) for x in r["integrantes"]]
+choques = {k: v for k, v in ids_cortos.items() if len(v) > 1}
+if choques: print("AVISO: nombres cortos que coinciden:", choques)
+
 robot = {}
 log_p = src / "robot-log.json"
 if log_p.exists():
@@ -131,7 +161,13 @@ if log_p.exists():
 rk_p = src / "ranking-rfess.json"
 rc_p, mn_p = src / "records-rfess.json", src / "minimas.json"
 leer_js = lambda f: f.read_text(encoding="utf-8") if f.exists() else "null"
-(out.parent / "rfess.js").write_text("window.RFESS = " + leer_js(rk_p) + ";\nwindow.RECORDS = " + leer_js(rc_p) +
+def rfess_corto(f):
+    if not f.exists(): return "null"
+    rk = json.loads(f.read_text(encoding="utf-8"))
+    for filas in rk.get("pruebas", {}).values():
+        for fila in filas: fila[1] = abreviar(fila[1])
+    return json.dumps(rk, ensure_ascii=False)
+(out.parent / "rfess.js").write_text("window.RFESS = " + rfess_corto(rk_p) + ";\nwindow.RECORDS = " + leer_js(rc_p) +
                                      ";\nwindow.MINIMAS = " + leer_js(mn_p) + ";\n", encoding="utf-8")
 texto = json.dumps({"calendario": cal, "competiciones": comps, "robot": robot}, ensure_ascii=False)
 # Huella de los datos: la app abierta consulta data/version.json (pocos bytes) para saber si hay datos nuevos.

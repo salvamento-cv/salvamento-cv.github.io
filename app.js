@@ -2,7 +2,15 @@
 const D = window.DATA || {calendario:[], competiciones:[]};
 const store = { get(k,d){ try{ const v=localStorage.getItem('sv_'+k); return v===null?d:JSON.parse(v) }catch(e){ return d } },
                 set(k,v){ try{ localStorage.setItem('sv_'+k, JSON.stringify(v)) }catch(e){} } };
-const S = { follows: store.get('follows', []), seg: 'programa', q: '', cat: {}, dq: '' };
+// Ids antiguos con los dos apellidos completos pasan al formato corto ("GARCIA L., ANA|2015")
+const PART = new Set(['DE','DEL','LA','LAS','LOS','Y','I','DA','DO','DOS','VAN','VON']);
+function idCorto(id){
+  const m = /^([^,|]+),([^|]*)\|(.+)$/.exec(id||''); if(!m) return id;
+  let t = m[1].trim().split(/\s+/); if(t.length < 2 || /\.$/.test(t[t.length-1])) return id;
+  const ult = t.pop(); while(t.length > 1 && PART.has(t[t.length-1])) t.pop();
+  return `${[...t, ult[0]+'.'].join(' ')}, ${m[2].trim()}|${m[3]}`;
+}
+const S = { follows: [...new Set(store.get('follows', []).map(idCorto))], seg: 'programa', q: '', cat: {}, dq: '' };
 const HOY = new Date(); HOY.setHours(0,0,0,0);
 
 const $ = s => document.querySelector(s);
@@ -27,6 +35,7 @@ const subPrueba = p => `${catTxt(p.categoria)} ${sexo(p.nombre)}${p.relevo?', re
 const CAL = D.calendario.slice().sort((a,b)=>b.inicio.localeCompare(a.inicio));
 const calOf = id => D.calendario.find(e=>e.id===id);
 const compOf = id => D.competiciones.find(c=>c.id===id);
+store.set('follows', S.follows);
 const isFollow = id => S.follows.includes(id);
 function toggleFollow(id){ S.follows = isFollow(id) ? S.follows.filter(x=>x!==id) : [...S.follows, id]; store.set('follows', S.follows); }
 const hue = s => { let h=0; for(const c of s) h=(h*31+c.charCodeAt(0))%360; return h; };
