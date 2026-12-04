@@ -457,6 +457,34 @@ function vClub(cid, club){
 // Competiciones (cada jornada, con las mejores marcas marcadas) y España (ranking de la RFESS).
 const tempTxt = t => t ? t.replace(/^(\d{4})\/(\d{2})$/, (m,a,b)=>`${a}/${a.slice(0,2)}${b}`) : '';   // 2026/27 -> 2026/2027
 const nk = s => norm(s).replace(/[^A-Z0-9 ]/g,' ').replace(/\s+/g,' ').trim();
+// ---------- objetivos: mínimas del Campeonato de España y récords de España (RFESS) ----------
+const MIN = window.MINIMAS || null, REC = window.RECORDS || null;
+const canon = n => nk(n).replace(/\b(DE GOMA|PEQUENO|CATEGORIA)\b/g,' ').replace(/COMBINADA DE SALVAMENTO/,'COMBINADA').replace(/\s+/g,' ').trim();
+function catRFESS(anio){   // categoría y año (1 o 2) de la temporada de las mínimas, por año de nacimiento
+  if(!MIN?.anios || !anio) return null;
+  for(const c of ['infantil','cadete','juvenil','junior']){ const ys = MIN.anios[c]; const i = ys.indexOf(anio); if(i>=0) return {cat:c, n:i+1}; }
+  return anio <= MIN.anios.absoluto_hasta ? {cat:'absoluto', n:0} : null;
+}
+const sexoDe = a => { const c = {femenina:0, masculina:0}; a.entradas.forEach(e=>{ const x = sexo(e.p.nombre); if(x in c) c[x]++; }); return c.femenina===c.masculina ? null : c.femenina>c.masculina ? 'femenina' : 'masculina'; };
+function objetivos(a, g){
+  const cr = catRFESS(a.anio), sx = sexoDe(a), cg = canon(g.nombre), out = {};
+  if(MIN && cr && sx && g.piscina==25){
+    const m = MIN.minimas.find(x => x.cat===cr.cat && x.anio===cr.n && x.sexo===sx && canon(x.prueba)===cg);
+    if(m){
+      const conv = m.piscina===50 ? (Object.entries(MIN.conversion_25_a_50).find(([k])=>canon(k)===cg)?.[1] ?? 0) : 0;
+      const val = g.pts.filter(x => (x.cal?.inicio||'') >= MIN.valida_desde);
+      const b = val.reduce((r,x)=>!r||x.secs<r.secs?x:r, null);
+      out.min = {t:m.t, conv, piscina:m.piscina, cat:cr.cat, n:cr.n, mejor:b, eq: b ? b.secs+conv : null, ok: b ? b.secs+conv <= m.t : false,
+        lim25: m.t - conv};   // tiempo en piscina de 25 m que equivale a la mínima
+    }
+  }
+  if(REC && cr && sx && g.piscina==25){
+    const k = Object.keys(REC.records).find(k => { const [pr,c,s2] = k.split('|'); return c===cr.cat && s2===sx && canon(pr)===cg; });
+    if(k) out.rec = {t:REC.records[k], cat:cr.cat};
+  }
+  return out;
+}
+const catNom = (c,n) => `${catTxt(c).replace('Junior','Júnior')}${n?` de ${n===1?'primer':'segundo'} año`:''}`;
 function fichaDatos(a){
   const GE = gruposEvo(a);
   // mejor marca personal en cada momento: marca MMP en cada competición donde la bajó
@@ -498,9 +526,9 @@ function fichaMarcas(a, GE, esDe, tAct){
     const tb = g.bestT && g.bestT!==b && g.tUlt===tAct ? `<div class="s">Mejor en ${esc(tAct)}: ${fmt(g.bestT.secs)} (${dif(g.bestT.secs-b.secs)} s)</div>` : '';
     return `<button class="cell bt" data-fsel="${esc(g.k)}"><div class="main"><div class="t wrap">${esc(g.nombre)}${g.piscina!=25?` <span class="s">(${g.piscina} m)</span>`:''}</div>
       <div class="s">${esc(fecha(e,true))}. ${esc(e.lugar||e.titulo||'')}</div>${tb}
-      <div class="mtags">${deEsta?`<span class="mtag new">MMP ${esc(tAct)}</span>`:''}${b.puesto<=3?`<span class="medal m${b.puesto}">${b.puesto}º</span>`:''}${es?`<span class="mtag">${es.puesto}.º de España</span>`:''}</div></div>
+      <div class="mtags">${(o=>o.min?(o.min.ok?`<span class="mtag new">Mínima Cto. España ✓</span>`:o.min.mejor?`<span class="mtag warn">Mínima: le faltan ${(o.min.eq-o.min.t).toFixed(2).replace('.',',')} s</span>`:''):'')(objetivos(a,g))}${deEsta?`<span class="mtag new">MMP ${esc(tAct)}</span>`:''}${b.puesto<=3?`<span class="medal m${b.puesto}">${b.puesto}º</span>`:''}${es?`<span class="mtag">${es.puesto}.º de España</span>`:''}</div></div>
       <span class="time">${tH(b.secs)}</span>${I.chev}</button>`; }).join('') + `</div>
-    <p class="hint">MMP: mejor marca personal, conseguida en esa temporada. Solo cuentan tiempos oficiales de los resultados de la FSSCV.</p>`;
+    <p class="hint">MMP: mejor marca personal, conseguida en esa temporada. Solo cuentan tiempos oficiales de los resultados de la FSSCV.${MIN?` Mínimas de los Campeonatos de España ${esc(tempTxt(MIN.temporada))} de la RFESS, según su categoría y año de nacimiento.`:''}</p>`;
 }
 function fichaEvo(a, GE, F){
   if(!GE.length) return `<div class="empty"><b>Aún sin tiempos</b>Aparecerán cuando se publiquen sus resultados.</div>`;
@@ -519,6 +547,16 @@ function fichaEvo(a, GE, F){
   h += `<div class="pbbox"><div><span>Mejor marca</span><b>${tH(best.secs)}</b><small>${esc(fecha(best.cal||{},true))}</small></div>
     ${g.bestT && g.bestT!==best ? `<div><span>Mejor en ${esc(g.tUlt)}</span><b>${tH(g.bestT.secs)}</b><small>${dif(g.bestT.secs-best.secs)} s de su mejor marca</small></div>` : ''}
     <div><span>Última</span><b>${tH(g.pts.at(-1).secs)}</b><small>${g.pts.at(-1)===best?'Su mejor marca':`${dif(g.pts.at(-1).secs-best.secs)} s de su mejor marca`}</small></div></div>`;
+  const ob = objetivos(a, g);
+  if(ob.min || ob.rec){
+    h += `<div class="objs">`;
+    if(ob.min){ const m = ob.min, d = m.mejor ? m.eq - m.t : null;
+      h += `<div class="obj ${m.ok?'ok':''}"><span>Mínima Cto. de España ${esc(tempTxt(MIN.temporada))}</span><b>${tH(m.t)}${m.piscina===50?' <small class="pis">piscina 50 m</small>':''}</b>
+        <small>${catNom(m.cat,m.n)}. ${m.ok?'¡Conseguida!':d!=null?`Le faltan ${d.toFixed(2).replace('.',',')} s`:'Sin marca válida desde octubre de 2025'}${m.conv?`. En piscina de 25 m equivale a ${fmt(m.lim25)} (se suman ${String(m.conv).replace('.',',')} s)`:''}</small></div>`; }
+    if(ob.rec){ const d = best.secs - ob.rec.t;
+      h += `<div class="obj"><span>Récord de España ${esc(catTxt(ob.rec.cat).replace('Junior','Júnior').toLowerCase())}</span><b>${tH(ob.rec.t)}</b><small>Piscina de 25 m. Su mejor marca está a ${d.toFixed(2).replace('.',',')} s</small></div>`; }
+    h += `</div>`;
+  }
   h += `<div class="fbar"><div class="fchips">${temps.length>1?`<button data-frg="todo" aria-pressed="${F.rg==='todo'}">Historial completo</button>`:''}${temps.map(t=>`<button data-frg="${t}" aria-pressed="${F.rg===t}">${tempTxt(t)}</button>`).join('')}</div>
     <div class="vsw" role="group" aria-label="Vista"><button data-fv="g" aria-pressed="${F.v!=='l'}" aria-label="Gráfica"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/></svg></button><button data-fv="l" aria-pressed="${F.v==='l'}" aria-label="Lista">☰</button></div></div>`;
   if(F.v==='l'){
@@ -527,7 +565,7 @@ function fichaEvo(a, GE, F){
       <span class="r" style="display:flex;flex-direction:column;align-items:flex-end;gap:2px"><span class="time">${tH(pt.secs)}</span>${pt.prev!=null?`<span class="delta ${pt.secs>pt.prev?'bad':''}">${dif(pt.secs-pt.prev)}</span>`:''}</span></button>`).join('') + `</div>
       <p class="hint">La diferencia es respecto a su mejor marca hasta ese día.</p>`;
   } else {
-    h += chartTiempo(g, P, F.pt);
+    h += chartTiempo(g, P, F.pt, ob.min ? ob.min.lim25 : null);
     const pt = P[F.pt];
     if(pt){
       const dPod = pt.secs - pt.podio;
@@ -542,10 +580,11 @@ function fichaEvo(a, GE, F){
   return h + `</div>`;
 }
 // Gráfica de su tiempo: más rápido arriba, eje en segundos reales, separación por temporadas
-function chartTiempo(g, P, sel){
+function chartTiempo(g, P, sel, minima){
   const n = P.length, W=340, H=220, L=48, R=12, T=16, B=30;
   if(!n) return '';
-  const vs = P.map(x=>x.secs), mn = Math.min(...vs), mx = Math.max(...vs);
+  const vs0 = P.map(x=>x.secs), cerca = minima!=null && minima >= Math.min(...vs0)*0.9;
+  const vs = cerca ? vs0.concat(minima) : vs0, mn = Math.min(...vs), mx = Math.max(...vs);
   const span = Math.max(mx-mn, mn*0.02, 0.4);
   const pasos = [0.1,0.2,0.25,0.5,1,2,5,10,15,20,30,60], paso = pasos.find(s=>span/s<=4.5) || 60;
   let lo = Math.floor((mn-span*0.15)/paso)*paso, hi = Math.ceil((mx+span*0.15)/paso)*paso;
@@ -558,6 +597,8 @@ function chartTiempo(g, P, sel){
   P.forEach((pt,i)=>{ if(i>0 && pt.temp!==P[i-1].temp){ const x=(xs[i]+xs[i-1])/2; svg += `<line x1="${x}" x2="${x}" y1="${T-6}" y2="${H-B}" class="sep"/><text x="${x+4}" y="${T+4}" class="tag">${esc(pt.temp)}</text>`; } });
   if(n>1) svg += `<g clip-path="url(#fclip)"><polyline points="${P.map((pt,i)=>`${xs[i]},${y(pt.podio)}`).join(' ')}" class="ref podio"/></g>`;
   else svg += `<g clip-path="url(#fclip)"><line x1="${L}" x2="${W-R}" y1="${y(P[0].podio)}" y2="${y(P[0].podio)}" class="ref podio"/></g>`;
+  const verMin = minima!=null && minima>=lo && minima<=hi;
+  if(verMin) svg += `<line x1="${L}" x2="${W-R}" y1="${y(minima)}" y2="${y(minima)}" class="minln"/><text x="${W-R}" y="${y(minima)-5}" text-anchor="end" class="tag minlbl">Mínima</text>`;
   if(n>1) svg += `<polyline points="${P.map((pt,i)=>`${xs[i]},${y(pt.secs)}`).join(' ')}" class="ln line"/>`;
   const varias = new Set(P.map(x=>x.temp)).size>1, hueco = n>1 ? (W-R-L-32)/(n-1) : 999, cabe = hueco >= (varias ? 74 : 46);
   P.forEach((pt,i)=>{ const best = pt===g.best, on = i===sel;
@@ -566,7 +607,7 @@ function chartTiempo(g, P, sel){
     if(on || best) svg += `<text x="${Math.min(Math.max(xs[i],L+18),W-R-18)}" y="${y(pt.secs)-12}" text-anchor="middle" class="val">${fmt(pt.secs)}</text>`;
     if(cabe || i===0 || i===n-1 || (on && Math.min(xs[i]-xs[0], xs[n-1]-xs[i]) > (varias?78:50))) svg += `<text x="${n>1&&i===0?xs[i]-8:n>1&&i===n-1?xs[i]+8:xs[i]}" y="${H-10}" text-anchor="${n>1&&i===0?'start':n>1&&i===n-1?'end':'middle'}" class="ax">${esc(fecha(pt.cal||{inicio:'2000-01-01',fin:'2000-01-01'}))}${varias&&pt.cal?' '+pt.cal.fin.slice(0,4):''}</text>`; });
   return `<svg class="chart evo-svg ftime" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(P.map(pt=>`${fecha(pt.cal||{},true)}: ${fmt(pt.secs)}`).join('; '))}">${svg}</svg>
-    <div class="legend"><span><i class="k ln"></i>Su tiempo</span><span><i class="k gold"></i>Mejor marca</span>${P.some(x=>x.podio>=lo&&x.podio<=hi)?'<span><i class="k podio"></i>Podio de cada día</span>':''}</div>`;
+    <div class="legend"><span><i class="k ln"></i>Su tiempo</span><span><i class="k gold"></i>Mejor marca</span>${P.some(x=>x.podio>=lo&&x.podio<=hi)?'<span><i class="k podio"></i>Podio de cada día</span>':''}${verMin?'<span><i class="k minl"></i>Mínima Cto. España</span>':''}</div>`;
 }
 function fichaComps(a, GE){
   const id = a.id, comps = [...new Set(a.entradas.map(e=>e.c).concat(a.relevos.map(x=>x.c)))].sort((x,y)=>calOf(y.id).inicio.localeCompare(calOf(x.id).inicio));

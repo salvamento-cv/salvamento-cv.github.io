@@ -21,6 +21,7 @@ import pdfplumber
 sys.path.insert(0, str(Path(__file__).parent))
 import parser as P  # noqa: E402
 import ranking_rfess as RK  # noqa: E402
+import records_rfess as RC  # noqa: E402
 
 RAIZ = Path(__file__).resolve().parent.parent
 DATOS = RAIZ / "datos"
@@ -344,6 +345,34 @@ def actualizar_ranking(estado, ahora):
     return bool(hechos)
 
 
+def actualizar_records(estado):
+    """Una vez al día: Récords de España de la RFESS (piscina de 25 m y distancias cortas). Solo si cambia algún PDF."""
+    pag = bajar(RC.PAGINA)
+    pdfs = list(dict.fromkeys(urljoin(RC.PAGINA, html.unescape(u)) for u in re.findall(r'href="([^"]+\.pdf)"', pag, re.I)
+                              if re.search(r"records-.*(p25|distancias)", u.lower()) and "master" not in u.lower() and "relacion" not in u.lower()))
+    if not pdfs:
+        return False
+    vistos = estado.setdefault("records_rfess", {})
+    cambios = set(pdfs) != set(vistos)
+    for u in pdfs:
+        b, cab = bajar_si_cambia(u, vistos.get(u, {}))
+        if b is not None:
+            cambios = True
+        vistos[u] = cab
+    if not cambios and (DATOS / "records-rfess.json").exists():
+        return False
+    with tempfile.TemporaryDirectory() as t:
+        pares = []
+        for i, u in enumerate(pdfs):
+            f = Path(t) / f"{i}.pdf"; f.write_bytes(bajar(u, binario=True)); pares.append((f, u))
+        n, avisos = RC.guardar(DATOS / "records-rfess.json", pares)
+    for u in list(vistos):
+        if u not in pdfs:
+            del vistos[u]
+    log["records_rfess"] = f"{n} récords leídos" + (f"; páginas sin leer: {'; '.join(avisos)}" if avisos else "")
+    return True
+
+
 def seguir_nacionales(cal, por_url, ahora):
     """Las del calendario anual con página en rfess.es pasan al calendario del robot desde una semana antes."""
     prev_p = DATOS / "previstas.json"
@@ -510,6 +539,11 @@ def main():
             guardar()
         except Exception as ex:
             log["errores"].append({"url": RK.PAGINA, "error": f"{type(ex).__name__}: {ex}"[:300]})
+        try:
+            algo = actualizar_records(estado) or algo
+            guardar()
+        except Exception as ex:
+            log["errores"].append({"url": RC.PAGINA, "error": f"{type(ex).__name__}: {ex}"[:300]})
     if modo == "diario":  # avisa si la federación sube otro calendario anual en PDF
         try:
             pag = bajar("https://fsscv.es/calendario-deportivo/")

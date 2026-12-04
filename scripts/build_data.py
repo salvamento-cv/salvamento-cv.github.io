@@ -11,7 +11,7 @@ src, out = Path(sys.argv[1]), Path(sys.argv[2])
 cal = json.loads((src / "calendario.json").read_text(encoding="utf-8"))
 comps = []
 for p in sorted(src.glob("*.json")):
-    if p.name in ("calendario.json", "estado.json", "robot-log.json", "previstas.json", "ranking-rfess.json"):
+    if p.name in ("calendario.json", "estado.json", "robot-log.json", "previstas.json", "ranking-rfess.json", "records-rfess.json", "minimas.json"):
         continue
     c = json.loads(p.read_text(encoding="utf-8"))
     c["id"] = p.stem
@@ -129,7 +129,10 @@ if log_p.exists():
     robot = {k: (len(v) if isinstance(v, list) else v) for k, v in lg.items() if k in ("fin", "modo", "competiciones_revisadas", "nuevas", "procesadas", "pendientes", "errores")}
 # Ranking Nacional de la RFESS, en su propio archivo (se carga aparte)
 rk_p = src / "ranking-rfess.json"
-(out.parent / "rfess.js").write_text("window.RFESS = " + (rk_p.read_text(encoding="utf-8") if rk_p.exists() else "null") + ";\n", encoding="utf-8")
+rc_p, mn_p = src / "records-rfess.json", src / "minimas.json"
+leer_js = lambda f: f.read_text(encoding="utf-8") if f.exists() else "null"
+(out.parent / "rfess.js").write_text("window.RFESS = " + leer_js(rk_p) + ";\nwindow.RECORDS = " + leer_js(rc_p) +
+                                     ";\nwindow.MINIMAS = " + leer_js(mn_p) + ";\n", encoding="utf-8")
 texto = json.dumps({"calendario": cal, "competiciones": comps, "robot": robot}, ensure_ascii=False)
 # Huella de los datos: la app abierta consulta data/version.json (pocos bytes) para saber si hay datos nuevos.
 import hashlib

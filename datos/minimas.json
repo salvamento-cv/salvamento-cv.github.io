@@ -1,0 +1,809 @@
+{
+ "temporada": "2026/27",
+ "fuente": "https://rfess.es/es/deporte/#minimas",
+ "titulo": "Mínimas individuales, Campeonatos de España de piscina",
+ "valida_desde": "2025-10-01",
+ "anios": {
+  "infantil": [
+   2016,
+   2015
+  ],
+  "cadete": [
+   2014,
+   2013
+  ],
+  "juvenil": [
+   2012,
+   2011
+  ],
+  "junior": [
+   2010,
+   2009
+  ],
+  "absoluto_hasta": 2008
+ },
+ "conversion_25_a_50": {
+  "200 m natación con obstáculos": 3,
+  "100 m natación con obstáculos": 1,
+  "100 m combinada de salvamento": 1.5,
+  "200 m supersocorrista": 1.5,
+  "50 m remolque de maniquí": 1.5,
+  "100 m socorrista": 0,
+  "100 m remolque de maniquí con aletas": 0
+ },
+ "notas": [
+  "Marcas acreditadas desde el 1 de octubre de 2025 con cronometraje electrónico.",
+  "Infantil y cadete: marcas en piscina de 25 m. Juvenil, júnior y absoluta: piscina de 50 m (a una marca de 25 m se le suma la conversión).",
+  "Cronometraje manual: la RFESS suma 0,19 s (0,29 s en pruebas de 50 m)."
+ ],
+ "minimas": [
+  {
+   "cat": "juvenil",
+   "anio": 1,
+   "sexo": "masculina",
+   "prueba": "200 m natación con obstáculos",
+   "piscina": 50,
+   "t": 139.0
+  },
+  {
+   "cat": "juvenil",
+   "anio": 2,
+   "sexo": "masculina",
+   "prueba": "200 m natación con obstáculos",
+   "piscina": 50,
+   "t": 137.0
+  },
+  {
+   "cat": "junior",
+   "anio": 1,
+   "sexo": "masculina",
+   "prueba": "200 m natación con obstáculos",
+   "piscina": 50,
+   "t": 135.0
+  },
+  {
+   "cat": "junior",
+   "anio": 2,
+   "sexo": "masculina",
+   "prueba": "200 m natación con obstáculos",
+   "piscina": 50,
+   "t": 133.0
+  },
+  {
+   "cat": "absoluto",
+   "anio": 0,
+   "sexo": "masculina",
+   "prueba": "200 m natación con obstáculos",
+   "piscina": 50,
+   "t": 129.0
+  },
+  {
+   "cat": "absoluto",
+   "anio": 0,
+   "sexo": "femenina",
+   "prueba": "200 m natación con obstáculos",
+   "piscina": 50,
+   "t": 146.0
+  },
+  {
+   "cat": "junior",
+   "anio": 2,
+   "sexo": "femenina",
+   "prueba": "200 m natación con obstáculos",
+   "piscina": 50,
+   "t": 150.0
+  },
+  {
+   "cat": "junior",
+   "anio": 1,
+   "sexo": "femenina",
+   "prueba": "200 m natación con obstáculos",
+   "piscina": 50,
+   "t": 150.5
+  },
+  {
+   "cat": "juvenil",
+   "anio": 2,
+   "sexo": "femenina",
+   "prueba": "200 m natación con obstáculos",
+   "piscina": 50,
+   "t": 151.0
+  },
+  {
+   "cat": "juvenil",
+   "anio": 1,
+   "sexo": "femenina",
+   "prueba": "200 m natación con obstáculos",
+   "piscina": 50,
+   "t": 152.0
+  },
+  {
+   "cat": "juvenil",
+   "anio": 1,
+   "sexo": "masculina",
+   "prueba": "100 m remolque de maniquí con aletas",
+   "piscina": 50,
+   "t": 57.0
+  },
+  {
+   "cat": "juvenil",
+   "anio": 2,
+   "sexo": "masculina",
+   "prueba": "100 m remolque de maniquí con aletas",
+   "piscina": 50,
+   "t": 55.5
+  },
+  {
+   "cat": "junior",
+   "anio": 1,
+   "sexo": "masculina",
+   "prueba": "100 m remolque de maniquí con aletas",
+   "piscina": 50,
+   "t": 53.5
+  },
+  {
+   "cat": "junior",
+   "anio": 2,
+   "sexo": "masculina",
+   "prueba": "100 m remolque de maniquí con aletas",
+   "piscina": 50,
+   "t": 52.0
+  },
+  {
+   "cat": "absoluto",
+   "anio": 0,
+   "sexo": "masculina",
+   "prueba": "100 m remolque de maniquí con aletas",
+   "piscina": 50,
+   "t": 50.5
+  },
+  {
+   "cat": "absoluto",
+   "anio": 0,
+   "sexo": "femenina",
+   "prueba": "100 m remolque de maniquí con aletas",
+   "piscina": 50,
+   "t": 59.0
+  },
+  {
+   "cat": "junior",
+   "anio": 2,
+   "sexo": "femenina",
+   "prueba": "100 m remolque de maniquí con aletas",
+   "piscina": 50,
+   "t": 61.5
+  },
+  {
+   "cat": "junior",
+   "anio": 1,
+   "sexo": "femenina",
+   "prueba": "100 m remolque de maniquí con aletas",
+   "piscina": 50,
+   "t": 63.0
+  },
+  {
+   "cat": "juvenil",
+   "anio": 2,
+   "sexo": "femenina",
+   "prueba": "100 m remolque de maniquí con aletas",
+   "piscina": 50,
+   "t": 63.5
+  },
+  {
+   "cat": "juvenil",
+   "anio": 1,
+   "sexo": "femenina",
+   "prueba": "100 m remolque de maniquí con aletas",
+   "piscina": 50,
+   "t": 65.0
+  },
+  {
+   "cat": "juvenil",
+   "anio": 1,
+   "sexo": "masculina",
+   "prueba": "100 m combinada de salvamento",
+   "piscina": 50,
+   "t": 76.0
+  },
+  {
+   "cat": "juvenil",
+   "anio": 2,
+   "sexo": "masculina",
+   "prueba": "100 m combinada de salvamento",
+   "piscina": 50,
+   "t": 75.0
+  },
+  {
+   "cat": "junior",
+   "anio": 1,
+   "sexo": "masculina",
+   "prueba": "100 m combinada de salvamento",
+   "piscina": 50,
+   "t": 72.0
+  },
+  {
+   "cat": "junior",
+   "anio": 2,
+   "sexo": "masculina",
+   "prueba": "100 m combinada de salvamento",
+   "piscina": 50,
+   "t": 71.0
+  },
+  {
+   "cat": "absoluto",
+   "anio": 0,
+   "sexo": "masculina",
+   "prueba": "100 m combinada de salvamento",
+   "piscina": 50,
+   "t": 68.0
+  },
+  {
+   "cat": "absoluto",
+   "anio": 0,
+   "sexo": "femenina",
+   "prueba": "100 m combinada de salvamento",
+   "piscina": 50,
+   "t": 81.0
+  },
+  {
+   "cat": "junior",
+   "anio": 2,
+   "sexo": "femenina",
+   "prueba": "100 m combinada de salvamento",
+   "piscina": 50,
+   "t": 83.0
+  },
+  {
+   "cat": "junior",
+   "anio": 1,
+   "sexo": "femenina",
+   "prueba": "100 m combinada de salvamento",
+   "piscina": 50,
+   "t": 84.0
+  },
+  {
+   "cat": "juvenil",
+   "anio": 2,
+   "sexo": "femenina",
+   "prueba": "100 m combinada de salvamento",
+   "piscina": 50,
+   "t": 84.5
+  },
+  {
+   "cat": "juvenil",
+   "anio": 1,
+   "sexo": "femenina",
+   "prueba": "100 m combinada de salvamento",
+   "piscina": 50,
+   "t": 86.0
+  },
+  {
+   "cat": "juvenil",
+   "anio": 1,
+   "sexo": "masculina",
+   "prueba": "50 m remolque de maniquí",
+   "piscina": 50,
+   "t": 35.5
+  },
+  {
+   "cat": "juvenil",
+   "anio": 2,
+   "sexo": "masculina",
+   "prueba": "50 m remolque de maniquí",
+   "piscina": 50,
+   "t": 35.0
+  },
+  {
+   "cat": "junior",
+   "anio": 1,
+   "sexo": "masculina",
+   "prueba": "50 m remolque de maniquí",
+   "piscina": 50,
+   "t": 34.0
+  },
+  {
+   "cat": "junior",
+   "anio": 2,
+   "sexo": "masculina",
+   "prueba": "50 m remolque de maniquí",
+   "piscina": 50,
+   "t": 33.5
+  },
+  {
+   "cat": "absoluto",
+   "anio": 0,
+   "sexo": "masculina",
+   "prueba": "50 m remolque de maniquí",
+   "piscina": 50,
+   "t": 32.0
+  },
+  {
+   "cat": "absoluto",
+   "anio": 0,
+   "sexo": "femenina",
+   "prueba": "50 m remolque de maniquí",
+   "piscina": 50,
+   "t": 39.0
+  },
+  {
+   "cat": "junior",
+   "anio": 2,
+   "sexo": "femenina",
+   "prueba": "50 m remolque de maniquí",
+   "piscina": 50,
+   "t": 39.5
+  },
+  {
+   "cat": "junior",
+   "anio": 1,
+   "sexo": "femenina",
+   "prueba": "50 m remolque de maniquí",
+   "piscina": 50,
+   "t": 40.0
+  },
+  {
+   "cat": "juvenil",
+   "anio": 2,
+   "sexo": "femenina",
+   "prueba": "50 m remolque de maniquí",
+   "piscina": 50,
+   "t": 40.0
+  },
+  {
+   "cat": "juvenil",
+   "anio": 1,
+   "sexo": "femenina",
+   "prueba": "50 m remolque de maniquí",
+   "piscina": 50,
+   "t": 41.0
+  },
+  {
+   "cat": "juvenil",
+   "anio": 1,
+   "sexo": "masculina",
+   "prueba": "100 m socorrista",
+   "piscina": 50,
+   "t": 63.0
+  },
+  {
+   "cat": "juvenil",
+   "anio": 2,
+   "sexo": "masculina",
+   "prueba": "100 m socorrista",
+   "piscina": 50,
+   "t": 61.5
+  },
+  {
+   "cat": "junior",
+   "anio": 1,
+   "sexo": "masculina",
+   "prueba": "100 m socorrista",
+   "piscina": 50,
+   "t": 59.0
+  },
+  {
+   "cat": "junior",
+   "anio": 2,
+   "sexo": "masculina",
+   "prueba": "100 m socorrista",
+   "piscina": 50,
+   "t": 57.5
+  },
+  {
+   "cat": "absoluto",
+   "anio": 0,
+   "sexo": "masculina",
+   "prueba": "100 m socorrista",
+   "piscina": 50,
+   "t": 55.0
+  },
+  {
+   "cat": "absoluto",
+   "anio": 0,
+   "sexo": "femenina",
+   "prueba": "100 m socorrista",
+   "piscina": 50,
+   "t": 64.0
+  },
+  {
+   "cat": "junior",
+   "anio": 2,
+   "sexo": "femenina",
+   "prueba": "100 m socorrista",
+   "piscina": 50,
+   "t": 67.0
+  },
+  {
+   "cat": "junior",
+   "anio": 1,
+   "sexo": "femenina",
+   "prueba": "100 m socorrista",
+   "piscina": 50,
+   "t": 68.0
+  },
+  {
+   "cat": "juvenil",
+   "anio": 2,
+   "sexo": "femenina",
+   "prueba": "100 m socorrista",
+   "piscina": 50,
+   "t": 69.0
+  },
+  {
+   "cat": "juvenil",
+   "anio": 1,
+   "sexo": "femenina",
+   "prueba": "100 m socorrista",
+   "piscina": 50,
+   "t": 70.0
+  },
+  {
+   "cat": "juvenil",
+   "anio": 1,
+   "sexo": "masculina",
+   "prueba": "200 m supersocorrista",
+   "piscina": 50,
+   "t": 154.0
+  },
+  {
+   "cat": "juvenil",
+   "anio": 2,
+   "sexo": "masculina",
+   "prueba": "200 m supersocorrista",
+   "piscina": 50,
+   "t": 151.0
+  },
+  {
+   "cat": "junior",
+   "anio": 1,
+   "sexo": "masculina",
+   "prueba": "200 m supersocorrista",
+   "piscina": 50,
+   "t": 149.0
+  },
+  {
+   "cat": "junior",
+   "anio": 2,
+   "sexo": "masculina",
+   "prueba": "200 m supersocorrista",
+   "piscina": 50,
+   "t": 145.0
+  },
+  {
+   "cat": "absoluto",
+   "anio": 0,
+   "sexo": "masculina",
+   "prueba": "200 m supersocorrista",
+   "piscina": 50,
+   "t": 140.0
+  },
+  {
+   "cat": "absoluto",
+   "anio": 0,
+   "sexo": "femenina",
+   "prueba": "200 m supersocorrista",
+   "piscina": 50,
+   "t": 160.0
+  },
+  {
+   "cat": "junior",
+   "anio": 2,
+   "sexo": "femenina",
+   "prueba": "200 m supersocorrista",
+   "piscina": 50,
+   "t": 166.0
+  },
+  {
+   "cat": "junior",
+   "anio": 1,
+   "sexo": "femenina",
+   "prueba": "200 m supersocorrista",
+   "piscina": 50,
+   "t": 170.0
+  },
+  {
+   "cat": "juvenil",
+   "anio": 2,
+   "sexo": "femenina",
+   "prueba": "200 m supersocorrista",
+   "piscina": 50,
+   "t": 170.0
+  },
+  {
+   "cat": "juvenil",
+   "anio": 1,
+   "sexo": "femenina",
+   "prueba": "200 m supersocorrista",
+   "piscina": 50,
+   "t": 174.0
+  },
+  {
+   "cat": "infantil",
+   "anio": 1,
+   "sexo": "masculina",
+   "prueba": "100 m natación con obstáculos",
+   "piscina": 25,
+   "t": 83.0
+  },
+  {
+   "cat": "infantil",
+   "anio": 2,
+   "sexo": "masculina",
+   "prueba": "100 m natación con obstáculos",
+   "piscina": 25,
+   "t": 80.0
+  },
+  {
+   "cat": "cadete",
+   "anio": 1,
+   "sexo": "masculina",
+   "prueba": "200 m natación con obstáculos",
+   "piscina": 25,
+   "t": 150.0
+  },
+  {
+   "cat": "cadete",
+   "anio": 2,
+   "sexo": "masculina",
+   "prueba": "200 m natación con obstáculos",
+   "piscina": 25,
+   "t": 147.0
+  },
+  {
+   "cat": "cadete",
+   "anio": 2,
+   "sexo": "femenina",
+   "prueba": "200 m natación con obstáculos",
+   "piscina": 25,
+   "t": 155.0
+  },
+  {
+   "cat": "cadete",
+   "anio": 1,
+   "sexo": "femenina",
+   "prueba": "200 m natación con obstáculos",
+   "piscina": 25,
+   "t": 157.0
+  },
+  {
+   "cat": "infantil",
+   "anio": 2,
+   "sexo": "femenina",
+   "prueba": "100 m natación con obstáculos",
+   "piscina": 25,
+   "t": 80.0
+  },
+  {
+   "cat": "infantil",
+   "anio": 1,
+   "sexo": "femenina",
+   "prueba": "100 m natación con obstáculos",
+   "piscina": 25,
+   "t": 83.0
+  },
+  {
+   "cat": "infantil",
+   "anio": 1,
+   "sexo": "masculina",
+   "prueba": "100 m remolque de maniquí con aletas",
+   "piscina": 25,
+   "t": 79.0
+  },
+  {
+   "cat": "infantil",
+   "anio": 2,
+   "sexo": "masculina",
+   "prueba": "100 m remolque de maniquí con aletas",
+   "piscina": 25,
+   "t": 76.0
+  },
+  {
+   "cat": "cadete",
+   "anio": 1,
+   "sexo": "masculina",
+   "prueba": "100 m remolque de maniquí con aletas",
+   "piscina": 25,
+   "t": 67.0
+  },
+  {
+   "cat": "cadete",
+   "anio": 2,
+   "sexo": "masculina",
+   "prueba": "100 m remolque de maniquí con aletas",
+   "piscina": 25,
+   "t": 65.0
+  },
+  {
+   "cat": "cadete",
+   "anio": 2,
+   "sexo": "femenina",
+   "prueba": "100 m remolque de maniquí con aletas",
+   "piscina": 25,
+   "t": 70.0
+  },
+  {
+   "cat": "cadete",
+   "anio": 1,
+   "sexo": "femenina",
+   "prueba": "100 m remolque de maniquí con aletas",
+   "piscina": 25,
+   "t": 72.0
+  },
+  {
+   "cat": "infantil",
+   "anio": 2,
+   "sexo": "femenina",
+   "prueba": "100 m remolque de maniquí con aletas",
+   "piscina": 25,
+   "t": 77.0
+  },
+  {
+   "cat": "infantil",
+   "anio": 1,
+   "sexo": "femenina",
+   "prueba": "100 m remolque de maniquí con aletas",
+   "piscina": 25,
+   "t": 80.0
+  },
+  {
+   "cat": "cadete",
+   "anio": 1,
+   "sexo": "masculina",
+   "prueba": "100 m combinada de salvamento",
+   "piscina": 25,
+   "t": 87.0
+  },
+  {
+   "cat": "cadete",
+   "anio": 2,
+   "sexo": "masculina",
+   "prueba": "100 m combinada de salvamento",
+   "piscina": 25,
+   "t": 84.0
+  },
+  {
+   "cat": "cadete",
+   "anio": 2,
+   "sexo": "femenina",
+   "prueba": "100 m combinada de salvamento",
+   "piscina": 25,
+   "t": 89.0
+  },
+  {
+   "cat": "cadete",
+   "anio": 1,
+   "sexo": "femenina",
+   "prueba": "100 m combinada de salvamento",
+   "piscina": 25,
+   "t": 94.0
+  },
+  {
+   "cat": "infantil",
+   "anio": 1,
+   "sexo": "masculina",
+   "prueba": "50 m remolque de maniquí",
+   "piscina": 25,
+   "t": 46.0
+  },
+  {
+   "cat": "infantil",
+   "anio": 2,
+   "sexo": "masculina",
+   "prueba": "50 m remolque de maniquí",
+   "piscina": 25,
+   "t": 44.0
+  },
+  {
+   "cat": "cadete",
+   "anio": 1,
+   "sexo": "masculina",
+   "prueba": "50 m remolque de maniquí",
+   "piscina": 25,
+   "t": 39.0
+  },
+  {
+   "cat": "cadete",
+   "anio": 2,
+   "sexo": "masculina",
+   "prueba": "50 m remolque de maniquí",
+   "piscina": 25,
+   "t": 38.0
+  },
+  {
+   "cat": "cadete",
+   "anio": 2,
+   "sexo": "femenina",
+   "prueba": "50 m remolque de maniquí",
+   "piscina": 25,
+   "t": 41.0
+  },
+  {
+   "cat": "cadete",
+   "anio": 1,
+   "sexo": "femenina",
+   "prueba": "50 m remolque de maniquí",
+   "piscina": 25,
+   "t": 42.0
+  },
+  {
+   "cat": "infantil",
+   "anio": 2,
+   "sexo": "femenina",
+   "prueba": "50 m remolque de maniquí",
+   "piscina": 25,
+   "t": 45.0
+  },
+  {
+   "cat": "infantil",
+   "anio": 1,
+   "sexo": "femenina",
+   "prueba": "50 m remolque de maniquí",
+   "piscina": 25,
+   "t": 47.0
+  },
+  {
+   "cat": "infantil",
+   "anio": 1,
+   "sexo": "masculina",
+   "prueba": "100 m socorrista",
+   "piscina": 25,
+   "t": 73.0
+  },
+  {
+   "cat": "infantil",
+   "anio": 2,
+   "sexo": "masculina",
+   "prueba": "100 m socorrista",
+   "piscina": 25,
+   "t": 71.0
+  },
+  {
+   "cat": "cadete",
+   "anio": 1,
+   "sexo": "masculina",
+   "prueba": "200 m supersocorrista",
+   "piscina": 25,
+   "t": 160.0
+  },
+  {
+   "cat": "cadete",
+   "anio": 2,
+   "sexo": "masculina",
+   "prueba": "200 m supersocorrista",
+   "piscina": 25,
+   "t": 158.0
+  },
+  {
+   "cat": "cadete",
+   "anio": 2,
+   "sexo": "femenina",
+   "prueba": "200 m supersocorrista",
+   "piscina": 25,
+   "t": 164.0
+  },
+  {
+   "cat": "cadete",
+   "anio": 1,
+   "sexo": "femenina",
+   "prueba": "200 m supersocorrista",
+   "piscina": 25,
+   "t": 167.0
+  },
+  {
+   "cat": "infantil",
+   "anio": 2,
+   "sexo": "femenina",
+   "prueba": "100 m socorrista",
+   "piscina": 25,
+   "t": 71.0
+  },
+  {
+   "cat": "infantil",
+   "anio": 1,
+   "sexo": "femenina",
+   "prueba": "100 m socorrista",
+   "piscina": 25,
+   "t": 73.0
+  }
+ ]
+}
