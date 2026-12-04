@@ -277,23 +277,50 @@ function vHome(){
 }
 
 // ---------- ajustes ----------
-const CONTACTO = '';   // dirección del buzón de sugerencias; vacía = aún sin configurar
+// Buzón: los mensajes van a un formulario de Google que solo ve quien mantiene la app
+const BUZON = { url:'https://docs.google.com/forms/d/e/1FAIpQLScVwE7HnGn9oK6FhCm1RLnRdrWgcz14NELR5x13c1aFnztBCA/formResponse',
+  tipo:'entry.1635674596', msg:'entry.536243289', mail:'entry.1831356622', tipos:['Sugerencias','Retirar datos'] };
+function abrirBuzon(tipo){
+  const retirar = tipo==='Retirar datos';
+  hojaTexto(retirar?'Pedir que se retire un dato':'Buzón de sugerencias', `<form id="buzon" class="buzon" novalidate>
+    <div class="seg" role="group" aria-label="Tipo de mensaje">${BUZON.tipos.map(t=>`<button type="button" data-btipo="${t}" aria-pressed="${t===tipo}">${t==='Sugerencias'?'Sugerencia':'Retirar un dato'}</button>`).join('')}</div>
+    <input type="hidden" name="tipo" value="${tipo}">
+    <label class="blab" for="bmsg">Mensaje</label>
+    <textarea id="bmsg" name="msg" rows="6" maxlength="3000" required placeholder="${retirar?'Di qué dato quieres que quitemos: nombre, competición y prueba.':'Qué mejorarías o qué has echado en falta.'}"></textarea>
+    <label class="blab" for="bmail">Correo para responderte <span>(opcional)</span></label>
+    <input id="bmail" name="mail" type="email" inputmode="email" autocomplete="email" placeholder="tu@correo.com">
+    <p class="hint">Solo lo lee quien mantiene la app. El correo se usa únicamente para contestarte.</p>
+    <p class="berr" id="berr" hidden></p>
+    <button type="submit" class="bsend">Enviar</button></form>`);
+}
+async function enviarBuzon(f){
+  const msg = f.msg.value.trim(), mail = f.mail.value.trim(), err = $('#berr');
+  const fallo = t => { err.textContent = t; err.hidden = false; };
+  if(msg.length < 3) return fallo('Escribe el mensaje antes de enviarlo.');
+  if(mail && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(mail)) return fallo('El correo no parece correcto. Revísalo o déjalo vacío.');
+  const b = f.querySelector('.bsend'); b.disabled = true; b.textContent = 'Enviando…'; err.hidden = true;
+  const body = new URLSearchParams({[BUZON.tipo]:f.tipo.value, [BUZON.msg]:msg, [BUZON.mail]:mail});
+  try{
+    await fetch(BUZON.url, {method:'POST', mode:'no-cors', body});
+    $('#sheetBody').innerHTML = `<h2>Mensaje enviado</h2><p>Recibido, gracias.${mail?' Te contestaremos a '+esc(mail)+'.':''}</p>${f.tipo.value==='Retirar datos'?'<p class="hint">Los datos se retiran en cuanto se revisa el mensaje.</p>':''}`;
+  }catch(_){ b.disabled = false; b.textContent = 'Enviar'; fallo('No se ha podido enviar. Comprueba la conexión y vuelve a probar.'); }
+}
+document.addEventListener('submit', e => { if(e.target.id==='buzon'){ e.preventDefault(); enviarBuzon(e.target); } });
 const fila = (ic, t, s, attrs) => `<${attrs.startsWith('href')?'a':'button'} class="cell bt srow" ${attrs}><span class="sico">${ic}</span><div class="main"><div class="t">${t}</div>${s?`<div class="s">${s}</div>`:''}</div><span class="arr">${I.arrow}</span></${attrs.startsWith('href')?'a':'button'}>`;
 function vAjustes(){
   const t = store.get('tema','light');
-  const correo = asunto => CONTACTO ? `href="mailto:${CONTACTO}?subject=${encodeURIComponent(asunto)}"` : 'data-pronto="1"';
   return `<h1 class="lt" data-title="Ajustes">Ajustes</h1>
     <div class="group" style="padding:14px 16px 4px"><div class="cell" style="padding:0;min-height:0"><span class="sico">${I.sun}</span><div class="main"><div class="t">Apariencia</div></div></div>
       <div class="seg" role="group" aria-label="Apariencia" style="margin:12px 0 12px">${[['light','Claro'],['dark','Oscuro'],['auto','Como el móvil']].map(([k,l])=>`<button data-tema="${k}" aria-pressed="${t===k}">${l}</button>`).join('')}</div></div>
     <h2 class="gtitle">Información y contacto</h2>
     <div class="group">
-      ${fila(I.mail,'Buzón de sugerencias','Cuéntanos qué mejorarías', correo('Sugerencia para Salvamento CV'))}
+      ${fila(I.mail,'Buzón de sugerencias','Cuéntanos qué mejorarías', 'data-buzon="Sugerencias"')}
       ${fila(I.info,'Sobre esta app','Qué es y de dónde salen los datos','data-sobre="1"')}
       ${fila(I.ext,'Web de la federación','fsscv.es','href="https://fsscv.es/proximas-competiciones/" target="_blank" rel="noopener"')}
     </div>
     <h2 class="gtitle">Privacidad</h2>
     <div class="group">
-      ${fila(I.shield,'Pedir que se retire un dato','Lo quitamos sin preguntas', correo('Retirar un dato de Salvamento CV'))}
+      ${fila(I.shield,'Pedir que se retire un dato','Lo quitamos sin preguntas', 'data-buzon="Retirar datos"')}
       ${fila(I.folder,'Aviso legal','App no oficial','data-legal="1"')}
     </div>
     ${robotTxt()}
@@ -1247,9 +1274,12 @@ document.addEventListener('click', e => {
   const tm = e.target.closest('[data-tema]'); if(tm){ setTema(tm.dataset.tema); return; }
   if(e.target.closest('#gear')){ openTema(); return; }
   const an = e.target.closest('[data-ancla]'); if(an){ e.preventDefault(); document.getElementById(an.dataset.ancla)?.scrollIntoView({behavior:'smooth'}); return; }
-  if(e.target.closest('[data-pronto]')){ hojaTexto('Muy pronto', `<p class="hint">El buzón se está preparando. Mientras tanto, si conoces a quien mantiene la app, díselo directamente.</p>`); return; }
+  const bz = e.target.closest('[data-buzon]'); if(bz){ abrirBuzon(bz.dataset.buzon); return; }
+  const bt = e.target.closest('[data-btipo]'); if(bt){ const f = $('#buzon'); f.tipo.value = bt.dataset.btipo; f.querySelectorAll('[data-btipo]').forEach(x=>x.setAttribute('aria-pressed', x===bt));
+    const r = bt.dataset.btipo==='Retirar datos'; $('#sheetBody h2').textContent = r?'Pedir que se retire un dato':'Buzón de sugerencias';
+    f.msg.placeholder = r?'Di qué dato quieres que quitemos: nombre, competición y prueba.':'Qué mejorarías o qué has echado en falta.'; return; }
   if(e.target.closest('[data-sobre]')){ hojaTexto('Sobre esta app', `<p>Salvamento CV ordena la información que publica la Federación de Salvamento y Socorrismo de la Comunitat Valenciana: circulares, dorsales, series y resultados.</p><p>Un programa revisa la web de la federación dos veces al día y, los días de competición, cada 15 minutos. En los Campeonatos de España lee también la web de la federación española (RFESS). Solo lee documentos públicos y siempre enlaza al original.</p><p class="hint">Si un dato no cuadra, manda el documento oficial: el que vale es el de la federación.</p>`); return; }
-  if(e.target.closest('[data-legal]')){ hojaTexto('Aviso legal', `<p>App no oficial, sin relación con la FSSCV ni con la RFESS. No usa logotipos de la federación.</p><p>Muestra solo datos que la federación ya publica, no los indexa en buscadores y retira cualquier dato a petición de la familia.</p><p>No pide datos personales ni pagos, no usa cookies y lo que sigues se guarda solo en tu móvil.</p>`); return; }
+  if(e.target.closest('[data-legal]')){ hojaTexto('Aviso legal', `<p>App no oficial, sin relación con la FSSCV ni con la RFESS. No usa logotipos de la federación.</p><p>Muestra solo datos que la federación ya publica, no los indexa en buscadores y retira cualquier dato a petición de la familia.</p><p>No pide pagos ni cuentas, no usa cookies. Si escribes al buzón y dejas tu correo, solo se usa para contestarte. Lo que sigues se guarda solo en tu móvil.</p>`); return; }
   const p = e.target.closest('[data-prueba]');
   if(p){ const [cid,num,club] = p.dataset.prueba.split('|'); openPrueba(cid,num,club); return; }
   const rs = e.target.closest('[data-res]');
