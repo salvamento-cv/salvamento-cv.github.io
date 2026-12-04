@@ -512,14 +512,14 @@ function fichaEvo(a, GE, F){
   const P = F.rg==='todo' ? g.pts : g.pts.filter(x=>x.temp===F.rg);
   const best = g.best, bestR = P.reduce((b,x)=>!b||x.secs<b.secs?x:b, null);
   if(F.pt==null || !P[F.pt]) F.pt = P.indexOf(bestR);
-  let h = `<div class="rknav"><button class="rkarr" data-fsel="${esc(lista[(i-1+n)%n])}" data-dir="-1" aria-label="Prueba anterior" ${n<2?'disabled':''}>‹</button>
-    <div class="rkname"><b>${esc(g.nombre)}${g.piscina!=25?` (${g.piscina} m)`:''}</b><small>Prueba ${i+1} de ${n}${n>1?'. Desliza para cambiar':''}</small><span class="rkdots">${lista.map((_,j)=>`<i class="${j===i?'on':''}"></i>`).join('')}</span></div>
+  let h = `<div class="rknav noswipe"><button class="rkarr" data-fsel="${esc(lista[(i-1+n)%n])}" data-dir="-1" aria-label="Prueba anterior" ${n<2?'disabled':''}>‹</button>
+    <div class="rkname"><b>${esc(g.nombre)}${g.piscina!=25?` (${g.piscina} m)`:''}</b><small>Prueba ${i+1} de ${n}${n>1?'. Usa las flechas para cambiar':''}</small><span class="rkdots">${lista.map((_,j)=>`<i class="${j===i?'on':''}"></i>`).join('')}</span></div>
     <button class="rkarr" data-fsel="${esc(lista[(i+1)%n])}" data-dir="1" aria-label="Prueba siguiente" ${n<2?'disabled':''}>›</button></div>`;
-  h += swipeIn();
+  h += swipeIn().replace('rkswipe','rkswipe noswipe');
   h += `<div class="pbbox"><div><span>Mejor marca</span><b>${tH(best.secs)}</b><small>${esc(fecha(best.cal||{},true))}</small></div>
     ${g.bestT && g.bestT!==best ? `<div><span>Mejor en ${esc(g.tUlt)}</span><b>${tH(g.bestT.secs)}</b><small>${dif(g.bestT.secs-best.secs)} s de su mejor marca</small></div>` : ''}
     <div><span>Última</span><b>${tH(g.pts.at(-1).secs)}</b><small>${g.pts.at(-1)===best?'Su mejor marca':`${dif(g.pts.at(-1).secs-best.secs)} s de su mejor marca`}</small></div></div>`;
-  h += `<div class="fbar"><div class="fchips">${temps.map(t=>`<button data-frg="${t}" aria-pressed="${F.rg===t}">${tempTxt(t)}</button>`).join('')}${temps.length>1?`<button data-frg="todo" aria-pressed="${F.rg==='todo'}">Historial completo</button>`:''}</div>
+  h += `<div class="fbar"><div class="fchips">${temps.length>1?`<button data-frg="todo" aria-pressed="${F.rg==='todo'}">Historial completo</button>`:''}${temps.map(t=>`<button data-frg="${t}" aria-pressed="${F.rg===t}">${tempTxt(t)}</button>`).join('')}</div>
     <div class="vsw" role="group" aria-label="Vista"><button data-fv="g" aria-pressed="${F.v!=='l'}" aria-label="Gráfica"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/></svg></button><button data-fv="l" aria-pressed="${F.v==='l'}" aria-label="Lista">☰</button></div></div>`;
   if(F.v==='l'){
     h += `<div class="group">` + P.slice().reverse().map(pt => `<button class="cell bt" data-res="${pt.c.id}|${pt.p.num}|${esc(a.id)}"><div class="main"><div class="t wrap">${esc(pt.cal?.lugar||pt.cal?.titulo||'')}</div>
@@ -558,13 +558,12 @@ function chartTiempo(g, P, sel){
   if(n>1) svg += `<g clip-path="url(#fclip)"><polyline points="${P.map((pt,i)=>`${xs[i]},${y(pt.podio)}`).join(' ')}" class="ref podio"/></g>`;
   else svg += `<g clip-path="url(#fclip)"><line x1="${L}" x2="${W-R}" y1="${y(P[0].podio)}" y2="${y(P[0].podio)}" class="ref podio"/></g>`;
   if(n>1) svg += `<polyline points="${P.map((pt,i)=>`${xs[i]},${y(pt.secs)}`).join(' ')}" class="ln line"/>`;
-  const muchas = n>7;
+  const varias = new Set(P.map(x=>x.temp)).size>1, hueco = n>1 ? (W-R-L-32)/(n-1) : 999, cabe = hueco >= (varias ? 74 : 46);
   P.forEach((pt,i)=>{ const best = pt===g.best, on = i===sel;
     svg += `<circle cx="${xs[i]}" cy="${y(pt.secs)}" r="${on?7:best?6:4.5}" class="pt ${best?'gold':''} ${pt.mmp&&!best?'mmp':''} ${on?'on':''}"/>
       <circle cx="${xs[i]}" cy="${y(pt.secs)}" r="16" class="hit" data-fpt="${i}"><title>${esc(fecha(pt.cal||{},true))}: ${fmt(pt.secs)}</title></circle>`;
     if(on || best) svg += `<text x="${Math.min(Math.max(xs[i],L+18),W-R-18)}" y="${y(pt.secs)-12}" text-anchor="middle" class="val">${fmt(pt.secs)}</text>`;
-    const varias = new Set(P.map(x=>x.temp)).size>1;
-    if(!muchas || i===0 || i===n-1 || on) svg += `<text x="${n>1&&i===0?xs[i]-8:n>1&&i===n-1?xs[i]+8:xs[i]}" y="${H-10}" text-anchor="${n>1&&i===0?'start':n>1&&i===n-1?'end':'middle'}" class="ax">${esc(fecha(pt.cal||{inicio:'2000-01-01',fin:'2000-01-01'}))}${varias&&pt.cal?' '+pt.cal.fin.slice(0,4):''}</text>`; });
+    if(cabe || i===0 || i===n-1 || (on && Math.min(xs[i]-xs[0], xs[n-1]-xs[i]) > (varias?78:50))) svg += `<text x="${n>1&&i===0?xs[i]-8:n>1&&i===n-1?xs[i]+8:xs[i]}" y="${H-10}" text-anchor="${n>1&&i===0?'start':n>1&&i===n-1?'end':'middle'}" class="ax">${esc(fecha(pt.cal||{inicio:'2000-01-01',fin:'2000-01-01'}))}${varias&&pt.cal?' '+pt.cal.fin.slice(0,4):''}</text>`; });
   return `<svg class="chart evo-svg ftime" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(P.map(pt=>`${fecha(pt.cal||{},true)}: ${fmt(pt.secs)}`).join('; '))}">${svg}</svg>
     <div class="legend"><span><i class="k ln"></i>Su tiempo</span><span><i class="k gold"></i>Mejor marca</span>${P.some(x=>x.podio>=lo&&x.podio<=hi)?'<span><i class="k podio"></i>Podio de cada día</span>':''}</div>`;
 }
@@ -1220,7 +1219,7 @@ if('serviceWorker' in navigator && location.protocol.startsWith('http')) navigat
 
 // Ranking: deslizar a izquierda o derecha sobre la lista cambia de prueba.
 (() => { let x0=null, y0=null;
-  document.addEventListener('touchstart', e => { if(!e.target.closest('.rkswipe, .rknav')) return; x0=e.touches[0].clientX; y0=e.touches[0].clientY; }, {passive:true});
+  document.addEventListener('touchstart', e => { if(!e.target.closest('.rkswipe, .rknav') || e.target.closest('.noswipe')) return; x0=e.touches[0].clientX; y0=e.touches[0].clientY; }, {passive:true});
   document.addEventListener('touchend', e => { if(x0==null) return; const dx=e.changedTouches[0].clientX-x0, dy=e.changedTouches[0].clientY-y0; x0=null;
     if(Math.abs(dx)<60 || Math.abs(dy)>Math.abs(dx)*0.7) return;
     const b = document.querySelector(`.rkarr[data-dir="${dx<0?1:-1}"]`); if(b && !b.disabled) b.click(); }, {passive:true});
