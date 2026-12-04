@@ -2174,5 +2174,19 @@
    "lm": "Tue, 23 Dec 2025 09:17:15 GMT",
    "descartado": true
   }
+ },
+ "records_rfess": {
+  "https://rfess.es/wp-content/uploads/2026/10/20261001-Records-Infantil-y-Cadete-P25.pdf": {
+   "etag": "\"6ac60926-148f11\"",
+   "lm": "Wed, 07 Oct 2026 08:56:06 GMT"
+  },
+  "https://rfess.es/wp-content/uploads/2026/10/20261001-Records-Juvenil-Junior-Absoluto-P25.pdf": {
+   "etag": "\"6ac60f02-1a053a\"",
+   "lm": "Wed, 07 Oct 2026 09:21:06 GMT"
+  },
+  "https://rfess.es/wp-content/uploads/2026/11/20261125-Records-Distancias-Cortas.pdf": {
+   "etag": "\"6b07dc2a-121ddd\"",
+   "lm": "Thu, 26 Nov 2026 07:13:46 GMT"
+  }
  }
 }
