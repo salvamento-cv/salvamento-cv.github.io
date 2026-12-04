@@ -452,51 +452,150 @@ function vClub(cid, club){
 }
 
 // ---------- ficha ----------
+// ---------- ficha del deportista ----------
+// Cuatro pestañas: Mejores marcas (pantalla principal), Evolución (gráfica de su tiempo por prueba),
+// Competiciones (cada jornada, con las mejores marcas marcadas) y España (ranking de la RFESS).
+const tempTxt = t => t ? t.replace(/^(\d{4})\/(\d{2})$/, (m,a,b)=>`${a}/${a.slice(0,2)}${b}`) : '';   // 2026/27 -> 2026/2027
+const nk = s => norm(s).replace(/[^A-Z0-9 ]/g,' ').replace(/\s+/g,' ').trim();
+function fichaDatos(a){
+  const GE = gruposEvo(a);
+  // mejor marca personal en cada momento: marca MMP en cada competición donde la bajó
+  GE.forEach(g => { let m = Infinity; g.pts.forEach((pt,i) => { pt.mmp = i>0 && pt.secs < m; pt.prev = m===Infinity?null:m; m = Math.min(m, pt.secs); });
+    const tl = g.pts.at(-1).temp; g.tUlt = tl;
+    g.bestT = g.pts.filter(x=>x.temp===tl).reduce((b,x)=>!b||x.secs<b.secs?x:b, null); });
+  const ES = rkDe(a), esDe = g => ES.find(x => { const [n,,,pl] = x.k.split('|'); return nk(n)===nk(g.nombre) && String(pl)===String(g.piscina); });
+  return {GE, ES, esDe};
+}
 function vFicha(id){
   const a = A.get(id);
   if(!a) return `<div class="empty"><b>No encuentro a esta persona</b>Búscala por nombre en la pestaña Buscar.</div>`;
   const p = person(a.nombre), ok = a.entradas.filter(e=>e.r?.estado==='OK');
-  const comps = [...new Set(a.entradas.map(e=>e.c))].sort((x,y)=>calOf(y.id).inicio.localeCompare(calOf(x.id).inicio));
-  const mej = a.entradas.filter(e=>e.r?.segundos && e.s?.marca_seg && e.s.marca_piscina?.startsWith(String(e.c.piscina)));
-  const G = {};
-  a.entradas.forEach(e=>{ const k=`${base(e.p.nombre)}|${e.c.piscina}`, g=G[k] ||= {nombre:base(e.p.nombre), piscina:e.c.piscina, pts:[], best:null};
-    if(e.s?.marca_seg && e.s.marca_piscina?.startsWith(String(e.c.piscina)) && !g.pts.length) g.pts.push({label:'Inscripción', secs:e.s.marca_seg});
-    if(e.r?.segundos){ g.pts.push({label:fecha(calOf(e.c.id)), secs:e.r.segundos}); if(!g.best||e.r.segundos<g.best.secs) g.best={secs:e.r.segundos, e:calOf(e.c.id)}; } });
-  const gs = Object.values(G).filter(g=>g.pts.length);
+  const {GE, ES, esDe} = fichaDatos(a);
+  const F = S.fic && S.fic.id===id ? S.fic : (S.fic = {id, tab:'marcas', sel:null, rg:null, v:'g', pt:null});
+  const tAct = GE.map(g=>g.tUlt).sort().at(-1) || '';
+  const mmpT = GE.reduce((n,g)=>n+g.pts.filter(x=>x.mmp && x.temp===tAct).length, 0);
   let h = `<div class="phead" data-title="${esc(p.full)}"><div class="avatar" style="${avatarStyle(a.nombre)}">${esc(initials(a.nombre))}</div>
     <h1>${esc(p.full)}</h1><p>${esc(a.club)}, ${a.anio}</p>
     <button class="follow" data-follow="${esc(id)}" aria-pressed="${isFollow(id)}">${isFollow(id)?'Siguiendo':'Seguir'}</button>
     <div class="btnrow"><a class="chip" href="#/cmp/${encodeURIComponent(id)}">Comparar</a><button class="chip" data-season="${esc(id)}">Compartir temporada</button><a class="chip" href="#/club/${encodeURIComponent(a.club)}">Su club</a></div></div>
-    <div class="stats"><div class="stat"><b>${ok.length}</b><span>pruebas</span></div>
+    <div class="stats"><div class="stat"><b>${ok.length}</b><span>pruebas nadadas</span></div>
     <div class="stat"><b>${ok.reduce((t,e)=>t+(e.r.puntos||0),0)}</b><span>puntos</span></div>
-    <div class="stat"><b style="color:var(--good)">${mej.filter(e=>e.r.segundos<e.s.marca_seg).length}/${mej.length}</b><span>baja su marca</span></div></div>`;
-  const ES = rkDe(a);
-  if(ES.length){
-    const cats = [...new Set(ES.map(x=>x.k.split('|')[1]))], f = RK.categorias[cats[0]]?.fecha;
-    h += `<h2 class="sec">En España</h2><p class="hint">Su puesto en el ranking nacional de la RFESS, temporada ${esc(RK.temporada)}${f?`, a ${d8(f).toLocaleDateString('es-ES')}`:''}. Cuenta marcas de toda España, así que puede incluir tiempos que no están en esta app.</p><div class="group">`
-      + ES.map(x => { const [n,c,sx,pl] = x.k.split('|'); return `<button class="cell bt" data-rkes="${esc(x.k)}"><div class="main"><div class="t wrap">${esc(n[0].toUpperCase()+n.slice(1))}</div><div class="s">${catTxt(c).replace('Junior','Júnior')} ${sx}, piscina de ${pl} m. ${tH(x.seg)}</div></div>
-        <span class="tc"><span class="time" style="font-size:20px">${x.puesto}.º</span><span class="s">de ${x.total}</span></span></button>`; }).join('')
-      + `</div><p class="hint"><a href="${esc(RK.categorias[cats[0]]?.url||RK.pagina)}" target="_blank" rel="noopener">Ver el ranking oficial en rfess.es</a></p>`;
+    <div class="stat"><b style="color:var(--good)">${mmpT}</b><span>mejores marcas en ${esc(tAct||'la temporada')}</span></div></div>`;
+  const tabs = [['marcas','Marcas'],['evo','Evolución'],['comps','Competiciones'],...(ES.length?[['espana','España']]:[])];
+  if(!tabs.some(t=>t[0]===F.tab)) F.tab = 'marcas';
+  h += `<div class="seg ${tabs.length>3?'seg4':''} ftabs" role="tablist">${tabs.map(([k,l])=>`<button data-ft="${k}" aria-pressed="${F.tab===k}">${l}</button>`).join('')}</div>`;
+  if(F.tab==='marcas') h += fichaMarcas(a, GE, esDe, tAct);
+  else if(F.tab==='evo') h += fichaEvo(a, GE, F);
+  else if(F.tab==='comps') h += fichaComps(a, GE);
+  else h += fichaEspana(ES);
+  return h;
+}
+function fichaMarcas(a, GE, esDe, tAct){
+  if(!GE.length) return `<div class="empty"><b>Aún sin tiempos</b>Aparecerán cuando se publiquen sus resultados.</div>`;
+  const orden = GE.slice().sort((x,y)=>(y.tUlt||'').localeCompare(x.tUlt||'') || y.pts.length-x.pts.length || x.nombre.localeCompare(y.nombre,'es'));
+  return `<p class="hint">Su mejor tiempo en cada prueba. Toca una para ver cómo ha evolucionado.</p><div class="group">` + orden.map(g => {
+    const b = g.best, e = b.cal||{}, es = esDe(g), deEsta = b.temp===tAct;
+    const tb = g.bestT && g.bestT!==b && g.tUlt===tAct ? `<div class="s">Mejor en ${esc(tAct)}: ${fmt(g.bestT.secs)} (${dif(g.bestT.secs-b.secs)} s)</div>` : '';
+    return `<button class="cell bt" data-fsel="${esc(g.k)}"><div class="main"><div class="t wrap">${esc(g.nombre)}${g.piscina!=25?` <span class="s">(${g.piscina} m)</span>`:''}</div>
+      <div class="s">${esc(fecha(e,true))}. ${esc(e.lugar||e.titulo||'')}</div>${tb}
+      <div class="mtags">${deEsta?`<span class="mtag new">MMP ${esc(tAct)}</span>`:''}${b.puesto<=3?`<span class="medal m${b.puesto}">${b.puesto}º</span>`:''}${es?`<span class="mtag">${es.puesto}.º de España</span>`:''}</div></div>
+      <span class="time">${tH(b.secs)}</span>${I.chev}</button>`; }).join('') + `</div>
+    <p class="hint">MMP: mejor marca personal, conseguida en esa temporada. Solo cuentan tiempos oficiales de los resultados de la FSSCV.</p>`;
+}
+function fichaEvo(a, GE, F){
+  if(!GE.length) return `<div class="empty"><b>Aún sin tiempos</b>Aparecerán cuando se publiquen sus resultados.</div>`;
+  const lista = GE.map(g=>g.k);
+  if(!lista.includes(F.sel)) F.sel = lista[0];
+  const g = GE.find(x=>x.k===F.sel), i = lista.indexOf(F.sel), n = lista.length;
+  const temps = [...new Set(g.pts.map(x=>x.temp))].filter(Boolean).sort().reverse();
+  if(temps.length<2) F.rg = temps[0] || 'todo'; else if(F.rg!=='todo' && !temps.includes(F.rg)) F.rg = temps[0];
+  const P = F.rg==='todo' ? g.pts : g.pts.filter(x=>x.temp===F.rg);
+  const best = g.best, bestR = P.reduce((b,x)=>!b||x.secs<b.secs?x:b, null);
+  if(F.pt==null || !P[F.pt]) F.pt = P.indexOf(bestR);
+  let h = `<div class="rknav"><button class="rkarr" data-fsel="${esc(lista[(i-1+n)%n])}" data-dir="-1" aria-label="Prueba anterior" ${n<2?'disabled':''}>‹</button>
+    <div class="rkname"><b>${esc(g.nombre)}${g.piscina!=25?` (${g.piscina} m)`:''}</b><small>Prueba ${i+1} de ${n}${n>1?'. Desliza para cambiar':''}</small><span class="rkdots">${lista.map((_,j)=>`<i class="${j===i?'on':''}"></i>`).join('')}</span></div>
+    <button class="rkarr" data-fsel="${esc(lista[(i+1)%n])}" data-dir="1" aria-label="Prueba siguiente" ${n<2?'disabled':''}>›</button></div>`;
+  h += swipeIn();
+  h += `<div class="pbbox"><div><span>Mejor marca</span><b>${tH(best.secs)}</b><small>${esc(fecha(best.cal||{},true))}</small></div>
+    ${g.bestT && g.bestT!==best ? `<div><span>Mejor en ${esc(g.tUlt)}</span><b>${tH(g.bestT.secs)}</b><small>${dif(g.bestT.secs-best.secs)} s de su mejor marca</small></div>` : ''}
+    <div><span>Última</span><b>${tH(g.pts.at(-1).secs)}</b><small>${g.pts.at(-1)===best?'Su mejor marca':`${dif(g.pts.at(-1).secs-best.secs)} s de su mejor marca`}</small></div></div>`;
+  h += `<div class="fbar"><div class="fchips">${temps.map(t=>`<button data-frg="${t}" aria-pressed="${F.rg===t}">${tempTxt(t)}</button>`).join('')}${temps.length>1?`<button data-frg="todo" aria-pressed="${F.rg==='todo'}">Historial completo</button>`:''}</div>
+    <div class="vsw" role="group" aria-label="Vista"><button data-fv="g" aria-pressed="${F.v!=='l'}" aria-label="Gráfica"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/></svg></button><button data-fv="l" aria-pressed="${F.v==='l'}" aria-label="Lista">☰</button></div></div>`;
+  if(F.v==='l'){
+    h += `<div class="group">` + P.slice().reverse().map(pt => `<button class="cell bt" data-res="${pt.c.id}|${pt.p.num}|${esc(a.id)}"><div class="main"><div class="t wrap">${esc(pt.cal?.lugar||pt.cal?.titulo||'')}</div>
+      <div class="s">${esc(fecha(pt.cal||{},true))}. ${esc(catTxt(pt.cat))}, ${pt.puesto}º de ${pt.tot}</div>${pt.mmp||pt===g.pts[0]?`<div class="mtags"><span class="mtag new">${pt===g.pts[0]?'Primera vez':'MMP'}</span></div>`:''}</div>
+      <span class="r" style="display:flex;flex-direction:column;align-items:flex-end;gap:2px"><span class="time">${tH(pt.secs)}</span>${pt.prev!=null?`<span class="delta ${pt.secs>pt.prev?'bad':''}">${dif(pt.secs-pt.prev)}</span>`:''}</span></button>`).join('') + `</div>
+      <p class="hint">La diferencia es respecto a su mejor marca hasta ese día.</p>`;
+  } else {
+    h += chartTiempo(g, P, F.pt);
+    const pt = P[F.pt];
+    if(pt){
+      const dPod = pt.secs - pt.podio;
+      h += `<button class="fdet" data-res="${pt.c.id}|${pt.p.num}|${esc(a.id)}"><div class="fdt">${pt===best?'<span class="mtag new">Mejor marca</span>':pt.mmp?'<span class="mtag new">MMP</span>':''}<b>${tH(pt.secs)}</b></div>
+        <div class="fdm"><div class="t">${esc(pt.cal?.lugar||pt.cal?.titulo||'')}</div><div class="s">${esc(fecha(pt.cal||{},true))}. ${esc(catTxt(pt.cat))}. ${pt.puesto}º de ${pt.tot}</div>
+        <div class="s">${pt===best?'Es su mejor marca':`${dif(pt.secs-best.secs)} s de su mejor marca`}. ${dPod<=0?'Podio':`${dif(dPod)} s del podio`}</div></div>${I.chev}</button>`;
+    }
+    h += `<p class="hint">Más arriba es más rápido. Toca un punto para ver sus datos.${P.length>1?' La línea discontinua es el tiempo del 3.º de cada competición (si queda dentro de la gráfica).':''}</p>`;
   }
-  const GE = gruposEvo(a);
-  if(GE.length){
-    h += `<h2 class="sec">Sus pruebas</h2><p class="hint">Mejor marca y evolución de cada prueba. Arriba es más rápido; las líneas grises son el podio y la media de su categoría en cada competición.</p>` + GE.map((g,i)=>cardEvo(g, i<2)).join('');
-  }
+  h += `<details class="more"><summary>Ver más análisis</summary>${cardEvo(g, true).replace(/^<details[^>]*>[\s\S]*?<\/summary>/,'').replace(/<\/details>\s*$/,'')}</details>`;
+  return h + `</div>`;
+}
+// Gráfica de su tiempo: más rápido arriba, eje en segundos reales, separación por temporadas
+function chartTiempo(g, P, sel){
+  const n = P.length, W=340, H=220, L=48, R=12, T=16, B=30;
+  if(!n) return '';
+  const vs = P.map(x=>x.secs), mn = Math.min(...vs), mx = Math.max(...vs);
+  const span = Math.max(mx-mn, mn*0.02, 0.4);
+  const pasos = [0.1,0.2,0.25,0.5,1,2,5,10,15,20,30,60], paso = pasos.find(s=>span/s<=4.5) || 60;
+  let lo = Math.floor((mn-span*0.15)/paso)*paso, hi = Math.ceil((mx+span*0.15)/paso)*paso;
+  if(hi-lo < paso*2) hi = lo + paso*2;
+  const y = v => T + (v-lo)/(hi-lo)*(H-T-B);
+  const xs = P.map((_,i)=> n===1 ? (L+W-R)/2 : L+16+i*(W-R-L-32)/(n-1));
+  const tk = v => v>=60 ? `${Math.floor(v/60)}:${String(Math.round((v%60)*100)/100).replace('.',',').padStart(2,'0')}` : String(Math.round(v*100)/100).replace('.',',');
+  let svg = `<defs><clipPath id="fclip"><rect x="${L}" y="${T-6}" width="${W-L}" height="${H-T-B+12}"/></clipPath></defs>`;
+  for(let v=lo; v<=hi+1e-9; v+=paso) svg += `<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" class="grid"/><text x="${L-6}" y="${y(v)+4}" text-anchor="end" class="ax">${tk(v)}</text>`;
+  P.forEach((pt,i)=>{ if(i>0 && pt.temp!==P[i-1].temp){ const x=(xs[i]+xs[i-1])/2; svg += `<line x1="${x}" x2="${x}" y1="${T-6}" y2="${H-B}" class="sep"/><text x="${x+4}" y="${T+4}" class="tag">${esc(pt.temp)}</text>`; } });
+  if(n>1) svg += `<g clip-path="url(#fclip)"><polyline points="${P.map((pt,i)=>`${xs[i]},${y(pt.podio)}`).join(' ')}" class="ref podio"/></g>`;
+  else svg += `<g clip-path="url(#fclip)"><line x1="${L}" x2="${W-R}" y1="${y(P[0].podio)}" y2="${y(P[0].podio)}" class="ref podio"/></g>`;
+  if(n>1) svg += `<polyline points="${P.map((pt,i)=>`${xs[i]},${y(pt.secs)}`).join(' ')}" class="ln line"/>`;
+  const muchas = n>7;
+  P.forEach((pt,i)=>{ const best = pt===g.best, on = i===sel;
+    svg += `<circle cx="${xs[i]}" cy="${y(pt.secs)}" r="${on?7:best?6:4.5}" class="pt ${best?'gold':''} ${pt.mmp&&!best?'mmp':''} ${on?'on':''}"/>
+      <circle cx="${xs[i]}" cy="${y(pt.secs)}" r="16" class="hit" data-fpt="${i}"><title>${esc(fecha(pt.cal||{},true))}: ${fmt(pt.secs)}</title></circle>`;
+    if(on || best) svg += `<text x="${Math.min(Math.max(xs[i],L+18),W-R-18)}" y="${y(pt.secs)-12}" text-anchor="middle" class="val">${fmt(pt.secs)}</text>`;
+    const varias = new Set(P.map(x=>x.temp)).size>1;
+    if(!muchas || i===0 || i===n-1 || on) svg += `<text x="${n>1&&i===0?xs[i]-8:n>1&&i===n-1?xs[i]+8:xs[i]}" y="${H-10}" text-anchor="${n>1&&i===0?'start':n>1&&i===n-1?'end':'middle'}" class="ax">${esc(fecha(pt.cal||{inicio:'2000-01-01',fin:'2000-01-01'}))}${varias&&pt.cal?' '+pt.cal.fin.slice(0,4):''}</text>`; });
+  return `<svg class="chart evo-svg ftime" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(P.map(pt=>`${fecha(pt.cal||{},true)}: ${fmt(pt.secs)}`).join('; '))}">${svg}</svg>
+    <div class="legend"><span><i class="k ln"></i>Su tiempo</span><span><i class="k gold"></i>Mejor marca</span>${P.some(x=>x.podio>=lo&&x.podio<=hi)?'<span><i class="k podio"></i>Podio de cada día</span>':''}</div>`;
+}
+function fichaComps(a, GE){
+  const id = a.id, comps = [...new Set(a.entradas.map(e=>e.c).concat(a.relevos.map(x=>x.c)))].sort((x,y)=>calOf(y.id).inicio.localeCompare(calOf(x.id).inicio));
+  const ptDe = (c,p) => { for(const g of GE){ const pt = g.pts.find(x=>x.c===c && x.p===p); if(pt) return {g,pt}; } return null; };
+  let h = '';
   comps.forEach(c => {
     const e = calOf(c.id), es = a.entradas.filter(x=>x.c===c), rs = a.relevos.filter(x=>x.c===c);
-    h += `<h2 class="sec" style="font-size:19px">${esc(e.lugar||e.titulo)}<span style="display:block;font:400 14px var(--font);color:var(--label2);margin-top:2px">${fecha(e,true)}${a.dorsales[c.id]?`. Dorsal ${a.dorsales[c.id]}`:''}</span></h2><div class="group">`;
+    const nm = es.filter(x=>ptDe(c,x.p)?.pt.mmp).length;
+    h += `<h2 class="sec" style="font-size:19px">${esc(e.lugar||e.titulo)}<span style="display:block;font:400 14px var(--font);color:var(--label2);margin-top:2px">${fecha(e,true)}${a.dorsales[c.id]?`. Dorsal ${a.dorsales[c.id]}`:''}${nm?`. ${nm} ${nm===1?'mejor marca':'mejores marcas'}`:''}</span></h2><div class="group">`;
     es.forEach(({p,r,s}) => {
-      const tot = p.resultados.filter(x=>x.estado==='OK').length;
-      const d = r?.segundos && s?.marca_seg && s.marca_piscina?.startsWith(String(c.piscina)) ? r.segundos-s.marca_seg : null;
-      h += `<button class="cell" style="width:100%;border:0;background:none;text-align:left" ${r?`data-res="${c.id}|${p.num}|${esc(id)}"`:`data-prueba="${c.id}|${p.num}"`}>${posCell(r)}
-        <div class="main"><div class="t wrap">${esc(pretty(p))}</div><div class="s">${r?.estado==='OK'?`${r.puesto}º de ${tot}`:s?`${p.hora?p.hora+', ':''}serie ${s.serie}, calle ${s.calle}`:''}</div></div>
+      const tot = p.resultados.filter(x=>x.estado==='OK').length, q = ptDe(c,p);
+      const d = q && q.pt.prev!=null ? q.pt.secs - q.pt.prev : null;
+      h += `<button class="cell bt" ${r?`data-res="${c.id}|${p.num}|${esc(id)}"`:`data-prueba="${c.id}|${p.num}"`}>${posCell(r)}
+        <div class="main"><div class="t wrap">${esc(pretty(p))}</div><div class="s">${r?.estado==='OK'?`${r.puesto}º de ${tot}`:s?`${p.hora?p.hora+', ':''}serie ${s.serie}, calle ${s.calle}`:''}</div>
+        ${q?.pt.mmp?'<div class="mtags"><span class="mtag new">MMP</span></div>':''}</div>
         <div class="r">${timeCell(r)}${d!=null?`<div class="delta ${d>0?'bad':''}">${dif(d)}</div>`:''}</div></button>`;
     });
-    rs.forEach(({p,r}) => h += `<button class="cell" style="width:100%;border:0;background:none;text-align:left" data-prueba="${c.id}|${p.num}">${posCell(r)}<div class="main"><div class="t wrap">${esc(pretty(p))}</div>
+    rs.forEach(({p,r}) => h += `<button class="cell bt" data-prueba="${c.id}|${p.num}">${posCell(r)}<div class="main"><div class="t wrap">${esc(pretty(p))}</div>
       <div class="s">Relevo con ${esc(r.integrantes.filter(x=>norm(x)!==norm(a.nombre)).map(x=>person(x).nombre).join(', '))}</div></div>${timeCell(r)}</button>`);
     h += `</div>`;
   });
-  return h;
+  return (h ? `<p class="hint">MMP: bajó su mejor marca en esa prueba. La cifra de la derecha es la diferencia con su mejor marca hasta ese día.</p>` : '') + (h || `<div class="empty"><b>Sin competiciones</b></div>`);
+}
+function fichaEspana(ES){
+  const cats = [...new Set(ES.map(x=>x.k.split('|')[1]))], f = RK.categorias[cats[0]]?.fecha;
+  return `<p class="hint">Su puesto en el ranking nacional de la RFESS, temporada ${esc(tempTxt(RK.temporada))}${f?`, a ${d8(f).toLocaleDateString('es-ES')}`:''}. Cuenta marcas de toda España, así que puede incluir tiempos que no están en esta app.</p><div class="group">`
+    + ES.map(x => { const [n,c,sx,pl] = x.k.split('|'); return `<button class="cell bt" data-rkes="${esc(x.k)}"><div class="main"><div class="t wrap">${esc(n[0].toUpperCase()+n.slice(1))}</div><div class="s">${catTxt(c).replace('Junior','Júnior')} ${sx}, piscina de ${pl} m. ${tH(x.seg)}</div></div>
+      <span class="tc"><span class="time" style="font-size:20px">${x.puesto}.º</span><span class="s">de ${x.total}</span></span></button>`; }).join('')
+    + `</div><p class="hint"><a href="${esc(RK.categorias[cats[0]]?.url||RK.pagina)}" target="_blank" rel="noopener">Ver el ranking oficial en rfess.es</a></p>`;
 }
 
 // ---------- siguiendo ----------
@@ -1091,6 +1190,14 @@ document.addEventListener('click', e => {
   const cl = e.target.closest('[data-cl]'); if(cl){ const [k,v] = cl.dataset.cl.split('|'); S.cl[k]=v; const y=scrollY; route(); scrollTo(0,y); return; }
   const hm = e.target.closest('[data-hm]'); if(hm){ S.hm.g = hm.dataset.hm; const y=scrollY, x=hm.parentElement.scrollLeft; route(); scrollTo(0,y); const f=document.querySelector('[data-hm]')?.parentElement; if(f) f.scrollLeft=x; return; }
   const cf = e.target.closest('[data-cf]'); if(cf){ const [k,v] = cf.dataset.cf.split('|'); S.cf[k]=v; const y=scrollY; route(); scrollTo(0,y); return; }
+  const fic = e.target.closest('[data-ft],[data-fsel],[data-frg],[data-fv],[data-fpt]');
+  if(fic && S.fic){ e.preventDefault(); const F = S.fic, d = fic.dataset;
+    if(d.ft) F.tab = d.ft;
+    if(d.fsel){ if(F.tab!=='evo'){ F.tab='evo'; F.rg=null; } else if(d.dir) S.rkDir = +d.dir; F.sel = d.fsel; F.pt = null; if(!d.dir) F.rg = null; }
+    if(d.frg){ F.rg = d.frg; F.pt = null; }
+    if(d.fv) F.v = d.fv;
+    if(d.fpt!=null && d.fpt!=='') F.pt = +d.fpt;
+    const y = scrollY; route(); scrollTo(0, d.ft || (d.fsel && !d.dir && fic.closest('.group')) ? Math.min(y, document.querySelector('.ftabs')?.offsetTop-70 || y) : y); return; }
   const ev = e.target.closest('[data-evo]'); if(ev){ e.preventDefault(); const k = ev.dataset.evo.slice(0,-2), m = ev.dataset.evo.slice(-1); (S.evo ||= {})[k] = m;
     const a = A.get(decodeURIComponent(location.hash.split('/')[2]||'')); const g = a && gruposEvo(a).find(x=>x.k===k);
     if(g){ const el = ev.closest('details'), id = el.id; el.outerHTML = cardEvo(g, true); animar(document.getElementById(id)); } return; }
