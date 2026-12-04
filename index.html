@@ -332,6 +332,20 @@ img{display:block}
 .rkbadge{display:inline-block;margin-top:5px;font:600 12px/1 var(--font);padding:5px 9px;border-radius:999px;background:var(--band);color:var(--accent)}
 .cvtag{display:inline-block;vertical-align:2px;margin-left:4px;font:700 10px/1 var(--font);padding:3px 6px;border-radius:6px;background:var(--accent);color:var(--surface)}
 .cell.cv{background:color-mix(in srgb,var(--accent) 9%,transparent)}
+.aviso{position:fixed;z-index:29;left:50%;transform:translateX(-50%);bottom:calc(84px + env(safe-area-inset-bottom));width:min(560px,calc(100% - 16px));
+  display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:20px;background:var(--surface);color:var(--label);box-shadow:0 8px 28px rgba(15,30,70,.18);border:1px solid var(--sep)}
+.aviso[hidden]{display:none}
+.aviso .ah{flex:0 0 auto;min-width:58px;text-align:center;font:700 17px/1.1 var(--font);color:var(--accent)}
+.aviso .ah small{display:block;font:500 11px/1.2 var(--font);color:var(--label2);margin-top:2px}
+.aviso .am{flex:1;min-width:0;cursor:pointer}
+.aviso .am b{display:block;font:600 15px/1.25 var(--font)}
+.aviso .am span{display:block;font-size:13px;color:var(--label2);margin-top:2px}
+.aviso.nuevo{border-color:var(--accent)}
+.aviso.nuevo .ah{color:var(--surface);background:var(--accent);border-radius:12px;padding:6px 4px}
+.aviso.nuevo .ah small{color:inherit;opacity:.85}
+.aviso .ax{flex:0 0 32px;height:32px;border:0;border-radius:50%;background:var(--fill);color:var(--label2);font:600 16px/1 var(--font);cursor:pointer}
+body.con-aviso .page{padding-bottom:170px}
+@media (prefers-reduced-motion:no-preference){.aviso.entra{animation:avIn .3s ease-out}@keyframes avIn{from{opacity:0;transform:translate(-50%,12px)}}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 @media (prefers-reduced-motion:no-preference){.chart .line{stroke-dasharray:900;stroke-dashoffset:900;animation:draw 1s .1s cubic-bezier(.3,.8,.3,1) forwards}}
 @keyframes draw{to{stroke-dashoffset:0}}
@@ -341,11 +355,12 @@ img{display:block}
 <div class="nav" id="nav"><b id="navTitle"></b></div>
 <div id="backSlot"></div>
 <main class="page" id="page"></main>
+<div id="aviso" class="aviso" aria-live="polite" hidden></div>
 <nav class="tabs" id="tabs" aria-label="Secciones"></nav>
 <div id="sheetWrap"><div class="scrim" id="scrim"></div><section class="sheet" id="sheet" role="dialog" aria-modal="true"><div class="grab"></div><button class="close" id="closeSheet" aria-label="Cerrar">✕</button><div class="body" id="sheetBody"></div></section></div>
 
-<script src="data/data.js?v=13"></script>
-<script src="data/rfess.js?v=13"></script>
-<script src="app.js?v=13"></script>
+<script src="data/data.js?v=14"></script>
+<script src="data/rfess.js?v=14"></script>
+<script src="app.js?v=14"></script>
 </body>
 </html>

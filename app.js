@@ -1107,7 +1107,7 @@ document.addEventListener('click', e => {
   const pm = e.target.closest('[data-pmode]'); if(pm){ openPrueba(SH.cid, SH.num, SH.club, pm.dataset.pmode); return; }
   if(e.target.closest('[data-back-prueba]')){ openPrueba(SH.cid, SH.num, SH.club, 'res'); return; }
 });
-addEventListener('hashchange', () => { route(); scrollTo(0,0); });
+addEventListener('hashchange', () => { route(); scrollTo(0,0); pintarAviso(); });
 route();
 if('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('sw.js').catch(()=>{});
 
@@ -1118,3 +1118,68 @@ if('serviceWorker' in navigator && location.protocol.startsWith('http')) navigat
     if(Math.abs(dx)<60 || Math.abs(dy)>Math.abs(dx)*0.7) return;
     const b = document.querySelector(`.rkarr[data-dir="${dx<0?1:-1}"]`); if(b && !b.disabled) b.click(); }, {passive:true});
 })();
+
+// ---------- aviso del día de competición (con la app abierta) ----------
+// Abajo, encima de las pestañas: la próxima prueba de quien sigues ("≈11:00 · Vega · 100 m socorrista")
+// y, cuando sale, su resultado. Cada familia ve a los suyos (lo que tiene en Siguiendo, guardado en su móvil).
+const VISTOS_K = 'resultadosVistos';
+const vistos = () => { try{ return new Set(JSON.parse(localStorage.getItem(VISTOS_K)||'[]')); }catch(e){ return new Set(); } };
+const marcarVisto = k => { const v = vistos(); v.add(k); try{ localStorage.setItem(VISTOS_K, JSON.stringify([...v].slice(-400))); }catch(e){} };
+const claveRes = (c,x) => `${c.id}|${x.p.num}|${x.a.id}`;
+function avisoHoy(){
+  if(!S.follows.length) return null;
+  const hoyC = D.competiciones.filter(esHoy);
+  if(!hoyC.length) return null;
+  const m = nowMin(), v = vistos(), todos = hoyC.flatMap(c => misPruebas(c).map(x=>({c,x})));
+  if(!todos.length) return null;
+  const nuevos = todos.filter(({c,x}) => x.r && !v.has(claveRes(c,x)));
+  if(nuevos.length){ const {c,x} = nuevos.at(-1); return {tipo:'res', c, x, mas: nuevos.length-1}; }
+  const prox = todos.filter(({x}) => !x.r && x.p.hora && minOf(x.p.hora) >= m-20);
+  if(prox.length){ const {c,x} = prox[0]; return {tipo:'prox', c, x, mas: prox.length-1}; }
+  return null;
+}
+function pintarAviso(){
+  const el = $('#aviso'); if(!el) return;
+  const a = avisoHoy();
+  const clave = a ? `${a.tipo}|${claveRes(a.c,a.x)}` : '';
+  if(!a){ el.hidden = true; document.body.classList.remove('con-aviso'); el.dataset.k=''; return; }
+  const P = person(a.x.a.nombre), x = a.x;
+  if(a.tipo==='res'){
+    const tot = x.p.resultados.filter(y=>y.estado==='OK').length;
+    el.innerHTML = `<div class="ah">${x.r.estado==='OK'?`${x.r.puesto}.º`:'—'}<small>${x.r.estado==='OK'?`de ${tot}`:esc(x.r.estado)}</small></div>
+      <div class="am" data-avres="${a.c.id}|${x.p.num}|${esc(x.a.id)}"><b>${esc(P.nombre)}: ${x.r.estado==='OK'&&x.r.segundos?tH(x.r.segundos):esc(x.r.estado)}</b><span>Resultado nuevo, ${esc(pretty(x.p))}${a.mas?`. Y ${a.mas} más`:''}</span></div>
+      <button class="ax" data-avok="${esc(claveRes(a.c,x))}" aria-label="Visto">✓</button>`;
+    el.className = 'aviso nuevo';
+  } else {
+    const d = minOf(x.p.hora) - nowMin();
+    el.innerHTML = `<div class="ah">≈${x.p.hora}<small>${d<=0?'ahora':faltan(x.p.hora)}</small></div>
+      <div class="am" data-avres="${a.c.id}|${x.p.num}|"><b>${esc(P.nombre)}: ${esc(pretty(x.p))}</b><span>${x.s?`Serie ${x.s.serie}, calle ${x.s.calle}. `:x.rel?'Relevo. ':''}Hora aproximada según la federación${a.mas?`. Después, ${a.mas} más`:''}</span></div>`;
+    el.className = 'aviso';
+  }
+  if(el.dataset.k !== clave) el.classList.add('entra');
+  el.dataset.k = clave; el.hidden = false; document.body.classList.add('con-aviso');
+}
+document.addEventListener('click', e => {
+  const ok = e.target.closest('[data-avok]'); if(ok){ marcarVisto(ok.dataset.avok); pintarAviso(); return; }
+  const r = e.target.closest('[data-avres]'); if(r){ const [cid,num,aid] = r.dataset.avres.split('|');
+    if(aid) marcarVisto(`${cid}|${num}|${aid}`);
+    location.hash = `#/c/${cid}`; setTimeout(() => { const b = document.querySelector(`[data-prueba="${cid}|${num}"], [data-res^="${cid}|${num}|"]`); b?.click(); pintarAviso(); }, 60); }
+});
+// Datos nuevos: los días de competición, con la app abierta, mira cada 2 minutos si el robot ha publicado algo
+// (data/version.json pesa unos bytes) y, si hay cambios, recarga sin perder la página ni el sitio.
+(() => {
+  try{ const y = sessionStorage.getItem('scrollTras'); if(y){ sessionStorage.removeItem('scrollTras'); setTimeout(()=>scrollTo(0,+y), 50); } }catch(e){}
+  const hayHoy = () => D.competiciones.some(esHoy) || (D.calendario||[]).some(e => { const t = ymd(ahora()); return e.inicio<=t && e.fin>=t && (!e.ambito || e.ambito==='autonomico'); });
+  const mirar = async () => {
+    if(document.hidden || !hayHoy() || !window.DATA_V) return;
+    try{
+      const r = await fetch('data/version.json', {cache:'no-store'}); if(!r.ok) return;
+      const {v} = await r.json();
+      if(v && v !== window.DATA_V){ try{ sessionStorage.setItem('scrollTras', String(scrollY)); }catch(e){} location.reload(); }
+    }catch(e){}
+  };
+  setInterval(() => { pintarAviso(); mirar(); }, 120000);
+  document.addEventListener('visibilitychange', () => { if(!document.hidden){ pintarAviso(); mirar(); } });
+})();
+
+pintarAviso();

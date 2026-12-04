@@ -130,5 +130,10 @@ if log_p.exists():
 # Ranking Nacional de la RFESS, en su propio archivo (se carga aparte)
 rk_p = src / "ranking-rfess.json"
 (out.parent / "rfess.js").write_text("window.RFESS = " + (rk_p.read_text(encoding="utf-8") if rk_p.exists() else "null") + ";\n", encoding="utf-8")
-out.write_text("window.DATA = " + json.dumps({"calendario": cal, "competiciones": comps, "robot": robot}, ensure_ascii=False) + ";\n", encoding="utf-8")
+texto = json.dumps({"calendario": cal, "competiciones": comps, "robot": robot}, ensure_ascii=False)
+# Huella de los datos: la app abierta consulta data/version.json (pocos bytes) para saber si hay datos nuevos.
+import hashlib
+huella = hashlib.sha1(texto.encode("utf-8")).hexdigest()[:12]
+out.write_text("window.DATA = " + texto + ";\nwindow.DATA_V = " + json.dumps(huella) + ";\n", encoding="utf-8")
+(out.parent / "version.json").write_text(json.dumps({"v": huella}), encoding="utf-8")
 print(f"{limpiados} clubes limpiados; {separadas} filas de lanzamiento separadas; {completados} años completados; {len(cal)} en calendario, {len(comps)} con datos -> {out}")
