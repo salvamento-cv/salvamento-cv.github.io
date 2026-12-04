@@ -189,15 +189,28 @@ def first_pdf(folder, sub):
     return files[0] if files else None
 
 
+def all_pdfs(folder, sub):
+    """Todos los PDF de la carpeta, en orden de número (la RFESS publica uno por prueba: 01-..., 02-..., 10-...)."""
+    files = list((folder / sub).glob("*.pdf")) if (folder / sub).exists() else []
+    num = lambda f: int(m.group(0)) if (m := re.match(r"\d+", f.name)) else 0
+    return sorted(files, key=lambda f: (num(f), f.name))
+
+
 def build(folder):
     folder = Path(folder)
-    res_pdf, ser_pdf = first_pdf(folder, "resultados"), first_pdf(folder, "series")
+    res_pdfs, ser_pdfs = all_pdfs(folder, "resultados"), all_pdfs(folder, "series")
+    res_pdf, ser_pdf = (res_pdfs or [None])[0], (ser_pdfs or [None])[0]
     dor_pdf, cir_pdf = first_pdf(folder, "dorsales"), first_pdf(folder, "circular")
     comp = header(res_pdf or ser_pdf or dor_pdf)
-    results = parse_results(res_pdf) if res_pdf else []
-    series = parse_series(ser_pdf) if ser_pdf else {}
+    results = [ev for f in res_pdfs for ev in parse_results(f)]
+    series = {}
+    for f in ser_pdfs:
+        for k, v in parse_series(f).items():
+            series.setdefault(k, []).extend(v)
     timing = parse_timing(cir_pdf) if cir_pdf else {}
-    names = [e["nombre"] for e in results] or list(series)
+    names = list(dict.fromkeys(e["nombre"] for e in results)) or list(series)
+    if len(res_pdfs) > 1 and series:   # pruebas sueltas en pleno campeonato: también las que aún no tienen resultados
+        names = list(series) + [x for x in names if x not in series]
     pruebas = []
     for i, name in enumerate(names, 1):
         ev = next((e for e in results if e["nombre"] == name), {"nombre": name, **event_meta(name), "resultados": []})

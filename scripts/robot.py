@@ -122,13 +122,20 @@ def leer_competicion(url, h):
             if "/wp-content/uploads/" in u and es_fsscv(u) and not re.search(r"logo|icon|favicon|banner|patrocin", nom):
                 cands.append(re.sub(r"-\d+x\d+(?=\.\w+$)", "", u))  # quita el sufijo de miniatura
         cartel = next((c for c in cands if "cartel" in c.lower()), cands[0] if cands else None)
-    docs = {}
+    docs, partes = {}, {"Resultados": [], "Series": []}
     for href, cuerpo in re.findall(r'<a[^>]+href="([^"]+\.pdf)"[^>]*>(.*?)</a>', h, re.S | re.I):
         u = urljoin(url, html.unescape(href))
         if not es_fsscv(u):
             continue
         etiqueta = texto(cuerpo).lower()
         nombre = Path(urlparse(u).path).name.lower()
+        # La RFESS, durante el campeonato, publica un PDF por prueba en una tabla con enlaces "VER"
+        if "rfess.es" in u and re.match(r"\d{1,3}[-_]", nombre):
+            if "resultados" in nombre and u not in partes["Resultados"]:
+                partes["Resultados"].append(u)
+            elif re.search(r"listas?de?salidas?|listas?-de-salidas?", nombre) and u not in partes["Series"]:
+                partes["Series"].append(u)
+            continue
         if etiqueta.startswith("lista de salidas") and "Series" not in docs:   # así llama la RFESS a las series
             docs["Series"] = u
         if "rfess.es" in u and "resultados" in (etiqueta + nombre) and re.search(r"espa[ñn]a|nacional", etiqueta):
@@ -138,6 +145,13 @@ def leer_competicion(url, h):
                 docs[d] = u
         if "Circular" not in docs and "circular" in etiqueta:
             docs["Circular"] = u
+    # Si no hay PDF con todo junto, se leen las pruebas sueltas (en orden de número)
+    orden = lambda u: int(re.match(r"\d+", Path(urlparse(u).path).name).group(0))
+    sueltas = {}
+    for d in ("Resultados", "Series"):
+        if partes[d] and d not in docs:
+            sueltas[d] = sorted(partes[d], key=orden)
+            docs[d] = sueltas[d][0]
     t = texto(h)
     fecha = None
     m = re.search(r"(\d{1,2})\s*(?:de\s+)?(" + "|".join(MESES) + r")\s*(?:de\s+)?(\d{4})", t, re.I)
@@ -151,7 +165,7 @@ def leer_competicion(url, h):
     cats = [c for c in ["Benjamín", "Alevín", "Infantil", "Cadete", "Juvenil", "Júnior", "Absoluta", "Máster"]
             if re.search(c[:5].lower() if c != "Júnior" else "j[uú]nior", unicodedata.normalize("NFC", titulo.lower()).replace("benjamin", "benjamín").replace("alevin", "alevín"))]
     categorias = (", ".join(cats[:-1]) + " y " + cats[-1]).capitalize() if len(cats) > 1 else (cats[0] if cats else "")
-    return {"url": url, "titulo": titulo, "cartel": cartel, "docs": docs, "fecha": fecha,
+    return {"url": url, "titulo": titulo, "cartel": cartel, "docs": docs, "partes": sueltas, "fecha": fecha,
             "horario": horario, "lugar": lugar, "categorias": categorias}
 
 
@@ -193,41 +207,53 @@ def procesar(comp, cal_e, estado):
     http_prev = prev.get("http", {})
     pendiente_viejo = prev.get("estado") == "pendiente" and prev.get("lector") != LECTOR  # lector mejorado: reintentar
     existe = (DATOS / f"{cal_e['id']}.json").exists() or (prev.get("estado") == "pendiente" and not pendiente_viejo)
-    contenidos, http_nuevo, cambios = {}, {}, False
+    # Cada documento puede ser un PDF o varios (pruebas sueltas de la RFESS): clave "Resultados" o "Resultados|07-...pdf"
+    partes = comp.get("partes") or {}
+    piezas = []
     for d in DOCS:
         if d not in docs:
             continue
-        mismo_url = prev.get("urls", {}).get(d) == docs[d]
-        b, cab = bajar_si_cambia(docs[d], http_prev.get(d, {}) if (mismo_url and existe) else {})
-        http_nuevo[d] = cab
+        us = partes.get(d) or [docs[d]]
+        for u in us:
+            piezas.append((d, u, d if len(us) == 1 else f"{d}|{Path(urlparse(u).path).name}"))
+    urls_prev = {**prev.get("urls", {}), **prev.get("urls_partes", {})}
+    contenidos, http_nuevo, cambios = {}, {}, False
+    for d, u, k in piezas:
+        mismo_url = urls_prev.get(k) == u
+        b, cab = bajar_si_cambia(u, http_prev.get(k, {}) if (mismo_url and existe) else {})
+        http_nuevo[k] = cab
         if b is not None:
-            contenidos[d] = b
-            if prev.get("huellas", {}).get(d) != huella(b):
+            contenidos[k] = b
+            if prev.get("huellas", {}).get(k) != huella(b):
                 cambios = True
+    if {k for _, _, k in piezas} != set(prev.get("huellas", {})) and existe:
+        cambios = True   # han aparecido (o desaparecido) pruebas sueltas
     if not cambios and existe:
         estado.setdefault(cal_e["id"], {})["http"] = http_nuevo
         log["sin_cambios"] += 1
         return False
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
-        for d in DOCS:
-            if d not in docs:
-                continue
-            b = contenidos.get(d) or bajar(docs[d], binario=True)  # el resto, solo si algo cambió
-            contenidos[d] = b
-            (tmp / d.lower()).mkdir()
-            (tmp / d.lower() / Path(urlparse(docs[d]).path).name).write_bytes(b)
-        huellas = {d: huella(b) for d, b in contenidos.items()}
-        base = {"huellas": huellas, "http": http_nuevo, "urls": dict(docs), "lector": LECTOR}
+        for d, u, k in piezas:
+            b = contenidos.get(k) or bajar(u, binario=True)  # el resto, solo si algo cambió
+            contenidos[k] = b
+            (tmp / d.lower()).mkdir(exist_ok=True)
+            (tmp / d.lower() / Path(urlparse(u).path).name).write_bytes(b)
+        huellas = {k: huella(b) for k, b in contenidos.items()}
+        base = {"huellas": huellas, "http": http_nuevo, "urls": dict(docs), "lector": LECTOR,
+                **({"urls_partes": {k: u for _, u, k in piezas if "|" in k}} if any("|" in k for _, _, k in piezas) else {})}
         data = P.build(tmp)
         leidas = sum(len(p["resultados"]) for p in data["pruebas"])
-        res_pdf = next((tmp / "resultados").glob("*.pdf"), None) if (tmp / "resultados").exists() else None
-        filas = filas_pdf(res_pdf) if res_pdf else []
+        res_pdfs = sorted((tmp / "resultados").glob("*.pdf")) if (tmp / "resultados").exists() else []
+        res_pdf = res_pdfs[0] if res_pdfs else None
+        filas = [f for rp in res_pdfs for f in filas_pdf(rp)]
         esperadas = len(filas)
         if res_pdf and "--diagnostico" in sys.argv and leidas != esperadas:   # copia del texto para mejorar el lector
             (DATOS / "diagnostico").mkdir(exist_ok=True)
-            with pdfplumber.open(res_pdf) as pp:
-                txt = "\n".join(l.strip() for pg in pp.pages for l in (pg.extract_text() or "").splitlines())
+            txt = ""
+            for rp in res_pdfs:
+                with pdfplumber.open(rp) as pp:
+                    txt += "\n".join(l.strip() for pg in pp.pages for l in (pg.extract_text() or "").splitlines()) + "\n"
             (DATOS / "diagnostico" / f"{cal_e['id']}.txt").write_text(txt, encoding="utf-8")
         # Se publica si se lee al menos el 97 % de las filas; las que falten quedan anotadas para mejorar el lector.
         if res_pdf and (esperadas == 0 or leidas < esperadas * 0.97):
@@ -360,7 +386,45 @@ def actualizar(url, cal, por_url, estado):
     return procesar(comp, e, estado)
 
 
+def probar(url):
+    """--probar URL: lee la página y sus PDF y cuenta lo leído, sin guardar nada (para comprobar el lector)."""
+    comp = leer_competicion(url, bajar(url))
+    if "--partes" in sys.argv:   # fuerza las pruebas sueltas aunque haya PDF con todo
+        h = bajar(url)
+        for d in ("Resultados", "Series"):
+            us = sorted({urljoin(url, html.unescape(x)) for x in re.findall(r'href="([^"]+\.pdf)"', h, re.I)
+                         if re.match(r"\d{1,3}[-_]", Path(urlparse(x).path).name) and
+                         (("resultados" in x.lower()) if d == "Resultados" else ("salida" in x.lower()))},
+                        key=lambda u: int(re.match(r"\d+", Path(urlparse(u).path).name).group(0)))
+            if us:
+                comp["partes"][d] = us; comp["docs"][d] = us[0]
+    print("Documentos:", json.dumps(comp["docs"], ensure_ascii=False))
+    print("Pruebas sueltas:", {d: len(v) for d, v in comp["partes"].items()})
+    global DATOS
+    real = DATOS
+    with tempfile.TemporaryDirectory() as t:
+        DATOS = Path(t)
+        e = {"id": "prueba", "titulo": comp["titulo"]}
+        est = {}
+        procesar(comp, e, est)
+        r = est.get("prueba", {})
+        print("Estado:", r.get("estado"), r.get("motivo", ""), "resultados:", r.get("resultados"))
+        f = DATOS / "prueba.json"
+        if f.exists():
+            d = json.loads(f.read_text(encoding="utf-8"))
+            print(f"{len(d['pruebas'])} pruebas, {sum(len(p['resultados']) for p in d['pruebas'])} resultados, "
+                  f"{sum(len(p['series']) for p in d['pruebas'])} en series, {len(d['dorsales'])} dorsales")
+            for p in d["pruebas"][:40]:
+                print(f"  {p['num']:>3} {p['nombre'][:60]:60} res {len(p['resultados']):>3} ser {len(p['series']):>3}")
+        if r.get("muestra"):
+            print("Muestra de filas no leídas:", json.dumps(r["muestra"], ensure_ascii=False)[:1500])
+    DATOS = real
+
+
 def main():
+    if "--probar" in sys.argv:
+        probar(sys.argv[sys.argv.index("--probar") + 1])
+        return
     modo = sys.argv[sys.argv.index("--modo") + 1] if "--modo" in sys.argv else "diario"
     maximo = int(sys.argv[sys.argv.index("--max") + 1]) if "--max" in sys.argv else 999
     limite = time.time() + 60 * (int(sys.argv[sys.argv.index("--minutos") + 1]) if "--minutos" in sys.argv else 45)
