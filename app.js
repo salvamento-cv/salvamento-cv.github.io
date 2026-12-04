@@ -215,7 +215,7 @@ function cardEvo(g, abierta){
       <p class="hint" style="margin:10px 0 0">Su estreno en esta prueba. Con la próxima competición verás su evolución.</p>`;
   } else {
     const d = last.secs-first.secs, pct = d/first.secs*100;
-    resumen = `<div class="trend ${d>0?'bad':''}"><b>${fmt(first.secs)} → ${fmt(last.secs)}</b><span>${d<0?'Ha bajado':'Ha subido'} ${Math.abs(d).toFixed(2).replace('.',',')} s (${Math.abs(pct).toFixed(1).replace('.',',')} %) en ${n} competiciones</span></div>
+    resumen = `<div class="trend ${d>0?'bad':''}"><b>${fmt(first.secs)} → ${fmt(last.secs)}</b><span>De la primera a la última: ${d<0?'ha bajado':'ha subido'} ${Math.abs(d).toFixed(2).replace('.',',')} s (${Math.abs(pct).toFixed(1).replace('.',',')} %) en ${n} competiciones</span></div>
       <div class="facts">
       <div><b>${last.puesto}º</b><span>de ${last.tot}, la última</span></div>
       <div><b>${pctTxt(last.pct)}</b><span>mejor que su categoría</span></div>
@@ -537,7 +537,8 @@ function fichaEvo(a, GE, F){
     }
     h += `<p class="hint">Más arriba es más rápido. Toca un punto para ver sus datos.${P.length>1?' La línea discontinua es el tiempo del 3.º de cada competición (si queda dentro de la gráfica).':''}</p>`;
   }
-  h += `<details class="more"><summary>Ver más análisis</summary>${cardEvo(g, true).replace(/^<details[^>]*>[\s\S]*?<\/summary>/,'').replace(/<\/details>\s*$/,'')}</details>`;
+  // "Ver más análisis": carriles y puesto, ya dibujados (sin animación, que dentro de un desplegable no arranca)
+  h += `<details class="more" ${F.more?'open':''}><summary>Ver más análisis</summary>${cardEvo(g, true).replace(/^<details[^>]*>[\s\S]*?<\/summary>/,'').replace(/<\/details>\s*$/,'').replace(/<p class="minihead">De una competición a la siguiente<\/p>[\s\S]*$/,'').replace(/class="chart evo-svg anim /g,'class="chart evo-svg ')}</details>`;
   return h + `</div>`;
 }
 // Gráfica de su tiempo: más rápido arriba, eje en segundos reales, separación por temporadas
@@ -1189,6 +1190,7 @@ document.addEventListener('click', e => {
   const cl = e.target.closest('[data-cl]'); if(cl){ const [k,v] = cl.dataset.cl.split('|'); S.cl[k]=v; const y=scrollY; route(); scrollTo(0,y); return; }
   const hm = e.target.closest('[data-hm]'); if(hm){ S.hm.g = hm.dataset.hm; const y=scrollY, x=hm.parentElement.scrollLeft; route(); scrollTo(0,y); const f=document.querySelector('[data-hm]')?.parentElement; if(f) f.scrollLeft=x; return; }
   const cf = e.target.closest('[data-cf]'); if(cf){ const [k,v] = cf.dataset.cf.split('|'); S.cf[k]=v; const y=scrollY; route(); scrollTo(0,y); return; }
+  const mas = e.target.closest('details.more > summary'); if(mas && S.fic) S.fic.more = !mas.parentElement.open;
   const fic = e.target.closest('[data-ft],[data-fsel],[data-frg],[data-fv],[data-fpt]');
   if(fic && S.fic){ e.preventDefault(); const F = S.fic, d = fic.dataset;
     if(d.ft) F.tab = d.ft;
@@ -1198,6 +1200,7 @@ document.addEventListener('click', e => {
     if(d.fpt!=null && d.fpt!=='') F.pt = +d.fpt;
     const y = scrollY; route(); scrollTo(0, d.ft || (d.fsel && !d.dir && fic.closest('.group')) ? Math.min(y, document.querySelector('.ftabs')?.offsetTop-70 || y) : y); return; }
   const ev = e.target.closest('[data-evo]'); if(ev){ e.preventDefault(); const k = ev.dataset.evo.slice(0,-2), m = ev.dataset.evo.slice(-1); (S.evo ||= {})[k] = m;
+    if(ev.closest('details.more')){ const y = scrollY; route(); scrollTo(0,y); return; }
     const a = A.get(decodeURIComponent(location.hash.split('/')[2]||'')); const g = a && gruposEvo(a).find(x=>x.k===k);
     if(g){ const el = ev.closest('details'), id = el.id; el.outerHTML = cardEvo(g, true); animar(document.getElementById(id)); } return; }
   const tm = e.target.closest('[data-tema]'); if(tm){ setTema(tm.dataset.tema); return; }
