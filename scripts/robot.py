@@ -421,7 +421,23 @@ def probar(url):
     DATOS = real
 
 
+def volcar(urls):
+    """--volcar URL[,URL]: imprime el texto de PDFs de fsscv.es o rfess.es (para preparar un lector nuevo)."""
+    for u in urls.split(","):
+        b = bajar(u, binario=True)
+        with tempfile.NamedTemporaryFile(suffix=".pdf") as t:
+            t.write(b); t.flush()
+            with pdfplumber.open(t.name) as p:
+                print(f"===== {u} ({len(p.pages)} páginas)")
+                for i, pg in enumerate(p.pages[:4]):
+                    print(f"--- página {i+1} (ancho {pg.width:.0f})")
+                    print(pg.extract_text(layout=True) or "")
+
+
 def main():
+    if "--volcar" in sys.argv:
+        volcar(sys.argv[sys.argv.index("--volcar") + 1])
+        return
     if "--probar" in sys.argv:
         probar(sys.argv[sys.argv.index("--probar") + 1])
         return
