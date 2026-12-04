@@ -537,8 +537,8 @@ function fichaEvo(a, GE, F){
     }
     h += `<p class="hint">Más arriba es más rápido. Toca un punto para ver sus datos.${P.length>1?' La línea discontinua es el tiempo del 3.º de cada competición (si queda dentro de la gráfica).':''}</p>`;
   }
-  // "Ver más análisis": carriles y puesto, ya dibujados (sin animación, que dentro de un desplegable no arranca)
-  h += `<details class="more" ${F.more?'open':''}><summary>Ver más análisis</summary>${cardEvo(g, true).replace(/^<details[^>]*>[\s\S]*?<\/summary>/,'').replace(/<\/details>\s*$/,'').replace(/<p class="minihead">De una competición a la siguiente<\/p>[\s\S]*$/,'').replace(/class="chart evo-svg anim /g,'class="chart evo-svg ')}</details>`;
+  // "Ver más análisis": carriles y puesto, con su animación
+  h += `<details class="more" ${F.more?'open':''}><summary>Ver más análisis</summary>${cardEvo(g, true).replace(/^<details[^>]*>[\s\S]*?<\/summary>/,'').replace(/<\/details>\s*$/,'').replace(/<p class="minihead">De una competición a la siguiente<\/p>[\s\S]*$/,'')}</details>`;
   return h + `</div>`;
 }
 // Gráfica de su tiempo: más rápido arriba, eje en segundos reales, separación por temporadas
