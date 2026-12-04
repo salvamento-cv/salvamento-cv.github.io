@@ -1,11 +1,10 @@
 name: Robot de la FSSCV
 
+# Lo lanza cron-job.org (cuenta de Juan) llamando a la API de GitHub: "Robot diario" a las 7:00 y 17:00 de Madrid
+# y "Robot directo" cada 15 min de 9 a 21 (el robot solo lo enciende los días de competición).
+# El reloj propio de GitHub (schedule) se quitó el 04/12/2026 para no repetir trabajo.
 on:
-  schedule:
-    # GitHub usa hora UTC: cada aviso va en dos horarios (invierno y verano) y el robot solo actúa en el que toca en Madrid.
-    - cron: "3 5,6,15,16 * * *"   # rastreo diario a las 7:00 y a las 17:00 de Madrid
-    - cron: "*/15 7-20 * * *"     # cada 15 min: solo rastrea si hoy es día de competición, de 9:00 a 21:00 de Madrid
-  workflow_dispatch:               # botón "Run workflow" para lanzarlo a mano o desde el móvil
+  workflow_dispatch:               # cron-job.org, o el botón "Run workflow" para lanzarlo a mano
     inputs:
       modo:
         description: "diario (rastreo de las 7 y las 17) o directo (cada 15 min, solo si hay competición)"
@@ -41,7 +40,7 @@ jobs:
           CRONJOB_API_KEY: ${{ secrets.CRONJOB_API_KEY }}   # clave guardada como secreto en GitHub
           CRONJOB_DIRECTO: "8995241"                         # aviso "Robot directo" de cron-job.org
         run: |
-          if [ "${{ github.event.schedule }}" = "*/15 7-20 * * *" ] || [ "$MODO" = "directo" ]; then
+          if [ "$MODO" = "directo" ]; then
             python scripts/robot.py --modo directo
           else
             python scripts/robot.py --modo diario $([ "${{ github.event_name }}" = "workflow_dispatch" ] && echo --ya) $EXTRA
