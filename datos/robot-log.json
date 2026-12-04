@@ -1,19 +1,18 @@
 {
- "inicio": "2026-12-03T16:01:05+00:00",
+ "inicio": "2026-12-04T06:01:02+00:00",
  "nuevas": [],
- "procesadas": [
-  {
-   "id": "2026-12-13-ii-jornada-de-liga-espanola-de-clubes-jo",
-   "titulo": "II Jornada de Liga Española de Clubes, Jocs Esportius",
-   "resultados": 0
-  }
- ],
+ "procesadas": [],
  "pendientes": [],
  "errores": [],
- "sin_cambios": 3,
+ "sin_cambios": 4,
  "modo": "diario",
  "aviso_directo": "apagado (HTTP 200)",
  "repaso": "4 de 52 (nuevas, próximas y recientes)",
  "competiciones_revisadas": 4,
- "fin": "2026-12-03T16:02:09+00:00"
+ "ranking_rfess": [
+  "juvenil (2026-12-03)",
+  "junior (2026-12-03)",
+  "absoluto (2026-12-03)"
+ ],
+ "fin": "2026-12-04T06:07:33+00:00"
 }

@@ -2065,5 +2065,114 @@
   "estado": "ok",
   "resultados": 0,
   "fecha_proceso": "2026-12-03T16:01:23+00:00"
+ },
+ "ranking_rfess": {
+  "https://rfess.es/wp-content/uploads/2026/12/RankingJuvenil_031226.pdf": {
+   "etag": "\"6b115447-396fbb\"",
+   "lm": "Thu, 03 Dec 2026 11:36:39 GMT"
+  },
+  "https://rfess.es/wp-content/uploads/2026/12/RankingJunior_031226.pdf": {
+   "etag": "\"6b115448-2e352b\"",
+   "lm": "Thu, 03 Dec 2026 11:36:40 GMT"
+  },
+  "https://rfess.es/wp-content/uploads/2026/12/RankingAbsoluto_031226.pdf": {
+   "etag": "\"6b115444-3e92a8\"",
+   "lm": "Thu, 03 Dec 2026 11:36:36 GMT"
+  },
+  "https://rfess.es/wp-content/uploads/2026/08/Ranking_infantil_17082026.pdf": {
+   "etag": "\"6a83fe1d-7563e\"",
+   "lm": "Tue, 18 Aug 2026 06:39:25 GMT",
+   "descartado": true
+  },
+  "https://rfess.es/wp-content/uploads/2026/08/Ranking_cadete_17082026.pdf": {
+   "etag": "\"6a83fe1c-700e3\"",
+   "lm": "Tue, 18 Aug 2026 06:39:24 GMT",
+   "descartado": true
+  },
+  "https://rfess.es/wp-content/uploads/2026/08/Ranking_juvenil_17082026.pdf": {
+   "etag": "\"6a83fe1e-7c7e8\"",
+   "lm": "Tue, 18 Aug 2026 06:39:26 GMT",
+   "descartado": true
+  },
+  "https://rfess.es/wp-content/uploads/2025/12/2025-10-27-Ranking-Distancias-Cortas-Juvenil.pdf": {
+   "etag": "\"69493d4e-759462\"",
+   "lm": "Mon, 22 Dec 2025 12:45:02 GMT",
+   "descartado": true
+  },
+  "https://rfess.es/wp-content/uploads/2026/08/Ranking_junior_17082026.pdf": {
+   "etag": "\"6a83fe1e-4dd9f\"",
+   "lm": "Tue, 18 Aug 2026 06:39:26 GMT",
+   "descartado": true
+  },
+  "https://rfess.es/wp-content/uploads/2025/12/2025-10-27-Ranking-Distancias-Cortas-Junior.pdf": {
+   "etag": "\"69493d8b-4e8405\"",
+   "lm": "Mon, 22 Dec 2025 12:46:03 GMT",
+   "descartado": true
+  },
+  "https://rfess.es/wp-content/uploads/2026/08/Ranking_youth_17082026.pdf": {
+   "etag": "\"6a83fe20-b4e82\"",
+   "lm": "Tue, 18 Aug 2026 06:39:28 GMT",
+   "descartado": true
+  },
+  "https://rfess.es/wp-content/uploads/2026/08/Ranking_absoluta_17082026.pdf": {
+   "etag": "\"6a83fe1b-ffa1b\"",
+   "lm": "Tue, 18 Aug 2026 06:39:23 GMT",
+   "descartado": true
+  },
+  "https://rfess.es/wp-content/uploads/2025/12/2025-10-27-Ranking-Distancias-Cortas-Absoluto.pdf": {
+   "etag": "\"69493dc3-619a04\"",
+   "lm": "Mon, 22 Dec 2025 12:46:59 GMT",
+   "descartado": true
+  },
+  "https://rfess.es/wp-content/uploads/2026/08/Ranking_master_17082026.pdf": {
+   "etag": "\"6a83fe1f-5dd81\"",
+   "lm": "Tue, 18 Aug 2026 06:39:27 GMT",
+   "descartado": true
+  },
+  "https://rfess.es/wp-content/uploads/2025/12/2025-05-28-Ranking-Infantil.pdf": {
+   "etag": "\"694a5d23-c6357\"",
+   "lm": "Tue, 23 Dec 2025 09:13:07 GMT",
+   "descartado": true
+  },
+  "https://rfess.es/wp-content/uploads/2025/12/2025-05-28-Ranking-Cadete.pdf": {
+   "etag": "\"694a5d44-b0383\"",
+   "lm": "Tue, 23 Dec 2025 09:13:40 GMT",
+   "descartado": true
+  },
+  "https://rfess.es/wp-content/uploads/2025/12/2025-05-28-Ranking-Juvenil.pdf": {
+   "etag": "\"694a5d62-100ca0\"",
+   "lm": "Tue, 23 Dec 2025 09:14:10 GMT",
+   "descartado": true
+  },
+  "https://rfess.es/wp-content/uploads/2025/12/2025-05-28-Ranking-Distancias-Cortas-Juvenil.pdf": {
+   "etag": "\"694a5d7d-a3019\"",
+   "lm": "Tue, 23 Dec 2025 09:14:37 GMT",
+   "descartado": true
+  },
+  "https://rfess.es/wp-content/uploads/2025/12/2025-05-28-Ranking-Junior.pdf": {
+   "etag": "\"694a5d9b-b220d\"",
+   "lm": "Tue, 23 Dec 2025 09:15:07 GMT",
+   "descartado": true
+  },
+  "https://rfess.es/wp-content/uploads/2025/12/2025-05-28-Ranking-Distancias-Cortas-Junior.pdf": {
+   "etag": "\"694a5dba-95c32\"",
+   "lm": "Tue, 23 Dec 2025 09:15:38 GMT",
+   "descartado": true
+  },
+  "https://rfess.es/wp-content/uploads/2025/12/2025-05-28-Ranking-Absoluta.pdf": {
+   "etag": "\"694a5dd7-207ac4\"",
+   "lm": "Tue, 23 Dec 2025 09:16:07 GMT",
+   "descartado": true
+  },
+  "https://rfess.es/wp-content/uploads/2025/12/2025-05-28-Ranking-Distancias-Cortas-Absoluto.pdf": {
+   "etag": "\"694a5dfa-13f901\"",
+   "lm": "Tue, 23 Dec 2025 09:16:42 GMT",
+   "descartado": true
+  },
+  "https://rfess.es/wp-content/uploads/2025/12/2025-05-28-Ranking-Master.pdf": {
+   "etag": "\"694a5e1b-bb1480\"",
+   "lm": "Tue, 23 Dec 2025 09:17:15 GMT",
+   "descartado": true
+  }
  }
 }
