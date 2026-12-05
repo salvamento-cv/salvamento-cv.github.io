@@ -351,13 +351,24 @@ function list(es){
 
 // ---------- españoles en internacionales (Liveheats) ----------
 // Liveheats da el tiempo en "total"; si viene en milésimas (más de 1000) se pasa a segundos.
-const lhTiempo = (t, formato) => t==null ? '' : (/time|elapsed|ms/i.test(formato||'') || t>1000) ? fmt(t>1000 ? t/1000 : t) : String(+t.toFixed(2)).replace('.',',')+' pts';
+const lhEsTiempo = (t, formato) => /time|elapsed|ms/i.test(formato||'') || t>1000;
+// En pruebas de playa por puestos no hay tiempo que enseñar: solo el puesto.
+const lhTiempo = (t, formato) => t==null || t===0 ? '' : lhEsTiempo(t, formato) ? fmt(t>1000 ? t/1000 : t) : '';
+const lhNombre = f => f.relevo || /^(spain|españa|espana|esp)\b/i.test(f.nombre||'') ? 'Equipo de España'+(/\b[A-D2-9]$/.test(f.nombre||'')?' '+f.nombre.slice(-1):'') : f.nombre;
 const lhHora = iso => { if(!iso) return ''; const d = new Date(iso); return isNaN(d) ? '' : d.toLocaleString('es-ES',{weekday:'short',day:'numeric',hour:'2-digit',minute:'2-digit',timeZone:'Europe/Madrid'}); };
 function lhBloque(L){
-  let h = `<h2 class="sec">Españoles en la competición</h2><p class="hint">Resultados de Liveheats, la web oficial de resultados de la ILS. Se actualizan cada 15 minutos; horas de España.</p>`;
-  const varios = L.eventos.length > 1;
+  let h = `<h2 class="sec">España en la competición</h2><p class="hint">Piscina y playa, individual y por equipos. Resultados de Liveheats, la web oficial de resultados de la ILS. Se actualizan cada 15 minutos; horas de España.</p>`;
+  const varios = L.eventos.length > 1, ahora = Date.now();
+  const prox = [];
+  for(const ev of L.eventos) for(const pr of ev.pruebas) for(const se of pr.series){
+    const quedan = se.espanoles.filter(f=>f.puesto==null && !(f.total>0));
+    const t = se.hora ? Date.parse(se.hora) : NaN;
+    if(quedan.length && !isNaN(t) && t > ahora - 30*60e3) prox.push({t, se, pr, ev, quedan});
+  }
+  prox.sort((a,b)=>a.t-b.t);
+  if(prox.length) h += `<h2 class="gtitle">Cuándo compite España</h2><div class="group">${prox.slice(0,10).map(x=>`<div class="cell"><div class="main"><div class="t" style="white-space:normal">${esc(x.pr.prueba)}</div><div class="s">${esc([x.se.ronda, x.se.serie!=null?'serie '+(x.se.serie+1):''].filter(Boolean).join(', '))}${varios?' · '+esc(x.ev.nombre||''):''} · ${esc(x.quedan.map(lhNombre).join(', '))}</div></div><span class="r"><span class="delta">${esc(lhHora(x.se.hora))}</span></span></div>`).join('')}</div>`;
   for(const ev of L.eventos){
-    if(varios) h += `<h2 class="gtitle">${esc(ev.nombre||'')}</h2>`;
+    if(varios) h += `<h2 class="sec">${esc(ev.nombre||'')}</h2>`;
     const P = Array.isArray(ev.paises) ? ev.paises : [];
     if(P.length){
       const esp = P.find(p=>/^(spain|españa|espana|esp)$/i.test((p.pais||'').trim()));
@@ -370,8 +381,8 @@ function lhBloque(L){
       for(const se of pr.series) for(const f of se.espanoles){
         const hecho = f.puesto!=null || (f.total!=null && f.total>0);
         const donde = [se.ronda, se.serie!=null?`serie ${se.serie+1}`:'', se.calles&&f.calle!=null?`calle ${f.calle+1}`:''].filter(Boolean).join(', ');
-        h += `<div class="cell"><div class="main"><div class="t">${esc(f.nombre)}</div><div class="s">${esc(donde)}${!hecho&&se.hora?' · '+esc(lhHora(se.hora)):''}${hecho&&se.ganador&&f.puesto!==1?` · ganó ${esc(se.ganador.equipo||se.ganador.nombre||'')} en ${esc(lhTiempo(se.ganador.total,se.formato))}`:''}</div></div>
-          <span class="r" style="display:flex;flex-direction:column;align-items:flex-end;gap:2px">${hecho?`<span class="time">${esc(lhTiempo(f.total,se.formato))}</span><span class="delta">${f.puesto!=null?f.puesto+'º de '+se.participantes:''}</span>`:'<span class="delta">Por nadar</span>'}</span></div>`;
+        h += `<div class="cell"><div class="main"><div class="t">${esc(lhNombre(f))}</div><div class="s">${esc(donde)}${!hecho&&se.hora?' · '+esc(lhHora(se.hora)):''}${hecho&&se.ganador&&f.puesto!==1?` · ganó ${esc(se.ganador.equipo||se.ganador.nombre||'')}${lhTiempo(se.ganador.total,se.formato)?' en '+esc(lhTiempo(se.ganador.total,se.formato)):''}`:''}</div></div>
+          <span class="r" style="display:flex;flex-direction:column;align-items:flex-end;gap:2px">${hecho?(lhTiempo(f.total,se.formato)?`<span class="time">${esc(lhTiempo(f.total,se.formato))}</span><span class="delta">${f.puesto!=null?f.puesto+'º de '+se.participantes:''}</span>`:`<span class="time">${f.puesto!=null?f.puesto+'º':''}</span><span class="delta">de ${se.participantes}</span>`):'<span class="delta">Por nadar</span>'}</span></div>`;
       }
       h += `</div>`;
     }

@@ -63,7 +63,8 @@ def es_espanol(c):
 
 def fila(c):
     r = c.get("result") or {}
-    return {"nombre": (c.get("athlete") or {}).get("name") or c.get("teamName") or "",
+    atleta = (c.get("athlete") or {}).get("name")
+    return {"nombre": atleta or c.get("teamName") or "", "relevo": not atleta,
             "equipo": c.get("teamName"), "calle": c.get("position"), "dorsal": c.get("bib"),
             "puesto": r.get("place"), "total": r.get("total"), "parciales": r.get("rides")}
 
