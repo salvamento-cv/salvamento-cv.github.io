@@ -1177,7 +1177,9 @@ function vClubHome(club){
   const T = todas().filter(x=>x.r.club===club && deT(x.c));
   const compsC = todasC.filter(deT);
   const mode = S.chMode || 'marcas';
-  let h = `<h1 class="lt" data-title="${esc(club)}">${esc(club)}<small><button class="favc ${isClubFav(club)?'on':''}" data-clubfav="${esc(club)}" aria-pressed="${isClubFav(club)}" aria-label="${isClubFav(club)?'Dejar de seguir este club':'Seguir este club'}">${isClubFav(club)?'♥':'♡'}</button>${miembros.length} deportistas, ${compsC.length} ${compsC.length===1?'competición':'competiciones'}${t==='todas'?' en la app':` en la temporada ${t}`}</small></h1>
+  let h = `<h1 class="lt" data-title="${esc(club)}">${esc(club)}<small>${miembros.length} deportistas, ${compsC.length} ${compsC.length===1?'competición':'competiciones'}${t==='todas'?' en la app':` en la temporada ${t}`}</small></h1>
+    <button class="follow favbtn" data-clubfav="${esc(club)}" aria-pressed="${isClubFav(club)}">${isClubFav(club)?'♥ Es mi club':'♡ Seguir este club'}</button>
+    ${isClubFav(club)?'<p class="hint" style="margin-top:6px">Los días de competición te avisaremos de sus pruebas.</p>':''}
     ${temps.length>1?`<div class="fchips">${[...temps,'todas'].map(x=>`<button data-ct="${x}" aria-pressed="${t===x}">${x==='todas'?'Todas':'Temporada '+x}</button>`).join('')}</div>`:''}
     <div class="seg seg4" role="group"><button data-chm="marcas" aria-pressed="${mode==='marcas'}">Marcas</button><button data-chm="dep" aria-pressed="${mode==='dep'}">Deportistas</button><button data-chm="mapa" aria-pressed="${mode==='mapa'}">Mapa</button><button data-chm="comp" aria-pressed="${mode==='comp'}">Competiciones</button></div>`;
   if(mode==='mapa') return h + mapaClub(club, t);
