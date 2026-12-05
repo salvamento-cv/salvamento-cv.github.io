@@ -33,6 +33,7 @@ Q_EVENTO = """query($id: ID!) { event(id: $id) { id name date status
     heats { id round roundPosition position scheduledTime startTime endTime
       config { inputFormat calculator usesLanes runBased isTeams }
       competitors { id position bib teamName athlete { name nationality }
+        teamMembers { order athlete { name nationality } }
         result { place total rides } } } } } }"""
 
 Q_PAISES = """query($id: ID!) { event(id: $id) { teamLeaderboard { result { place total team { name } } } } }"""
@@ -100,13 +101,19 @@ def es_espanol(c):
         return True
     if nac and nac not in ESPANA:                      # tiene otra nacionalidad: no se adivina
         return False
+    socios = [m.get("athlete") or {} for m in c.get("teamMembers") or []]
+    if socios:                                         # relevos: español si la mayoría de sus componentes lo es
+        esp = sum(_n(a.get("nationality")) in ESPANA or (not a.get("nationality") and por_nombre(a.get("name") or "", None)) for a in socios)
+        if esp * 2 > len(socios):
+            return True
     return por_nombre(atleta.get("name") or "", c.get("teamName"))
 
 
 def fila(c):
     r = c.get("result") or {}
     atleta = (c.get("athlete") or {}).get("name")
-    return {"nombre": atleta or c.get("teamName") or "", "relevo": not atleta,
+    miembros = [(m.get("athlete") or {}).get("name") for m in sorted(c.get("teamMembers") or [], key=lambda m: m.get("order") or 0)]
+    return {"nombre": atleta or c.get("teamName") or "", "relevo": not atleta, "miembros": [m for m in miembros if m],
             "equipo": c.get("teamName"), "calle": c.get("position"), "dorsal": c.get("bib"),
             "puesto": r.get("place"), "total": r.get("total"), "parciales": r.get("rides")}
 

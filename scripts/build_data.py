@@ -194,7 +194,9 @@ if lh_p.exists():
         for ev in d["eventos"]:
             for pr in ev["pruebas"]:
                 for se in pr["series"]:
-                    for f in se["espanoles"]: f["nombre"] = corto3(f["nombre"])
+                    for f in se["espanoles"]:
+                        if not f.get("relevo"): f["nombre"] = corto3(f["nombre"])   # el nombre de un club no se recorta
+                        f["miembros"] = [corto3(m) for m in f.get("miembros") or []]
         e["lh"] = d
 
 robot = {}
