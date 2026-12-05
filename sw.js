@@ -1,5 +1,5 @@
 // Red primero (datos frescos al abrir); sin conexión, lo último guardado. Solo archivos propios.
-const C = 'sv-v21';
+const C = 'sv-v23';
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== C).map(k => caches.delete(k)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {

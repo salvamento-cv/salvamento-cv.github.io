@@ -22,6 +22,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 import parser as P  # noqa: E402
 import ranking_rfess as RK  # noqa: E402
 import records_rfess as RC  # noqa: E402
+import liveheats as LH  # noqa: E402
 
 RAIZ = Path(__file__).resolve().parent.parent
 DATOS = RAIZ / "datos"
@@ -294,7 +295,8 @@ def es_dia_competicion(cal, dia):
     """¿Hay competición ese día según la web o el calendario anual en PDF de la federación?"""
     prev_p = DATOS / "previstas.json"
     previstas = json.loads(prev_p.read_text(encoding="utf-8"))["competiciones"] if prev_p.exists() else []
-    previstas = [x for x in previstas if x.get("ambito", "autonomico") == "autonomico"]   # los nacionales no se leen de fsscv.es
+    previstas = [x for x in previstas if x.get("ambito", "autonomico") == "autonomico"   # los nacionales no se leen de fsscv.es
+                 or (x.get("liveheats") and os.environ.get("LIVEHEATS_TOKEN"))]          # salvo las que se leen de Liveheats
     return any(x["inicio"] <= dia <= x.get("fin", x["inicio"]) for x in cal + previstas)
 
 
@@ -483,6 +485,11 @@ def main():
 
     ahora = datetime.now(ZoneInfo("Europe/Madrid"))
     seguir_nacionales(cal, por_url, ahora)
+    try:  # españoles en internacionales de Liveheats (solo con la clave del proyecto registrado)
+        if LH.actualizar(ahora, log):
+            log["liveheats"] = "actualizado"
+    except Exception as ex:
+        log["errores"].append({"url": "liveheats", "error": f"{type(ex).__name__}: {ex}"[:300]})
     a_mano = "--ya" in sys.argv          # lanzado a mano: sin comprobar la hora
     if modo == "directo":
         # Día de competición (según la web o el calendario anual en PDF) y entre las 9:00 y las 21:00.

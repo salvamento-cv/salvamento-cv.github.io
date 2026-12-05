@@ -39,6 +39,7 @@ jobs:
           MODO: ${{ inputs.modo }}
           CRONJOB_API_KEY: ${{ secrets.CRONJOB_API_KEY }}   # clave guardada como secreto en GitHub
           CRONJOB_DIRECTO: "8995241"                         # aviso "Robot directo" de cron-job.org
+          LIVEHEATS_TOKEN: ${{ secrets.LIVEHEATS_TOKEN }}   # clave de la API de Liveheats (proyecto no comercial)
         run: |
           if [ "$MODO" = "directo" ]; then
             python scripts/robot.py --modo directo

@@ -349,6 +349,37 @@ function list(es){
     ${e.conDatos?'<div style="margin-top:5px"><span class="badge live">Resultados</span></div>':''}</div>${I.chev}</a>`).join('') + `</div>`;
 }
 
+// ---------- españoles en internacionales (Liveheats) ----------
+// Liveheats da el tiempo en "total"; si viene en milésimas (más de 1000) se pasa a segundos.
+const lhTiempo = (t, formato) => t==null ? '' : (/time|elapsed|ms/i.test(formato||'') || t>1000) ? fmt(t>1000 ? t/1000 : t) : String(+t.toFixed(2)).replace('.',',')+' pts';
+const lhHora = iso => { if(!iso) return ''; const d = new Date(iso); return isNaN(d) ? '' : d.toLocaleString('es-ES',{weekday:'short',day:'numeric',hour:'2-digit',minute:'2-digit',timeZone:'Europe/Madrid'}); };
+function lhBloque(L){
+  let h = `<h2 class="sec">Españoles en la competición</h2><p class="hint">Resultados de Liveheats, la web oficial de resultados de la ILS. Se actualizan cada 15 minutos; horas de España.</p>`;
+  const varios = L.eventos.length > 1;
+  for(const ev of L.eventos){
+    if(varios) h += `<h2 class="gtitle">${esc(ev.nombre||'')}</h2>`;
+    const P = Array.isArray(ev.paises) ? ev.paises : [];
+    if(P.length){
+      const esp = P.find(p=>/^(spain|españa|espana|esp)$/i.test((p.pais||'').trim()));
+      const top = P.slice(0,5); if(esp && !top.includes(esp)) top.push(esp);
+      h += `<h2 class="gtitle">Clasificación por países</h2><div class="group">${top.map(p=>`<div class="cell ${p===esp?'hl':''}"><span class="dorsal">${p.puesto??''}º</span><div class="main"><div class="t">${esc(p.pais||'')}</div></div><span class="r">${p.puntos!=null?String(+(+p.puntos).toFixed(1)).replace('.',',')+' pts':''}</span></div>`).join('')}</div>`;
+    }
+    if(!ev.pruebas.length) h += `<div class="empty"><b>Aún no hay series con españoles</b>Aparecerán aquí en cuanto la organización publique las series.</div>`;
+    for(const pr of ev.pruebas){
+      h += `<h2 class="gtitle">${esc(pr.prueba)}</h2><div class="group">`;
+      for(const se of pr.series) for(const f of se.espanoles){
+        const hecho = f.puesto!=null || (f.total!=null && f.total>0);
+        const donde = [se.ronda, se.serie!=null?`serie ${se.serie+1}`:'', se.calles&&f.calle!=null?`calle ${f.calle+1}`:''].filter(Boolean).join(', ');
+        h += `<div class="cell"><div class="main"><div class="t">${esc(f.nombre)}</div><div class="s">${esc(donde)}${!hecho&&se.hora?' · '+esc(lhHora(se.hora)):''}${hecho&&se.ganador&&f.puesto!==1?` · ganó ${esc(se.ganador.equipo||se.ganador.nombre||'')} en ${esc(lhTiempo(se.ganador.total,se.formato))}`:''}</div></div>
+          <span class="r" style="display:flex;flex-direction:column;align-items:flex-end;gap:2px">${hecho?`<span class="time">${esc(lhTiempo(f.total,se.formato))}</span><span class="delta">${f.puesto!=null?f.puesto+'º de '+se.participantes:''}</span>`:'<span class="delta">Por nadar</span>'}</span></div>`;
+      }
+      h += `</div>`;
+    }
+    h += `<div class="actions"><a class="chip" href="${esc(ev.url)}" target="_blank" rel="noopener">${I.ext}Ver en Liveheats</a></div>`;
+  }
+  return h;
+}
+
 // ---------- competición ----------
 function vComp(id){
   const e = calOf(id), c = compOf(id);
@@ -371,6 +402,7 @@ function vComp(id){
     const mias = misPruebas(c);
     if(mias.length) h += `<h2 class="sec">Tus pruebas</h2><div class="group">${mias.map(x=>filaMia(c,x,S.follows.length>1)).join('')}</div>`;
   }
+  if(e.lh) h += lhBloque(e.lh);
   if(e.horarios?.length) h += `<h2 class="gtitle">Horarios de emisión (hora de España)</h2><div class="group">${e.horarios.map(t=>`<div class="cell"><div class="main"><div class="t" style="font-weight:500;white-space:normal;overflow:visible">${esc(t)}</div></div></div>`).join('')}</div><p class="hint">Los horarios los publica la organización y pueden cambiar.</p>`;
   if(!c && e.ambito && e.ambito!=='autonomico') return h + `<div class="empty"><b>${e.ambito==='nacional'?'Campeonato de España':'Competición internacional'}</b>Lo organiza ${e.organiza?'la '+esc(e.organiza):'otra federación'}, no la FSSCV. Aparece aquí porque está en el calendario de la temporada de la federación valenciana.${e.directo||e.resultados?' Usa los botones de arriba para seguirla en directo o ver sus resultados.':''}</div>`;
   if(e.prevista) return h + `<div class="empty"><b>Prevista en el calendario de la temporada</b>La federación aún no ha abierto su página. Cuando publique el cartel y la circular, aparecerán aquí solos.</div>`;

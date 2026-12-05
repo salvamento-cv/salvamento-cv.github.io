@@ -78,6 +78,7 @@
    "ambito": "internacional",
    "web": "https://www.lifesaving2026.com",
    "resultados": "https://www.liveheats.com/ils",
+   "liveheats": ["ils"],
    "directo": "https://www.youtube.com/@LifesavingSouthAfrica",
    "resultados_vivo": true,
    "directo2": {

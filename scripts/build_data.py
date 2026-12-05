@@ -11,7 +11,7 @@ src, out = Path(sys.argv[1]), Path(sys.argv[2])
 cal = json.loads((src / "calendario.json").read_text(encoding="utf-8"))
 comps = []
 for p in sorted(src.glob("*.json")):
-    if p.name in ("calendario.json", "estado.json", "robot-log.json", "previstas.json", "ranking-rfess.json", "records-rfess.json", "minimas.json"):
+    if p.name in ("calendario.json", "estado.json", "robot-log.json", "previstas.json", "ranking-rfess.json", "records-rfess.json", "minimas.json", "liveheats.json"):
         continue
     c = json.loads(p.read_text(encoding="utf-8"))
     c["id"] = p.stem
@@ -182,6 +182,20 @@ for c in comps:
         if r.get("integrantes"):
             r["integrantes"] = [abreviar(x) for x in r["integrantes"]]
 print(f"{distinguidos} personas con el segundo apellido más largo para no confundirlas")
+
+# Españoles en internacionales de Liveheats (datos/liveheats.json, lo rellena scripts/liveheats.py): se cuelgan de su competición.
+lh_p = src / "liveheats.json"
+if lh_p.exists():
+    lh = json.loads(lh_p.read_text(encoding="utf-8")).get("competiciones", {})
+    corto3 = lambda n: abreviar(n) if n and len(n.split()) >= 3 else n   # "Nombre Apellido1 Apellido2" -> "Nombre Apellido1 A."
+    for e in cal:
+        d = lh.get(f"{e['inicio']}|{e['titulo']}")
+        if not d: continue
+        for ev in d["eventos"]:
+            for pr in ev["pruebas"]:
+                for se in pr["series"]:
+                    for f in se["espanoles"]: f["nombre"] = corto3(f["nombre"])
+        e["lh"] = d
 
 robot = {}
 log_p = src / "robot-log.json"
