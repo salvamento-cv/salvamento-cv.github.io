@@ -36,6 +36,10 @@ const CAL = D.calendario.slice().sort((a,b)=>b.inicio.localeCompare(a.inicio));
 const calOf = id => D.calendario.find(e=>e.id===id);
 const compOf = id => D.competiciones.find(c=>c.id===id);
 store.set('follows', S.follows);
+// Club favorito: uno por móvil. Avisa de las pruebas de su gente el día de competición.
+let CLUB_FAV = store.get('clubFav', null);
+const isClubFav = club => !!club && club === CLUB_FAV;
+function toggleClubFav(club){ CLUB_FAV = isClubFav(club) ? null : club; store.set('clubFav', CLUB_FAV); }
 const isFollow = id => S.follows.includes(id);
 function toggleFollow(id){ S.follows = isFollow(id) ? S.follows.filter(x=>x!==id) : [...S.follows, id]; store.set('follows', S.follows); }
 const hue = s => { let h=0; for(const c of s) h=(h*31+c.charCodeAt(0))%360; return h; };
@@ -248,7 +252,7 @@ function cardEvo(g, abierta){
 function vHome(){
   const prox = CAL.filter(e=>d8(e.fin)>=HOY).reverse();
   const pasadas = CAL.filter(e=>d8(e.fin)<HOY);
-  const miClub = S.follows.map(id=>A.get(id)).find(Boolean)?.club;
+  const miClub = CLUB_FAV || S.follows.map(id=>A.get(id)).find(Boolean)?.club;
   let h = `<div class="topbar"><span class="pill">${I.pulse}Salvamento CV</span><a class="rbtn" href="#/ajustes" aria-label="Ajustes">${I.gear}</a></div>
     <h1 class="lt" data-title="Competiciones">Competiciones<small>Salvamento y socorrismo en la Comunitat Valenciana</small></h1>`;
   if(!prox.length){
@@ -1173,7 +1177,7 @@ function vClubHome(club){
   const T = todas().filter(x=>x.r.club===club && deT(x.c));
   const compsC = todasC.filter(deT);
   const mode = S.chMode || 'marcas';
-  let h = `<h1 class="lt" data-title="${esc(club)}">${esc(club)}<small>${miembros.length} deportistas, ${compsC.length} ${compsC.length===1?'competición':'competiciones'}${t==='todas'?' en la app':` en la temporada ${t}`}</small></h1>
+  let h = `<h1 class="lt" data-title="${esc(club)}">${esc(club)}<small><button class="favc ${isClubFav(club)?'on':''}" data-clubfav="${esc(club)}" aria-pressed="${isClubFav(club)}" aria-label="${isClubFav(club)?'Dejar de seguir este club':'Seguir este club'}">${isClubFav(club)?'♥':'♡'}</button>${miembros.length} deportistas, ${compsC.length} ${compsC.length===1?'competición':'competiciones'}${t==='todas'?' en la app':` en la temporada ${t}`}</small></h1>
     ${temps.length>1?`<div class="fchips">${[...temps,'todas'].map(x=>`<button data-ct="${x}" aria-pressed="${t===x}">${x==='todas'?'Todas':'Temporada '+x}</button>`).join('')}</div>`:''}
     <div class="seg seg4" role="group"><button data-chm="marcas" aria-pressed="${mode==='marcas'}">Marcas</button><button data-chm="dep" aria-pressed="${mode==='dep'}">Deportistas</button><button data-chm="mapa" aria-pressed="${mode==='mapa'}">Mapa</button><button data-chm="comp" aria-pressed="${mode==='comp'}">Competiciones</button></div>`;
   if(mode==='mapa') return h + mapaClub(club, t);
@@ -1422,43 +1426,69 @@ const VISTOS_K = 'resultadosVistos';
 const vistos = () => { try{ return new Set(JSON.parse(localStorage.getItem(VISTOS_K)||'[]')); }catch(e){ return new Set(); } };
 const marcarVisto = k => { const v = vistos(); v.add(k); try{ localStorage.setItem(VISTOS_K, JSON.stringify([...v].slice(-400))); }catch(e){} };
 const claveRes = (c,x) => `${c.id}|${x.p.num}|${x.a.id}`;
+// Cada prueba de hoy con gente "tuya": primero los que sigues, después el resto de tu club favorito.
+function gruposHoy(c){
+  const out = [];
+  for(const p of c.pruebas){
+    const quien = [], visto = new Set();
+    misPruebas(c).filter(x=>x.p===p).forEach(x => {
+      const k = x.a.id; if(visto.has(k)) return; visto.add(k);
+      quien.push({nombre: person(x.a.nombre).nombre, r: x.r, s: x.s, mio: true, aid: x.a.id});
+    });
+    if(CLUB_FAV){
+      const filas = p.resultados.length ? p.resultados : p.series;
+      filas.filter(r => r.club===CLUB_FAV).forEach(r => {
+        if(p.relevo){ const k = 'rel|'+(r.equipo||''); if(visto.has(k)) return; visto.add(k);
+          const mio = (r.integrantes||[]).some(n => S.follows.some(id => A.get(id)?.nombre===n));
+          if(!mio) quien.push({nombre: 'Relevo del club', r: p.resultados.length ? r : null, s: p.resultados.length ? null : r, mio:false});
+          return; }
+        if(r.id && (visto.has(r.id) || isFollow(r.id))) return;
+        visto.add(r.id); quien.push({nombre: person(r.nombre).nombre, r: p.resultados.length ? r : null, s: p.resultados.length ? null : r, mio:false, aid:r.id});
+      });
+    }
+    if(quien.length) out.push({c, p, quien, res: p.resultados.length>0});
+  }
+  return out;
+}
 function avisoHoy(){
-  if(!S.follows.length) return null;
+  if(!S.follows.length && !CLUB_FAV) return null;
   const hoyC = D.competiciones.filter(esHoy);
   if(!hoyC.length) return null;
-  const m = nowMin(), v = vistos(), todos = hoyC.flatMap(c => misPruebas(c).map(x=>({c,x})));
-  if(!todos.length) return null;
-  const nuevos = todos.filter(({c,x}) => x.r && !v.has(claveRes(c,x)));
-  if(nuevos.length){ const {c,x} = nuevos.at(-1); return {tipo:'res', c, x, mas: nuevos.length-1}; }
-  const prox = todos.filter(({x}) => !x.r && x.p.hora && minOf(x.p.hora) >= m-20);
-  if(prox.length){ const {c,x} = prox[0]; return {tipo:'prox', c, x, mas: prox.length-1}; }
+  const m = nowMin(), v = vistos(), G = hoyC.flatMap(gruposHoy);
+  if(!G.length) return null;
+  const nuevos = G.filter(g => g.res && !v.has(`${g.c.id}|${g.p.num}|grupo`));
+  if(nuevos.length){ const g = nuevos.at(-1); return {tipo:'res', g, mas: nuevos.length-1}; }
+  const prox = G.filter(g => !g.res && g.p.hora && minOf(g.p.hora) >= m-20).sort((x,y)=>minOf(x.p.hora)-minOf(y.p.hora));
+  if(prox.length) return {tipo:'prox', g: prox[0], mas: prox.length-1};
   return null;
 }
+const nombresAviso = (q, f) => { const ver = q.slice(0,3).map(f), resto = q.length-3; return ver.join(', ') + (resto>0 ? ` y ${resto} más` : ''); };
 function pintarAviso(){
   const el = $('#aviso'); if(!el) return;
   const a = avisoHoy();
-  const clave = a ? `${a.tipo}|${claveRes(a.c,a.x)}` : '';
   if(!a){ el.hidden = true; document.body.classList.remove('con-aviso'); el.dataset.k=''; return; }
-  const P = person(a.x.a.nombre), x = a.x;
+  const {c, p, quien} = a.g, clave = `${a.tipo}|${c.id}|${p.num}`;
   if(a.tipo==='res'){
-    const tot = x.p.resultados.filter(y=>y.estado==='OK').length;
-    el.innerHTML = `<div class="ah">${x.r.estado==='OK'?`${x.r.puesto}.º`:'—'}<small>${x.r.estado==='OK'?`de ${tot}`:esc(x.r.estado)}</small></div>
-      <div class="am" data-avres="${a.c.id}|${x.p.num}|${esc(x.a.id)}"><b>${esc(P.nombre)}: ${x.r.estado==='OK'&&x.r.segundos?tH(x.r.segundos):esc(x.r.estado)}</b><span>Resultado nuevo, ${esc(pretty(x.p))}${a.mas?`. Y ${a.mas} más`:''}</span></div>
-      <button class="ax" data-avok="${esc(claveRes(a.c,x))}" aria-label="Visto">✓</button>`;
+    const tot = p.resultados.filter(y=>y.estado==='OK').length, primero = quien[0].r;
+    const txt = x => `${x.nombre} ${x.r?.estado==='OK' ? (x.r.segundos?fmt(x.r.segundos)+' ':'')+`(${x.r.puesto}.º)` : x.r ? x.r.estado : ''}`.trim();
+    el.innerHTML = `<div class="ah">${primero?.estado==='OK'?`${primero.puesto}.º`:'—'}<small>${primero?.estado==='OK'?`de ${tot}`:esc(primero?.estado||'')}</small></div>
+      <div class="am" data-avres="${c.id}|${p.num}|grupo"><b>${esc(pretty(p))}</b><span>${esc(nombresAviso(quien, txt))}${a.mas?`. Hay ${a.mas} resultado${a.mas>1?'s':''} más`:''}</span></div>
+      <button class="ax" data-avok="${c.id}|${p.num}|grupo" aria-label="Visto">✓</button>`;
     el.className = 'aviso nuevo';
   } else {
-    const d = minOf(x.p.hora) - nowMin();
-    el.innerHTML = `<div class="ah">≈${x.p.hora}<small>${d<=0?'ahora':faltan(x.p.hora)}</small></div>
-      <div class="am" data-avres="${a.c.id}|${x.p.num}|"><b>${esc(P.nombre)}: ${esc(pretty(x.p))}</b><span>${x.s?`Serie ${x.s.serie}, calle ${x.s.calle}. `:x.rel?'Relevo. ':''}Hora aproximada según la federación${a.mas?`. Después, ${a.mas} más`:''}</span></div>`;
+    const d = minOf(p.hora) - nowMin(), uno = quien.length===1 ? quien[0] : null;
+    el.innerHTML = `<div class="ah">≈${p.hora}<small>${d<=0?'ahora':faltan(p.hora)}</small></div>
+      <div class="am" data-avres="${c.id}|${p.num}|"><b>${esc(pretty(p))}</b><span>${esc(nombresAviso(quien, x=>x.nombre))}${uno?.s?.serie?`. Serie ${uno.s.serie}, calle ${uno.s.calle}`:''}${a.mas?`. Después, ${a.mas} prueba${a.mas>1?'s':''} más`:''}</span></div>`;
     el.className = 'aviso';
   }
   if(el.dataset.k !== clave) el.classList.add('entra');
   el.dataset.k = clave; el.hidden = false; document.body.classList.add('con-aviso');
 }
 document.addEventListener('click', e => {
+  const fv = e.target.closest('[data-clubfav]'); if(fv){ e.preventDefault(); toggleClubFav(fv.dataset.clubfav); route(); pintarAviso(); return; }
   const ok = e.target.closest('[data-avok]'); if(ok){ marcarVisto(ok.dataset.avok); pintarAviso(); return; }
   const r = e.target.closest('[data-avres]'); if(r){ const [cid,num,aid] = r.dataset.avres.split('|');
-    if(aid) marcarVisto(`${cid}|${num}|${aid}`);
+    if(aid) marcarVisto(`${cid}|${num}|${aid}`);   // "grupo": resultado de la prueba visto
     location.hash = `#/c/${cid}`; setTimeout(() => { const b = document.querySelector(`[data-prueba="${cid}|${num}"], [data-res^="${cid}|${num}|"]`); b?.click(); pintarAviso(); }, 60); }
 });
 // Datos nuevos: los días de competición, con la app abierta, mira cada 2 minutos si el robot ha publicado algo
