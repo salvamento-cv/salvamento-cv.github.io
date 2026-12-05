@@ -79,11 +79,11 @@
    "web": "https://www.lifesaving2026.com",
    "resultados": "https://www.liveheats.com/ils",
    "liveheats": ["ils"],
-   "directo": "https://www.youtube.com/@LifesavingSouthAfrica",
+   "directo": "https://www.youtube.com/@LifesavingSouthAfrica/streams",
    "resultados_vivo": true,
    "directo2": {
     "etiqueta": "Directo ILS",
-    "url": "https://www.youtube.com/@IlsfOrgLifesaving"
+    "url": "https://www.youtube.com/@IlsfOrgLifesaving/streams"
    },
    "horarios": [
     "Cada día, desde las 12:00: finales de selecciones e interclubes (Lifesaving South Africa)",
