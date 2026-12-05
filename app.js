@@ -421,8 +421,14 @@ function lhBloque(L){
     const t = se.hora ? Date.parse(se.hora) : NaN;
     if(quedan.length && !isNaN(t) && t > ahora - 30*60e3) prox.push({t, se, pr, ev, quedan});
   }
+  const sinHora = [];
+  for(const ev of L.eventos) for(const pr of ev.pruebas) for(const se of pr.series){
+    const quedan = se.espanoles.filter(f=>f.puesto==null && !(f.total>0));
+    if(quedan.length && !se.hora) sinHora.push({se, pr, ev, quedan});
+  }
   prox.sort((a,b)=>a.t-b.t);
-  if(prox.length) h += `<h2 class="gtitle">Cuándo compite España</h2><div class="group">${prox.slice(0,10).map(x=>`<div class="cell"><div class="main"><div class="t" style="white-space:normal">${esc(lhPrueba(x.pr.prueba))}</div><div class="s">${esc([lhRonda(x.se.ronda), x.se.serie!=null?'serie '+(x.se.serie+1):''].filter(Boolean).join(', '))}${varios?' · '+esc(lhEvento(x.ev.nombre)):''} · ${esc(x.quedan.map(lhNombre).join(', '))}</div></div><span class="r"><span class="delta">${esc(lhHora(x.se.hora))}</span></span></div>`).join('')}</div>`;
+  const filaProx = (x, cuando) => `<div class="cell"><div class="main"><div class="t" style="white-space:normal">${esc(lhPrueba(x.pr.prueba))}</div><div class="s">${esc([lhRonda(x.se.ronda), x.se.serie!=null?'serie '+(x.se.serie+1):''].filter(Boolean).join(', '))}${varios?' · '+esc(lhEvento(x.ev.nombre)):''} · ${esc(x.quedan.map(lhNombre).join(', '))}</div></div><span class="r"><span class="delta">${cuando}</span></span></div>`;
+  if(prox.length || sinHora.length) h += `<h2 class="gtitle">Cuándo compite España</h2><div class="group">${prox.slice(0,10).map(x=>filaProx(x, esc(lhHora(x.se.hora)))).join('')}${sinHora.map(x=>filaProx(x,'Hora sin publicar')).join('')}</div>${sinHora.length?'<p class="hint">"Hora sin publicar": la organización ya ha hecho las series pero aún no ha dicho a qué hora. Saldrá aquí en cuanto la ponga.</p>':''}`;
   for(const ev of L.eventos){
     if(varios) h += `<h2 class="sec">${esc(lhEvento(ev.nombre))}</h2>`;
     const P = Array.isArray(ev.paises) ? ev.paises : [];
