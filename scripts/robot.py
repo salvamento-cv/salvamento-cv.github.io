@@ -300,18 +300,29 @@ def es_dia_competicion(cal, dia):
     return any(x["inicio"] <= dia <= x.get("fin", x["inicio"]) for x in cal + previstas)
 
 
+def leer_previstas():
+    prev_p = DATOS / "previstas.json"
+    return json.loads(prev_p.read_text(encoding="utf-8"))["competiciones"] if prev_p.exists() else []
+
+
 def ajustar_directo(cal, ahora):
     """Enciende el aviso de cada 15 min de cron-job.org solo los días de competición; el resto, lo apaga."""
     clave, job = os.environ.get("CRONJOB_API_KEY"), os.environ.get("CRONJOB_DIRECTO")
     if not (clave and job):
         return
-    hoy = es_dia_competicion(cal, ahora.strftime("%Y-%m-%d"))
+    dia = ahora.strftime("%Y-%m-%d")
+    hoy = es_dia_competicion(cal, dia)
+    # Durante una internacional de Liveheats (Sudáfrica va 1 h por delante) se empieza a las 6:00; si no, a las 9:00.
+    temprano = hoy and os.environ.get("LIVEHEATS_TOKEN") and any(
+        x.get("liveheats") and x["inicio"] <= dia <= x.get("fin", x["inicio"]) for x in leer_previstas())
+    horario = {"timezone": "Europe/Madrid", "expiresAt": 0, "hours": list(range(6 if temprano else 9, 22)),
+               "mdays": [-1], "minutes": [0, 15, 30, 45], "months": [-1], "wdays": [-1]}
     req = Request(f"https://api.cron-job.org/jobs/{job}", method="PATCH",
-                  data=json.dumps({"job": {"enabled": hoy}}).encode(),
+                  data=json.dumps({"job": {"enabled": bool(hoy), "schedule": horario}}).encode(),
                   headers={"Authorization": f"Bearer {clave}", "Content-Type": "application/json"})
     try:
         with urlopen(req, timeout=20) as r:
-            log["aviso_directo"] = ("encendido" if hoy else "apagado") + f" (HTTP {r.status})"
+            log["aviso_directo"] = (f"encendido desde las {horario['hours'][0]}:00" if hoy else "apagado") + f" (HTTP {r.status})"
     except Exception as ex:
         log["errores"].append({"url": "cron-job.org", "error": f"{type(ex).__name__}: {ex}"[:300]})
 

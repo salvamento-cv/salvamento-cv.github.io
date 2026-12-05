@@ -1,7 +1,7 @@
 name: Robot de la FSSCV
 
 # Lo lanza cron-job.org (cuenta de Juan) llamando a la API de GitHub: "Robot diario" a las 7:00 y 17:00 de Madrid
-# y "Robot directo" cada 15 min de 9 a 21 (el robot solo lo enciende los días de competición).
+# y "Robot directo" cada 15 min de 9 a 21 (de 6 a 21 durante internacionales de Liveheats; el robot lo enciende solo los días de competición).
 # El reloj propio de GitHub (schedule) se quitó el 04/12/2026 para no repetir trabajo.
 on:
   workflow_dispatch:               # cron-job.org, o el botón "Run workflow" para lanzarlo a mano
