@@ -414,6 +414,8 @@ function vComp(id){
     if(mias.length) h += `<h2 class="sec">Tus pruebas</h2><div class="group">${mias.map(x=>filaMia(c,x,S.follows.length>1)).join('')}</div>`;
   }
   if(e.lh) h += lhBloque(e.lh);
+  if(/liveheats\.com/.test(e.resultados||'') && e.resultados_vivo) h += `<h2 class="sec">Resultados completos</h2><p class="hint">La página oficial de Liveheats dentro de la app: todas las pruebas y países, en inglés. Se actualiza sola.</p>
+    <iframe class="lhframe" src="${esc(e.resultados.replace('://www.','://'))}" title="Resultados en Liveheats" loading="lazy" referrerpolicy="no-referrer"></iframe>`;
   if(e.horarios?.length) h += `<h2 class="gtitle">Horarios de emisión (hora de España)</h2><div class="group">${e.horarios.map(t=>`<div class="cell"><div class="main"><div class="t" style="font-weight:500;white-space:normal;overflow:visible">${esc(t)}</div></div></div>`).join('')}</div><p class="hint">Los horarios los publica la organización y pueden cambiar.</p>`;
   if(!c && e.ambito && e.ambito!=='autonomico') return h + `<div class="empty"><b>${e.ambito==='nacional'?'Campeonato de España':'Competición internacional'}</b>Lo organiza ${e.organiza?'la '+esc(e.organiza):'otra federación'}, no la FSSCV. Aparece aquí porque está en el calendario de la temporada de la federación valenciana.${e.directo||e.resultados?' Usa los botones de arriba para seguirla en directo o ver sus resultados.':''}</div>`;
   if(e.prevista) return h + `<div class="empty"><b>Prevista en el calendario de la temporada</b>La federación aún no ha abierto su página. Cuando publique el cartel y la circular, aparecerán aquí solos.</div>`;
