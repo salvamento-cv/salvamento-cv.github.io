@@ -256,6 +256,10 @@ img{display:block}
 .legend .k{display:inline-block;width:18px;height:0;border-top:2.6px solid var(--accent);vertical-align:middle;margin-right:5px}
 .legend .k.podio{border-top:2px dashed var(--label3)}.legend .k.media{border-top:2px dotted var(--label3)}
 .legend .k.seed{width:9px;height:9px;border:2px solid var(--label3);border-radius:50%}
+.evo-svg .valla{fill:#0B2545}.evo-svg .vtxt text{fill:#FFD23F;font-size:9px;font-weight:700;letter-spacing:.06em}
+.evo-svg .vtxt{animation:valla 22s linear infinite;transform-box:fill-box}.evo-svg .vtxt.inv{animation-direction:reverse}
+@keyframes valla{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.evo-svg .vtxt{animation:none}}
 .evo-svg .lane{fill:rgba(1,125,224,.08)}.evo-svg .rope{stroke:rgba(1,125,224,.28);stroke-width:3;stroke-dasharray:6 5}
 .evo-svg .wall{stroke:var(--label);stroke-width:2.5}
 .evo-svg .mk.podio{stroke:var(--label2);stroke-width:1.6;stroke-dasharray:3 3}.evo-svg .mk.media{stroke:var(--label2);stroke-width:2.2}
@@ -408,8 +412,8 @@ details.more[open]>summary{margin-bottom:8px}
 <nav class="tabs" id="tabs" aria-label="Secciones"></nav>
 <div id="sheetWrap"><div class="scrim" id="scrim"></div><section class="sheet" id="sheet" role="dialog" aria-modal="true"><div class="grab"></div><button class="close" id="closeSheet" aria-label="Cerrar">✕</button><div class="body" id="sheetBody"></div></section></div>
 
-<script src="data/data.js?v=21"></script>
-<script src="data/rfess.js?v=21"></script>
-<script src="app.js?v=21"></script>
+<script src="data/data.js?v=22"></script>
+<script src="data/rfess.js?v=22"></script>
+<script src="app.js?v=22"></script>
 </body>
 </html>
