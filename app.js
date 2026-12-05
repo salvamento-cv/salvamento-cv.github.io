@@ -416,9 +416,42 @@ const lhEsTiempo = (t, formato) => /time|elapsed|ms/i.test(formato||'') || t>100
 const lhTiempo = (t, formato) => t==null || t===0 ? '' : lhEsTiempo(t, formato) ? fmt(t>1000 ? t/1000 : t) : '';
 const lhNombre = f => /^(spain|españa|espana|esp)\b/i.test(f.nombre||'') ? 'Equipo de España'+(/\b[A-D2-9]$/.test(f.nombre||'')?' '+f.nombre.slice(-1):'') : f.nombre;
 const lhHora = iso => { if(!iso) return ''; const d = new Date(iso); return isNaN(d) ? '' : d.toLocaleString('es-ES',{weekday:'short',day:'numeric',hour:'2-digit',minute:'2-digit',timeZone:'Europe/Madrid'}); };
+// Resumen del día en una frase por persona: "Mario Gineres 2.º en 100 m socorrista y 5.º en 200 m supersocorrista".
+// Por cada persona y prueba cuenta su última ronda nadada; si no es la final, se dice ("3.º en series de...").
+const lhEsFinal = r => /final/i.test(r||'') && !/semi|quarter|cuartos/i.test(r||'');
+const lhDia = iso => { const d = new Date(iso); return isNaN(d) ? '' : d.toLocaleDateString('sv-SE',{timeZone:'Europe/Madrid'}); };
+function lhResumen(L){
+  const dias = {};
+  for(const ev of L.eventos) for(const pr of ev.pruebas){
+    const base = lhPrueba(pr.prueba).split(' · ')[0];
+    const ultima = {};
+    for(const se of pr.series) for(const f of se.espanoles){
+      if(f.puesto==null) continue;
+      const k = lhNombre(f), prev = ultima[k];
+      if(!prev || (se.orden_ronda||0) >= (prev.se.orden_ronda||0)) ultima[k] = {se, f};
+    }
+    for(const [quien, {se, f}] of Object.entries(ultima)){
+      const dia = lhDia(se.fin || se.hora) || ev.fecha?.slice(0,10) || '';
+      const txt = lhEsFinal(se.ronda) ? `${f.puesto}.º en ${base}` : `${f.puesto}.º en ${lhRonda(se.ronda).toLowerCase()} de ${base}`;
+      ((dias[dia] ||= {})[quien] ||= []).push({txt, p: f.puesto, fin: lhEsFinal(se.ronda)});
+    }
+  }
+  const orden = Object.keys(dias).sort().reverse();
+  if(!orden.length) return '';
+  const hoy = lhDia(new Date().toISOString());
+  const frase = d => Object.entries(dias[d])
+    .map(([q, xs]) => ({q, xs: xs.sort((a,b)=>(b.fin-a.fin)||a.p-b.p), mejor: Math.min(...xs.filter(x=>x.fin).map(x=>x.p), 99)}))
+    .sort((a,b)=>a.mejor-b.mejor)
+    .map(({q, xs}) => `<li><b>${esc(q)}</b> ${esc(xs.map(x=>(x.fin&&x.p<=3?['🥇','🥈','🥉'][x.p-1]+' ':'')+x.txt).join(' y '))}</li>`).join('');
+  const titulo = d => d===hoy ? 'Hoy' : new Date(d+'T12:00').toLocaleDateString('es-ES',{weekday:'long', day:'numeric', month:'long'});
+  let h = `<div class="resumen"><h3>${orden[0]===hoy ? 'España hoy' : 'España el '+esc(titulo(orden[0]))}</h3><ul>${frase(orden[0])}</ul></div>`;
+  if(orden.length>1) h += `<details class="resant"><summary>Días anteriores</summary>${orden.slice(1).map(d=>`<div class="resumen"><h3>${esc(titulo(d).replace(/^./,c=>c.toUpperCase()))}</h3><ul>${frase(d)}</ul></div>`).join('')}</details>`;
+  return h;
+}
 function lhBloque(L){
   let h = `<h2 class="sec">España en la competición</h2><p class="hint">Piscina y playa, individual y por equipos. Resultados de Liveheats, la web oficial de resultados de la ILS. Se actualizan cada 15 minutos; horas de España.</p>`;
   const varios = L.eventos.length > 1, ahora = Date.now();
+  h += lhResumen(L);
   const prox = [];
   for(const ev of L.eventos) for(const pr of ev.pruebas) for(const se of pr.series){
     const quedan = se.espanoles.filter(f=>f.puesto==null && !(f.total>0));
@@ -480,6 +513,12 @@ function vComp(id){
     if(mias.length) h += `<h2 class="sec">Tus pruebas</h2><div class="group">${mias.map(x=>filaMia(c,x,S.follows.length>1)).join('')}</div>`;
   }
   if(e.lh) h += lhBloque(e.lh);
+  if(e.videos?.length){
+    const iv = Math.min(S.vid?.[e.id] ?? 0, e.videos.length-1), v = e.videos[iv];
+    h += `<h2 class="sec">Directo</h2>${e.videos.length>1?`<div class="seg" role="group" aria-label="Canal">${e.videos.map((x,i)=>`<button data-vid="${e.id}|${i}" aria-pressed="${i===iv}">${esc(x.nombre)}</button>`).join('')}</div>`:''}
+      <div class="vidwrap"><iframe src="https://www.youtube-nocookie.com/embed/live_stream?channel=${esc(v.canal)}&hl=es" title="Directo de ${esc(v.nombre)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+      <p class="hint">Sale la emisión que esté en marcha. Si no hay ninguna, mira los horarios de emisión más abajo.</p>`;
+  }
   if(/liveheats\.com/.test(e.resultados||'') && e.resultados_vivo) h += `<h2 class="sec">Resultados completos</h2><p class="hint">La página oficial de Liveheats dentro de la app, con todas las pruebas y países. Se actualiza sola.</p>
     <iframe class="lhframe" src="${esc(e.resultados.replace('://www.','://'))}" title="Resultados en Liveheats" loading="lazy" referrerpolicy="no-referrer"></iframe>`;
   if(e.horarios?.length) h += `<h2 class="gtitle">Horarios de emisión (hora de España)</h2><div class="group">${e.horarios.map(t=>`<div class="cell"><div class="main"><div class="t" style="font-weight:500;white-space:normal;overflow:visible">${esc(t)}</div></div></div>`).join('')}</div><p class="hint">Los horarios los publica la organización y pueden cambiar.</p>`;
@@ -1487,6 +1526,7 @@ function pintarAviso(){
   el.dataset.k = clave; el.hidden = false; document.body.classList.add('con-aviso');
 }
 document.addEventListener('click', e => {
+  const vb = e.target.closest('[data-vid]'); if(vb){ const [cid,i] = vb.dataset.vid.split('|'); (S.vid ||= {})[cid] = +i; route(); return; }
   const fv = e.target.closest('[data-clubfav]'); if(fv){ e.preventDefault(); toggleClubFav(fv.dataset.clubfav); route(); pintarAviso(); return; }
   const ok = e.target.closest('[data-avok]'); if(ok){ marcarVisto(ok.dataset.avok); pintarAviso(); return; }
   const r = e.target.closest('[data-avres]'); if(r){ const [cid,num,aid] = r.dataset.avres.split('|');
