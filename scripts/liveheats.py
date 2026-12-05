@@ -55,10 +55,52 @@ def consulta(q, variables, token):
     return res["data"]
 
 
+# Red de seguridad por si Liveheats no marca la nacionalidad (p. ej. clubes españoles en el interclubes):
+# se comparan nombres de deportistas y de clubes con los que ya conocemos (ranking nacional de la RFESS y FSSCV).
+VACIAS = {"CLUB", "CD", "C", "D", "CN", "DE", "DEL", "LA", "EL", "Y", "I", "NATACION", "SALVAMENTO", "SOCORRISMO",
+          "DEPORTIVO", "ACUATICO", "SOS", "SS", "CDSS", "ASOCIACION", "DEPORTIVA"}
+def _nucleo(club):
+    return frozenset(t for t in _n(club).split() if t not in VACIAS and len(t) > 1)
+
+def conocidos():
+    nombres, clubes = set(), set()
+    rk = DATOS / "ranking-rfess.json"
+    if rk.exists():
+        for filas in json.loads(rk.read_text(encoding="utf-8")).get("pruebas", {}).values():
+            for f in filas:
+                nombres.add(frozenset(_n(f[1]).split())); clubes.add(_nucleo(f[3]))
+    for f in DATOS.glob("*.json"):           # competiciones de la FSSCV: solo los clubes
+        try:
+            d = json.loads(f.read_text(encoding="utf-8"))
+        except ValueError:
+            continue
+        if isinstance(d, dict) and isinstance(d.get("pruebas"), list):
+            for p in d["pruebas"]:
+                for r in (p.get("resultados") or []) if isinstance(p, dict) else []:
+                    if r.get("club"): clubes.add(_nucleo(r["club"]))
+    clubes = {c for c in clubes if c and sum(map(len, c)) >= 5}
+    return [n for n in nombres if len(n) >= 2], clubes
+
+CONOCIDOS = None
+def por_nombre(nombre, equipo):
+    global CONOCIDOS
+    if CONOCIDOS is None:
+        CONOCIDOS = conocidos()
+    nombres, clubes = CONOCIDOS
+    t = frozenset(_n(nombre).split())
+    if len(t) >= 2 and any(t <= n for n in nombres):   # "María García" cuadra con "MARIA GARCIA LOPEZ"
+        return True
+    return bool(equipo) and _nucleo(equipo) in clubes
+
 def es_espanol(c):
-    nac = _n((c.get("athlete") or {}).get("nationality"))
+    atleta = c.get("athlete") or {}
+    nac = _n(atleta.get("nationality"))
     equipo = _n(c.get("teamName"))
-    return nac in ESPANA or equipo in ESPANA or equipo.startswith("SPAIN") or equipo.startswith("ESPANA")
+    if nac in ESPANA or equipo in ESPANA or equipo.startswith("SPAIN") or equipo.startswith("ESPANA"):
+        return True
+    if nac and nac not in ESPANA:                      # tiene otra nacionalidad: no se adivina
+        return False
+    return por_nombre(atleta.get("name") or "", c.get("teamName"))
 
 
 def fila(c):
