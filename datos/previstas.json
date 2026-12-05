@@ -79,13 +79,13 @@
    "web": "https://www.lifesaving2026.com",
    "resultados": "https://www.liveheats.com/ils",
    "liveheats": ["ils"],
-   "directo": "https://www.youtube.com/@LifesavingSouthAfrica/live",
+   "directo": "https://www.youtube.com/@LifesavingSouthAfrica/streams",
    "directo_etiqueta": "Canal Lifesaving South Africa",
    "videos": [{"nombre": "Lifesaving South Africa", "canal": "UCyZLM2z-bPtnd8BF0SC0rCg"}, {"nombre": "ILS", "canal": "UCUWOqcGd_5FMZDZr38zDaDw"}],
    "resultados_vivo": true,
    "directo2": {
     "etiqueta": "Canal ILS",
-    "url": "https://www.youtube.com/@IlsfOrgLifesaving/live"
+    "url": "https://www.youtube.com/@IlsfOrgLifesaving/streams"
    },
    "horarios": [
     "Cada día, desde las 12:00: finales de selecciones e interclubes (Lifesaving South Africa)",
