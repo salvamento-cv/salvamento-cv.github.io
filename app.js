@@ -501,7 +501,7 @@ function vComp(id){
   h += `<div class="actions">${Object.entries(e.docs||{}).map(([k,u])=> c && DOCS[k]
       ? `<a class="chip" href="#/c/${c.id}/doc/${DOCS[k]}">${I.doc}${esc(k)}</a>`
       : `<a class="chip" href="${esc(u)}" target="_blank" rel="noopener">${I.doc}${esc(k)}</a>`).join('')}
-    ${e.directo?`<a class="chip vivo" href="${esc(e.directo)}" target="_blank" rel="noopener">${I.pulse.replace('width="26" height="26"','width="16" height="16"')}Ver en directo</a>`:''}
+    ${e.directo?`<a class="chip vivo" href="${esc(e.directo)}" target="_blank" rel="noopener">${I.pulse.replace('width="26" height="26"','width="16" height="16"')}${esc(e.directo_etiqueta||'Ver en directo')}</a>`:''}
     ${e.directo2?`<a class="chip vivo" href="${esc(e.directo2.url)}" target="_blank" rel="noopener">${I.pulse.replace('width="26" height="26"','width="16" height="16"')}${esc(e.directo2.etiqueta)}</a>`:''}
     ${e.resultados?`<a class="chip" href="${esc(e.resultados)}" target="_blank" rel="noopener">${I.ext}${e.resultados_vivo?'Resultados en directo':'Resultados oficiales'}</a>`:''}
     <a class="chip" href="${esc(e.url)}" target="_blank" rel="noopener">${I.ext}${e.ambito==='nacional'||e.ambito==='internacional'?'Web oficial':e.prevista?'Calendario de la federación':'Web de la federación'}</a>

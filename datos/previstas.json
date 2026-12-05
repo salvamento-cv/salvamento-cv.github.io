@@ -80,10 +80,11 @@
    "resultados": "https://www.liveheats.com/ils",
    "liveheats": ["ils"],
    "directo": "https://www.youtube.com/@LifesavingSouthAfrica/live",
+   "directo_etiqueta": "Canal Lifesaving South Africa",
    "videos": [{"nombre": "Lifesaving South Africa", "canal": "UCyZLM2z-bPtnd8BF0SC0rCg"}, {"nombre": "ILS", "canal": "UCUWOqcGd_5FMZDZr38zDaDw"}],
    "resultados_vivo": true,
    "directo2": {
-    "etiqueta": "Directo ILS",
+    "etiqueta": "Canal ILS",
     "url": "https://www.youtube.com/@IlsfOrgLifesaving/live"
    },
    "horarios": [

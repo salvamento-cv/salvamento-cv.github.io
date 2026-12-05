@@ -46,7 +46,7 @@ if prev_p.exists():
                     "url": x.get("web") or prev["pagina"], "cartel": x.get("cartel"), "prevista": True, "inscripcion": x.get("inscripcion"), "conDatos": False,
                     "ambito": x.get("ambito", "autonomico"), "organiza": x.get("organiza", ""),
                     "web": x.get("web"), "directo": x.get("directo"), "resultados": x.get("resultados"),
-                    "directo2": x.get("directo2"), "videos": x.get("videos"), "horarios": x.get("horarios"), "resultados_vivo": x.get("resultados_vivo")})
+                    "directo2": x.get("directo2"), "videos": x.get("videos"), "directo_etiqueta": x.get("directo_etiqueta"), "horarios": x.get("horarios"), "resultados_vivo": x.get("resultados_vivo")})
 out.parent.mkdir(parents=True, exist_ok=True)
 # Resultados antiguos sin año de nacimiento: se completa si el mismo nombre aparece con un único año en otras competiciones.
 import unicodedata, re as _re
