@@ -350,6 +350,62 @@ function list(es){
 }
 
 // ---------- españoles en internacionales (Liveheats) ----------
+// Traducción al español de lo que llega en inglés (pruebas, rondas, eventos y países).
+const LH_PRUEBAS = [
+  [/line\s*throw/i,'Lanzamiento de cuerda'],
+  [/4\s*x\s*50.*obstacle/i,'Relevo 4x50 m natación con obstáculos'],
+  [/4\s*x\s*25.*manikin/i,'Relevo 4x25 m remolque de maniquí'],
+  [/4\s*x\s*50.*medley/i,'Relevo 4x50 m combinada de salvamento'],
+  [/4\s*x\s*50.*(lifesaver|tow|rescue)/i,'Relevo 4x50 m socorrista'],
+  [/100.*manikin\s*carry.*fins/i,'100 m remolque de maniquí con aletas'],
+  [/100.*manikin\s*tow.*fins/i,'100 m socorrista'],
+  [/50.*manikin\s*carry/i,'50 m remolque de maniquí'],
+  [/100.*rescue\s*medley/i,'100 m combinada de salvamento'],
+  [/200.*super\s*life\s*saver/i,'200 m supersocorrista'],
+  [/200.*obstacle/i,'200 m natación con obstáculos'],
+  [/100.*obstacle/i,'100 m natación con obstáculos'],
+  [/50.*obstacle/i,'50 m natación con obstáculos'],
+  [/beach\s*flags/i,'Banderas en la playa'],
+  [/beach\s*sprint\s*relay|sprint\s*relay/i,'Relevo sprint en la playa'],
+  [/beach\s*sprint/i,'Sprint en la playa'],
+  [/beach\s*relay/i,'Relevo en la playa'],
+  [/2\s*km.*(beach\s*)?run/i,'Carrera de 2 km en la playa'],
+  [/taplin/i,'Relevo Taplin'],
+  [/ocean\s*(man|woman)?\s*relay|ocean\s*relay/i,'Relevo Ocean'],
+  [/ocean\s*woman/i,'Oceanwoman'],
+  [/ocean\s*man/i,'Oceanman'],
+  [/rescue\s*tube/i,'Rescate con tubo de rescate'],
+  [/board\s*rescue/i,'Rescate con tabla'],
+  [/board\s*relay/i,'Relevo de tabla'],
+  [/board\s*race|board/i,'Carrera de tabla'],
+  [/ski\s*relay/i,'Relevo de surf ski'],
+  [/ski\s*race|ski/i,'Carrera de surf ski'],
+  [/surf\s*teams/i,'Natación en el mar por equipos'],
+  [/surf\s*race|surf\s*swim|swim/i,'Natación en el mar'],
+];
+const LH_PAISES = {spain:'España',australia:'Australia',italy:'Italia','new zealand':'Nueva Zelanda',germany:'Alemania',france:'Francia',belgium:'Bélgica',netherlands:'Países Bajos','great britain':'Gran Bretaña','united kingdom':'Reino Unido',japan:'Japón','south africa':'Sudáfrica',usa:'Estados Unidos','united states':'Estados Unidos',poland:'Polonia',ireland:'Irlanda',portugal:'Portugal',egypt:'Egipto',denmark:'Dinamarca',sweden:'Suecia',switzerland:'Suiza',canada:'Canadá',brazil:'Brasil',argentina:'Argentina',hong:'Hong Kong',singapore:'Singapur',china:'China',korea:'Corea del Sur',czechia:'Chequia','czech republic':'Chequia',hungary:'Hungría',austria:'Austria',ukraine:'Ucrania',norway:'Noruega',finland:'Finlandia',mexico:'México',chile:'Chile',colombia:'Colombia',india:'India',iran:'Irán',thailand:'Tailandia',malaysia:'Malasia',estonia:'Estonia',lithuania:'Lituania',latvia:'Letonia',slovakia:'Eslovaquia',slovenia:'Eslovenia',croatia:'Croacia',serbia:'Serbia',turkey:'Turquía',israel:'Israel',greece:'Grecia',scotland:'Escocia',wales:'Gales',england:'Inglaterra',uruguay:'Uruguay',peru:'Perú',venezuela:'Venezuela','sri lanka':'Sri Lanka',philippines:'Filipinas',indonesia:'Indonesia',namibia:'Namibia',zimbabwe:'Zimbabue',mauritius:'Mauricio',morocco:'Marruecos',tunisia:'Túnez',senegal:'Senegal',kenya:'Kenia',nigeria:'Nigeria'};
+const lhPais = n => LH_PAISES[(n||'').trim().toLowerCase()] || n || '';
+function lhCategoria(t){
+  const c = /youth|junior/i.test(t) ? 'Júnior' : /master/i.test(t) ? 'Máster' : /open|senior/i.test(t) ? 'Absoluta' : '';
+  const g = /mixed/i.test(t) ? 'mixta' : /women|female|girls?\b|ladies/i.test(t) ? 'femenina' : /\bmen\b|\bmale\b|boys?\b/i.test(t) ? 'masculina' : '';
+  return [c, g].filter(Boolean).join(' ');
+}
+function lhPrueba(t){
+  const m = LH_PRUEBAS.find(([re])=>re.test(t||''));
+  const cat = lhCategoria(t);
+  return (m ? m[1] : t) + (m && cat ? ' · ' + cat.charAt(0).toUpperCase() + cat.slice(1) : '');
+}
+function lhRonda(r){
+  const t = (r||'').trim();
+  return t.replace(/^heats?$/i,'Series').replace(/^semi[\s-]*finals?$/i,'Semifinal').replace(/^quarter[\s-]*finals?$/i,'Cuartos de final')
+    .replace(/^([A-D])\s*final$/i,'Final $1').replace(/^final\s*([A-D])$/i,'Final $1').replace(/^round\s*(\d+)$/i,'Ronda $1').replace(/^repechage$/i,'Repesca');
+}
+function lhEvento(t){
+  const tipo = /interclub/i.test(t) ? 'Interclubes' : /national/i.test(t) ? 'Selecciones' : '';
+  const cat = /youth|junior/i.test(t) ? 'júnior' : /open/i.test(t) ? 'absolutas' : /master/i.test(t) ? 'máster' : '';
+  const medio = /pool/i.test(t) ? 'Piscina' : /ocean|beach|surf/i.test(t) ? 'Playa' : '';
+  return tipo || medio ? [[tipo, tipo==='Interclubes'&&cat==='absolutas'?'absolutos':cat].filter(Boolean).join(' '), medio].filter(Boolean).join(' · ') : (t||'');
+}
 // Liveheats da el tiempo en "total"; si viene en milésimas (más de 1000) se pasa a segundos.
 const lhEsTiempo = (t, formato) => /time|elapsed|ms/i.test(formato||'') || t>1000;
 // En pruebas de playa por puestos no hay tiempo que enseñar: solo el puesto.
@@ -366,22 +422,22 @@ function lhBloque(L){
     if(quedan.length && !isNaN(t) && t > ahora - 30*60e3) prox.push({t, se, pr, ev, quedan});
   }
   prox.sort((a,b)=>a.t-b.t);
-  if(prox.length) h += `<h2 class="gtitle">Cuándo compite España</h2><div class="group">${prox.slice(0,10).map(x=>`<div class="cell"><div class="main"><div class="t" style="white-space:normal">${esc(x.pr.prueba)}</div><div class="s">${esc([x.se.ronda, x.se.serie!=null?'serie '+(x.se.serie+1):''].filter(Boolean).join(', '))}${varios?' · '+esc(x.ev.nombre||''):''} · ${esc(x.quedan.map(lhNombre).join(', '))}</div></div><span class="r"><span class="delta">${esc(lhHora(x.se.hora))}</span></span></div>`).join('')}</div>`;
+  if(prox.length) h += `<h2 class="gtitle">Cuándo compite España</h2><div class="group">${prox.slice(0,10).map(x=>`<div class="cell"><div class="main"><div class="t" style="white-space:normal">${esc(lhPrueba(x.pr.prueba))}</div><div class="s">${esc([lhRonda(x.se.ronda), x.se.serie!=null?'serie '+(x.se.serie+1):''].filter(Boolean).join(', '))}${varios?' · '+esc(lhEvento(x.ev.nombre)):''} · ${esc(x.quedan.map(lhNombre).join(', '))}</div></div><span class="r"><span class="delta">${esc(lhHora(x.se.hora))}</span></span></div>`).join('')}</div>`;
   for(const ev of L.eventos){
-    if(varios) h += `<h2 class="sec">${esc(ev.nombre||'')}</h2>`;
+    if(varios) h += `<h2 class="sec">${esc(lhEvento(ev.nombre))}</h2>`;
     const P = Array.isArray(ev.paises) ? ev.paises : [];
     if(P.length){
       const esp = P.find(p=>/^(spain|españa|espana|esp)$/i.test((p.pais||'').trim()));
       const top = P.slice(0,5); if(esp && !top.includes(esp)) top.push(esp);
-      h += `<h2 class="gtitle">Clasificación por países</h2><div class="group">${top.map(p=>`<div class="cell ${p===esp?'hl':''}"><span class="dorsal">${p.puesto??''}º</span><div class="main"><div class="t">${esc(p.pais||'')}</div></div><span class="r">${p.puntos!=null?String(+(+p.puntos).toFixed(1)).replace('.',',')+' pts':''}</span></div>`).join('')}</div>`;
+      h += `<h2 class="gtitle">Clasificación por países</h2><div class="group">${top.map(p=>`<div class="cell ${p===esp?'hl':''}"><span class="dorsal">${p.puesto??''}º</span><div class="main"><div class="t">${esc(lhPais(p.pais))}</div></div><span class="r">${p.puntos!=null?String(+(+p.puntos).toFixed(1)).replace('.',',')+' pts':''}</span></div>`).join('')}</div>`;
     }
     if(!ev.pruebas.length) h += `<div class="empty"><b>Aún no hay series con españoles</b>Aparecerán aquí en cuanto la organización publique las series.</div>`;
     for(const pr of ev.pruebas){
-      h += `<h2 class="gtitle">${esc(pr.prueba)}</h2><div class="group">`;
+      h += `<h2 class="gtitle">${esc(lhPrueba(pr.prueba))}</h2><div class="group">`;
       for(const se of pr.series) for(const f of se.espanoles){
         const hecho = f.puesto!=null || (f.total!=null && f.total>0);
-        const donde = [se.ronda, se.serie!=null?`serie ${se.serie+1}`:'', se.calles&&f.calle!=null?`calle ${f.calle+1}`:''].filter(Boolean).join(', ');
-        h += `<div class="cell"><div class="main"><div class="t">${esc(lhNombre(f))}</div><div class="s">${esc(donde)}${!hecho&&se.hora?' · '+esc(lhHora(se.hora)):''}${hecho&&se.ganador&&f.puesto!==1?` · ganó ${esc(se.ganador.equipo||se.ganador.nombre||'')}${lhTiempo(se.ganador.total,se.formato)?' en '+esc(lhTiempo(se.ganador.total,se.formato)):''}`:''}</div></div>
+        const donde = [lhRonda(se.ronda), se.serie!=null?`serie ${se.serie+1}`:'', se.calles&&f.calle!=null?`calle ${f.calle+1}`:''].filter(Boolean).join(', ');
+        h += `<div class="cell"><div class="main"><div class="t">${esc(lhNombre(f))}</div><div class="s">${esc(donde)}${!hecho&&se.hora?' · '+esc(lhHora(se.hora)):''}${hecho&&se.ganador&&f.puesto!==1?` · ganó ${esc(se.ganador.equipo?lhPais(se.ganador.equipo):se.ganador.nombre||'')}${lhTiempo(se.ganador.total,se.formato)?' en '+esc(lhTiempo(se.ganador.total,se.formato)):''}`:''}</div></div>
           <span class="r" style="display:flex;flex-direction:column;align-items:flex-end;gap:2px">${hecho?(lhTiempo(f.total,se.formato)?`<span class="time">${esc(lhTiempo(f.total,se.formato))}</span><span class="delta">${f.puesto!=null?f.puesto+'º de '+se.participantes:''}</span>`:`<span class="time">${f.puesto!=null?f.puesto+'º':''}</span><span class="delta">de ${se.participantes}</span>`):'<span class="delta">Por nadar</span>'}</span></div>`;
       }
       h += `</div>`;
