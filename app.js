@@ -515,7 +515,7 @@ function vComp(id){
   if(e.lh) h += lhBloque(e.lh);
   if(e.videos?.length){
     const iv = Math.min(S.vid?.[e.id] ?? 0, e.videos.length-1), v = e.videos[iv];
-    h += `<h2 class="sec">Directo</h2>${e.videos.length>1?`<div class="seg" role="group" aria-label="Canal">${e.videos.map((x,i)=>`<button data-vid="${e.id}|${i}" aria-pressed="${i===iv}">${esc(x.nombre)}</button>`).join('')}</div>`:''}
+    h += `<h2 class="sec">Directo</h2>${e.videos.length>1?`<div class="seg vidseg" role="group" aria-label="Canal">${e.videos.map((x,i)=>`<button data-vid="${e.id}|${i}" aria-pressed="${i===iv}">${i===iv?'<span class="vdot"></span>':''}${esc(x.nombre)}</button>`).join('')}</div>`:''}
       <div class="vidwrap"><iframe src="https://www.youtube-nocookie.com/embed/live_stream?channel=${esc(v.canal)}&hl=es" title="Directo de ${esc(v.nombre)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
       <p class="hint">Sale la emisión que esté en marcha. Si no hay ninguna, mira los horarios de emisión más abajo.</p>`;
   }
