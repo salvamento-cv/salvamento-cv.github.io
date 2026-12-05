@@ -179,21 +179,12 @@ function chartEvo(g, modo){
   return `<svg class="chart evo-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(P.map(pt=>fmt(pt.secs)).join(', '))}">${svg}</svg>
     <div class="legend"><span><i class="k ln"></i>Su tiempo</span><span><i class="k podio"></i>Podio</span><span><i class="k media"></i>Media de su categoría</span>${g.seed?'<span><i class="k seed"></i>Inscripción</span>':''}</div>`;
 }
-// Maqueta de patrocinio (vallas publicitarias junto al carril). Solo se ve con ?patro=1; con ?patro=0 se quita.
-const PATRO = (()=>{ const q = new URLSearchParams(location.search).get('patro'); if(q!==null) store.set('patro', q==='1'); return store.get('patro', false); })();
-const VALLAS = ['TU TIENDA DE NATACIÓN AQUÍ','FISIOTERAPIA DEPORTIVA','MATERIAL DE SALVAMENTO','TU MARCA AQUÍ'];
-function valla(y, W, inv){
-  const txt = VALLAS.join('   •   ') + '   •   ', id = 'vc'+Math.random().toString(36).slice(2,7);
-  return `<clipPath id="${id}"><rect x="2" y="${y}" width="${W-4}" height="14" rx="3"/></clipPath>
-    <rect x="2" y="${y}" width="${W-4}" height="14" rx="3" class="valla"/>
-    <g clip-path="url(#${id})"><g class="vtxt${inv?' inv':''}"><text x="0" y="${y+10.5}">${txt}${txt}</text></g></g>`;
-}
 function chartLanes(g){
-  const P = g.pts.slice().reverse(), n = P.length, W=340, L=78, R=334, LH=40, VT = PATRO?20:0, H=12+n*LH+26+VT*2;
+  const P = g.pts.slice().reverse(), n = P.length, W=340, L=78, R=334, LH=40, H=12+n*LH+26;
   const mx = Math.max(...P.map(pt=>Math.max(pt.secs-pt.gan, pt.media-pt.gan, 1))) * 1.1;
   const x = v => L + Math.max(0,v)/mx*(R-L);
-  let svg = PATRO ? valla(2, W, false) + valla(H-16, W, true) : '';
-  P.forEach((pt,i)=>{ const y = VT + 12 + i*LH, cy = y + (LH-8)/2, xs = x(pt.secs-pt.gan), best = pt===g.best;
+  let svg = '';
+  P.forEach((pt,i)=>{ const y = 12 + i*LH, cy = y + (LH-8)/2, xs = x(pt.secs-pt.gan), best = pt===g.best;
     svg += `<rect x="${L}" y="${y}" width="${R-L}" height="${LH-8}" rx="6" class="lane"/>
       <line x1="${L}" x2="${R}" y1="${y+LH-4}" y2="${y+LH-4}" class="rope"/>
       <line x1="${x(pt.podio-pt.gan)}" x2="${x(pt.podio-pt.gan)}" y1="${y+5}" y2="${y+LH-13}" class="mk podio"/>
@@ -201,7 +192,7 @@ function chartLanes(g){
       <circle cx="${xs}" cy="${cy}" r="${best?8:7}" class="sw ${best?'gold':''}" style="--dx:${(L-xs).toFixed(1)}px;--d:${(i*0.18).toFixed(2)}s"/>
       <text x="${L-8}" y="${y+13}" text-anchor="end" class="ax">${esc(fecha(pt.cal||{inicio:'2000-01-01',fin:'2000-01-01'}))}</text>
       <text x="${L-8}" y="${y+27}" text-anchor="end" class="val fade" style="--d:${(i*0.18+0.5).toFixed(2)}s">${pt.secs===pt.gan?'Ganó':'+'+(pt.secs-pt.gan).toFixed(1).replace('.',',')+' s'}</text>`; });
-  svg += `<line x1="${L}" x2="${L}" y1="${VT+8}" y2="${VT+12+n*LH-4}" class="wall"/><text x="${L+4}" y="${H-6-VT}" class="tag">pared: el ganador</text>`;
+  svg += `<line x1="${L}" x2="${L}" y1="8" y2="${12+n*LH-4}" class="wall"/><text x="${L+4}" y="${H-6}" class="tag">pared: el ganador</text>`;
   return `<svg class="chart evo-svg anim lanes" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(P.map(pt=>`${fecha(pt.cal||{inicio:'2000-01-01',fin:'2000-01-01'})}: a ${(pt.secs-pt.gan).toFixed(1)} segundos del ganador`).join('; '))}">${svg}</svg>
     <div class="legend"><span><i class="k sw"></i>Su tiempo</span><span><i class="k podio"></i>Podio</span><span><i class="k mediav"></i>Media de su categoría</span></div>`;
 }
