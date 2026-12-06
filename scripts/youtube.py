@@ -1,0 +1,61 @@
+"""Vídeo en directo de cada canal de YouTube de una competición (campo "videos" de datos/previstas.json).
+
+YouTube no deja incrustar de forma fiable "el directo del canal", pero sí un vídeo concreto. Este script abre
+https://www.youtube.com/channel/<id>/live, que YouTube redirige al directo en marcha (o al próximo programado),
+y apunta el id de ese vídeo en datos/videos.json. La app incrusta ese vídeo.
+
+Se ejecuta desde un día antes hasta un día después de la competición. Lo llama robot.py.
+"""
+import json, re, time
+from datetime import date, datetime, timedelta, timezone
+from pathlib import Path
+from urllib.request import Request, urlopen
+
+DATOS = Path(__file__).resolve().parent.parent / "datos"
+SALIDA = DATOS / "videos.json"
+UA = "Mozilla/5.0 (compatible; SalvamentoCV/1.0; +https://salvamento-cv.github.io)"
+
+
+def video_en_directo(canal):
+    req = Request(f"https://www.youtube.com/channel/{canal}/live", headers={"User-Agent": UA, "Accept-Language": "es-ES,es;q=0.9"})
+    with urlopen(req, timeout=30) as r:
+        html = r.read(800_000).decode("utf-8", "replace")
+    m = re.search(r'<link rel="canonical" href="https://www\.youtube\.com/watch\?v=([\w-]{11})"', html)
+    if not m:
+        return None                                  # sin directo ni emisión programada: la página es la del canal
+    vivo = '"isLiveNow":true' in html or '"isLive":true' in html
+    t = re.search(r'<meta name="title" content="([^"]*)"', html)
+    return {"id": m.group(1), "en_directo": vivo, "titulo": t.group(1) if t else ""}
+
+
+def actualizar(ahora=None, log=None):
+    """Devuelve True si ha cambiado datos/videos.json."""
+    log = log if log is not None else {"errores": []}
+    hoy = (ahora or datetime.now(timezone.utc)).date()
+    prev = json.loads((DATOS / "previstas.json").read_text(encoding="utf-8"))["competiciones"]
+    anterior = json.loads(SALIDA.read_text(encoding="utf-8")) if SALIDA.exists() else {}
+    nuevo = dict(anterior)
+    for x in prev:
+        if not x.get("videos"):
+            continue
+        ini, fin = date.fromisoformat(x["inicio"]), date.fromisoformat(x.get("fin") or x["inicio"])
+        if not (ini - timedelta(days=1) <= hoy <= fin + timedelta(days=1)):
+            continue
+        for v in x["videos"]:
+            try:
+                d = video_en_directo(v["canal"])
+                time.sleep(1)
+            except Exception as ex:
+                log["errores"].append({"url": f"youtube:{v['canal']}", "error": f"{type(ex).__name__}: {ex}"[:200]})
+                continue
+            if d:
+                nuevo[v["canal"]] = d
+    if nuevo == anterior:
+        return False
+    SALIDA.write_text(json.dumps(nuevo, ensure_ascii=False, indent=1), encoding="utf-8")
+    return True
+
+
+if __name__ == "__main__":
+    log = {"errores": []}
+    print(actualizar(log=log), log)

@@ -11,7 +11,7 @@ src, out = Path(sys.argv[1]), Path(sys.argv[2])
 cal = json.loads((src / "calendario.json").read_text(encoding="utf-8"))
 comps = []
 for p in sorted(src.glob("*.json")):
-    if p.name in ("calendario.json", "estado.json", "robot-log.json", "previstas.json", "ranking-rfess.json", "records-rfess.json", "minimas.json", "liveheats.json"):
+    if p.name in ("calendario.json", "estado.json", "robot-log.json", "previstas.json", "ranking-rfess.json", "records-rfess.json", "minimas.json", "liveheats.json", "videos.json"):
         continue
     c = json.loads(p.read_text(encoding="utf-8"))
     c["id"] = p.stem
@@ -182,6 +182,14 @@ for c in comps:
         if r.get("integrantes"):
             r["integrantes"] = [abreviar(x) for x in r["integrantes"]]
 print(f"{distinguidos} personas con el segundo apellido más largo para no confundirlas")
+
+# Vídeo en directo de cada canal (datos/videos.json, lo rellena scripts/youtube.py)
+vid_p = src / "videos.json"
+if vid_p.exists():
+    vids = json.loads(vid_p.read_text(encoding="utf-8"))
+    for e in cal:
+        for v in e.get("videos") or []:
+            if vids.get(v["canal"]): v["video"] = vids[v["canal"]]["id"]
 
 # Españoles en internacionales de Liveheats (datos/liveheats.json, lo rellena scripts/liveheats.py): se cuelgan de su competición.
 lh_p = src / "liveheats.json"

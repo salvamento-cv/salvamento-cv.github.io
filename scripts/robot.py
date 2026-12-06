@@ -23,6 +23,7 @@ import parser as P  # noqa: E402
 import ranking_rfess as RK  # noqa: E402
 import records_rfess as RC  # noqa: E402
 import liveheats as LH  # noqa: E402
+import youtube as YT  # noqa: E402
 
 RAIZ = Path(__file__).resolve().parent.parent
 DATOS = RAIZ / "datos"
@@ -296,7 +297,8 @@ def es_dia_competicion(cal, dia):
     prev_p = DATOS / "previstas.json"
     previstas = json.loads(prev_p.read_text(encoding="utf-8"))["competiciones"] if prev_p.exists() else []
     previstas = [x for x in previstas if x.get("ambito", "autonomico") == "autonomico"   # los nacionales no se leen de fsscv.es
-                 or (x.get("liveheats") and os.environ.get("LIVEHEATS_TOKEN"))]          # salvo las que se leen de Liveheats
+                 or (x.get("liveheats") and os.environ.get("LIVEHEATS_TOKEN"))           # salvo las que se leen de Liveheats
+                 or x.get("videos")]                                                    # o tienen directo de YouTube que seguir
     return any(x["inicio"] <= dia <= x.get("fin", x["inicio"]) for x in cal + previstas)
 
 
@@ -496,6 +498,11 @@ def main():
 
     ahora = datetime.now(ZoneInfo("Europe/Madrid"))
     seguir_nacionales(cal, por_url, ahora)
+    try:  # vídeo en directo de los canales de YouTube de la competición
+        if YT.actualizar(ahora, log):
+            log["videos"] = "actualizado"
+    except Exception as ex:
+        log["errores"].append({"url": "youtube", "error": f"{type(ex).__name__}: {ex}"[:300]})
     try:  # españoles en internacionales de Liveheats (solo con la clave del proyecto registrado)
         if LH.actualizar(ahora, log):
             log["liveheats"] = "actualizado"

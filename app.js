@@ -516,7 +516,7 @@ function vComp(id){
   if(e.videos?.length){
     const iv = Math.min(S.vid?.[e.id] ?? 0, e.videos.length-1), v = e.videos[iv];
     h += `<h2 class="sec">Directo</h2>${e.videos.length>1?`<div class="seg vidseg" role="group" aria-label="Canal">${e.videos.map((x,i)=>`<button data-vid="${e.id}|${i}" aria-pressed="${i===iv}">${i===iv?'<span class="vdot"></span>':''}${esc(x.nombre)}</button>`).join('')}</div>`:''}
-      <div class="vidwrap"><iframe src="https://www.youtube-nocookie.com/embed/live_stream?channel=${esc(v.canal)}&hl=es" title="Directo de ${esc(v.nombre)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+      <div class="vidwrap"><iframe src="${v.video ? `https://www.youtube-nocookie.com/embed/${esc(v.video)}?hl=es&rel=0` : `https://www.youtube.com/embed/live_stream?channel=${esc(v.canal)}&hl=es`}" title="Directo de ${esc(v.nombre)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
       <p class="hint">Sale la emisión que esté en marcha. Si no hay ninguna, mira los horarios de emisión más abajo.</p>`;
   }
   if(/liveheats\.com/.test(e.resultados||'') && e.resultados_vivo) h += `<h2 class="sec">Resultados completos</h2><p class="hint">La página oficial de Liveheats dentro de la app, con todas las pruebas y países. Se actualiza sola.</p>
