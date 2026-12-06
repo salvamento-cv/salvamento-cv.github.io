@@ -52,6 +52,7 @@ def actualizar(ahora=None, log=None):
                 log["errores"].append({"url": f"youtube:{v['canal']}", "error": f"{type(ex).__name__}: {ex}"[:200]})
                 continue
             log.setdefault("videos_vistos", {})[v["nombre"]] = d["id"] if d else "sin directo"
+            print(f"YouTube {v['nombre']}: {d['id'] + (' (en directo)' if d['en_directo'] else ' (programado o último)') if d else 'sin directo'}")
             if d:
                 nuevo[v["canal"]] = d
     if nuevo == anterior:
