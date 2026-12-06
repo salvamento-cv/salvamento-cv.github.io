@@ -17,10 +17,13 @@ UA = "Mozilla/5.0 (compatible; SalvamentoCV/1.0; +https://salvamento-cv.github.i
 
 
 def video_en_directo(canal):
-    req = Request(f"https://www.youtube.com/channel/{canal}/live", headers={"User-Agent": UA, "Accept-Language": "es-ES,es;q=0.9"})
+    # La cookie de consentimiento evita la página "Antes de ir a YouTube" que a veces sale en vez del vídeo.
+    req = Request(f"https://www.youtube.com/channel/{canal}/live",
+                  headers={"User-Agent": UA, "Accept-Language": "es-ES,es;q=0.9", "Cookie": "CONSENT=YES+1; SOCS=CAI"})
     with urlopen(req, timeout=30) as r:
-        html = r.read(800_000).decode("utf-8", "replace")
-    m = re.search(r'<link rel="canonical" href="https://www\.youtube\.com/watch\?v=([\w-]{11})"', html)
+        html = r.read(2_000_000).decode("utf-8", "replace")
+    m = (re.search(r'rel="canonical" href="https://www\.youtube\.com/watch\?v=([\w-]{11})', html)
+         or re.search(r'"videoDetails":\{"videoId":"([\w-]{11})"', html))
     if not m:
         return None                                  # sin directo ni emisión programada: la página es la del canal
     vivo = '"isLiveNow":true' in html or '"isLive":true' in html
@@ -48,6 +51,7 @@ def actualizar(ahora=None, log=None):
             except Exception as ex:
                 log["errores"].append({"url": f"youtube:{v['canal']}", "error": f"{type(ex).__name__}: {ex}"[:200]})
                 continue
+            log.setdefault("videos_vistos", {})[v["nombre"]] = d["id"] if d else "sin directo"
             if d:
                 nuevo[v["canal"]] = d
     if nuevo == anterior:
