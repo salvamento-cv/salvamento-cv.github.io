@@ -577,13 +577,14 @@ function vComp(id){
     const mias = misPruebas(c);
     if(mias.length) h += `<h2 class="sec">Tus pruebas</h2><div class="group">${mias.map(x=>filaMia(c,x,S.follows.length>1)).join('')}</div>`;
   }
-  if(e.lh) h += lhBloque(e.lh, e.id);
   if(e.videos?.length){
     const iv = Math.min(S.vid?.[e.id] ?? 0, e.videos.length-1), v = e.videos[iv];
     h += `<h2 class="sec">Directo</h2>${e.videos.length>1?`<div class="seg vidseg" role="group" aria-label="Canal">${e.videos.map((x,i)=>`<button data-vid="${e.id}|${i}" aria-pressed="${i===iv}">${i===iv?'<span class="vdot"></span>':''}${esc(x.nombre)}</button>`).join('')}</div>`:''}
       <div class="vidwrap"><iframe src="${v.video ? `https://www.youtube-nocookie.com/embed/${esc(v.video)}?hl=es&rel=0` : `https://www.youtube.com/embed/live_stream?channel=${esc(v.canal)}&hl=es`}" title="Directo de ${esc(v.nombre)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
       <p class="hint">Sale la emisión que esté en marcha. Si no hay ninguna, mira los horarios de emisión más abajo.</p>`;
   }
+  if(e.lh) h += lhBloque(e.lh, e.id);
+
   if(/liveheats\.com/.test(e.resultados||'') && e.resultados_vivo) h += `<h2 class="sec">Resultados completos</h2><p class="hint">La página oficial de Liveheats dentro de la app, con todas las pruebas y países. Se actualiza sola.</p>
     <iframe class="lhframe" src="${esc(e.resultados.replace('://www.','://'))}" title="Resultados en Liveheats" loading="lazy" referrerpolicy="no-referrer"></iframe>`;
   if(e.horarios?.length) h += `<h2 class="gtitle">Horarios de emisión (hora de España)</h2><div class="group">${e.horarios.map(t=>`<div class="cell"><div class="main"><div class="t" style="font-weight:500;white-space:normal;overflow:visible">${esc(t)}</div></div></div>`).join('')}</div><p class="hint">Los horarios los publica la organización y pueden cambiar.</p>`;
