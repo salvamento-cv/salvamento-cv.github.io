@@ -31,623 +31,6 @@
      "paises": []
     },
     {
-     "id": "591071",
-     "nombre": "Youth Interclub Pool",
-     "fecha": "2026-12-07T06:00:00Z",
-     "estado": "on",
-     "url": "https://liveheats.com/events/591071",
-     "pruebas": [
-      {
-       "prueba": "Youth - Men 200m Obstacle Swim",
-       "estado": "drawn",
-       "series": [
-        {
-         "ronda": "Quarterfinal",
-         "orden_ronda": 0,
-         "serie": 6,
-         "hora": null,
-         "fin": null,
-         "formato": "timing",
-         "calles": true,
-         "equipos": null,
-         "participantes": 8,
-         "ganador": {
-          "nombre": "Mika Kuhlmann",
-          "equipo": "GER - Nieder-Olm/Woerrstadt",
-          "total": 0.0
-         },
-         "espanoles": [
-          {
-           "nombre": "HANNIBAL GARCIA PLAZA",
-           "relevo": false,
-           "miembros": [],
-           "equipo": "ESP - Alcarreno De Salvamento",
-           "calle": 6,
-           "dorsal": null,
-           "puesto": 1,
-           "total": 0.0,
-           "parciales": {
-            "2262240": []
-           }
-          }
-         ]
-        },
-        {
-         "ronda": "Quarterfinal",
-         "orden_ronda": 0,
-         "serie": 8,
-         "hora": null,
-         "fin": null,
-         "formato": "timing",
-         "calles": true,
-         "equipos": null,
-         "participantes": 8,
-         "ganador": {
-          "nombre": "Anton Kirsch",
-          "equipo": "GER - Rheda-Wiedenbrueck",
-          "total": 0.0
-         },
-         "espanoles": [
-          {
-           "nombre": "PABLO TORRES MARTIN",
-           "relevo": false,
-           "miembros": [],
-           "equipo": "ESP - Alcarreno De Salvamento",
-           "calle": 5,
-           "dorsal": null,
-           "puesto": 1,
-           "total": 0.0,
-           "parciales": {
-            "2262238": []
-           }
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "prueba": "Youth - Men 50m Manikin Carry",
-       "estado": "drawn",
-       "series": [
-        {
-         "ronda": "Quarterfinal",
-         "orden_ronda": 0,
-         "serie": 6,
-         "hora": null,
-         "fin": null,
-         "formato": "timing",
-         "calles": true,
-         "equipos": null,
-         "participantes": 8,
-         "ganador": {
-          "nombre": "HANNIBAL GARCIA PLAZA",
-          "equipo": "ESP - Alcarreno De Salvamento",
-          "total": 0.0
-         },
-         "espanoles": [
-          {
-           "nombre": "HANNIBAL GARCIA PLAZA",
-           "relevo": false,
-           "miembros": [],
-           "equipo": "ESP - Alcarreno De Salvamento",
-           "calle": 1,
-           "dorsal": null,
-           "puesto": 1,
-           "total": 0.0,
-           "parciales": {
-            "2262240": []
-           }
-          }
-         ]
-        },
-        {
-         "ronda": "Quarterfinal",
-         "orden_ronda": 0,
-         "serie": 10,
-         "hora": null,
-         "fin": null,
-         "formato": "timing",
-         "calles": true,
-         "equipos": null,
-         "participantes": 8,
-         "ganador": {
-          "nombre": "ALEJANDRO DOÑORO GONZALEZ",
-          "equipo": "ESP - Alcarreno De Salvamento",
-          "total": 0.0
-         },
-         "espanoles": [
-          {
-           "nombre": "ALEJANDRO DOÑORO GONZALEZ",
-           "relevo": false,
-           "miembros": [],
-           "equipo": "ESP - Alcarreno De Salvamento",
-           "calle": 1,
-           "dorsal": null,
-           "puesto": 1,
-           "total": 0.0,
-           "parciales": {
-            "2262241": []
-           }
-          },
-          {
-           "nombre": "PABLO TORRES MARTIN",
-           "relevo": false,
-           "miembros": [],
-           "equipo": "ESP - Alcarreno De Salvamento",
-           "calle": 3,
-           "dorsal": null,
-           "puesto": 1,
-           "total": 0.0,
-           "parciales": {
-            "2262238": []
-           }
-          }
-         ]
-        },
-        {
-         "ronda": "Quarterfinal",
-         "orden_ronda": 0,
-         "serie": 12,
-         "hora": null,
-         "fin": null,
-         "formato": "timing",
-         "calles": true,
-         "equipos": null,
-         "participantes": 8,
-         "ganador": {
-          "nombre": "Hannes Niestroj",
-          "equipo": "GER - Halle-Saalkreis",
-          "total": 0.0
-         },
-         "espanoles": [
-          {
-           "nombre": "ALEJANDRO POLO DEL PINO",
-           "relevo": false,
-           "miembros": [],
-           "equipo": "ESP - Alcarreno De Salvamento",
-           "calle": 6,
-           "dorsal": null,
-           "puesto": 1,
-           "total": 0.0,
-           "parciales": {
-            "2262239": []
-           }
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "prueba": "Youth - Men 100m Manikin Carry with Fins",
-       "estado": "drawn",
-       "series": [
-        {
-         "ronda": "Quarterfinal",
-         "orden_ronda": 0,
-         "serie": 6,
-         "hora": null,
-         "fin": null,
-         "formato": "timing",
-         "calles": true,
-         "equipos": null,
-         "participantes": 8,
-         "ganador": {
-          "nombre": "Leon Dupper",
-          "equipo": "RSA - Summerstrand  Surf Lifesaving Club",
-          "total": 0.0
-         },
-         "espanoles": [
-          {
-           "nombre": "HANNIBAL GARCIA PLAZA",
-           "relevo": false,
-           "miembros": [],
-           "equipo": "ESP - Alcarreno De Salvamento",
-           "calle": 2,
-           "dorsal": null,
-           "puesto": 1,
-           "total": 0.0,
-           "parciales": {
-            "2262240": []
-           }
-          }
-         ]
-        },
-        {
-         "ronda": "Quarterfinal",
-         "orden_ronda": 0,
-         "serie": 8,
-         "hora": null,
-         "fin": null,
-         "formato": "timing",
-         "calles": true,
-         "equipos": null,
-         "participantes": 8,
-         "ganador": {
-          "nombre": "Ole Koenigs",
-          "equipo": "GER - Langenberg",
-          "total": 0.0
-         },
-         "espanoles": [
-          {
-           "nombre": "ALEJANDRO POLO DEL PINO",
-           "relevo": false,
-           "miembros": [],
-           "equipo": "ESP - Alcarreno De Salvamento",
-           "calle": 3,
-           "dorsal": null,
-           "puesto": 1,
-           "total": 0.0,
-           "parciales": {
-            "2262239": []
-           }
-          },
-          {
-           "nombre": "ALEJANDRO DOÑORO GONZALEZ",
-           "relevo": false,
-           "miembros": [],
-           "equipo": "ESP - Alcarreno De Salvamento",
-           "calle": 4,
-           "dorsal": null,
-           "puesto": 1,
-           "total": 0.0,
-           "parciales": {
-            "2262241": []
-           }
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "prueba": "Youth - Men 100m Manikin Tow with Fins",
-       "estado": "drawn",
-       "series": [
-        {
-         "ronda": "Quarterfinal",
-         "orden_ronda": 0,
-         "serie": 8,
-         "hora": null,
-         "fin": null,
-         "formato": "timing",
-         "calles": true,
-         "equipos": null,
-         "participantes": 8,
-         "ganador": {
-          "nombre": "Eric Germeshausen",
-          "equipo": "GER - Oder-Spree",
-          "total": 0.0
-         },
-         "espanoles": [
-          {
-           "nombre": "HANNIBAL GARCIA PLAZA",
-           "relevo": false,
-           "miembros": [],
-           "equipo": "ESP - Alcarreno De Salvamento",
-           "calle": 2,
-           "dorsal": null,
-           "puesto": 1,
-           "total": 0.0,
-           "parciales": {
-            "2262240": []
-           }
-          }
-         ]
-        },
-        {
-         "ronda": "Quarterfinal",
-         "orden_ronda": 0,
-         "serie": 11,
-         "hora": null,
-         "fin": null,
-         "formato": "timing",
-         "calles": true,
-         "equipos": null,
-         "participantes": 8,
-         "ganador": {
-          "nombre": "Jack Allott",
-          "equipo": "RSA - Clifton  Surf Lifesaving Club",
-          "total": 0.0
-         },
-         "espanoles": [
-          {
-           "nombre": "ALEJANDRO DOÑORO GONZALEZ",
-           "relevo": false,
-           "miembros": [],
-           "equipo": "ESP - Alcarreno De Salvamento",
-           "calle": 4,
-           "dorsal": null,
-           "puesto": 1,
-           "total": 0.0,
-           "parciales": {
-            "2262241": []
-           }
-          },
-          {
-           "nombre": "ALEJANDRO POLO DEL PINO",
-           "relevo": false,
-           "miembros": [],
-           "equipo": "ESP - Alcarreno De Salvamento",
-           "calle": 6,
-           "dorsal": null,
-           "puesto": 1,
-           "total": 0.0,
-           "parciales": {
-            "2262239": []
-           }
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "prueba": "Youth - Men 200m Super Lifesaver",
-       "estado": "drawn",
-       "series": [
-        {
-         "ronda": "Quarterfinal",
-         "orden_ronda": 0,
-         "serie": 7,
-         "hora": null,
-         "fin": null,
-         "formato": "timing",
-         "calles": true,
-         "equipos": null,
-         "participantes": 8,
-         "ganador": {
-          "nombre": "Caleb Jansen",
-          "equipo": "RSA - Big Bay Surf Lifesaving Club",
-          "total": 0.0
-         },
-         "espanoles": [
-          {
-           "nombre": "HANNIBAL GARCIA PLAZA",
-           "relevo": false,
-           "miembros": [],
-           "equipo": "ESP - Alcarreno De Salvamento",
-           "calle": 7,
-           "dorsal": null,
-           "puesto": 1,
-           "total": 0.0,
-           "parciales": {
-            "2262240": []
-           }
-          }
-         ]
-        },
-        {
-         "ronda": "Quarterfinal",
-         "orden_ronda": 0,
-         "serie": 8,
-         "hora": null,
-         "fin": null,
-         "formato": "timing",
-         "calles": true,
-         "equipos": null,
-         "participantes": 8,
-         "ganador": {
-          "nombre": "Lucca Basson",
-          "equipo": "RSA - Clifton  Surf Lifesaving Club",
-          "total": 0.0
-         },
-         "espanoles": [
-          {
-           "nombre": "ALEJANDRO POLO DEL PINO",
-           "relevo": false,
-           "miembros": [],
-           "equipo": "ESP - Alcarreno De Salvamento",
-           "calle": 5,
-           "dorsal": null,
-           "puesto": 1,
-           "total": 0.0,
-           "parciales": {
-            "2262239": []
-           }
-          }
-         ]
-        },
-        {
-         "ronda": "Quarterfinal",
-         "orden_ronda": 0,
-         "serie": 9,
-         "hora": null,
-         "fin": null,
-         "formato": "timing",
-         "calles": true,
-         "equipos": null,
-         "participantes": 8,
-         "ganador": {
-          "nombre": "Ole Brinkmann",
-          "equipo": "GER - Guetersloh",
-          "total": 0.0
-         },
-         "espanoles": [
-          {
-           "nombre": "PABLO TORRES MARTIN",
-           "relevo": false,
-           "miembros": [],
-           "equipo": "ESP - Alcarreno De Salvamento",
-           "calle": 4,
-           "dorsal": null,
-           "puesto": 1,
-           "total": 0.0,
-           "parciales": {
-            "2262238": []
-           }
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "prueba": "Youth - Men Line Throw",
-       "estado": "drawn",
-       "series": [
-        {
-         "ronda": "Quarterfinal",
-         "orden_ronda": 0,
-         "serie": 1,
-         "hora": null,
-         "fin": null,
-         "formato": "timing",
-         "calles": true,
-         "equipos": true,
-         "participantes": 8,
-         "ganador": {
-          "nombre": "GER - Oder-Spree Team A - Youth - Men Line Throw",
-          "equipo": "GER - Oder-Spree",
-          "total": 0.0
-         },
-         "espanoles": [
-          {
-           "nombre": "ESP - Alcarreno De Salvamento Team A - Youth - Men Line Throw",
-           "relevo": false,
-           "miembros": [
-            "ALEJANDRO POLO DEL PINO",
-            "PABLO TORRES MARTIN"
-           ],
-           "equipo": "ESP - Alcarreno De Salvamento",
-           "calle": 6,
-           "dorsal": null,
-           "puesto": 1,
-           "total": 0.0,
-           "parciales": {
-            "2263389": []
-           }
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "prueba": "Youth - Men 4x50m Obstacle Relay",
-       "estado": "drawn",
-       "series": [
-        {
-         "ronda": "Quarterfinal",
-         "orden_ronda": 0,
-         "serie": 1,
-         "hora": null,
-         "fin": null,
-         "formato": "timing",
-         "calles": true,
-         "equipos": true,
-         "participantes": 7,
-         "ganador": {
-          "nombre": "RSA - Kings Beach  Surf Lifesaving Club Team A - Youth - Men 4x50m Obstacle Relay",
-          "equipo": "RSA - Kings Beach  Surf Lifesaving Club",
-          "total": 0.0
-         },
-         "espanoles": [
-          {
-           "nombre": "ESP - Alcarreno De Salvamento Team A - Youth - Men 4x50m Obstacle Relay",
-           "relevo": false,
-           "miembros": [
-            "ALEJANDRO DOÑORO GONZALEZ",
-            "ALEJANDRO POLO DEL PINO",
-            "HANNIBAL GARCIA PLAZA",
-            "PABLO TORRES MARTIN"
-           ],
-           "equipo": "ESP - Alcarreno De Salvamento",
-           "calle": 4,
-           "dorsal": null,
-           "puesto": 1,
-           "total": 0.0,
-           "parciales": {
-            "2263391": []
-           }
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "prueba": "Youth - Men 4x25m Manikin Relay",
-       "estado": "drawn",
-       "series": [
-        {
-         "ronda": "Quarterfinal",
-         "orden_ronda": 0,
-         "serie": 2,
-         "hora": null,
-         "fin": null,
-         "formato": "timing",
-         "calles": true,
-         "equipos": true,
-         "participantes": 7,
-         "ganador": {
-          "nombre": "RSA - Kings Beach  Surf Lifesaving Club Team A - Youth - Men 4x25m Manikin Relay",
-          "equipo": "RSA - Kings Beach  Surf Lifesaving Club",
-          "total": 0.0
-         },
-         "espanoles": [
-          {
-           "nombre": "ESP - Alcarreno De Salvamento Team A - Youth - Men 4x25m Manikin Relay",
-           "relevo": false,
-           "miembros": [
-            "PABLO TORRES MARTIN",
-            "HANNIBAL GARCIA PLAZA",
-            "ALEJANDRO DOÑORO GONZALEZ",
-            "ALEJANDRO POLO DEL PINO"
-           ],
-           "equipo": "ESP - Alcarreno De Salvamento",
-           "calle": 4,
-           "dorsal": null,
-           "puesto": 1,
-           "total": 0.0,
-           "parciales": {
-            "2263392": []
-           }
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "prueba": "Youth - Men 4x50m Medley Relay",
-       "estado": "drawn",
-       "series": [
-        {
-         "ronda": "Quarterfinal",
-         "orden_ronda": 0,
-         "serie": 1,
-         "hora": null,
-         "fin": null,
-         "formato": "timing",
-         "calles": true,
-         "equipos": true,
-         "participantes": 6,
-         "ganador": {
-          "nombre": "GER - Harsewinkel Team A - Youth - Men 4x50m Medley Relay",
-          "equipo": "GER - Harsewinkel",
-          "total": 0.0
-         },
-         "espanoles": [
-          {
-           "nombre": "ESP - Alcarreno De Salvamento Team A - Youth - Men 4x50m Medley Relay",
-           "relevo": false,
-           "miembros": [
-            "ALEJANDRO DOÑORO GONZALEZ",
-            "ALEJANDRO POLO DEL PINO",
-            "HANNIBAL GARCIA PLAZA",
-            "PABLO TORRES MARTIN"
-           ],
-           "equipo": "ESP - Alcarreno De Salvamento",
-           "calle": 4,
-           "dorsal": null,
-           "puesto": 1,
-           "total": 0.0,
-           "parciales": {
-            "2263397": []
-           }
-          }
-         ]
-        }
-       ]
-      }
-     ],
-     "paises": []
-    },
-    {
      "id": "591064",
      "nombre": "Interclub Masters Ocean",
      "fecha": "2026-12-01T06:00:00Z",
@@ -3619,6 +3002,53 @@
        ]
       },
       {
+       "prueba": "50-54 - Men Surf Race",
+       "estado": "drawn",
+       "series": [
+        {
+         "ronda": "Final",
+         "orden_ronda": 0,
+         "serie": 0,
+         "hora": "2026-12-01T13:43:31Z",
+         "fin": "2026-12-01T13:49:11Z",
+         "formato": "placing",
+         "calles": false,
+         "equipos": null,
+         "participantes": 30,
+         "ganador": {
+          "nombre": "Marcello Tonelli",
+          "equipo": "ESP - Club Natacion Metropole",
+          "total": 1.0
+         },
+         "espanoles": [
+          {
+           "nombre": "Marcello Tonelli",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Club Natacion Metropole",
+           "calle": 19,
+           "dorsal": null,
+           "puesto": 1,
+           "total": 1.0,
+           "parciales": {
+            "1226257": [
+             {
+              "scores": {
+               "70096": 1.0
+              },
+              "total": 1.0,
+              "modified_total": 1.0,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
        "prueba": "50-54 - Women Board Race",
        "estado": "drawn",
        "series": [
@@ -3801,6 +3231,117 @@
        ]
       },
       {
+       "prueba": "50-54 - Men Surf Ski Race",
+       "estado": "drawn",
+       "series": [
+        {
+         "ronda": "Semifinal",
+         "orden_ronda": 0,
+         "serie": 0,
+         "hora": "2026-12-01T06:37:33Z",
+         "fin": "2026-12-01T06:42:01Z",
+         "formato": "placing",
+         "calles": false,
+         "equipos": null,
+         "participantes": 14,
+         "ganador": {
+          "nombre": "Jean Paul Da Silva",
+          "equipo": "RSA - Fish Hoek Surf Lifesaving Club",
+          "total": 1.0
+         },
+         "espanoles": [
+          {
+           "nombre": "Marcello Tonelli",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Club Natacion Metropole",
+           "calle": 0,
+           "dorsal": null,
+           "puesto": 8,
+           "total": 8.0,
+           "parciales": {
+            "1226257": [
+             {
+              "scores": {
+               "70095": 8.0
+              },
+              "total": 8.0,
+              "modified_total": 8.0,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
+           }
+          },
+          {
+           "nombre": "CHRISTOPHE ATTRAIT",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Loredo Surf Life Saving Club",
+           "calle": 8,
+           "dorsal": null,
+           "puesto": 10,
+           "total": 10.0,
+           "parciales": {
+            "2229656": [
+             {
+              "scores": {
+               "70095": 10.0
+              },
+              "total": 10.0,
+              "modified_total": 10.0,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
+           }
+          }
+         ]
+        },
+        {
+         "ronda": "Final",
+         "orden_ronda": 1,
+         "serie": 0,
+         "hora": "2026-12-01T07:12:00Z",
+         "fin": "2026-12-01T07:28:29Z",
+         "formato": "placing",
+         "calles": false,
+         "equipos": null,
+         "participantes": 17,
+         "ganador": {
+          "nombre": "Brad Pearse",
+          "equipo": "RSA - Pirates Surf Lifesaving Club",
+          "total": 1.0
+         },
+         "espanoles": [
+          {
+           "nombre": "Marcello Tonelli",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Club Natacion Metropole",
+           "calle": 13,
+           "dorsal": null,
+           "puesto": 17,
+           "total": 17.0,
+           "parciales": {
+            "1226257": [
+             {
+              "scores": {
+               "70095": 17.0
+              },
+              "total": 17.0,
+              "modified_total": 17.0,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
        "prueba": "50-54 - Women Oceanwoman",
        "estado": "drawn",
        "series": [
@@ -3869,6 +3410,29 @@
          },
          "espanoles": [
           {
+           "nombre": "CHRISTOPHE ATTRAIT",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Loredo Surf Life Saving Club",
+           "calle": 6,
+           "dorsal": null,
+           "puesto": 1,
+           "total": 1.0,
+           "parciales": {
+            "2229656": [
+             {
+              "scores": {
+               "70096": 1.0
+              },
+              "total": 1.0,
+              "modified_total": 1.0,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
+           }
+          },
+          {
            "nombre": "JUAN MARTINEZ MARTOS",
            "relevo": false,
            "miembros": [],
@@ -3885,6 +3449,47 @@
               },
               "total": 2.0,
               "modified_total": 2.0,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
+           }
+          }
+         ]
+        },
+        {
+         "ronda": "Semifinal",
+         "orden_ronda": 0,
+         "serie": 1,
+         "hora": "2026-12-01T09:02:28Z",
+         "fin": "2026-12-01T09:21:45Z",
+         "formato": "placing",
+         "calles": false,
+         "equipos": null,
+         "participantes": 12,
+         "ganador": {
+          "nombre": "Vince King",
+          "equipo": "RSA - Summerstrand  Surf Lifesaving Club",
+          "total": 1.0
+         },
+         "espanoles": [
+          {
+           "nombre": "Marcello Tonelli",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Club Natacion Metropole",
+           "calle": 7,
+           "dorsal": null,
+           "puesto": 4,
+           "total": 4.0,
+           "parciales": {
+            "1226257": [
+             {
+              "scores": {
+               "70096": 4.0
+              },
+              "total": 4.0,
+              "modified_total": 4.0,
               "modifier": null,
               "scoring_ride": true
              }
@@ -3926,6 +3531,52 @@
               },
               "total": 4.0,
               "modified_total": 4.0,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
+           }
+          },
+          {
+           "nombre": "Marcello Tonelli",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Club Natacion Metropole",
+           "calle": 3,
+           "dorsal": null,
+           "puesto": 3,
+           "total": 3.0,
+           "parciales": {
+            "1226257": [
+             {
+              "scores": {
+               "70096": 3.0
+              },
+              "total": 3.0,
+              "modified_total": 3.0,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
+           }
+          },
+          {
+           "nombre": "CHRISTOPHE ATTRAIT",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Loredo Surf Life Saving Club",
+           "calle": 7,
+           "dorsal": null,
+           "puesto": 1,
+           "total": 1.0,
+           "parciales": {
+            "2229656": [
+             {
+              "scores": {
+               "70096": 1.0
+              },
+              "total": 1.0,
+              "modified_total": 1.0,
               "modifier": null,
               "scoring_ride": true
              }
@@ -5049,6 +4700,47 @@
          ]
         },
         {
+         "ronda": "B Final",
+         "orden_ronda": 2,
+         "serie": 0,
+         "hora": "2026-12-01T13:51:01Z",
+         "fin": "2026-12-01T14:14:43Z",
+         "formato": "placing",
+         "calles": false,
+         "equipos": true,
+         "participantes": 8,
+         "ganador": {
+          "nombre": "ARG - MDQLSC Team B - 30-34 - Men Board Rescue",
+          "equipo": "ARG - MDQLSC",
+          "total": 1.0
+         },
+         "espanoles": [
+          {
+           "nombre": "ESP - CDE Pacifico Salvamento Team A - 30-34 - Men Board Rescue",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - CDE Pácífico Salvamento",
+           "calle": 6,
+           "dorsal": null,
+           "puesto": 7,
+           "total": 7.0,
+           "parciales": {
+            "2461943": [
+             {
+              "scores": {
+               "789990": 7.0
+              },
+              "total": 7.0,
+              "modified_total": 7.0,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
+           }
+          }
+         ]
+        },
+        {
          "ronda": "Final",
          "orden_ronda": 3,
          "serie": 0,
@@ -5335,6 +5027,32 @@
              }
             ]
            }
+          },
+          {
+           "nombre": "ESP - Loredo Surf Life Saving Club Team A - 45-49 - Men Board Rescue",
+           "relevo": false,
+           "miembros": [
+            "CHRISTOPHE ATTRAIT",
+            "CESAR VAZQUEZ MONTERO"
+           ],
+           "equipo": "ESP - Loredo Surf Life Saving Club",
+           "calle": 5,
+           "dorsal": null,
+           "puesto": 4,
+           "total": 4.0,
+           "parciales": {
+            "1285238": [
+             {
+              "scores": {
+               "1957325": 4.0
+              },
+              "total": 4.0,
+              "modified_total": 4.0,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
+           }
           }
          ]
         },
@@ -5374,6 +5092,50 @@
               },
               "total": 2.0,
               "modified_total": 2.0,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
+           }
+          }
+         ]
+        },
+        {
+         "ronda": "Final",
+         "orden_ronda": 2,
+         "serie": 0,
+         "hora": "2026-12-01T12:08:49Z",
+         "fin": "2026-12-01T12:15:37Z",
+         "formato": "placing",
+         "calles": false,
+         "equipos": true,
+         "participantes": 8,
+         "ganador": {
+          "nombre": "RSA - Summerstrand  Surf Lifesaving Club Team A - 45-49 - Men Board Rescue",
+          "equipo": "RSA - Summerstrand  Surf Lifesaving Club",
+          "total": 1.0
+         },
+         "espanoles": [
+          {
+           "nombre": "ESP - Loredo Surf Life Saving Club Team A - 45-49 - Men Board Rescue",
+           "relevo": false,
+           "miembros": [
+            "CHRISTOPHE ATTRAIT",
+            "CESAR VAZQUEZ MONTERO"
+           ],
+           "equipo": "ESP - Loredo Surf Life Saving Club",
+           "calle": 5,
+           "dorsal": null,
+           "puesto": 6,
+           "total": 6.0,
+           "parciales": {
+            "1285238": [
+             {
+              "scores": {
+               "1957325": 6.0
+              },
+              "total": 6.0,
+              "modified_total": 6.0,
               "modifier": null,
               "scoring_ride": true
              }
@@ -5482,6 +5244,47 @@
        "prueba": "55-59 - Men Board Rescue",
        "estado": "drawn",
        "series": [
+        {
+         "ronda": "Round 1",
+         "orden_ronda": 0,
+         "serie": 0,
+         "hora": "2026-12-01T11:24:00Z",
+         "fin": "2026-12-01T12:31:47Z",
+         "formato": "placing",
+         "calles": false,
+         "equipos": true,
+         "participantes": 8,
+         "ganador": {
+          "nombre": "RSA - East London  Surf Lifesaving Club Team A - 55-59 - Men Board Rescue",
+          "equipo": "RSA - East London  Surf Lifesaving Club",
+          "total": 1.0
+         },
+         "espanoles": [
+          {
+           "nombre": "ESP - Loredo Board Rescue 55-59 Male",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Loredo Surf Life Saving Club",
+           "calle": 7,
+           "dorsal": null,
+           "puesto": 3,
+           "total": 3.0,
+           "parciales": {
+            "2461679": [
+             {
+              "scores": {
+               "789990": 3.0
+              },
+              "total": 3.0,
+              "modified_total": 3.0,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
+           }
+          }
+         ]
+        },
         {
          "ronda": "Round 1",
          "orden_ronda": 0,
@@ -9423,6 +9226,76 @@
        ]
       },
       {
+       "prueba": "50-54 - Men 50m Manikin Carry",
+       "estado": "drawn",
+       "series": [
+        {
+         "ronda": "Final",
+         "orden_ronda": 0,
+         "serie": 5,
+         "hora": "2026-12-05T21:20:33Z",
+         "fin": "2026-12-05T21:20:41Z",
+         "formato": "timing",
+         "calles": true,
+         "equipos": null,
+         "participantes": 8,
+         "ganador": {
+          "nombre": "Adam Pine",
+          "equipo": "AUS - Team Veteran Australia",
+          "total": 34.51
+         },
+         "espanoles": [
+          {
+           "nombre": "Marcello Tonelli",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Club Natacion Metropole",
+           "calle": 4,
+           "dorsal": null,
+           "puesto": 3,
+           "total": 34.56,
+           "parciales": {
+            "1226257": [
+             {
+              "scores": {
+               "844302": 34.56
+              },
+              "total": 34.56,
+              "modified_total": 34.56,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
+           }
+          },
+          {
+           "nombre": "CHRISTOPHE ATTRAIT",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Loredo Surf Life Saving Club",
+           "calle": 5,
+           "dorsal": null,
+           "puesto": 2,
+           "total": 34.55,
+           "parciales": {
+            "2229656": [
+             {
+              "scores": {
+               "844302": 34.55
+              },
+              "total": 34.55,
+              "modified_total": 34.55,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
        "prueba": "50-54 - Women 100m Manikin Carry with Fins",
        "estado": "drawn",
        "series": [
@@ -9511,6 +9384,30 @@
              }
             ]
            }
+          },
+          {
+           "nombre": "CHRISTOPHE ATTRAIT",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Loredo Surf Life Saving Club",
+           "calle": 5,
+           "dorsal": null,
+           "puesto": 6,
+           "total": 0.0,
+           "parciales": {
+            "2229656": [
+             {
+              "scores": null,
+              "total": null,
+              "modified_total": null,
+              "modifier": {
+               "id": 748975,
+               "type": "Modifiers::DNS",
+               "notes": null
+              }
+             }
+            ]
+           }
           }
          ]
         }
@@ -9583,6 +9480,29 @@
           "total": 59.83
          },
          "espanoles": [
+          {
+           "nombre": "CHRISTOPHE ATTRAIT",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Loredo Surf Life Saving Club",
+           "calle": 3,
+           "dorsal": null,
+           "puesto": 1,
+           "total": 59.83,
+           "parciales": {
+            "2229656": [
+             {
+              "scores": {
+               "844302": 59.83
+              },
+              "total": 59.83,
+              "modified_total": 59.83,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
+           }
+          },
           {
            "nombre": "JUAN MARTINEZ MARTOS",
            "relevo": false,
@@ -11287,6 +11207,29 @@
          },
          "espanoles": [
           {
+           "nombre": "CHRISTOPHE ATTRAIT",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Loredo Surf Life Saving Club",
+           "calle": 2,
+           "dorsal": null,
+           "puesto": 3,
+           "total": 63.59,
+           "parciales": {
+            "2229656": [
+             {
+              "scores": {
+               "789990": 63.59
+              },
+              "total": 63.59,
+              "modified_total": 63.59,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
+           }
+          },
+          {
            "nombre": "JUAN MARTINEZ MARTOS",
            "relevo": false,
            "miembros": [],
@@ -11303,6 +11246,29 @@
               },
               "total": 78.75,
               "modified_total": 78.75,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
+           }
+          },
+          {
+           "nombre": "Marcello Tonelli",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Club Natacion Metropole",
+           "calle": 6,
+           "dorsal": null,
+           "puesto": 2,
+           "total": 62.58,
+           "parciales": {
+            "1226257": [
+             {
+              "scores": {
+               "789990": 62.58
+              },
+              "total": 62.58,
+              "modified_total": 62.58,
               "modifier": null,
               "scoring_ride": true
              }
@@ -11461,6 +11427,143 @@
        ]
       },
       {
+       "prueba": "35-39 - Men Line Throw",
+       "estado": "drawn",
+       "series": [
+        {
+         "ronda": "Final",
+         "orden_ronda": 0,
+         "serie": 0,
+         "hora": "2026-11-30T16:32:31Z",
+         "fin": "2026-11-30T16:33:57Z",
+         "formato": "timing",
+         "calles": true,
+         "equipos": true,
+         "participantes": 8,
+         "ganador": {
+          "nombre": "RSA - Summerstrand  Surf Lifesaving Club Team A - 35-39 - Men Line Throw",
+          "equipo": "RSA - Summerstrand  Surf Lifesaving Club",
+          "total": 18.46
+         },
+         "espanoles": [
+          {
+           "nombre": "ESP - ACN MARISMA Team A - 35-39 - Men Line Throw",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - ACN MARISMA",
+           "calle": 4,
+           "dorsal": null,
+           "puesto": 2,
+           "total": 39.02,
+           "parciales": {
+            "2264320": [
+             {
+              "scores": {
+               "796962": 39.02
+              },
+              "total": 39.02,
+              "modified_total": 39.02,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "prueba": "40-44 - Women Line Throw",
+       "estado": "drawn",
+       "series": [
+        {
+         "ronda": "Final",
+         "orden_ronda": 0,
+         "serie": 0,
+         "hora": "2026-11-30T16:27:50Z",
+         "fin": "2026-11-30T16:28:09Z",
+         "formato": "timing",
+         "calles": true,
+         "equipos": true,
+         "participantes": 2,
+         "ganador": {
+          "nombre": "GER - Stadtlohn Team A - 40-44 - Women Line Throw",
+          "equipo": "GER - Stadtlohn",
+          "total": 0.0
+         },
+         "espanoles": [
+          {
+           "nombre": "ESP - CDE Pácífico Salvamento Team A - 40-44 - Women Line Throw",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - CDE Pácífico Salvamento",
+           "calle": 4,
+           "dorsal": null,
+           "puesto": 2,
+           "total": 0.0,
+           "parciales": {
+            "2219097": [
+             {
+              "scores": null,
+              "total": null,
+              "modified_total": null,
+              "modifier": {
+               "id": 749229,
+               "type": "Modifiers::DNS",
+               "notes": null
+              }
+             }
+            ]
+           }
+          }
+         ]
+        },
+        {
+         "ronda": "Final",
+         "orden_ronda": 0,
+         "serie": 1,
+         "hora": "2026-11-30T16:28:19Z",
+         "fin": "2026-11-30T16:29:57Z",
+         "formato": "timing",
+         "calles": true,
+         "equipos": true,
+         "participantes": 8,
+         "ganador": {
+          "nombre": "RSA - Fish Hoek Surf Lifesaving Club Team A - 40-44 - Women Line Throw",
+          "equipo": "RSA - Fish Hoek Surf Lifesaving Club",
+          "total": 18.51
+         },
+         "espanoles": [
+          {
+           "nombre": "ESP - ACN MARISMA Team A - 40-44 - Women Line Throw",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - ACN MARISMA",
+           "calle": 1,
+           "dorsal": null,
+           "puesto": 4,
+           "total": 0.0,
+           "parciales": {
+            "2264319": [
+             {
+              "scores": null,
+              "total": null,
+              "modified_total": null,
+              "modifier": {
+               "id": 749231,
+               "type": "Modifiers::DNF",
+               "notes": null
+              }
+             }
+            ]
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
        "prueba": "45-49 - Women Line Throw",
        "estado": "drawn",
        "series": [
@@ -11562,6 +11665,47 @@
         {
          "ronda": "Final",
          "orden_ronda": 0,
+         "serie": 1,
+         "hora": "2026-11-30T15:09:46Z",
+         "fin": "2026-11-30T15:11:57Z",
+         "formato": "timing",
+         "calles": true,
+         "equipos": true,
+         "participantes": 8,
+         "ganador": {
+          "nombre": "RSA - Umhlanga Rocks  Surf Lifesaving Club Team A - 45-49 - Men Line Throw",
+          "equipo": "RSA - Umhlanga Rocks  Surf Lifesaving Club",
+          "total": 16.3
+         },
+         "espanoles": [
+          {
+           "nombre": "ESP - ACN MARISMA Team A - 45-49 - Men Line Throw",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - ACN MARISMA",
+           "calle": 1,
+           "dorsal": null,
+           "puesto": 3,
+           "total": 18.98,
+           "parciales": {
+            "2264321": [
+             {
+              "scores": {
+               "796962": 18.98
+              },
+              "total": 18.98,
+              "modified_total": 18.98,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
+           }
+          }
+         ]
+        },
+        {
+         "ronda": "Final",
+         "orden_ronda": 0,
          "serie": 2,
          "hora": "2026-11-30T15:13:18Z",
          "fin": "2026-11-30T15:16:09Z",
@@ -11597,6 +11741,54 @@
               "modified_total": 34.91,
               "modifier": null,
               "scoring_ride": true
+             }
+            ]
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "prueba": "50-54 - Women Line Throw",
+       "estado": "drawn",
+       "series": [
+        {
+         "ronda": "Final",
+         "orden_ronda": 0,
+         "serie": 1,
+         "hora": "2026-11-30T16:14:58Z",
+         "fin": "2026-11-30T16:16:09Z",
+         "formato": "timing",
+         "calles": true,
+         "equipos": true,
+         "participantes": 8,
+         "ganador": {
+          "nombre": "ARG - FASA Team A - 50-54 - Women Line Throw",
+          "equipo": "ARG - FASA",
+          "total": 21.04
+         },
+         "espanoles": [
+          {
+           "nombre": "ESP - CDE Pácífico Salvamento Team A - 50-54 - Women Line Throw",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - CDE Pácífico Salvamento",
+           "calle": 5,
+           "dorsal": null,
+           "puesto": 2,
+           "total": 0.0,
+           "parciales": {
+            "2262321": [
+             {
+              "scores": null,
+              "total": null,
+              "modified_total": null,
+              "modifier": {
+               "id": 749216,
+               "type": "Modifiers::DNF",
+               "notes": null
+              }
              }
             ]
            }
@@ -11645,6 +11837,32 @@
               },
               "total": 18.83,
               "modified_total": 18.83,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
+           }
+          },
+          {
+           "nombre": "ESP - Loredo Surf Life Saving Club Team A - 50-54 - Men Line Throw",
+           "relevo": false,
+           "miembros": [
+            "CHRISTOPHE ATTRAIT",
+            "JUAN MARTINEZ MARTOS"
+           ],
+           "equipo": "ESP - Loredo Surf Life Saving Club",
+           "calle": 3,
+           "dorsal": null,
+           "puesto": 6,
+           "total": 26.19,
+           "parciales": {
+            "1138213": [
+             {
+              "scores": {
+               "796962": 26.19
+              },
+              "total": 26.19,
+              "modified_total": 26.19,
               "modifier": null,
               "scoring_ride": true
              }
@@ -12525,6 +12743,671 @@
        "puntos": 52.0
       }
      ]
+    },
+    {
+     "id": "591071",
+     "nombre": "Youth Interclub Pool",
+     "fecha": "2026-12-07T06:00:00Z",
+     "estado": "on",
+     "url": "https://liveheats.com/events/591071",
+     "pruebas": [
+      {
+       "prueba": "Youth - Men 200m Obstacle Swim",
+       "estado": "drawn",
+       "series": [
+        {
+         "ronda": "Quarterfinal",
+         "orden_ronda": 0,
+         "serie": 6,
+         "hora": null,
+         "fin": null,
+         "formato": "timing",
+         "calles": true,
+         "equipos": null,
+         "participantes": 8,
+         "ganador": {
+          "nombre": "Mika Kuhlmann",
+          "equipo": "GER - Nieder-Olm/Woerrstadt",
+          "total": 0.0
+         },
+         "espanoles": [
+          {
+           "nombre": "HANNIBAL GARCIA PLAZA",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Alcarreno De Salvamento",
+           "calle": 6,
+           "dorsal": null,
+           "puesto": 1,
+           "total": 0.0,
+           "parciales": {
+            "2262240": []
+           }
+          }
+         ]
+        },
+        {
+         "ronda": "Quarterfinal",
+         "orden_ronda": 0,
+         "serie": 8,
+         "hora": null,
+         "fin": null,
+         "formato": "timing",
+         "calles": true,
+         "equipos": null,
+         "participantes": 8,
+         "ganador": {
+          "nombre": "Anton Kirsch",
+          "equipo": "GER - Rheda-Wiedenbrueck",
+          "total": 0.0
+         },
+         "espanoles": [
+          {
+           "nombre": "PABLO TORRES MARTIN",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Alcarreno De Salvamento",
+           "calle": 5,
+           "dorsal": null,
+           "puesto": 1,
+           "total": 0.0,
+           "parciales": {
+            "2262238": []
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "prueba": "Youth - Men 50m Manikin Carry",
+       "estado": "drawn",
+       "series": [
+        {
+         "ronda": "Quarterfinal",
+         "orden_ronda": 0,
+         "serie": 6,
+         "hora": null,
+         "fin": null,
+         "formato": "timing",
+         "calles": true,
+         "equipos": null,
+         "participantes": 8,
+         "ganador": {
+          "nombre": "HANNIBAL GARCIA PLAZA",
+          "equipo": "ESP - Alcarreno De Salvamento",
+          "total": 0.0
+         },
+         "espanoles": [
+          {
+           "nombre": "HANNIBAL GARCIA PLAZA",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Alcarreno De Salvamento",
+           "calle": 1,
+           "dorsal": null,
+           "puesto": 1,
+           "total": 0.0,
+           "parciales": {
+            "2262240": []
+           }
+          }
+         ]
+        },
+        {
+         "ronda": "Quarterfinal",
+         "orden_ronda": 0,
+         "serie": 10,
+         "hora": null,
+         "fin": null,
+         "formato": "timing",
+         "calles": true,
+         "equipos": null,
+         "participantes": 8,
+         "ganador": {
+          "nombre": "ALEJANDRO DOÑORO GONZALEZ",
+          "equipo": "ESP - Alcarreno De Salvamento",
+          "total": 0.0
+         },
+         "espanoles": [
+          {
+           "nombre": "ALEJANDRO DOÑORO GONZALEZ",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Alcarreno De Salvamento",
+           "calle": 1,
+           "dorsal": null,
+           "puesto": 1,
+           "total": 0.0,
+           "parciales": {
+            "2262241": []
+           }
+          },
+          {
+           "nombre": "PABLO TORRES MARTIN",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Alcarreno De Salvamento",
+           "calle": 3,
+           "dorsal": null,
+           "puesto": 1,
+           "total": 0.0,
+           "parciales": {
+            "2262238": []
+           }
+          }
+         ]
+        },
+        {
+         "ronda": "Quarterfinal",
+         "orden_ronda": 0,
+         "serie": 12,
+         "hora": null,
+         "fin": null,
+         "formato": "timing",
+         "calles": true,
+         "equipos": null,
+         "participantes": 8,
+         "ganador": {
+          "nombre": "Hannes Niestroj",
+          "equipo": "GER - Halle-Saalkreis",
+          "total": 0.0
+         },
+         "espanoles": [
+          {
+           "nombre": "ALEJANDRO POLO DEL PINO",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Alcarreno De Salvamento",
+           "calle": 6,
+           "dorsal": null,
+           "puesto": 1,
+           "total": 0.0,
+           "parciales": {
+            "2262239": []
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "prueba": "Youth - Men 100m Manikin Carry with Fins",
+       "estado": "drawn",
+       "series": [
+        {
+         "ronda": "Quarterfinal",
+         "orden_ronda": 0,
+         "serie": 6,
+         "hora": null,
+         "fin": null,
+         "formato": "timing",
+         "calles": true,
+         "equipos": null,
+         "participantes": 8,
+         "ganador": {
+          "nombre": "Leon Dupper",
+          "equipo": "RSA - Summerstrand  Surf Lifesaving Club",
+          "total": 0.0
+         },
+         "espanoles": [
+          {
+           "nombre": "HANNIBAL GARCIA PLAZA",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Alcarreno De Salvamento",
+           "calle": 2,
+           "dorsal": null,
+           "puesto": 1,
+           "total": 0.0,
+           "parciales": {
+            "2262240": []
+           }
+          }
+         ]
+        },
+        {
+         "ronda": "Quarterfinal",
+         "orden_ronda": 0,
+         "serie": 8,
+         "hora": null,
+         "fin": null,
+         "formato": "timing",
+         "calles": true,
+         "equipos": null,
+         "participantes": 8,
+         "ganador": {
+          "nombre": "Ole Koenigs",
+          "equipo": "GER - Langenberg",
+          "total": 0.0
+         },
+         "espanoles": [
+          {
+           "nombre": "ALEJANDRO POLO DEL PINO",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Alcarreno De Salvamento",
+           "calle": 3,
+           "dorsal": null,
+           "puesto": 1,
+           "total": 0.0,
+           "parciales": {
+            "2262239": []
+           }
+          },
+          {
+           "nombre": "ALEJANDRO DOÑORO GONZALEZ",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Alcarreno De Salvamento",
+           "calle": 4,
+           "dorsal": null,
+           "puesto": 1,
+           "total": 0.0,
+           "parciales": {
+            "2262241": []
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "prueba": "Youth - Men 100m Manikin Tow with Fins",
+       "estado": "drawn",
+       "series": [
+        {
+         "ronda": "Quarterfinal",
+         "orden_ronda": 0,
+         "serie": 8,
+         "hora": null,
+         "fin": null,
+         "formato": "timing",
+         "calles": true,
+         "equipos": null,
+         "participantes": 8,
+         "ganador": {
+          "nombre": "Eric Germeshausen",
+          "equipo": "GER - Oder-Spree",
+          "total": 0.0
+         },
+         "espanoles": [
+          {
+           "nombre": "HANNIBAL GARCIA PLAZA",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Alcarreno De Salvamento",
+           "calle": 2,
+           "dorsal": null,
+           "puesto": 1,
+           "total": 0.0,
+           "parciales": {
+            "2262240": []
+           }
+          }
+         ]
+        },
+        {
+         "ronda": "Quarterfinal",
+         "orden_ronda": 0,
+         "serie": 11,
+         "hora": null,
+         "fin": null,
+         "formato": "timing",
+         "calles": true,
+         "equipos": null,
+         "participantes": 8,
+         "ganador": {
+          "nombre": "Jack Allott",
+          "equipo": "RSA - Clifton  Surf Lifesaving Club",
+          "total": 0.0
+         },
+         "espanoles": [
+          {
+           "nombre": "ALEJANDRO DOÑORO GONZALEZ",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Alcarreno De Salvamento",
+           "calle": 4,
+           "dorsal": null,
+           "puesto": 1,
+           "total": 0.0,
+           "parciales": {
+            "2262241": []
+           }
+          },
+          {
+           "nombre": "ALEJANDRO POLO DEL PINO",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Alcarreno De Salvamento",
+           "calle": 6,
+           "dorsal": null,
+           "puesto": 1,
+           "total": 0.0,
+           "parciales": {
+            "2262239": []
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "prueba": "Youth - Men 200m Super Lifesaver",
+       "estado": "drawn",
+       "series": [
+        {
+         "ronda": "Quarterfinal",
+         "orden_ronda": 0,
+         "serie": 7,
+         "hora": null,
+         "fin": null,
+         "formato": "timing",
+         "calles": true,
+         "equipos": null,
+         "participantes": 8,
+         "ganador": {
+          "nombre": "Caleb Jansen",
+          "equipo": "RSA - Big Bay Surf Lifesaving Club",
+          "total": 0.0
+         },
+         "espanoles": [
+          {
+           "nombre": "HANNIBAL GARCIA PLAZA",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Alcarreno De Salvamento",
+           "calle": 7,
+           "dorsal": null,
+           "puesto": 1,
+           "total": 0.0,
+           "parciales": {
+            "2262240": []
+           }
+          }
+         ]
+        },
+        {
+         "ronda": "Quarterfinal",
+         "orden_ronda": 0,
+         "serie": 8,
+         "hora": null,
+         "fin": null,
+         "formato": "timing",
+         "calles": true,
+         "equipos": null,
+         "participantes": 8,
+         "ganador": {
+          "nombre": "Lucca Basson",
+          "equipo": "RSA - Clifton  Surf Lifesaving Club",
+          "total": 0.0
+         },
+         "espanoles": [
+          {
+           "nombre": "ALEJANDRO POLO DEL PINO",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Alcarreno De Salvamento",
+           "calle": 5,
+           "dorsal": null,
+           "puesto": 1,
+           "total": 0.0,
+           "parciales": {
+            "2262239": []
+           }
+          }
+         ]
+        },
+        {
+         "ronda": "Quarterfinal",
+         "orden_ronda": 0,
+         "serie": 9,
+         "hora": null,
+         "fin": null,
+         "formato": "timing",
+         "calles": true,
+         "equipos": null,
+         "participantes": 8,
+         "ganador": {
+          "nombre": "Ole Brinkmann",
+          "equipo": "GER - Guetersloh",
+          "total": 0.0
+         },
+         "espanoles": [
+          {
+           "nombre": "PABLO TORRES MARTIN",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Alcarreno De Salvamento",
+           "calle": 4,
+           "dorsal": null,
+           "puesto": 1,
+           "total": 0.0,
+           "parciales": {
+            "2262238": []
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "prueba": "Youth - Men Line Throw",
+       "estado": "drawn",
+       "series": [
+        {
+         "ronda": "Quarterfinal",
+         "orden_ronda": 0,
+         "serie": 1,
+         "hora": null,
+         "fin": null,
+         "formato": "timing",
+         "calles": true,
+         "equipos": true,
+         "participantes": 8,
+         "ganador": {
+          "nombre": "GER - Oder-Spree Team A - Youth - Men Line Throw",
+          "equipo": "GER - Oder-Spree",
+          "total": 0.0
+         },
+         "espanoles": [
+          {
+           "nombre": "ESP - Alcarreno De Salvamento Team A - Youth - Men Line Throw",
+           "relevo": false,
+           "miembros": [
+            "ALEJANDRO POLO DEL PINO",
+            "PABLO TORRES MARTIN"
+           ],
+           "equipo": "ESP - Alcarreno De Salvamento",
+           "calle": 6,
+           "dorsal": null,
+           "puesto": 1,
+           "total": 0.0,
+           "parciales": {
+            "2263389": []
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "prueba": "Youth - SERC",
+       "estado": "drawn",
+       "series": [
+        {
+         "ronda": "Final",
+         "orden_ronda": 0,
+         "serie": 0,
+         "hora": "2026-12-07T10:08:02Z",
+         "fin": null,
+         "formato": null,
+         "calles": false,
+         "equipos": true,
+         "participantes": 24,
+         "ganador": {
+          "nombre": "GBR - Retford & District Lifesaving Club Team A - Youth - SERC",
+          "equipo": "GBR - Retford & District Lifesaving Club",
+          "total": 304.2
+         },
+         "espanoles": [
+          {
+           "nombre": "ESP - Alcarreno De Salvamento Team A - Youth - SERC",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Alcarreno De Salvamento",
+           "calle": 13,
+           "dorsal": null,
+           "puesto": 22,
+           "total": 0.0,
+           "parciales": {
+            "2263390": [
+             {
+              "scores": null,
+              "total": null,
+              "modified_total": null,
+              "modifier": {
+               "id": 756138,
+               "type": "Modifiers::DNS",
+               "notes": null
+              }
+             }
+            ]
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "prueba": "Youth - Men 4x50m Obstacle Relay",
+       "estado": "drawn",
+       "series": [
+        {
+         "ronda": "Quarterfinal",
+         "orden_ronda": 0,
+         "serie": 1,
+         "hora": null,
+         "fin": null,
+         "formato": "timing",
+         "calles": true,
+         "equipos": true,
+         "participantes": 7,
+         "ganador": {
+          "nombre": "RSA - Kings Beach  Surf Lifesaving Club Team A - Youth - Men 4x50m Obstacle Relay",
+          "equipo": "RSA - Kings Beach  Surf Lifesaving Club",
+          "total": 0.0
+         },
+         "espanoles": [
+          {
+           "nombre": "ESP - Alcarreno De Salvamento Team A - Youth - Men 4x50m Obstacle Relay",
+           "relevo": false,
+           "miembros": [
+            "ALEJANDRO DOÑORO GONZALEZ",
+            "ALEJANDRO POLO DEL PINO",
+            "HANNIBAL GARCIA PLAZA",
+            "PABLO TORRES MARTIN"
+           ],
+           "equipo": "ESP - Alcarreno De Salvamento",
+           "calle": 4,
+           "dorsal": null,
+           "puesto": 1,
+           "total": 0.0,
+           "parciales": {
+            "2263391": []
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "prueba": "Youth - Men 4x25m Manikin Relay",
+       "estado": "drawn",
+       "series": [
+        {
+         "ronda": "Quarterfinal",
+         "orden_ronda": 0,
+         "serie": 2,
+         "hora": null,
+         "fin": null,
+         "formato": "timing",
+         "calles": true,
+         "equipos": true,
+         "participantes": 7,
+         "ganador": {
+          "nombre": "RSA - Kings Beach  Surf Lifesaving Club Team A - Youth - Men 4x25m Manikin Relay",
+          "equipo": "RSA - Kings Beach  Surf Lifesaving Club",
+          "total": 0.0
+         },
+         "espanoles": [
+          {
+           "nombre": "ESP - Alcarreno De Salvamento Team A - Youth - Men 4x25m Manikin Relay",
+           "relevo": false,
+           "miembros": [
+            "PABLO TORRES MARTIN",
+            "HANNIBAL GARCIA PLAZA",
+            "ALEJANDRO DOÑORO GONZALEZ",
+            "ALEJANDRO POLO DEL PINO"
+           ],
+           "equipo": "ESP - Alcarreno De Salvamento",
+           "calle": 4,
+           "dorsal": null,
+           "puesto": 1,
+           "total": 0.0,
+           "parciales": {
+            "2263392": []
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "prueba": "Youth - Men 4x50m Medley Relay",
+       "estado": "drawn",
+       "series": [
+        {
+         "ronda": "Quarterfinal",
+         "orden_ronda": 0,
+         "serie": 1,
+         "hora": null,
+         "fin": null,
+         "formato": "timing",
+         "calles": true,
+         "equipos": true,
+         "participantes": 6,
+         "ganador": {
+          "nombre": "GER - Harsewinkel Team A - Youth - Men 4x50m Medley Relay",
+          "equipo": "GER - Harsewinkel",
+          "total": 0.0
+         },
+         "espanoles": [
+          {
+           "nombre": "ESP - Alcarreno De Salvamento Team A - Youth - Men 4x50m Medley Relay",
+           "relevo": false,
+           "miembros": [
+            "ALEJANDRO DOÑORO GONZALEZ",
+            "ALEJANDRO POLO DEL PINO",
+            "HANNIBAL GARCIA PLAZA",
+            "PABLO TORRES MARTIN"
+           ],
+           "equipo": "ESP - Alcarreno De Salvamento",
+           "calle": 4,
+           "dorsal": null,
+           "puesto": 1,
+           "total": 0.0,
+           "parciales": {
+            "2263397": []
+           }
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "paises": []
     },
     {
      "id": "591072",
@@ -22891,5 +23774,5 @@
    ]
   }
  },
- "actualizado": "2026-12-07T10:02:00+00:00"
+ "actualizado": "2026-12-07T10:16:30+00:00"
 }
