@@ -41746,7 +41746,7 @@
      "id": "591067",
      "nombre": "Open Interclub Pool",
      "fecha": "2026-12-07T06:00:00Z",
-     "estado": "on",
+     "estado": "published",
      "url": "https://liveheats.com/events/591067",
      "pruebas": [
       {
@@ -41763,7 +41763,7 @@
          "formato": "timing",
          "calles": true,
          "equipos": null,
-         "participantes": 7,
+         "participantes": 6,
          "ganador": {
           "nombre": "Nicki Langner",
           "equipo": "GER - Langenberg",
@@ -41791,15 +41791,6 @@
            "p": 1,
            "t": 0.0,
            "c": 1,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Tanya Pieterse",
-           "e": "RSA - Harties Reflections Lifesaving Club",
-           "p": 1,
-           "t": 0.0,
-           "c": 2,
            "esp": false,
            "eq": false
           },
@@ -68229,5 +68220,5 @@
    ]
   }
  },
- "actualizado": "2026-12-07T13:02:14+00:00"
+ "actualizado": "2026-12-07T13:16:36+00:00"
 }
