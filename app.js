@@ -1604,13 +1604,23 @@ document.addEventListener('click', e => {
 // (data/version.json pesa unos bytes) y, si hay cambios, recarga sin perder la página ni el sitio.
 (() => {
   try{ const y = sessionStorage.getItem('scrollTras'); if(y){ sessionStorage.removeItem('scrollTras'); setTimeout(()=>scrollTo(0,+y), 50); } }catch(e){}
-  const hayHoy = () => D.competiciones.some(esHoy) || (D.calendario||[]).some(e => { const t = ymd(ahora()); return e.inicio<=t && e.fin>=t && (!e.ambito || e.ambito==='autonomico'); });
+  const hayHoy = () => D.competiciones.some(esHoy) || (D.calendario||[]).some(e => { const t = ymd(ahora()); return e.inicio<=t && e.fin>=t && (!e.ambito || e.ambito==='autonomico' || e.lh || e.videos); });
   const mirar = async () => {
     if(document.hidden || !hayHoy() || !window.DATA_V) return;
     try{
       const r = await fetch('data/version.json', {cache:'no-store'}); if(!r.ok) return;
       const {v} = await r.json();
-      if(v && v !== window.DATA_V){ try{ sessionStorage.setItem('scrollTras', String(scrollY)); }catch(e){} location.reload(); }
+      if(v && v !== window.DATA_V){
+        // Si hay un vídeo en la pantalla, no se recarga de golpe (cortaría la emisión): se avisa y decide quien mira.
+        if(document.querySelector('.vidwrap iframe')){
+          if(!$('#hayNuevo')){ const b = document.createElement('button'); b.id = 'hayNuevo'; b.className = 'haynuevo';
+            b.textContent = 'Hay resultados nuevos · Actualizar';
+            b.onclick = () => { try{ sessionStorage.setItem('scrollTras', String(scrollY)); }catch(e){} location.reload(); };
+            document.body.appendChild(b); }
+          return;
+        }
+        try{ sessionStorage.setItem('scrollTras', String(scrollY)); }catch(e){} location.reload();
+      }
     }catch(e){}
   };
   setInterval(() => { pintarAviso(); mirar(); }, 120000);
