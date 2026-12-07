@@ -41746,7 +41746,7 @@
      "id": "591067",
      "nombre": "Open Interclub Pool",
      "fecha": "2026-12-07T06:00:00Z",
-     "estado": "published",
+     "estado": "drawn",
      "url": "https://liveheats.com/events/591067",
      "pruebas": [
       {
@@ -41763,7 +41763,7 @@
          "formato": "timing",
          "calles": true,
          "equipos": null,
-         "participantes": 6,
+         "participantes": 7,
          "ganador": {
           "nombre": "Nicki Langner",
           "equipo": "GER - Langenberg",
@@ -41810,6 +41810,15 @@
            "t": 0.0,
            "c": 4,
            "esp": true,
+           "eq": false
+          },
+          {
+           "n": "Jessie Allott",
+           "e": "RSA - Macassar  Surf Lifesaving Club",
+           "p": 1,
+           "t": 0.0,
+           "c": 5,
+           "esp": false,
            "eq": false
           },
           {
@@ -42485,7 +42494,7 @@
          "formato": "timing",
          "calles": true,
          "equipos": null,
-         "participantes": 7,
+         "participantes": 8,
          "ganador": {
           "nombre": "Myrthe Bakker",
           "equipo": "NED - Dordrecht Reddingsbrigade",
@@ -42531,6 +42540,15 @@
            "p": 1,
            "t": 0.0,
            "c": 3,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Jessie Allott",
+           "e": "RSA - Macassar  Surf Lifesaving Club",
+           "p": 1,
+           "t": 0.0,
+           "c": 4,
            "esp": false,
            "eq": false
           },
@@ -68220,5 +68238,5 @@
    ]
   }
  },
- "actualizado": "2026-12-07T13:16:36+00:00"
+ "actualizado": "2026-12-07T13:31:53+00:00"
 }
