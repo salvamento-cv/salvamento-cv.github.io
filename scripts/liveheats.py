@@ -136,7 +136,8 @@ def fila(c):
     r = c.get("result") or {}
     atleta = (c.get("athlete") or {}).get("name")
     miembros = [(m.get("athlete") or {}).get("name") for m in sorted(c.get("teamMembers") or [], key=lambda m: m.get("order") or 0)]
-    return {"nombre": atleta or c.get("teamName") or "", "relevo": not atleta, "miembros": [m for m in miembros if m],
+    equipo_ = not atleta or " Team " in atleta          # Liveheats nombra los equipos "ESP - Spain Team A - ..."
+    return {"nombre": atleta or c.get("teamName") or "", "relevo": equipo_, "miembros": [m for m in miembros if m],
             "equipo": c.get("teamName"), "calle": c.get("position"), "dorsal": c.get("bib"),
             "puesto": r.get("place"), "total": r.get("total"), "parciales": r.get("rides")}
 

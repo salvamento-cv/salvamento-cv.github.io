@@ -396,6 +396,8 @@ const lhSinCodigo = n => (n||'').replace(/^[A-Z]{3}\s*-\s*/, '').trim();
 const lhPais = n => LH_PAISES[lhSinCodigo(n).toLowerCase()] || lhSinCodigo(n) || '';
 // Pruebas aún no nadadas: Liveheats pone puesto 1 y total 0 a todos, así que lo que cuenta es que haya total.
 const lhHecho = f => f.total > 0;
+// En el interclubes cada uno compite por su club: se pone al lado del nombre.
+const lhClub = (f, ev) => /interclub/i.test(ev?.nombre||'') && f.equipo && !f.relevo ? lhMayus(lhSinCodigo(f.equipo)) : '';
 const lhMayus = n => n && n === n.toUpperCase() ? n.toLowerCase().replace(/(^|[\s'-])(\p{L})/gu, (m,a,b)=>a+b.toUpperCase()) : n;
 function lhCategoria(t){
   const edad = /(\d{2}\s*-\s*\d{2}|\d{2}\+)/.exec(t);
@@ -423,7 +425,7 @@ function lhEvento(t){
 const lhEsTiempo = (t, formato) => /tim|elapsed|ms/i.test(formato||'') || t>1000;
 // En pruebas de playa por puestos no hay tiempo que enseñar: solo el puesto.
 const lhTiempo = (t, formato) => t==null || t===0 ? '' : lhEsTiempo(t, formato) ? fmt(t>1000 ? t/1000 : t) : '';
-const lhNombre = f => { const n = lhSinCodigo(f.nombre); return /^(spain|españa|espana|esp)\b/i.test(n) ? 'Equipo de España'+(/\s[A-D2-9]$/.test(n)?' '+n.slice(-1):'') : lhMayus(n); };
+const lhNombre = f => { const n = lhSinCodigo(f.nombre).split(' Team ')[0]; return /^(spain|españa|espana|esp)\b/i.test(n) ? 'Equipo de España'+(/\s[A-D2-9]$/.test(n)?' '+n.slice(-1):'') : lhMayus(n); };
 const lhHora = iso => { if(!iso) return ''; const d = new Date(iso); return isNaN(d) ? '' : d.toLocaleString('es-ES',{weekday:'short',day:'numeric',hour:'2-digit',minute:'2-digit',timeZone:'Europe/Madrid'}); };
 // Resumen del día en una frase por persona: "Mario Gineres 2.º en 100 m socorrista y 5.º en 200 m supersocorrista".
 // Por cada persona y prueba cuenta su última ronda nadada; si no es la final, se dice ("3.º en series de...").
@@ -476,7 +478,7 @@ function lhBloque(L){
     if(quedan.length && !se.hora) sinHora.push({se, pr, ev, quedan});
   }
   prox.sort((a,b)=>a.t-b.t);
-  const filaProx = (x, cuando) => `<div class="cell"><div class="main"><div class="t" style="white-space:normal">${esc(lhPrueba(x.pr.prueba))}</div><div class="s">${esc([lhRonda(x.se.ronda), x.se.serie!=null?'serie '+(x.se.serie+1):''].filter(Boolean).join(', '))}${varios?' · '+esc(lhEvento(x.ev.nombre)):''} · ${esc(x.quedan.map(lhNombre).join(', '))}</div></div><span class="r"><span class="delta">${cuando}</span></span></div>`;
+  const filaProx = (x, cuando) => `<div class="cell"><div class="main"><div class="t" style="white-space:normal">${esc(lhPrueba(x.pr.prueba))}</div><div class="s">${esc([lhRonda(x.se.ronda), x.se.serie!=null?'serie '+(x.se.serie+1):''].filter(Boolean).join(', '))}${varios?' · '+esc(lhEvento(x.ev.nombre)):''} · ${esc(x.quedan.map(f=>lhNombre(f)+(lhClub(f,x.ev)?` (${lhClub(f,x.ev)})`:'')).join(', '))}</div></div><span class="r"><span class="delta">${cuando}</span></span></div>`;
   if(prox.length || sinHora.length) h += `<h2 class="gtitle">Cuándo compite España</h2><div class="group">${prox.slice(0,10).map(x=>filaProx(x, esc(lhHora(x.se.hora)))).join('')}${sinHora.map(x=>filaProx(x,'Hora sin publicar')).join('')}</div>${sinHora.length?'<p class="hint">"Hora sin publicar": la organización ya ha hecho las series pero aún no ha dicho a qué hora. Saldrá aquí en cuanto la ponga.</p>':''}`;
   // Primero las selecciones y los clubes, los máster al final; dentro, lo más reciente primero. Sin españoles, no sale.
   const eventos = L.eventos.filter(ev => ev.pruebas.length || (Array.isArray(ev.paises) && ev.paises.some(p=>/^ESP\b|spain/i.test(p.pais||''))))
@@ -494,7 +496,7 @@ function lhBloque(L){
       for(const se of pr.series) for(const f of se.espanoles){
         const hecho = lhHecho(f);
         const donde = [lhRonda(se.ronda), se.serie!=null?`serie ${se.serie+1}`:'', se.calles&&f.calle!=null?`calle ${f.calle+1}`:''].filter(Boolean).join(', ');
-        h += `<div class="cell"><div class="main"><div class="t">${esc(lhNombre(f))}</div>${f.miembros?.length?`<div class="s" style="white-space:normal">${esc(f.miembros.map(lhMayus).join(', '))}</div>`:''}<div class="s">${esc(donde)}${!hecho&&se.hora?' · '+esc(lhHora(se.hora)):''}${hecho&&se.ganador&&se.ganador.total>0&&f.puesto!==1?` · ganó ${esc(se.ganador.nombre && se.ganador.nombre!==se.ganador.equipo && !/\s-\s/.test(se.ganador.nombre) ? lhMayus(se.ganador.nombre)+(se.ganador.equipo?' ('+lhPais(se.ganador.equipo)+')':'') : lhPais((se.ganador.equipo||se.ganador.nombre||'').split(' Team ')[0]))}${lhTiempo(se.ganador.total,se.formato)?' en '+esc(lhTiempo(se.ganador.total,se.formato)):''}`:''}</div></div>
+        h += `<div class="cell"><div class="main"><div class="t">${esc(lhNombre(f))}${lhClub(f,ev)?`<span class="lhclub"> · ${esc(lhClub(f,ev))}</span>`:''}</div>${f.miembros?.length?`<div class="s" style="white-space:normal">${esc(f.miembros.map(lhMayus).join(', '))}</div>`:''}<div class="s">${esc(donde)}${!hecho&&se.hora?' · '+esc(lhHora(se.hora)):''}${hecho&&se.ganador&&se.ganador.total>0&&f.puesto!==1?` · ganó ${esc(se.ganador.nombre && se.ganador.nombre!==se.ganador.equipo && !/\s-\s/.test(se.ganador.nombre) ? lhMayus(se.ganador.nombre)+(se.ganador.equipo?' ('+lhPais(se.ganador.equipo)+')':'') : lhPais((se.ganador.equipo||se.ganador.nombre||'').split(' Team ')[0]))}${lhTiempo(se.ganador.total,se.formato)?' en '+esc(lhTiempo(se.ganador.total,se.formato)):''}`:''}</div></div>
           <span class="r" style="display:flex;flex-direction:column;align-items:flex-end;gap:2px">${hecho?(lhTiempo(f.total,se.formato)?`<span class="time">${esc(lhTiempo(f.total,se.formato))}</span><span class="delta">${f.puesto!=null?f.puesto+'º de '+se.participantes:''}</span>`:`<span class="time">${f.puesto!=null?f.puesto+'º':''}</span><span class="delta">de ${se.participantes}</span>`):'<span class="delta">Por nadar</span>'}</span></div>`;
       }
       h += `</div>`;

@@ -205,6 +205,7 @@ if lh_p.exists():
                     if se.get("ganador"): se["ganador"].pop("parciales", None)
                     for f in se["espanoles"]:
                         f.pop("parciales", None)   # no se usan en la app y pesan mucho
+                        if " Team " in (f["nombre"] or ""): f["relevo"] = True        # "ESP - Spain Team A - ...": es un equipo
                         if not f.get("relevo"): f["nombre"] = corto3(f["nombre"])   # el nombre de un club no se recorta
                         f["miembros"] = [corto3(m) for m in f.get("miembros") or []]
         e["lh"] = d
