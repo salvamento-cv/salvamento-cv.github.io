@@ -4579,7 +4579,7 @@
          "espanoles": [
           {
            "nombre": "ESP - CDE Pácífico Salvamento Team A - 30-34 - Women Board Rescue",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "María Marín",
             "Patricia Perez"
@@ -4629,7 +4629,7 @@
          "espanoles": [
           {
            "nombre": "ESP - CDE Pácífico Salvamento Team A - 30-34 - Men Board Rescue",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Mario Tamayo",
             "Jorge Serrano"
@@ -4673,7 +4673,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Loredo Surf Life Saving Club Team A - 30-34 - Men Board Rescue",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "MARCOS DIAZ PORTILLA",
             "PEDRO LUIS ALONSO IBAÑEZ"
@@ -4717,7 +4717,7 @@
          "espanoles": [
           {
            "nombre": "ESP - CDE Pacifico Salvamento Team A - 30-34 - Men Board Rescue",
-           "relevo": false,
+           "relevo": true,
            "miembros": [],
            "equipo": "ESP - CDE Pácífico Salvamento",
            "calle": 6,
@@ -4758,7 +4758,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Loredo Surf Life Saving Club Team A - 30-34 - Men Board Rescue",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "MARCOS DIAZ PORTILLA",
             "PEDRO LUIS ALONSO IBAÑEZ"
@@ -4808,7 +4808,7 @@
          "espanoles": [
           {
            "nombre": "ESP - ACN MARISMA Team A - 35-39 - Men Board Rescue",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "EDUARDO HERRERÍA LIAÑO",
             "JOSÉ LUIS SAN ROMAN"
@@ -4858,7 +4858,7 @@
          "espanoles": [
           {
            "nombre": "ESP - ACN MARISMA Team A - 40-44 - Women Board Rescue",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "ANA GARCIA SANTIAGO",
             "DIANA GONZALEZ SANTAEULALIA"
@@ -4884,7 +4884,7 @@
           },
           {
            "nombre": "ESP - CDE Pácífico Salvamento Team A - 40-44 - Women Board Rescue",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "carmen berlana",
             "Monica Magdalena"
@@ -4928,7 +4928,7 @@
          "espanoles": [
           {
            "nombre": "ESP - ACN MARISMA Team A - 40-44 - Women Board Rescue",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "ANA GARCIA SANTIAGO",
             "DIANA GONZALEZ SANTAEULALIA"
@@ -4954,7 +4954,7 @@
           },
           {
            "nombre": "ESP - CDE Pácífico Salvamento Team A - 40-44 - Women Board Rescue",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "carmen berlana",
             "Monica Magdalena"
@@ -5004,7 +5004,7 @@
          "espanoles": [
           {
            "nombre": "ESP - ACN MARISMA Team A - 45-49 - Men Board Rescue",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Juan Resines Gil",
             "BORJA AUTOMURO AMIEVA"
@@ -5030,7 +5030,7 @@
           },
           {
            "nombre": "ESP - Loredo Surf Life Saving Club Team A - 45-49 - Men Board Rescue",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "CHRISTOPHE ATTRAIT",
             "CESAR VAZQUEZ MONTERO"
@@ -5074,7 +5074,7 @@
          "espanoles": [
           {
            "nombre": "ESP - ACN MARISMA Team A - 45-49 - Men Board Rescue",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Juan Resines Gil",
             "BORJA AUTOMURO AMIEVA"
@@ -5118,7 +5118,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Loredo Surf Life Saving Club Team A - 45-49 - Men Board Rescue",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "CHRISTOPHE ATTRAIT",
             "CESAR VAZQUEZ MONTERO"
@@ -5168,7 +5168,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Loredo Surf Life Saving Club Team A - 50-54 - Men Board Rescue",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "ALBERTO PEREZ ARRIAGA",
             "JUAN MARTINEZ MARTOS"
@@ -5212,7 +5212,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Loredo Surf Life Saving Club Team A - 50-54 - Men Board Rescue",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "ALBERTO PEREZ ARRIAGA",
             "JUAN MARTINEZ MARTOS"
@@ -5303,7 +5303,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Loredo Surf Life Saving Club Team A - 55-59 - Men Board Rescue",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "JUAN JOSE ODRIOZOLA SANCHEZ",
             "LUIS ALFREDO MONTES DE NEIRA CASTAÑEDA"
@@ -5387,7 +5387,7 @@
          "espanoles": [
           {
            "nombre": "ESP - CDE Pácífico Salvamento Team A - 110-129 - Women Surf Teams Race",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Monica Magdalena",
             "Patricia Perez",
@@ -5460,7 +5460,7 @@
          "espanoles": [
           {
            "nombre": "ESP - CDE Pácífico Salvamento Team A - 110-129 - Women Surf Ski Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Patricia Perez",
             "Monica Magdalena",
@@ -5511,7 +5511,7 @@
          "espanoles": [
           {
            "nombre": "ESP - CDE Pácífico Salvamento Team A - 110-129 - Women Beach Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Patricia Perez",
             "María Marín",
@@ -5562,7 +5562,7 @@
          "espanoles": [
           {
            "nombre": "ESP - CDE Pácífico Salvamento Team A - 110-129 - Women Board Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Patricia Perez",
             "María Marín",
@@ -5613,7 +5613,7 @@
          "espanoles": [
           {
            "nombre": "ESP - CDE Pácífico Salvamento Team A - 110-129 - Women Oceanwoman Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "María Marín",
             "Patricia Perez",
@@ -5664,7 +5664,7 @@
          "espanoles": [
           {
            "nombre": "ESP - ACN MARISMA Team A - 130-149 - Women Surf Teams Race",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "ELENA GÜEMES VEGUILLAS",
             "ANA GARCIA SANTIAGO",
@@ -5737,7 +5737,7 @@
          "espanoles": [
           {
            "nombre": "ESP - CDE Pácífico Salvamento Team A - 130-149 - Men Surf Teams Race",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Andres Gordón",
             "Mario Tamayo",
@@ -5810,7 +5810,7 @@
          "espanoles": [
           {
            "nombre": "ESP - CDE Pácífico Salvamento Team A - 130-149 - Men Surf Ski Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Jorge Serrano",
             "Mario Tamayo",
@@ -5864,7 +5864,7 @@
          "espanoles": [
           {
            "nombre": "ESP - CDE Pácífico Salvamento Team A - 130-149 - Men Beach Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Jorge Serrano",
             "Luis Miguel González",
@@ -5909,7 +5909,7 @@
          "espanoles": [
           {
            "nombre": "ESP - CDE Pácífico Salvamento Team A - 130-149 - Men Beach Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Jorge Serrano",
             "Luis Miguel González",
@@ -5960,7 +5960,7 @@
          "espanoles": [
           {
            "nombre": "ESP - ACN MARISMA Team A - 130-149 - Women Board Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "ELENA GÜEMES VEGUILLAS",
             "ANA GARCIA SANTIAGO",
@@ -6011,7 +6011,7 @@
          "espanoles": [
           {
            "nombre": "ESP - CDE Pácífico Salvamento Team A - 130-149 - Men Board Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Jorge Serrano",
             "Mario Tamayo",
@@ -6062,7 +6062,7 @@
          "espanoles": [
           {
            "nombre": "ESP - CDE Pácífico Salvamento Team A - 130-149 - Men Oceanman Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Mario Tamayo",
             "Jorge Serrano",
@@ -6113,7 +6113,7 @@
          "espanoles": [
           {
            "nombre": "ESP - ACN MARISMA Team A - 150-169 - Men Surf Ski Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "JOSÉ LUIS SAN ROMAN",
             "BORJA AUTOMURO AMIEVA",
@@ -6164,7 +6164,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Loredo Surf Life Saving Club Team A - 150-169 - Men Beach Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "ALBERTO PEREZ ARRIAGA",
             "JUAN MARTINEZ MARTOS",
@@ -6209,7 +6209,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Loredo Surf Life Saving Club Team A - 150-169 - Men Beach Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "ALBERTO PEREZ ARRIAGA",
             "JUAN MARTINEZ MARTOS",
@@ -6261,7 +6261,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Loredo Surf Life Saving Club Team A - 150-169 - Men Board Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "LUIS ALFREDO MONTES DE NEIRA CASTAÑEDA",
             "CESAR VAZQUEZ MONTERO",
@@ -6288,7 +6288,7 @@
           },
           {
            "nombre": "ESP - ACN MARISMA Team A - 150-169 - Men Board Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "JOSÉ LUIS SAN ROMAN",
             "Juan Resines Gil",
@@ -6339,7 +6339,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Loredo Surf Life Saving Club Team A - 150-169 - Men Oceanman Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "LUIS ALFREDO MONTES DE NEIRA CASTAÑEDA",
             "JUAN MARTINEZ MARTOS",
@@ -6366,7 +6366,7 @@
           },
           {
            "nombre": "ESP - ACN MARISMA Team A - 150-169 - Men Oceanman Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "BORJA AUTOMURO AMIEVA",
             "Juan Resines Gil",
@@ -7269,7 +7269,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Alcarreno De Salvamento Team A - Open - Women Line Throw",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "VEGA DOMINGUEZ-BLANCO MARIN",
             "CARLOTA SECADAS MERINO"
@@ -7309,7 +7309,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Alcarreno De Salvamento Team A - Open - Men Line Throw",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "ENRIQUE PASTOR PAJARES",
             "MARIO PARADINAS GILABERTE"
@@ -11301,7 +11301,7 @@
          "espanoles": [
           {
            "nombre": "ESP - CDE Pácífico Salvamento Team A - 30-34 - Women Line Throw",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "María Marín",
             "Patricia Perez"
@@ -11351,7 +11351,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Loredo Surf Life Saving Club Team A - 30-34 - Men Line Throw",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "MARCOS DIAZ PORTILLA",
             "JOSE LUIS VEIGA GALLEGO"
@@ -11395,7 +11395,7 @@
          "espanoles": [
           {
            "nombre": "ESP - CDE Pácífico Salvamento Team A - 30-34 - Men Line Throw",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Mario Tamayo",
             "Jorge Serrano"
@@ -11448,7 +11448,7 @@
          "espanoles": [
           {
            "nombre": "ESP - ACN MARISMA Team A - 35-39 - Men Line Throw",
-           "relevo": false,
+           "relevo": true,
            "miembros": [],
            "equipo": "ESP - ACN MARISMA",
            "calle": 4,
@@ -11495,7 +11495,7 @@
          "espanoles": [
           {
            "nombre": "ESP - CDE Pácífico Salvamento Team A - 40-44 - Women Line Throw",
-           "relevo": false,
+           "relevo": true,
            "miembros": [],
            "equipo": "ESP - CDE Pácífico Salvamento",
            "calle": 4,
@@ -11537,7 +11537,7 @@
          "espanoles": [
           {
            "nombre": "ESP - ACN MARISMA Team A - 40-44 - Women Line Throw",
-           "relevo": false,
+           "relevo": true,
            "miembros": [],
            "equipo": "ESP - ACN MARISMA",
            "calle": 1,
@@ -11585,7 +11585,7 @@
          "espanoles": [
           {
            "nombre": "ESP - ACN MARISMA Team A - 45-49 - Women Line Throw",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "DIANA GONZALEZ SANTAEULALIA",
             "ELENA GÜEMES VEGUILLAS"
@@ -11630,7 +11630,7 @@
          "espanoles": [
           {
            "nombre": "ESP - CDE Pácífico Salvamento Team A - 45-49 - Women Line Throw",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Laura Rodríguez",
             "Monica Magdalena"
@@ -11680,7 +11680,7 @@
          "espanoles": [
           {
            "nombre": "ESP - ACN MARISMA Team A - 45-49 - Men Line Throw",
-           "relevo": false,
+           "relevo": true,
            "miembros": [],
            "equipo": "ESP - ACN MARISMA",
            "calle": 1,
@@ -11721,7 +11721,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Loredo Surf Life Saving Club Team A - 45-49 - Men Line Throw",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "PEDRO LUIS ALONSO IBAÑEZ",
             "CESAR VAZQUEZ MONTERO"
@@ -11771,7 +11771,7 @@
          "espanoles": [
           {
            "nombre": "ESP - CDE Pácífico Salvamento Team A - 50-54 - Women Line Throw",
-           "relevo": false,
+           "relevo": true,
            "miembros": [],
            "equipo": "ESP - CDE Pácífico Salvamento",
            "calle": 5,
@@ -11819,7 +11819,7 @@
          "espanoles": [
           {
            "nombre": "ESP - CDE Pácífico Salvamento Team A - 50-54 - Men Line Throw",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Luis Miguel González",
             "Andres Gordón"
@@ -11845,7 +11845,7 @@
           },
           {
            "nombre": "ESP - Loredo Surf Life Saving Club Team A - 50-54 - Men Line Throw",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "CHRISTOPHE ATTRAIT",
             "JUAN MARTINEZ MARTOS"
@@ -11895,7 +11895,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Loredo Surf Life Saving Club Team A - 55-59 - Men Line Throw",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "LUIS ALFREDO MONTES DE NEIRA CASTAÑEDA",
             "ALBERTO PEREZ ARRIAGA"
@@ -11945,7 +11945,7 @@
          "espanoles": [
           {
            "nombre": "ESP - ACN MARISMA Team A - 170-199 - Women 4x50m Medley Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "ELENA GÜEMES VEGUILLAS",
             "MACARENA ORTIZ DE DIEGO",
@@ -11992,7 +11992,7 @@
          "espanoles": [
           {
            "nombre": "ESP - CDE Pácífico Salvamento Team A - 170-199 - Women 4x50m Medley Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "María Marín",
             "Laura Rodríguez",
@@ -12044,7 +12044,7 @@
          "espanoles": [
           {
            "nombre": "ESP - ACN MARISMA Team A - 170-199 - Men 4x50m Medley Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "EDUARDO HERRERÍA LIAÑO",
             "JOSÉ LUIS SAN ROMAN",
@@ -12072,7 +12072,7 @@
           },
           {
            "nombre": "ESP - CDE Pácífico Salvamento Team A - 170-199 - Men 4x50m Medley Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Andres Gordón",
             "Luis Miguel González",
@@ -12118,7 +12118,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Loredo Surf Life Saving Club Team A - 170-199 - Men 4x50m Medley Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "PEDRO LUIS ALONSO IBAÑEZ",
             "JUAN MARTINEZ MARTOS",
@@ -12170,7 +12170,7 @@
          "espanoles": [
           {
            "nombre": "ESP - ACN MARISMA Team A - 170-199 - Women 4x25m Manikin Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "ELENA GÜEMES VEGUILLAS",
             "MACARENA ORTIZ DE DIEGO",
@@ -12216,7 +12216,7 @@
          "espanoles": [
           {
            "nombre": "ESP - CDE Pácífico Salvamento Team A - 170-199 - Women 4x25m Manikin Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Patricia Perez",
             "Laura Rodríguez",
@@ -12268,7 +12268,7 @@
          "espanoles": [
           {
            "nombre": "ESP - ACN MARISMA Team A - 170-199 - Men 4x25m Manikin Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "EDUARDO HERRERÍA LIAÑO",
             "JOSÉ LUIS SAN ROMAN",
@@ -12296,7 +12296,7 @@
           },
           {
            "nombre": "ESP - CDE Pácífico Salvamento Team A - 170-199 - Men 4x25m Manikin Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Jorge Serrano",
             "Luis Miguel González",
@@ -12348,7 +12348,7 @@
          "espanoles": [
           {
            "nombre": "ESP - ACN MARISMA Team A - 170-199 - Women 4x50m Obstacle Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "ELENA GÜEMES VEGUILLAS",
             "MACARENA ORTIZ DE DIEGO",
@@ -12394,7 +12394,7 @@
          "espanoles": [
           {
            "nombre": "ESP - CDE Pácífico Salvamento Team A - 170-199 - Women 4x50m Obstacle Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Patricia Perez",
             "María Marín",
@@ -12446,7 +12446,7 @@
          "espanoles": [
           {
            "nombre": "ESP - ACN MARISMA Team A - 170-199 - Men 4x50m Obstacle Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "EDUARDO HERRERÍA LIAÑO",
             "Juan Resines Gil",
@@ -12474,7 +12474,7 @@
           },
           {
            "nombre": "ESP - CDE Pácífico Salvamento Team A - 170-199 - Men 4x50m Obstacle Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Jorge Serrano",
             "Luis Miguel González",
@@ -12526,7 +12526,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Loredo Surf Life Saving Club Team A - 200-229 - Men 4x25m Manikin Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "JUAN JOSE ODRIOZOLA SANCHEZ",
             "JUAN MARTINEZ MARTOS",
@@ -12578,7 +12578,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Loredo Surf Life Saving Club Team B - 200-229 - Men 4x50m Obstacle Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "MARCOS DIAZ PORTILLA",
             "LUIS ALFREDO MONTES DE NEIRA CASTAÑEDA",
@@ -12624,7 +12624,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Loredo Surf Life Saving Club Team A - 200-229 - Men 4x50m Obstacle Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "JUAN JOSE ODRIOZOLA SANCHEZ",
             "JUAN MARTINEZ MARTOS",
@@ -12676,7 +12676,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Loredo Surf Life Saving Club Team A - 230+ - Men 4x50m Medley Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "JUAN JOSE ODRIOZOLA SANCHEZ",
             "JOSE LUIS VEIGA GALLEGO",
@@ -12748,7 +12748,7 @@
      "id": "591071",
      "nombre": "Youth Interclub Pool",
      "fecha": "2026-12-07T06:00:00Z",
-     "estado": "on",
+     "estado": "drawn",
      "url": "https://liveheats.com/events/591071",
      "pruebas": [
       {
@@ -13214,7 +13214,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Alcarreno De Salvamento Team A - Youth - Men Line Throw",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "ALEJANDRO POLO DEL PINO",
             "PABLO TORRES MARTIN"
@@ -13241,7 +13241,7 @@
          "orden_ronda": 0,
          "serie": 0,
          "hora": "2026-12-07T10:08:02Z",
-         "fin": null,
+         "fin": "2026-12-07T10:16:53Z",
          "formato": null,
          "calles": false,
          "equipos": true,
@@ -13254,7 +13254,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Alcarreno De Salvamento Team A - Youth - SERC",
-           "relevo": false,
+           "relevo": true,
            "miembros": [],
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 13,
@@ -13302,7 +13302,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Alcarreno De Salvamento Team A - Youth - Men 4x50m Obstacle Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "ALEJANDRO DOÑORO GONZALEZ",
             "ALEJANDRO POLO DEL PINO",
@@ -13344,7 +13344,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Alcarreno De Salvamento Team A - Youth - Men 4x25m Manikin Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "PABLO TORRES MARTIN",
             "HANNIBAL GARCIA PLAZA",
@@ -13386,7 +13386,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Alcarreno De Salvamento Team A - Youth - Men 4x50m Medley Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "ALEJANDRO DOÑORO GONZALEZ",
             "ALEJANDRO POLO DEL PINO",
@@ -15093,7 +15093,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Youth - Mixed Ocean Lifesaver Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Brais Pensado Albertí",
             "Yael Mantecon Ruiz Santaquiteria",
@@ -15146,7 +15146,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Youth - Women Board Rescue",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Sara Loxley Hinojosa",
             "Irene Garcia Vecina"
@@ -15190,7 +15190,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Youth - Women Board Rescue",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Sara Loxley Hinojosa",
             "Irene Garcia Vecina"
@@ -15240,7 +15240,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Youth - Men Board Rescue",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Brais Pensado Albertí",
             "Rodrigo del Amo Garcia"
@@ -15290,7 +15290,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Youth - Women Rescue Tube Rescue",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Lucia Blanco Pla",
             "Lidia Aboy Agrasan",
@@ -15336,7 +15336,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Youth - Women Rescue Tube Rescue",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Lucia Blanco Pla",
             "Lidia Aboy Agrasan",
@@ -15388,7 +15388,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Youth - Men Rescue Tube Rescue",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Brais Pensado Albertí",
             "Rodrigo del Amo Garcia",
@@ -15434,7 +15434,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Youth - Men Rescue Tube Rescue",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Brais Pensado Albertí",
             "Rodrigo del Amo Garcia",
@@ -15486,7 +15486,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Youth - Women Beach Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Yael Mantecon Ruiz Santaquiteria",
             "Lidia Aboy Agrasan",
@@ -15532,7 +15532,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Youth - Women Beach Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Yael Mantecon Ruiz Santaquiteria",
             "Lidia Aboy Agrasan",
@@ -15584,7 +15584,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Youth - Men Beach Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Diego Monge Macho",
             "Leo Alvarez Aceron",
@@ -15630,7 +15630,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Youth - Men Beach Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Diego Monge Macho",
             "Leo Alvarez Aceron",
@@ -15682,7 +15682,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Youth - Women Oceanwoman Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Irene Garcia Vecina",
             "Yael Mantecon Ruiz Santaquiteria",
@@ -15735,7 +15735,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Youth - Men Oceanman Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Brais Pensado Albertí",
             "Diego Monge Macho",
@@ -17424,7 +17424,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Open - Men Line Throw",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Carlos Coronado Tejeda",
             "Marco Plazuelo Jimenez"
@@ -17474,7 +17474,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Open - Women Line Throw",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Lola Caballero Fuset",
             "Núria Payola Anglada"
@@ -17518,7 +17518,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Open - Women Line Throw",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Lola Caballero Fuset",
             "Núria Payola Anglada"
@@ -17568,7 +17568,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Open - SERC",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Javier Hernández Souto",
             "Carlos Coronado Tejeda",
@@ -17620,7 +17620,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Open - Men 4x50m Medley Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Raúl Marek Szpunar Rosa",
             "Pablo Martínez Manzano",
@@ -17666,7 +17666,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Open - Men 4x50m Medley Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Raúl Marek Szpunar Rosa",
             "Pablo Martínez Manzano",
@@ -17718,7 +17718,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Open - Women 4x50m Medley Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Lola Caballero Fuset",
             "Miriam Martínez Manzano",
@@ -17764,7 +17764,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Open - Women 4x50m Medley Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Lola Caballero Fuset",
             "Miriam Martínez Manzano",
@@ -17816,7 +17816,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Open - Mixed 4x50m Lifesaver Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Carlos Coronado Tejeda",
             "Miriam Martínez Manzano",
@@ -17862,7 +17862,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Open - Mixed 4x50m Lifesaver Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Carlos Coronado Tejeda",
             "Miriam Martínez Manzano",
@@ -17914,7 +17914,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Open - Men 4x25m Manikin Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Pablo Martínez Manzano",
             "Carlos Coronado Tejeda",
@@ -17960,7 +17960,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Open - Men 4x25m Manikin Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Pablo Martínez Manzano",
             "Carlos Coronado Tejeda",
@@ -18012,7 +18012,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Open - Women 4x25m Manikin Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Maria Rodriguez Rodriguez de la Sierra",
             "Núria Payola Anglada",
@@ -18058,7 +18058,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Open - Women 4x25m Manikin Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Maria Rodriguez Rodriguez de la Sierra",
             "Núria Payola Anglada",
@@ -18110,7 +18110,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Open - Women 4x50m Obstacle Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Núria Payola Anglada",
             "Miriam Martínez Manzano",
@@ -18156,7 +18156,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Open - Women 4x50m Obstacle Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Núria Payola Anglada",
             "Miriam Martínez Manzano",
@@ -18208,7 +18208,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Open - Men 4x50m Obstacle Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Raúl Marek Szpunar Rosa",
             "Pablo Martínez Manzano",
@@ -18254,7 +18254,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Open - Men 4x50m Obstacle Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Raúl Marek Szpunar Rosa",
             "Pablo Martínez Manzano",
@@ -20048,7 +20048,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Youth - Men Line Throw",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Marcos Serrano Garrido",
             "Alvaro Fernandez Morello"
@@ -20098,7 +20098,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Youth - Women Line Throw",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Sandra Santos Martinez",
             "Irene Garcia Vecina"
@@ -20142,7 +20142,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Youth - Women Line Throw",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Sandra Santos Martinez",
             "Irene Garcia Vecina"
@@ -20192,7 +20192,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Youth - Mixed 4x50m Lifesaver Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Yael Mantecon Ruiz Santaquiteria",
             "Lucia Blanco Pla",
@@ -20238,7 +20238,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Youth - Mixed 4x50m Lifesaver Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Yael Mantecon Ruiz Santaquiteria",
             "Lucia Blanco Pla",
@@ -20290,7 +20290,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Youth - Women 4x50m Medley Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Sandra Santos Martinez",
             "Lidia Aboy Agrasan",
@@ -20336,7 +20336,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Youth - Women 4x50m Medley Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Sandra Santos Martinez",
             "Lidia Aboy Agrasan",
@@ -20388,7 +20388,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Youth - Men 4x50m Obstacle Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Marcos Serrano Garrido",
             "Leo Alvarez Aceron",
@@ -20434,7 +20434,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Youth - Men 4x50m Obstacle Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Marcos Serrano Garrido",
             "Leo Alvarez Aceron",
@@ -20486,7 +20486,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Youth - Women 4x50m Obstacle Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Yael Mantecon Ruiz Santaquiteria",
             "Irene Garcia Vecina",
@@ -20532,7 +20532,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Youth - Women 4x50m Obstacle Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Yael Mantecon Ruiz Santaquiteria",
             "Irene Garcia Vecina",
@@ -20584,7 +20584,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Youth - Men 4x25m Manikin Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Marcos Serrano Garrido",
             "Leo Alvarez Aceron",
@@ -20630,7 +20630,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Youth - Men 4x25m Manikin Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Marcos Serrano Garrido",
             "Leo Alvarez Aceron",
@@ -20682,7 +20682,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Youth - SERC",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Brais Pensado Albertí",
             "Alvaro Fernandez Morello",
@@ -20734,7 +20734,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Youth - Women 4x25m Manikin Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Lidia Aboy Agrasan",
             "Yael Mantecon Ruiz Santaquiteria",
@@ -20780,7 +20780,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Youth - Women 4x25m Manikin Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Lidia Aboy Agrasan",
             "Yael Mantecon Ruiz Santaquiteria",
@@ -20832,7 +20832,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Youth - Men 4x50m Medley Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Marcos Serrano Garrido",
             "Diego Monge Macho",
@@ -20878,7 +20878,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Youth - Men 4x50m Medley Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Marcos Serrano Garrido",
             "Diego Monge Macho",
@@ -22734,7 +22734,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Open - Women Board Rescue",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Ana Bailon Barrios",
             "Núria Payola Anglada"
@@ -22778,7 +22778,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Open - Women Board Rescue",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Ana Bailon Barrios",
             "Núria Payola Anglada"
@@ -22822,7 +22822,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Open - Women Board Rescue",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Ana Bailon Barrios",
             "Núria Payola Anglada"
@@ -22872,7 +22872,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Open - Men Board Rescue",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Javier Hernández Souto",
             "Pablo Martínez Manzano"
@@ -22916,7 +22916,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Open - Men Board Rescue",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Javier Hernández Souto",
             "Pablo Martínez Manzano"
@@ -22960,7 +22960,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Open - Men Board Rescue",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Javier Hernández Souto",
             "Pablo Martínez Manzano"
@@ -23010,7 +23010,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Open - Women Rescue Tube Rescue",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Miriam Martínez Manzano",
             "Lola Caballero Fuset",
@@ -23056,7 +23056,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Open - Women Rescue Tube Rescue",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Miriam Martínez Manzano",
             "Lola Caballero Fuset",
@@ -23102,7 +23102,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Open - Women Rescue Tube Rescue",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Miriam Martínez Manzano",
             "Lola Caballero Fuset",
@@ -23154,7 +23154,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Open - Men Rescue Tube Rescue",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Javier Hernández Souto",
             "Raúl Marek Szpunar Rosa",
@@ -23200,7 +23200,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Open - Men Rescue Tube Rescue",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Javier Hernández Souto",
             "Raúl Marek Szpunar Rosa",
@@ -23246,7 +23246,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Open - Men Rescue Tube Rescue",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Javier Hernández Souto",
             "Raúl Marek Szpunar Rosa",
@@ -23298,7 +23298,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Open - Women Beach Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Lara Gómez García",
             "Ana Bailon Barrios",
@@ -23344,7 +23344,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Open - Women Beach Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Lara Gómez García",
             "Ana Bailon Barrios",
@@ -23390,7 +23390,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Open - Women Beach Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Lara Gómez García",
             "Ana Bailon Barrios",
@@ -23442,7 +23442,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Open - Men Beach Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Marco Plazuelo Jimenez",
             "Pablo Martínez Manzano",
@@ -23488,7 +23488,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Open - Men Beach Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Marco Plazuelo Jimenez",
             "Pablo Martínez Manzano",
@@ -23534,7 +23534,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Open - Men Beach Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Marco Plazuelo Jimenez",
             "Pablo Martínez Manzano",
@@ -23586,7 +23586,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Open - Women Oceanwoman Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Ana Bailon Barrios",
             "Lara Gómez García",
@@ -23638,7 +23638,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Open - Men Oceanman Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Pablo Martínez Manzano",
             "Mario Ginerés Garre",
@@ -23690,7 +23690,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Open - Mixed Ocean Lifesaver Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Ana Bailon Barrios",
             "Lara Gómez García",
@@ -23737,7 +23737,7 @@
          "espanoles": [
           {
            "nombre": "ESP - Spain Team A - Open - Mixed Ocean Lifesaver Relay",
-           "relevo": false,
+           "relevo": true,
            "miembros": [
             "Ana Bailon Barrios",
             "Lara Gómez García",
@@ -23774,5 +23774,5 @@
    ]
   }
  },
- "actualizado": "2026-12-07T10:16:30+00:00"
+ "actualizado": "2026-12-07T10:31:57+00:00"
 }
