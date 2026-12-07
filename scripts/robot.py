@@ -484,6 +484,10 @@ def main():
     if "--volcar" in sys.argv:
         volcar(sys.argv[sys.argv.index("--volcar") + 1])
         return
+    if "--lh-org" in sys.argv:   # lista los eventos de una organización de Liveheats, sin guardar nada
+        for org in sys.argv[sys.argv.index("--lh-org") + 1].split(","):
+            LH.listar(org)
+        sys.exit(0)
     if "--probar" in sys.argv:
         probar(sys.argv[sys.argv.index("--probar") + 1])
         return

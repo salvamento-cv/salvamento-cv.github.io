@@ -234,6 +234,24 @@ def actualizar(ahora=None, log=None):
     return True
 
 
+Q_ORG = """query($s: String, $f: ISO8601DateTime, $t: ISO8601DateTime) {
+  organisationByShortName(shortName: $s) { name events(from: $f, to: $t) { id name date status
+    eventDivisions { division { name } } } } }"""
+
+
+def listar(org, desde="2025-01-01", hasta="2027-12-31"):
+    """Imprime los eventos de una organización de Liveheats (para saber qué tiene, sin guardar nada)."""
+    token = pedir_token()
+    o = consulta(Q_ORG, {"s": org, "f": f"{desde}T00:00:00Z", "t": f"{hasta}T23:59:59Z"}, token)["organisationByShortName"]
+    if not o:
+        print(f"Liveheats: no existe la organización '{org}'"); return
+    evs = o.get("events") or []
+    print(f"Liveheats {org} ({o.get('name')}): {len(evs)} eventos")
+    for e in sorted(evs, key=lambda e: e.get("date") or ""):
+        divs = [(d.get("division") or {}).get("name", "") for d in e.get("eventDivisions") or []]
+        print(f"  {e['date'][:10] if e.get('date') else '?'} | {e['id']} | {e['name']} | {e.get('status')} | {len(divs)} pruebas: {'; '.join(divs[:6])}")
+
+
 if __name__ == "__main__":
     log = {"errores": []}
     print("Cambios:", actualizar(log=log), log)
