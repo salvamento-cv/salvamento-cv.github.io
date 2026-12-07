@@ -1,0 +1,35 @@
+{
+ "id": "591070",
+ "name": "Youth Interclub Ocean",
+ "date": "2026-12-07T06:00:00Z",
+ "status": "drawn",
+ "eventDivisions": [
+  {
+   "id": "867471",
+   "status": "registration_open",
+   "order": 0,
+   "division": {
+    "name": "Youth - Women Surf Race"
+   },
+   "heats": []
+  },
+  {
+   "id": "867472",
+   "status": "registration_open",
+   "order": 1,
+   "division": {
+    "name": "Youth - Men Surf Race"
+   },
+   "heats": []
+  },
+  {
+   "id": "867473",
+   "status": "registration_open",
+   "order": 2,
+   "division": {
+    "name": "Youth - Women Board Race"
+   },
+   "heats": []
+  }
+ ]
+}
