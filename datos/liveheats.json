@@ -19403,7 +19403,7 @@
          "participantes": 8,
          "ganador": {
           "nombre": "Jessie Allott",
-          "equipo": "RSA - Macassar  Surf Lifesaving Club",
+          "equipo": "RSA - Clifton  Surf Lifesaving Club",
           "total": 0.0
          },
          "espanoles": [
@@ -19424,7 +19424,7 @@
          "todos": [
           {
            "n": "Jessie Allott",
-           "e": "RSA - Macassar  Surf Lifesaving Club",
+           "e": "RSA - Clifton  Surf Lifesaving Club",
            "p": 1,
            "t": 0.0,
            "c": 1,
@@ -20191,7 +20191,7 @@
           },
           {
            "n": "Jessie Allott",
-           "e": "RSA - Macassar  Surf Lifesaving Club",
+           "e": "RSA - Clifton  Surf Lifesaving Club",
            "p": 1,
            "t": 0.0,
            "c": 4,
@@ -20994,7 +20994,7 @@
           },
           {
            "n": "Jessie Allott",
-           "e": "RSA - Macassar  Surf Lifesaving Club",
+           "e": "RSA - Clifton  Surf Lifesaving Club",
            "p": 1,
            "t": 0.0,
            "c": 8,
@@ -21230,7 +21230,7 @@
         {
          "ronda": "Quarterfinal",
          "orden_ronda": 0,
-         "serie": 7,
+         "serie": 6,
          "hora": null,
          "fin": null,
          "formato": "timing",
@@ -21238,8 +21238,8 @@
          "equipos": null,
          "participantes": 8,
          "ganador": {
-          "nombre": "JULIA GONZÁLEZ RODRÍGUEZ",
-          "equipo": "ESP - Alcarreno De Salvamento",
+          "nombre": "Lieke Geraats",
+          "equipo": "NED - Heythuysen Reddingsbrigade",
           "total": 0.0
          },
          "espanoles": [
@@ -21248,80 +21248,22 @@
            "relevo": false,
            "miembros": [],
            "equipo": "ESP - Alcarreno De Salvamento",
-           "calle": 1,
+           "calle": 7,
            "dorsal": null,
            "puesto": 1,
            "total": 0.0,
            "parciales": {
             "2262548": []
            }
-          },
-          {
-           "nombre": "CARLOTA SECADAS MERINO",
-           "relevo": false,
-           "miembros": [],
-           "equipo": "ESP - Alcarreno De Salvamento",
-           "calle": 4,
-           "dorsal": null,
-           "puesto": 1,
-           "total": 0.0,
-           "parciales": {
-            "2262550": []
-           }
           }
          ],
          "todos": [
           {
-           "n": "JULIA GONZÁLEZ RODRÍGUEZ",
-           "e": "ESP - Alcarreno De Salvamento",
+           "n": "Lieke Geraats",
+           "e": "NED - Heythuysen Reddingsbrigade",
            "p": 1,
            "t": 0.0,
            "c": 1,
-           "esp": true,
-           "eq": false
-          },
-          {
-           "n": "Jessie Allott",
-           "e": "RSA - Macassar  Surf Lifesaving Club",
-           "p": 1,
-           "t": 0.0,
-           "c": 2,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Myra Viduya",
-           "e": "RSA - Summerstrand  Surf Lifesaving Club",
-           "p": 1,
-           "t": 0.0,
-           "c": 3,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "CARLOTA SECADAS MERINO",
-           "e": "ESP - Alcarreno De Salvamento",
-           "p": 1,
-           "t": 0.0,
-           "c": 4,
-           "esp": true,
-           "eq": false
-          },
-          {
-           "n": "Nicola Harcus",
-           "e": "RSA - Fish Hoek Surf Lifesaving Club",
-           "p": 1,
-           "t": 0.0,
-           "c": 5,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Bianca Opperman",
-           "e": "RSA - Harties Reflections Lifesaving Club",
-           "p": 1,
-           "t": 0.0,
-           "c": 6,
            "esp": false,
            "eq": false
           },
@@ -21330,13 +21272,58 @@
            "e": "NED - Dordrecht Reddingsbrigade",
            "p": 1,
            "t": 0.0,
-           "c": 7,
+           "c": 2,
            "esp": false,
            "eq": false
           },
           {
-           "n": "Lieke Geraats",
-           "e": "NED - Heythuysen Reddingsbrigade",
+           "n": "Bianca Opperman",
+           "e": "RSA - Harties Reflections Lifesaving Club",
+           "p": 1,
+           "t": 0.0,
+           "c": 3,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Nicola Harcus",
+           "e": "RSA - Fish Hoek Surf Lifesaving Club",
+           "p": 1,
+           "t": 0.0,
+           "c": 4,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Myra Viduya",
+           "e": "RSA - Summerstrand  Surf Lifesaving Club",
+           "p": 1,
+           "t": 0.0,
+           "c": 5,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Jessie Allott",
+           "e": "RSA - Clifton  Surf Lifesaving Club",
+           "p": 1,
+           "t": 0.0,
+           "c": 6,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "JULIA GONZÁLEZ RODRÍGUEZ",
+           "e": "ESP - Alcarreno De Salvamento",
+           "p": 1,
+           "t": 0.0,
+           "c": 7,
+           "esp": true,
+           "eq": false
+          },
+          {
+           "n": "Celina Seidel",
+           "e": "GER - Alpen",
            "p": 1,
            "t": 0.0,
            "c": 8,
@@ -21348,7 +21335,7 @@
         {
          "ronda": "Quarterfinal",
          "orden_ronda": 0,
-         "serie": 10,
+         "serie": 7,
          "hora": null,
          "fin": null,
          "formato": "timing",
@@ -21356,8 +21343,113 @@
          "equipos": null,
          "participantes": 8,
          "ganador": {
-          "nombre": "Savannah Voigt",
-          "equipo": "RSA - Clifton  Surf Lifesaving Club",
+          "nombre": "Amy Speer",
+          "equipo": "SUI - Schaffhausen",
+          "total": 0.0
+         },
+         "espanoles": [
+          {
+           "nombre": "CARLOTA SECADAS MERINO",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Alcarreno De Salvamento",
+           "calle": 8,
+           "dorsal": null,
+           "puesto": 1,
+           "total": 0.0,
+           "parciales": {
+            "2262550": []
+           }
+          }
+         ],
+         "todos": [
+          {
+           "n": "Amy Speer",
+           "e": "SUI - Schaffhausen",
+           "p": 1,
+           "t": 0.0,
+           "c": 1,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Sash Hemmens",
+           "e": "RSA - Umhlanga Rocks  Surf Lifesaving Club",
+           "p": 1,
+           "t": 0.0,
+           "c": 2,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Maria Hallinger",
+           "e": "GER - Kelkheim",
+           "p": 1,
+           "t": 0.0,
+           "c": 3,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Madison Jones",
+           "e": "AUS - Currumbin Beach Vikings SLSC",
+           "p": 1,
+           "t": 0.0,
+           "c": 4,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Judith Houtvast",
+           "e": "NED - Dordrecht Reddingsbrigade",
+           "p": 1,
+           "t": 0.0,
+           "c": 5,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Elisa Nonnenbruch",
+           "e": "GER - Luckenwalde",
+           "p": 1,
+           "t": 0.0,
+           "c": 6,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Sophie Koßmann",
+           "e": "GER - Alpen",
+           "p": 1,
+           "t": 0.0,
+           "c": 7,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "CARLOTA SECADAS MERINO",
+           "e": "ESP - Alcarreno De Salvamento",
+           "p": 1,
+           "t": 0.0,
+           "c": 8,
+           "esp": true,
+           "eq": false
+          }
+         ]
+        },
+        {
+         "ronda": "Quarterfinal",
+         "orden_ronda": 0,
+         "serie": 9,
+         "hora": null,
+         "fin": null,
+         "formato": "timing",
+         "calles": true,
+         "equipos": null,
+         "participantes": 8,
+         "ganador": {
+          "nombre": "Finja Thoms",
+          "equipo": "GER - Langenberg",
           "total": 0.0
          },
          "espanoles": [
@@ -21377,8 +21469,8 @@
          ],
          "todos": [
           {
-           "n": "Savannah Voigt",
-           "e": "RSA - Clifton  Surf Lifesaving Club",
+           "n": "Finja Thoms",
+           "e": "GER - Langenberg",
            "p": 1,
            "t": 0.0,
            "c": 1,
@@ -21386,8 +21478,8 @@
            "eq": false
           },
           {
-           "n": "CHIARA COSTAGLI",
-           "e": "ITA - Rane Rosse",
+           "n": "Jessica Oates",
+           "e": "RSA - Clifton  Surf Lifesaving Club",
            "p": 1,
            "t": 0.0,
            "c": 2,
@@ -21431,8 +21523,8 @@
            "eq": false
           },
           {
-           "n": "Sharon Wolfs",
-           "e": "NED - Dordrecht Reddingsbrigade",
+           "n": "Tatiana Dhondt",
+           "e": "BEL - Brasschaatse Reddingsclub",
            "p": 1,
            "t": 0.0,
            "c": 7,
@@ -21440,8 +21532,8 @@
            "eq": false
           },
           {
-           "n": "Cristina Ghiringhelli",
-           "e": "ITA - GS VVF Torino G Salza-Ona",
+           "n": "Tanya Pieterse",
+           "e": "RSA - Harties Reflections Lifesaving Club",
            "p": 1,
            "t": 0.0,
            "c": 8,
@@ -68247,5 +68339,5 @@
    ]
   }
  },
- "actualizado": "2026-12-07T15:01:59+00:00"
+ "actualizado": "2026-12-07T16:01:57+00:00"
 }
