@@ -202,7 +202,9 @@ if lh_p.exists():
         for ev in d["eventos"]:
             for pr in ev["pruebas"]:
                 for se in pr["series"]:
+                    if se.get("ganador"): se["ganador"].pop("parciales", None)
                     for f in se["espanoles"]:
+                        f.pop("parciales", None)   # no se usan en la app y pesan mucho
                         if not f.get("relevo"): f["nombre"] = corto3(f["nombre"])   # el nombre de un club no se recorta
                         f["miembros"] = [corto3(m) for m in f.get("miembros") or []]
         e["lh"] = d

@@ -120,7 +120,7 @@ def es_espanol(c):
     atleta = c.get("athlete") or {}
     nac = _n(atleta.get("nationality"))
     equipo = _n(c.get("teamName"))
-    if nac in ESPANA or equipo in ESPANA or equipo.startswith("SPAIN") or equipo.startswith("ESPANA"):
+    if nac in ESPANA or equipo in ESPANA or equipo.startswith(("SPAIN", "ESPANA", "ESP ")):   # "ESP - Club..."
         return True
     if nac and nac not in ESPANA:                      # tiene otra nacionalidad: no se adivina
         return False
