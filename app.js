@@ -455,13 +455,23 @@ function lhResumen(L){
   const orden = Object.keys(dias).sort().reverse();
   if(!orden.length) return '';
   const hoy = lhDia(new Date().toISOString());
-  const frase = d => Object.entries(dias[d])
+  const linea = (q, xs) => `<li><b>${esc(q)}</b> ${esc(xs.map(x=>(x.fin&&x.p<=3?['🥇','🥈','🥉'][x.p-1]+' ':'')+x.txt).join(' y '))}</li>`;
+  const personas = d => Object.entries(dias[d])
     .map(([q, xs]) => ({q, xs: xs.sort((a,b)=>(b.fin-a.fin)||a.p-b.p), mejor: Math.min(...xs.filter(x=>x.fin).map(x=>x.p), 99)}))
-    .sort((a,b)=>a.mejor-b.mejor)
-    .map(({q, xs}) => `<li><b>${esc(q)}</b> ${esc(xs.map(x=>(x.fin&&x.p<=3?['🥇','🥈','🥉'][x.p-1]+' ':'')+x.txt).join(' y '))}</li>`).join('');
+    .sort((a,b)=>a.mejor-b.mejor);
+  // A la vista solo las medallas (sus pruebas de podio); el resto de puestos, al desplegar.
+  const bloque = d => {
+    const P = personas(d), med = P.filter(x=>x.mejor<=3);
+    const vista = med.length ? med : P.slice(0,4);
+    const corto = vista.map(({q, xs}) => { const m = xs.filter(x=>x.fin&&x.p<=3); const ver = m.length ? m : xs.slice(0,1);
+      return linea(q, ver).replace('</li>', xs.length>ver.length ? ` <span class="mas">y ${xs.length-ver.length} más</span></li>` : '</li>'); }).join('');
+    const total = P.reduce((n,x)=>n+x.xs.length, 0), medallas = P.reduce((n,x)=>n+x.xs.filter(y=>y.fin&&y.p<=3).length, 0);
+    return `<p class="rescuenta">${medallas ? `${medallas} medalla${medallas>1?'s':''} · ` : ''}${total} resultado${total>1?'s':''}</p><ul>${corto}</ul>`
+      + `<details class="resant"><summary>Ver todos los puestos</summary><ul>${P.map(({q,xs})=>linea(q,xs)).join('')}</ul></details>`;
+  };
   const titulo = d => d===hoy ? 'Hoy' : new Date(d+'T12:00').toLocaleDateString('es-ES',{weekday:'long', day:'numeric', month:'long'});
-  let h = `<div class="resumen"><h3>${orden[0]===hoy ? 'España hoy' : 'España el '+esc(titulo(orden[0]))}</h3><ul>${frase(orden[0])}</ul></div>`;
-  if(orden.length>1) h += `<details class="resant"><summary>Días anteriores</summary>${orden.slice(1).map(d=>`<div class="resumen"><h3>${esc(titulo(d).replace(/^./,c=>c.toUpperCase()))}</h3><ul>${frase(d)}</ul></div>`).join('')}</details>`;
+  let h = `<div class="resumen"><h3>${orden[0]===hoy ? 'España hoy' : 'España el '+esc(titulo(orden[0]))}</h3>${bloque(orden[0])}</div>`;
+  if(orden.length>1) h += `<details class="resant"><summary>Días anteriores</summary>${orden.slice(1).map(d=>`<div class="resumen"><h3>${esc(titulo(d).replace(/^./,c=>c.toUpperCase()))}</h3>${bloque(d)}</div>`).join('')}</details>`;
   return h;
 }
 // Página de una prueba de Liveheats: todas sus rondas y series con españoles, con todos los participantes.
@@ -496,20 +506,28 @@ function lhBloque(L, cid){
   let h = `<h2 class="sec">España en la competición</h2><p class="hint">Piscina y playa, individual y por equipos. Resultados de Liveheats, la web oficial de resultados de la ILS. Se actualizan cada 15 minutos; horas de España.</p>`;
   const varios = L.eventos.length > 1, ahora = Date.now();
   h += lhResumen(L);
-  const prox = [];
-  for(const ev of L.eventos) for(const pr of ev.pruebas) for(const se of pr.series){
-    const quedan = se.espanoles.filter(f=>!lhHecho(f));
-    const t = se.hora ? Date.parse(se.hora) : NaN;
-    if(quedan.length && !isNaN(t) && t > ahora - 30*60e3) prox.push({t, se, pr, ev, quedan});
+  // Una fila por prueba: sus españoles juntos (máx. 3 nombres) y la hora de su próxima serie.
+  const porPrueba = [];
+  for(const ev of L.eventos) ev.pruebas.forEach((pr, pi) => {
+    const pend = pr.series.map(se => ({se, quedan: se.espanoles.filter(f=>!lhHecho(f))})).filter(x=>x.quedan.length);
+    if(!pend.length) return;
+    const conHora = pend.filter(x=>x.se.hora).map(x=>({...x, t: Date.parse(x.se.hora)})).filter(x=>x.t > ahora - 30*60e3).sort((a,b)=>a.t-b.t);
+    const primera = conHora[0] || pend[0];
+    const nombres = [...new Map(pend.flatMap(x=>x.quedan).map(f=>[lhNombre(f), f])).values()];
+    porPrueba.push({ev, pr, pi, t: conHora[0]?.t ?? null, se: primera.se, nombres});
+  });
+  const conT = porPrueba.filter(x=>x.t!=null).sort((a,b)=>a.t-b.t), sinT = porPrueba.filter(x=>x.t==null && !x.pr.series.some(se=>se.hora && Date.parse(se.hora) <= ahora - 30*60e3 && se.espanoles.some(lhHecho)));
+  const filaProx = x => {
+    const ir = `#/c/${encodeURIComponent(cid)}/lh/${encodeURIComponent(x.ev.id+'|'+(x.pr.id||x.pi))}`;
+    const quien = x.nombres.slice(0,3).map(f=>lhNombre(f)+(lhClub(f,x.ev)?` (${lhClub(f,x.ev)})`:'')).join(', ') + (x.nombres.length>3 ? ` y ${x.nombres.length-3} más` : '');
+    return `<a class="cell" href="${ir}"><div class="main"><div class="t" style="white-space:normal">${esc(lhPrueba(x.pr.prueba))}</div><div class="s">${esc(lhRonda(x.se.ronda))}${varios?' · '+esc(lhEvento(x.ev.nombre)):''} · ${esc(quien)}</div></div><span class="r"><span class="delta">${x.t!=null?esc(lhHora(x.se.hora)):'Sin hora'}</span></span></a>`;
+  };
+  if(conT.length || sinT.length){
+    h += `<h2 class="gtitle">Cuándo compite España</h2>`;
+    if(conT.length) h += `<div class="group">${conT.slice(0,5).map(filaProx).join('')}</div>`;
+    if(conT.length>5) h += `<details class="resant"><summary>Ver las ${conT.length-5} restantes</summary><div class="group">${conT.slice(5).map(filaProx).join('')}</div></details>`;
+    if(sinT.length) h += `<details class="resant"><summary>Sin hora todavía: ${sinT.length} prueba${sinT.length>1?'s':''}</summary><div class="group">${sinT.map(filaProx).join('')}</div><p class="hint">La organización ya ha hecho las series pero aún no ha dicho a qué hora. Saldrá en cuanto la ponga.</p></details>`;
   }
-  const sinHora = [];
-  for(const ev of L.eventos) for(const pr of ev.pruebas) for(const se of pr.series){
-    const quedan = se.espanoles.filter(f=>!lhHecho(f));
-    if(quedan.length && !se.hora) sinHora.push({se, pr, ev, quedan});
-  }
-  prox.sort((a,b)=>a.t-b.t);
-  const filaProx = (x, cuando) => `<div class="cell"><div class="main"><div class="t" style="white-space:normal">${esc(lhPrueba(x.pr.prueba))}</div><div class="s">${esc([lhRonda(x.se.ronda), x.se.serie!=null?'serie '+(x.se.serie+1):''].filter(Boolean).join(', '))}${varios?' · '+esc(lhEvento(x.ev.nombre)):''} · ${esc(x.quedan.map(f=>lhNombre(f)+(lhClub(f,x.ev)?` (${lhClub(f,x.ev)})`:'')).join(', '))}</div></div><span class="r"><span class="delta">${cuando}</span></span></div>`;
-  if(prox.length || sinHora.length) h += `<h2 class="gtitle">Cuándo compite España</h2><div class="group">${prox.slice(0,10).map(x=>filaProx(x, esc(lhHora(x.se.hora)))).join('')}${sinHora.map(x=>filaProx(x,'Hora sin publicar')).join('')}</div>${sinHora.length?'<p class="hint">"Hora sin publicar": la organización ya ha hecho las series pero aún no ha dicho a qué hora. Saldrá aquí en cuanto la ponga.</p>':''}`;
   // Primero las selecciones y los clubes, los máster al final; dentro, lo más reciente primero. Sin españoles, no sale.
   const eventos = L.eventos.filter(ev => ev.pruebas.length || (Array.isArray(ev.paises) && ev.paises.some(p=>/^ESP\b|spain/i.test(p.pais||''))))
     .sort((a,b) => (/master/i.test(a.nombre)-/master/i.test(b.nombre)) || (b.fecha||'').localeCompare(a.fecha||''));
