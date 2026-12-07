@@ -34959,7 +34959,7 @@
      "id": "591071",
      "nombre": "Youth Interclub Pool",
      "fecha": "2026-12-07T06:00:00Z",
-     "estado": "drawn",
+     "estado": "on",
      "url": "https://liveheats.com/events/591071",
      "pruebas": [
       {
@@ -36421,7 +36421,7 @@
          "orden_ronda": 0,
          "serie": 0,
          "hora": "2026-12-07T10:08:02Z",
-         "fin": "2026-12-07T10:16:53Z",
+         "fin": "2026-12-07T18:14:11Z",
          "formato": null,
          "calles": false,
          "equipos": true,
@@ -68357,5 +68357,5 @@
    ]
   }
  },
- "actualizado": "2026-12-07T16:31:48+00:00"
+ "actualizado": "2026-12-07T18:16:31+00:00"
 }
