@@ -203,6 +203,9 @@ if lh_p.exists():
             for pr in ev["pruebas"]:
                 for se in pr["series"]:
                     if se.get("ganador"): se["ganador"].pop("parciales", None)
+                    for t in se.get("todos") or []:
+                        if " Team " in (t["n"] or ""): t["eq"] = True
+                        if not t.get("eq"): t["n"] = corto3(t["n"])
                     for f in se["espanoles"]:
                         f.pop("parciales", None)   # no se usan en la app y pesan mucho
                         if " Team " in (f["nombre"] or ""): f["relevo"] = True        # "ESP - Spain Team A - ...": es un equipo

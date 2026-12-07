@@ -168,10 +168,15 @@ def leer_evento(ev_id, token, muestra):
                            "formato": cfg.get("inputFormat") or cfg.get("calculator"), "calles": cfg.get("usesLanes"),
                            "equipos": cfg.get("isTeams"), "participantes": len(comp),
                            "ganador": {k: ganador[k] for k in ("nombre", "equipo", "total")} if ganador else None,
-                           "espanoles": esp})
+                           "espanoles": esp,
+                           # toda la serie (solo las series con españoles), para la página de la prueba
+                           "todos": sorted(({"n": f["nombre"], "e": f["equipo"], "p": f["puesto"], "t": f["total"],
+                                             "c": f["calle"], "esp": es_espanol(c), "eq": f["relevo"]}
+                                            for c, f in ((c, fila(c)) for c in comp)),
+                                           key=lambda x: (x["p"] or 99, x["c"] or 0))})
         if series:
             series.sort(key=lambda s: (s["orden_ronda"] or 0, s["serie"] or 0))
-            pruebas.append({"prueba": (d.get("division") or {}).get("name", ""), "estado": d.get("status"), "series": series})
+            pruebas.append({"prueba": (d.get("division") or {}).get("name", ""), "id": d.get("id"), "estado": d.get("status"), "series": series})
     paises = []
     try:
         tl = (consulta(Q_PAISES, {"id": str(ev_id)}, token)["event"] or {}).get("teamLeaderboard") or {}

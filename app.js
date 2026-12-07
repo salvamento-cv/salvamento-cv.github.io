@@ -462,7 +462,35 @@ function lhResumen(L){
   if(orden.length>1) h += `<details class="resant"><summary>Días anteriores</summary>${orden.slice(1).map(d=>`<div class="resumen"><h3>${esc(titulo(d).replace(/^./,c=>c.toUpperCase()))}</h3><ul>${frase(d)}</ul></div>`).join('')}</details>`;
   return h;
 }
-function lhBloque(L){
+// Página de una prueba de Liveheats: todas sus rondas y series con españoles, con todos los participantes.
+function vLhPrueba(cid, key){
+  const e = calOf(cid), [eid, pid] = (key||'').split('|');
+  const ev = e?.lh?.eventos.find(x=>String(x.id)===eid);
+  const pr = ev && (ev.pruebas.find(x=>String(x.id)===pid) || ev.pruebas[+pid]);
+  if(!pr) return `<div class="empty"><b>No encuentro esta prueba</b>Vuelve a la competición y elige otra.</div>`;
+  let h = `<h1 class="lt" data-title="${esc(lhPrueba(pr.prueba))}">${esc(lhPrueba(pr.prueba))}<small>${esc(lhEvento(ev.nombre))}</small></h1>`;
+  const series = pr.series.slice().sort((a,b)=>(b.orden_ronda||0)-(a.orden_ronda||0) || (a.serie||0)-(b.serie||0));
+  for(const se of series){
+    const filas = se.todos?.length ? se.todos.filter(f=>f.n||f.e) : se.espanoles.map(f=>({n:f.nombre, e:f.equipo, p:f.puesto, t:f.total, c:f.calle, esp:true, eq:f.relevo}));
+    const nadada = filas.some(f=>f.t>0);
+    const orden = nadada ? filas.slice().sort((a,b)=>(a.t>0?a.p:99)-(b.t>0?b.p:99)) : filas.slice().sort((a,b)=>(a.c??99)-(b.c??99));
+    const cuando = se.hora ? lhHora(se.hora) : 'Hora sin publicar';
+    h += `<h2 class="gtitle">${esc([lhRonda(se.ronda), se.serie!=null?'serie '+(se.serie+1):''].filter(Boolean).join(', '))}<span class="lhcuando">${nadada?'Terminada':esc(cuando)}</span></h2><div class="group">`;
+    for(const f of orden){
+      const nombre = f.eq ? (lhSinCodigo(f.n).split(' Team ')[0] === lhSinCodigo(f.e) || !f.n ? lhPais(f.e) : lhSinCodigo(f.n).split(' Team ')[0]) : lhMayus(f.n);
+      const quien = /^(spain|españa|espana)$/i.test(nombre) ? 'España' : lhPais(nombre);
+      const de = f.eq ? '' : lhPais(f.e);
+      const t = lhTiempo(f.t, se.formato) || (f.t>0 && !/placing/i.test(se.formato||'') ? String(+(+f.t).toFixed(2)).replace('.',',')+' pts' : '');
+      const izq = nadada ? (f.t>0 ? f.p : '') : (se.calles && f.c!=null ? f.c+1 : '');
+      h += `<div class="cell ${f.esp?'hl':''}"><span class="pos ${nadada&&f.t>0&&f.p<=3?'p'+f.p:''}">${izq}</span><div class="main"><div class="t">${esc(quien)}</div>${de?`<div class="s">${esc(de)}</div>`:''}</div><span class="r">${nadada?`<span class="time">${esc(t)}</span>`:(se.calles?'<span class="delta">calle</span>':'')}</span></div>`;
+    }
+    h += `</div>`;
+  }
+  if(pr.id) h += `<div class="actions"><a class="chip" href="https://liveheats.com/events/${esc(ev.id)}/divisions/${esc(pr.id)}" target="_blank" rel="noopener">${I.ext}Ver en Liveheats</a></div>`;
+  h += `<p class="hint">Solo salen las series en las que nada algún español. Datos de Liveheats, cada 15 minutos.</p>`;
+  return h;
+}
+function lhBloque(L, cid){
   let h = `<h2 class="sec">España en la competición</h2><p class="hint">Piscina y playa, individual y por equipos. Resultados de Liveheats, la web oficial de resultados de la ILS. Se actualizan cada 15 minutos; horas de España.</p>`;
   const varios = L.eventos.length > 1, ahora = Date.now();
   h += lhResumen(L);
@@ -491,16 +519,17 @@ function lhBloque(L){
       const top = P.slice(0,5); if(esp && !top.includes(esp)) top.push(esp);
       h += `<h2 class="gtitle">Clasificación por países</h2><div class="group">${top.map(p=>`<div class="cell ${p===esp?'hl':''}"><span class="dorsal">${p.puesto??''}º</span><div class="main"><div class="t">${esc(lhPais(p.pais))}</div></div><span class="r">${p.puntos!=null?String(+(+p.puntos).toFixed(1)).replace('.',',')+' pts':''}</span></div>`).join('')}</div>`;
     }
-    for(const pr of ev.pruebas){
-      h += `<h2 class="gtitle">${esc(lhPrueba(pr.prueba))}</h2><div class="group">`;
+    ev.pruebas.forEach((pr, pi) => {
+      const ir = `#/c/${encodeURIComponent(cid)}/lh/${encodeURIComponent(ev.id+'|'+(pr.id||pi))}`;
+      h += `<a class="gtitle lhlink" href="${ir}">${esc(lhPrueba(pr.prueba))}${I.chev}</a><div class="group">`;
       for(const se of pr.series) for(const f of se.espanoles){
         const hecho = lhHecho(f);
         const donde = [lhRonda(se.ronda), se.serie!=null?`serie ${se.serie+1}`:'', se.calles&&f.calle!=null?`calle ${f.calle+1}`:''].filter(Boolean).join(', ');
-        h += `<div class="cell"><div class="main"><div class="t">${esc(lhNombre(f))}${lhClub(f,ev)?`<span class="lhclub"> · ${esc(lhClub(f,ev))}</span>`:''}</div>${f.miembros?.length?`<div class="s" style="white-space:normal">${esc(f.miembros.map(lhMayus).join(', '))}</div>`:''}<div class="s">${esc(donde)}${!hecho&&se.hora?' · '+esc(lhHora(se.hora)):''}${hecho&&se.ganador&&se.ganador.total>0&&f.puesto!==1?` · ganó ${esc(se.ganador.nombre && se.ganador.nombre!==se.ganador.equipo && !/\s-\s/.test(se.ganador.nombre) ? lhMayus(se.ganador.nombre)+(se.ganador.equipo?' ('+lhPais(se.ganador.equipo)+')':'') : lhPais((se.ganador.equipo||se.ganador.nombre||'').split(' Team ')[0]))}${lhTiempo(se.ganador.total,se.formato)?' en '+esc(lhTiempo(se.ganador.total,se.formato)):''}`:''}</div></div>
-          <span class="r" style="display:flex;flex-direction:column;align-items:flex-end;gap:2px">${hecho?(lhTiempo(f.total,se.formato)?`<span class="time">${esc(lhTiempo(f.total,se.formato))}</span><span class="delta">${f.puesto!=null?f.puesto+'º de '+se.participantes:''}</span>`:`<span class="time">${f.puesto!=null?f.puesto+'º':''}</span><span class="delta">de ${se.participantes}</span>`):'<span class="delta">Por nadar</span>'}</span></div>`;
+        h += `<a class="cell" href="${ir}"><div class="main"><div class="t">${esc(lhNombre(f))}${lhClub(f,ev)?`<span class="lhclub"> · ${esc(lhClub(f,ev))}</span>`:''}</div>${f.miembros?.length?`<div class="s" style="white-space:normal">${esc(f.miembros.map(lhMayus).join(', '))}</div>`:''}<div class="s">${esc(donde)}${!hecho&&se.hora?' · '+esc(lhHora(se.hora)):''}${hecho&&se.ganador&&se.ganador.total>0&&f.puesto!==1?` · ganó ${esc(se.ganador.nombre && se.ganador.nombre!==se.ganador.equipo && !/\s-\s/.test(se.ganador.nombre) ? lhMayus(se.ganador.nombre)+(se.ganador.equipo?' ('+lhPais(se.ganador.equipo)+')':'') : lhPais((se.ganador.equipo||se.ganador.nombre||'').split(' Team ')[0]))}${lhTiempo(se.ganador.total,se.formato)?' en '+esc(lhTiempo(se.ganador.total,se.formato)):''}`:''}</div></div>
+          <span class="r" style="display:flex;flex-direction:column;align-items:flex-end;gap:2px">${hecho?(lhTiempo(f.total,se.formato)?`<span class="time">${esc(lhTiempo(f.total,se.formato))}</span><span class="delta">${f.puesto!=null?f.puesto+'º de '+se.participantes:''}</span>`:`<span class="time">${f.puesto!=null?f.puesto+'º':''}</span><span class="delta">de ${se.participantes}</span>`):'<span class="delta">Por nadar</span>'}</span></a>`;
       }
       h += `</div>`;
-    }
+    });
     h += `<div class="actions"><a class="chip" href="${esc(ev.url)}" target="_blank" rel="noopener">${I.ext}Ver en Liveheats</a></div>`;
   }
   return h;
@@ -528,7 +557,7 @@ function vComp(id){
     const mias = misPruebas(c);
     if(mias.length) h += `<h2 class="sec">Tus pruebas</h2><div class="group">${mias.map(x=>filaMia(c,x,S.follows.length>1)).join('')}</div>`;
   }
-  if(e.lh) h += lhBloque(e.lh);
+  if(e.lh) h += lhBloque(e.lh, e.id);
   if(e.videos?.length){
     const iv = Math.min(S.vid?.[e.id] ?? 0, e.videos.length-1), v = e.videos[iv];
     h += `<h2 class="sec">Directo</h2>${e.videos.length>1?`<div class="seg vidseg" role="group" aria-label="Canal">${e.videos.map((x,i)=>`<button data-vid="${e.id}|${i}" aria-pressed="${i===iv}">${i===iv?'<span class="vdot"></span>':''}${esc(x.nombre)}</button>`).join('')}</div>`:''}
@@ -1340,6 +1369,7 @@ function route(){
   const [r,x,y,z] = location.hash.replace(/^#\/?/,'').split('/').map(decodeURIComponent);
   let html, tab, back = null;
   if(r==='c' && y==='club'){ html = vClub(x,z); back = `#/c/${x}`; tab='home'; }
+  else if(r==='c' && y==='lh'){ html = vLhPrueba(x,z); back = `#/c/${x}`; tab='home'; }
   else if(r==='c' && y==='doc'){ html = vDoc(x,z); back = `#/c/${x}`; tab='home'; }
   else if(r==='c'){ html = vComp(x); back = '#/'; tab='home'; }
   else if(r==='d'){ html = vFicha(x); back = 'history'; tab = isFollow(x)?'sig':null; }
