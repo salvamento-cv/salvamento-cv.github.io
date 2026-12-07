@@ -297,7 +297,7 @@ def es_dia_competicion(cal, dia):
     prev_p = DATOS / "previstas.json"
     previstas = json.loads(prev_p.read_text(encoding="utf-8"))["competiciones"] if prev_p.exists() else []
     previstas = [x for x in previstas if x.get("ambito", "autonomico") == "autonomico"   # los nacionales no se leen de fsscv.es
-                 or (x.get("liveheats") and os.environ.get("LIVEHEATS_TOKEN"))           # salvo las que se leen de Liveheats
+                 or (x.get("liveheats") and LH.hay_clave())           # salvo las que se leen de Liveheats
                  or x.get("videos")]                                                    # o tienen directo de YouTube que seguir
     return any(x["inicio"] <= dia <= x.get("fin", x["inicio"]) for x in cal + previstas)
 
@@ -315,7 +315,7 @@ def ajustar_directo(cal, ahora):
     dia = ahora.strftime("%Y-%m-%d")
     hoy = es_dia_competicion(cal, dia)
     # Durante una internacional de Liveheats (Sudáfrica va 1 h por delante) se empieza a las 6:00; si no, a las 9:00.
-    temprano = hoy and os.environ.get("LIVEHEATS_TOKEN") and any(
+    temprano = hoy and LH.hay_clave() and any(
         x.get("liveheats") and x["inicio"] <= dia <= x.get("fin", x["inicio"]) for x in leer_previstas())
     horario = {"timezone": "Europe/Madrid", "expiresAt": 0, "hours": list(range(6 if temprano else 9, 22)),
                "mdays": [-1], "minutes": [0, 15, 30, 45], "months": [-1], "wdays": [-1]}

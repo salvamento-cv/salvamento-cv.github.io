@@ -1,7 +1,8 @@
 """Españoles en competiciones internacionales publicadas en Liveheats (p. ej. el Mundial de la ILS).
 
-Usa la API pública de Liveheats con la clave del proyecto registrado como no comercial
-(secreto LIVEHEATS_TOKEN en GitHub). Sin clave no hace nada.
+Usa la API pública de Liveheats con el proyecto registrado como no comercial. Liveheats da un ID de cliente
+y una clave secreta (secretos LIVEHEATS_CLIENT_ID y LIVEHEATS_CLIENT_SECRET en GitHub); con ellos se pide
+un token OAuth ("client credentials", ámbito "public") en cada ejecución. Sin esos secretos no hace nada.
 
 Qué competiciones: las de datos/previstas.json que tengan el campo "liveheats" con la lista de
 organizaciones de Liveheats (p. ej. ["ils"]) o de ids de eventos (p. ej. ["123456"]). Se consulta desde
@@ -14,7 +15,8 @@ comprobar el formato de los tiempos.
 
 Uso: python scripts/liveheats.py   (lo llama robot.py)
 """
-import json, os, re, time, unicodedata
+import base64, json, os, re, time, unicodedata
+from urllib.parse import urlencode
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from urllib.request import Request, urlopen
@@ -37,6 +39,27 @@ Q_EVENTO = """query($id: ID!) { event(id: $id) { id name date status
         result { place total rides } } } } } }"""
 
 Q_PAISES = """query($id: ID!) { event(id: $id) { teamLeaderboard { result { place total team { name } } } } }"""
+
+
+TOKEN_URL = "https://liveheats.com/oauth/token"
+
+
+def hay_clave():
+    return bool((os.environ.get("LIVEHEATS_CLIENT_ID") and os.environ.get("LIVEHEATS_CLIENT_SECRET"))
+                or os.environ.get("LIVEHEATS_TOKEN"))
+
+
+def pedir_token():
+    """Token OAuth con las credenciales de cliente; si ya hay LIVEHEATS_TOKEN, se usa tal cual."""
+    if os.environ.get("LIVEHEATS_TOKEN"):
+        return os.environ["LIVEHEATS_TOKEN"]
+    cid, sec = os.environ["LIVEHEATS_CLIENT_ID"], os.environ["LIVEHEATS_CLIENT_SECRET"]
+    basic = base64.b64encode(f"{cid}:{sec}".encode()).decode()
+    req = Request(TOKEN_URL, data=urlencode({"grant_type": "client_credentials", "scope": "public"}).encode(),
+                  headers={"Authorization": f"Basic {basic}", "Content-Type": "application/x-www-form-urlencoded",
+                           "User-Agent": "SalvamentoCV/1.0 (non-commercial, https://salvamento-cv.github.io)"})
+    with urlopen(req, timeout=30) as r:
+        return json.loads(r.read().decode("utf-8"))["access_token"]
 
 
 def _n(s):
@@ -161,10 +184,10 @@ def leer_evento(ev_id, token, muestra):
 
 def actualizar(ahora=None, log=None):
     """Devuelve True si ha cambiado algo en datos/liveheats.json."""
-    token = os.environ.get("LIVEHEATS_TOKEN")
-    if not token:
+    if not hay_clave():
         return False
     log = log if log is not None else {"errores": []}
+    token = None
     hoy = (ahora or datetime.now(timezone.utc)).date()
     prev = json.loads((DATOS / "previstas.json").read_text(encoding="utf-8"))["competiciones"]
     anterior = json.loads(SALIDA.read_text(encoding="utf-8")) if SALIDA.exists() else {"competiciones": {}}
@@ -177,6 +200,12 @@ def actualizar(ahora=None, log=None):
         if not (ini - timedelta(days=1) <= hoy <= fin + timedelta(days=2)):
             continue
         clave = f"{x['inicio']}|{x['titulo']}"
+        if token is None:
+            try:
+                token = pedir_token()
+            except Exception as ex:
+                log["errores"].append({"url": "liveheats:token", "error": f"{type(ex).__name__}: {ex}"[:300]})
+                return False
         eventos = []
         for f in fuentes:
             try:
