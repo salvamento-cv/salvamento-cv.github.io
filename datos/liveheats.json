@@ -46093,8 +46093,8 @@
          "ronda": "Quarterfinal",
          "orden_ronda": 0,
          "serie": 5,
-         "hora": "2026-12-08T12:30:18Z",
-         "fin": "2026-12-08T12:30:29Z",
+         "hora": "2026-12-08T12:38:59Z",
+         "fin": "2026-12-08T12:39:02Z",
          "formato": "timing",
          "calles": true,
          "equipos": null,
@@ -46209,8 +46209,8 @@
          "ronda": "Quarterfinal",
          "orden_ronda": 0,
          "serie": 6,
-         "hora": "2026-12-08T12:30:35Z",
-         "fin": "2026-12-08T12:30:38Z",
+         "hora": "2026-12-08T12:39:12Z",
+         "fin": "2026-12-08T12:39:17Z",
          "formato": "timing",
          "calles": true,
          "equipos": null,
@@ -46348,8 +46348,8 @@
          "ronda": "Quarterfinal",
          "orden_ronda": 0,
          "serie": 8,
-         "hora": "2026-12-08T12:30:47Z",
-         "fin": "2026-12-08T12:30:49Z",
+         "hora": "2026-12-08T12:39:32Z",
+         "fin": "2026-12-08T12:39:35Z",
          "formato": "timing",
          "calles": true,
          "equipos": null,
@@ -46562,8 +46562,8 @@
          "ronda": "Quarterfinal",
          "orden_ronda": 0,
          "serie": 11,
-         "hora": null,
-         "fin": null,
+         "hora": "2026-12-08T12:41:42Z",
+         "fin": "2026-12-08T12:41:44Z",
          "formato": "timing",
          "calles": true,
          "equipos": null,
@@ -71428,5 +71428,5 @@
    ]
   }
  },
- "actualizado": "2026-12-08T12:32:07+00:00"
+ "actualizado": "2026-12-08T12:46:37+00:00"
 }
