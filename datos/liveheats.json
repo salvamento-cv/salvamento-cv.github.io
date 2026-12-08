@@ -41540,13 +41540,17 @@
          "ronda": "Quarterfinal",
          "orden_ronda": 0,
          "serie": 11,
-         "hora": null,
-         "fin": null,
+         "hora": "2026-12-08T11:12:16Z",
+         "fin": "2026-12-08T11:13:19Z",
          "formato": "timing",
          "calles": true,
          "equipos": null,
          "participantes": 8,
-         "ganador": null,
+         "ganador": {
+          "nombre": "Willem Basson",
+          "equipo": "RSA - Clifton  Surf Lifesaving Club",
+          "total": 48.63
+         },
          "espanoles": [
           {
            "nombre": "MARIO PARADINAS GILABERTE",
@@ -41555,28 +41559,74 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 1,
            "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
+           "puesto": 4,
+           "total": 50.03,
            "parciales": {
-            "2262551": []
+            "2262551": [
+             {
+              "scores": {
+               "796962": 50.03
+              },
+              "total": 50.03,
+              "modified_total": 50.03,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
            }
           }
          ],
          "todos": [
           {
+           "n": "Willem Basson",
+           "e": "RSA - Clifton  Surf Lifesaving Club",
+           "p": 1,
+           "t": 48.63,
+           "c": 7,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Steffen Honold",
+           "e": "GER - Langenberg",
+           "p": 2,
+           "t": 49.19,
+           "c": 5,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Eliot Rakotondramanga",
+           "e": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
+           "p": 3,
+           "t": 49.57,
+           "c": 4,
+           "esp": false,
+           "eq": false
+          },
+          {
            "n": "MARIO PARADINAS GILABERTE",
            "e": "ESP - Alcarreno De Salvamento",
-           "p": null,
-           "t": 0.0,
+           "p": 4,
+           "t": 50.03,
            "c": 1,
            "esp": true,
            "eq": false
           },
           {
+           "n": "Henrik Reiß",
+           "e": "GER - Rheda-Wiedenbrueck",
+           "p": 5,
+           "t": 50.28,
+           "c": 8,
+           "esp": false,
+           "eq": false
+          },
+          {
            "n": "Nicholas Hodgers",
            "e": "AUS - The Hills Swimming and Lifesaving Club",
-           "p": null,
-           "t": 0.0,
+           "p": 6,
+           "t": 50.29,
            "c": 2,
            "esp": false,
            "eq": false
@@ -41584,27 +41634,9 @@
           {
            "n": "Luca Magnus Müller",
            "e": "GER - Guetersloh",
-           "p": null,
-           "t": 0.0,
+           "p": 7,
+           "t": 51.61,
            "c": 3,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Eliot Rakotondramanga",
-           "e": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
-           "p": null,
-           "t": 0.0,
-           "c": 4,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Steffen Honold",
-           "e": "GER - Langenberg",
-           "p": null,
-           "t": 0.0,
-           "c": 5,
            "esp": false,
            "eq": false
           },
@@ -41614,24 +41646,6 @@
            "p": null,
            "t": 0.0,
            "c": 6,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Willem Basson",
-           "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 7,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Henrik Reiß",
-           "e": "GER - Rheda-Wiedenbrueck",
-           "p": null,
-           "t": 0.0,
-           "c": 8,
            "esp": false,
            "eq": false
           }
@@ -45198,7 +45212,7 @@
          "formato": "placing",
          "calles": false,
          "equipos": true,
-         "participantes": 4,
+         "participantes": 8,
          "ganador": null,
          "espanoles": [
           {
@@ -45249,11 +45263,47 @@
            "eq": true
           },
           {
+           "n": "GBR - Hayle Surf Life Saving Club Team A - Youth - Men Rescue Tube Rescue",
+           "e": "GBR - Hayle Surf Life Saving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 3,
+           "esp": false,
+           "eq": true
+          },
+          {
            "n": "GER - Nieder-Olm/Woerrstadt Team A - Youth - Men Rescue Tube Rescue",
            "e": "GER - Nieder-Olm/Woerrstadt",
            "p": null,
            "t": 0.0,
            "c": 4,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "RSA - Fish Hoek Surf Lifesaving Club Team A - Youth - Men Rescue Tube Rescue",
+           "e": "RSA - Fish Hoek Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 5,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "GER - Luckenwalde Team A - Youth - Men Rescue Tube Rescue",
+           "e": "GER - Luckenwalde",
+           "p": null,
+           "t": 0.0,
+           "c": 6,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "RSA - Strandfontein Surf Life Saving Club Team A - Youth - Men Rescue Tube Rescue",
+           "e": "RSA - Strandfontein Surf Life Saving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 7,
            "esp": false,
            "eq": true
           }
@@ -71350,5 +71400,5 @@
    ]
   }
  },
- "actualizado": "2026-12-08T11:02:15+00:00"
+ "actualizado": "2026-12-08T11:16:48+00:00"
 }
