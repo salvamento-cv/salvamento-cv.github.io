@@ -41188,15 +41188,15 @@
          "orden_ronda": 0,
          "serie": 6,
          "hora": "2026-12-08T10:30:04Z",
-         "fin": null,
+         "fin": "2026-12-08T10:32:06Z",
          "formato": "timing",
          "calles": true,
          "equipos": null,
          "participantes": 8,
          "ganador": {
-          "nombre": "Maria Hallinger",
-          "equipo": "GER - Kelkheim",
-          "total": 60.81
+          "nombre": "Tanya Pieterse",
+          "equipo": "RSA - Harties Reflections Lifesaving Club",
+          "total": 57.97
          },
          "espanoles": [
           {
@@ -41230,18 +41230,55 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 7,
            "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
+           "puesto": 3,
+           "total": 60.2,
            "parciales": {
-            "2262550": []
+            "2262550": [
+             {
+              "scores": {
+               "796962": 60.2
+              },
+              "total": 60.2,
+              "modified_total": 60.2,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
            }
           }
          ],
          "todos": [
           {
+           "n": "Tanya Pieterse",
+           "e": "RSA - Harties Reflections Lifesaving Club",
+           "p": 1,
+           "t": 57.97,
+           "c": 6,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Ornella LONDON",
+           "e": "ARG - MDQLSC",
+           "p": 2,
+           "t": 58.27,
+           "c": 5,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "CARLOTA SECADAS MERINO",
+           "e": "ESP - Alcarreno De Salvamento",
+           "p": 3,
+           "t": 60.2,
+           "c": 7,
+           "esp": true,
+           "eq": false
+          },
+          {
            "n": "Maria Hallinger",
            "e": "GER - Kelkheim",
-           "p": 1,
+           "p": 4,
            "t": 60.81,
            "c": 2,
            "esp": false,
@@ -41250,7 +41287,7 @@
           {
            "n": "Jessie Allott",
            "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": 2,
+           "p": 5,
            "t": 61.53,
            "c": 8,
            "esp": false,
@@ -41259,7 +41296,7 @@
           {
            "n": "Jemma Holt",
            "e": "AUS - Mermaid Beach AEME Surf Life Saving Club Inc",
-           "p": 3,
+           "p": 6,
            "t": 63.26,
            "c": 3,
            "esp": false,
@@ -41268,7 +41305,7 @@
           {
            "n": "Bianca Opperman",
            "e": "RSA - Harties Reflections Lifesaving Club",
-           "p": 4,
+           "p": 7,
            "t": 63.69,
            "c": 1,
            "esp": false,
@@ -41282,33 +41319,6 @@
            "c": 4,
            "esp": true,
            "eq": false
-          },
-          {
-           "n": "Ornella LONDON",
-           "e": "ARG - MDQLSC",
-           "p": null,
-           "t": 0.0,
-           "c": 5,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Tanya Pieterse",
-           "e": "RSA - Harties Reflections Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 6,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "CARLOTA SECADAS MERINO",
-           "e": "ESP - Alcarreno De Salvamento",
-           "p": null,
-           "t": 0.0,
-           "c": 7,
-           "esp": true,
-           "eq": false
           }
          ]
         },
@@ -41316,13 +41326,17 @@
          "ronda": "Quarterfinal",
          "orden_ronda": 0,
          "serie": 8,
-         "hora": null,
-         "fin": null,
+         "hora": "2026-12-08T10:38:23Z",
+         "fin": "2026-12-08T10:39:17Z",
          "formato": "timing",
          "calles": true,
          "equipos": null,
          "participantes": 7,
-         "ganador": null,
+         "ganador": {
+          "nombre": "Maria Rodriguez Rodriguez de la Sierra",
+          "equipo": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
+          "total": 52.25
+         },
          "espanoles": [
           {
            "nombre": "Maria Rodriguez Rodriguez de la Sierra",
@@ -41330,6 +41344,108 @@
            "miembros": [],
            "equipo": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
            "calle": 4,
+           "dorsal": null,
+           "puesto": 1,
+           "total": 52.25,
+           "parciales": {
+            "1335560": [
+             {
+              "scores": {
+               "796962": 52.25
+              },
+              "total": 52.25,
+              "modified_total": 52.25,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
+           }
+          }
+         ],
+         "todos": [
+          {
+           "n": "Maria Rodriguez Rodriguez de la Sierra",
+           "e": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
+           "p": 1,
+           "t": 52.25,
+           "c": 4,
+           "esp": true,
+           "eq": false
+          },
+          {
+           "n": "Johanna Seilner",
+           "e": "GER - Harsewinkel",
+           "p": 2,
+           "t": 52.58,
+           "c": 5,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Thaís Bastos Xavier",
+           "e": "RSA - Mandeville Dolphins",
+           "p": 3,
+           "t": 52.64,
+           "c": 3,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Tsz Ching CHAN",
+           "e": "RSA - Mandeville Dolphins",
+           "p": 4,
+           "t": 55.23,
+           "c": 2,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Emma Durand",
+           "e": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
+           "p": 5,
+           "t": 55.29,
+           "c": 6,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Jette Kuhrmann",
+           "e": "GER - Luckenwalde",
+           "p": 6,
+           "t": 57.71,
+           "c": 8,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Cristina Ghiringhelli",
+           "e": "ITA - GS VVF Torino G Salza-Ona",
+           "p": 7,
+           "t": 57.87,
+           "c": 1,
+           "esp": false,
+           "eq": false
+          }
+         ]
+        },
+        {
+         "ronda": "Final",
+         "orden_ronda": 2,
+         "serie": 0,
+         "hora": null,
+         "fin": null,
+         "formato": "timing",
+         "calles": true,
+         "equipos": null,
+         "participantes": 8,
+         "ganador": null,
+         "espanoles": [
+          {
+           "nombre": "Maria Rodriguez Rodriguez de la Sierra",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
+           "calle": 2,
            "dorsal": null,
            "puesto": null,
            "total": 0.0,
@@ -41340,29 +41456,11 @@
          ],
          "todos": [
           {
-           "n": "Cristina Ghiringhelli",
-           "e": "ITA - GS VVF Torino G Salza-Ona",
+           "n": "Johanna Seilner",
+           "e": "GER - Harsewinkel",
            "p": null,
            "t": 0.0,
            "c": 1,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Tsz Ching CHAN",
-           "e": "RSA - Mandeville Dolphins",
-           "p": null,
-           "t": 0.0,
-           "c": 2,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Thaís Bastos Xavier",
-           "e": "RSA - Mandeville Dolphins",
-           "p": null,
-           "t": 0.0,
-           "c": 3,
            "esp": false,
            "eq": false
           },
@@ -41371,13 +41469,31 @@
            "e": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
            "p": null,
            "t": 0.0,
-           "c": 4,
+           "c": 2,
            "esp": true,
            "eq": false
           },
           {
-           "n": "Johanna Seilner",
-           "e": "GER - Harsewinkel",
+           "n": "Lena Oppermann",
+           "e": "AUS - Currumbin Beach Vikings SLSC",
+           "p": null,
+           "t": 0.0,
+           "c": 3,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Lucrezia Fabretti",
+           "e": "ITA - Rane Rosse",
+           "p": null,
+           "t": 0.0,
+           "c": 4,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Zoe Crawford",
+           "e": "AUS - BMD Northcliffe Surf Life Saving Club",
            "p": null,
            "t": 0.0,
            "c": 5,
@@ -41385,8 +41501,8 @@
            "eq": false
           },
           {
-           "n": "Emma Durand",
-           "e": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
+           "n": "Cyra Bender",
+           "e": "AUS - BMD Northcliffe Surf Life Saving Club",
            "p": null,
            "t": 0.0,
            "c": 6,
@@ -41394,8 +41510,17 @@
            "eq": false
           },
           {
-           "n": "Jette Kuhrmann",
-           "e": "GER - Luckenwalde",
+           "n": "Madison Kidd",
+           "e": "AUS - BMD Northcliffe Surf Life Saving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 7,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "MASHA GIORDANO",
+           "e": "ITA - Rane Rosse",
            "p": null,
            "t": 0.0,
            "c": 8,
@@ -44939,12 +45064,12 @@
          "ronda": "Quarterfinal",
          "orden_ronda": 1,
          "serie": 0,
-         "hora": null,
+         "hora": "2026-12-08T10:38:11Z",
          "fin": null,
          "formato": "placing",
          "calles": false,
          "equipos": true,
-         "participantes": 7,
+         "participantes": 9,
          "ganador": null,
          "espanoles": [
           {
@@ -45013,11 +45138,29 @@
            "eq": true
           },
           {
+           "n": "RSA - Big Bay Surf Lifesaving Club Team A - Youth - Men Rescue Tube Rescue",
+           "e": "RSA - Big Bay Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 5,
+           "esp": false,
+           "eq": true
+          },
+          {
            "n": "RSA - Clifton  Surf Lifesaving Club Team A - Youth - Men Rescue Tube Rescue",
            "e": "RSA - Clifton  Surf Lifesaving Club",
            "p": null,
            "t": 0.0,
            "c": 6,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "RSA - Harties Reflections Lifesaving Club Team A - Youth - Men Rescue Tube Rescue",
+           "e": "RSA - Harties Reflections Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 7,
            "esp": false,
            "eq": true
           },
@@ -71123,5 +71266,5 @@
    ]
   }
  },
- "actualizado": "2026-12-08T10:31:49+00:00"
+ "actualizado": "2026-12-08T10:46:32+00:00"
 }
