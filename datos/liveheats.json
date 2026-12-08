@@ -41738,15 +41738,6 @@
            "eq": true
           },
           {
-           "n": "GER - Harsewinkel Team A - Youth - Men Beach Relay",
-           "e": "GER - Harsewinkel",
-           "p": 5,
-           "t": 5.0,
-           "c": 7,
-           "esp": false,
-           "eq": true
-          },
-          {
            "n": "RSA - Kings Beach  Surf Lifesaving Club Team A - Youth - Men Beach Relay",
            "e": "RSA - Kings Beach  Surf Lifesaving Club",
            "p": 6,
@@ -41756,10 +41747,19 @@
            "eq": true
           },
           {
-           "n": "GER - Bad Sobernheim Team A - Youth - Men Beach Relay",
-           "e": "GER - Bad Sobernheim",
+           "n": "GER - Harsewinkel Team A - Youth - Men Beach Relay",
+           "e": "GER - Harsewinkel",
            "p": 7,
            "t": 7.0,
+           "c": 7,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "GER - Bad Sobernheim Team A - Youth - Men Beach Relay",
+           "e": "GER - Bad Sobernheim",
+           "p": 8,
+           "t": 8.0,
            "c": 0,
            "esp": false,
            "eq": true
@@ -41775,7 +41775,7 @@
          "formato": "placing",
          "calles": false,
          "equipos": true,
-         "participantes": 3,
+         "participantes": 9,
          "ganador": null,
          "espanoles": [
           {
@@ -41808,6 +41808,33 @@
            "eq": true
           },
           {
+           "n": "RSA - Fish Hoek Surf Lifesaving Club Team A - Youth - Men Beach Relay",
+           "e": "RSA - Fish Hoek Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 1,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "GER - Luckenwalde Team A - Youth - Men Beach Relay",
+           "e": "GER - Luckenwalde",
+           "p": null,
+           "t": 0.0,
+           "c": 2,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "RSA - Clifton  Surf Lifesaving Club Team A - Youth - Men Beach Relay",
+           "e": "RSA - Clifton  Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 3,
+           "esp": false,
+           "eq": true
+          },
+          {
            "n": "ESP - Alcarreno De Salvamento Team A - Youth - Men Beach Relay",
            "e": "ESP - Alcarreno De Salvamento",
            "p": null,
@@ -41815,6 +41842,33 @@
            "c": 4,
            "esp": true,
            "eq": true
+          },
+          {
+           "n": "GER - Nieder-Olm/Woerrstadt Team A - Youth - Men Beach Relay",
+           "e": "GER - Nieder-Olm/Woerrstadt",
+           "p": null,
+           "t": 0.0,
+           "c": 5,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "RSA - Strandfontein Surf Life Saving Club Team A - Youth - Men Beach Relay",
+           "e": "RSA - Strandfontein Surf Life Saving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 6,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "RSA - Marlin Surf Lifesaving Club - Youth Mens Beach Relay",
+           "e": "RSA - Marlin Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 7,
+           "esp": false,
+           "eq": false
           },
           {
            "n": "RSA - Big Bay Surf Lifesaving Club Team A - Youth - Men Beach Relay",
@@ -70962,5 +71016,5 @@
    ]
   }
  },
- "actualizado": "2026-12-08T09:16:35+00:00"
+ "actualizado": "2026-12-08T09:31:47+00:00"
 }
