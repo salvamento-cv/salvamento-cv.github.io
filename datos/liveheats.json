@@ -44178,9 +44178,18 @@
            "eq": false
           },
           {
+           "n": "Amy Speer",
+           "e": "SUI - Schaffhausen",
+           "p": 2,
+           "t": 62.48,
+           "c": 1,
+           "esp": false,
+           "eq": false
+          },
+          {
            "n": "Amber-Rose Berry",
            "e": "RSA - Macassar  Surf Lifesaving Club",
-           "p": 2,
+           "p": 3,
            "t": 62.52,
            "c": 2,
            "esp": false,
@@ -44189,18 +44198,9 @@
           {
            "n": "Nicola Harcus",
            "e": "RSA - Fish Hoek Surf Lifesaving Club",
-           "p": 3,
+           "p": 4,
            "t": 63.1,
            "c": 6,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Zanje van Rensburg",
-           "e": "RSA - Harties Reflections Lifesaving Club",
-           "p": 4,
-           "t": 66.1,
-           "c": 7,
            "esp": false,
            "eq": false
           },
@@ -44208,17 +44208,17 @@
            "n": "Livia Thalmann",
            "e": "SUI - Schaffhausen",
            "p": 5,
-           "t": 69.05,
+           "t": 65.2,
            "c": 8,
            "esp": false,
            "eq": false
           },
           {
-           "n": "Amy Speer",
-           "e": "SUI - Schaffhausen",
-           "p": null,
-           "t": 0.0,
-           "c": 1,
+           "n": "Zanje van Rensburg",
+           "e": "RSA - Harties Reflections Lifesaving Club",
+           "p": 6,
+           "t": 66.1,
+           "c": 7,
            "esp": false,
            "eq": false
           },
@@ -44491,13 +44491,17 @@
          "ronda": "Final",
          "orden_ronda": 2,
          "serie": 0,
-         "hora": null,
-         "fin": null,
+         "hora": "2026-12-08T13:52:21Z",
+         "fin": "2026-12-08T13:53:15Z",
          "formato": "timing",
          "calles": true,
          "equipos": null,
          "participantes": 8,
-         "ganador": null,
+         "ganador": {
+          "nombre": "Zoe Crawford",
+          "equipo": "AUS - BMD Northcliffe Surf Life Saving Club",
+          "total": 50.54
+         },
          "espanoles": [
           {
            "nombre": "Maria Rodriguez Rodriguez de la Sierra",
@@ -44506,28 +44510,47 @@
            "equipo": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
            "calle": 2,
            "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
+           "puesto": 3,
+           "total": 51.39,
            "parciales": {
-            "1335560": []
+            "1335560": [
+             {
+              "scores": {
+               "796962": 51.39
+              },
+              "total": 51.39,
+              "modified_total": 51.39,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
            }
           }
          ],
          "todos": [
           {
-           "n": "Johanna Seilner",
-           "e": "GER - Harsewinkel",
-           "p": null,
-           "t": 0.0,
-           "c": 1,
+           "n": "Zoe Crawford",
+           "e": "AUS - BMD Northcliffe Surf Life Saving Club",
+           "p": 1,
+           "t": 50.54,
+           "c": 5,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Lucrezia Fabretti",
+           "e": "ITA - Rane Rosse",
+           "p": 2,
+           "t": 50.83,
+           "c": 4,
            "esp": false,
            "eq": false
           },
           {
            "n": "Maria Rodriguez Rodriguez de la Sierra",
            "e": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
-           "p": null,
-           "t": 0.0,
+           "p": 3,
+           "t": 51.39,
            "c": 2,
            "esp": true,
            "eq": false
@@ -44535,35 +44558,26 @@
           {
            "n": "Lena Oppermann",
            "e": "AUS - Currumbin Beach Vikings SLSC",
-           "p": null,
-           "t": 0.0,
+           "p": 4,
+           "t": 51.43,
            "c": 3,
            "esp": false,
            "eq": false
           },
           {
-           "n": "Lucrezia Fabretti",
+           "n": "MASHA GIORDANO",
            "e": "ITA - Rane Rosse",
-           "p": null,
-           "t": 0.0,
-           "c": 4,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Zoe Crawford",
-           "e": "AUS - BMD Northcliffe Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 5,
+           "p": 5,
+           "t": 51.83,
+           "c": 8,
            "esp": false,
            "eq": false
           },
           {
            "n": "Cyra Bender",
            "e": "AUS - BMD Northcliffe Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
+           "p": 6,
+           "t": 52.03,
            "c": 6,
            "esp": false,
            "eq": false
@@ -44571,18 +44585,18 @@
           {
            "n": "Madison Kidd",
            "e": "AUS - BMD Northcliffe Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
+           "p": 7,
+           "t": 52.21,
            "c": 7,
            "esp": false,
            "eq": false
           },
           {
-           "n": "MASHA GIORDANO",
-           "e": "ITA - Rane Rosse",
-           "p": null,
-           "t": 0.0,
-           "c": 8,
+           "n": "Johanna Seilner",
+           "e": "GER - Harsewinkel",
+           "p": 8,
+           "t": 52.43,
+           "c": 1,
            "esp": false,
            "eq": false
           }
@@ -71442,5 +71456,5 @@
    ]
   }
  },
- "actualizado": "2026-12-08T13:46:41+00:00"
+ "actualizado": "2026-12-08T14:02:01+00:00"
 }
