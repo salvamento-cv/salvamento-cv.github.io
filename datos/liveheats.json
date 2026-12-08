@@ -17531,7 +17531,7 @@
           {
            "n": "RSA - Milnerton  Surf Lifesaving Club Team A - 130-149 - Men Surf Teams Race",
            "e": "RSA - Milnerton  Surf Lifesaving Club",
-           "p": 16,
+           "p": null,
            "t": 0.0,
            "c": 1,
            "esp": false,
@@ -19717,7 +19717,7 @@
           {
            "n": "Hok Yee Terence Li",
            "e": "HKG - Tai Po Life Saving Club",
-           "p": 8,
+           "p": null,
            "t": 0.0,
            "c": 7,
            "esp": false,
@@ -19823,7 +19823,7 @@
           {
            "n": "ADRIANO REIS DE MATOS",
            "e": "BRA - Sobrasa RJ",
-           "p": 7,
+           "p": null,
            "t": 0.0,
            "c": 1,
            "esp": false,
@@ -19832,7 +19832,7 @@
           {
            "n": "Calum Briggs",
            "e": "GBR - Heanor Swimming and Lifesaving Club",
-           "p": 7,
+           "p": null,
            "t": 0.0,
            "c": 6,
            "esp": false,
@@ -19970,7 +19970,7 @@
           {
            "n": "Átila de Freitas Brandão",
            "e": "BRA - Sobrasa RJ",
-           "p": 8,
+           "p": null,
            "t": 0.0,
            "c": 8,
            "esp": false,
@@ -20108,7 +20108,7 @@
           {
            "n": "Yuri Alexsander da Silva Fernandes Marinho",
            "e": "BRA - Sobrasa RJ",
-           "p": 8,
+           "p": null,
            "t": 0.0,
            "c": 5,
            "esp": false,
@@ -20146,7 +20146,7 @@
            "equipo": "ESP - CDE Pácífico Salvamento",
            "calle": 7,
            "dorsal": null,
-           "puesto": 7,
+           "puesto": null,
            "total": 0.0,
            "parciales": {
             "2062755": [
@@ -20222,7 +20222,7 @@
           {
            "n": "María Marín",
            "e": "ESP - CDE Pácífico Salvamento",
-           "p": 7,
+           "p": null,
            "t": 0.0,
            "c": 7,
            "esp": true,
@@ -20231,7 +20231,7 @@
           {
            "n": "Teagan Davey",
            "e": "RSA - Harties Reflections Lifesaving Club",
-           "p": 7,
+           "p": null,
            "t": 0.0,
            "c": 8,
            "esp": false,
@@ -20468,7 +20468,7 @@
           {
            "n": "Hok Yee Terence Li",
            "e": "HKG - Tai Po Life Saving Club",
-           "p": 8,
+           "p": null,
            "t": 0.0,
            "c": 4,
            "esp": false,
@@ -20606,7 +20606,7 @@
           {
            "n": "Calum Briggs",
            "e": "GBR - Heanor Swimming and Lifesaving Club",
-           "p": 8,
+           "p": null,
            "t": 0.0,
            "c": 8,
            "esp": false,
@@ -20744,7 +20744,7 @@
           {
            "n": "Átila de Freitas Brandão",
            "e": "BRA - Sobrasa RJ",
-           "p": 8,
+           "p": null,
            "t": 0.0,
            "c": 6,
            "esp": false,
@@ -20782,7 +20782,7 @@
            "equipo": "ESP - CDE Pácífico Salvamento",
            "calle": 1,
            "dorsal": null,
-           "puesto": 8,
+           "puesto": null,
            "total": 0.0,
            "parciales": {
             "2062755": [
@@ -20867,7 +20867,7 @@
           {
            "n": "María Marín",
            "e": "ESP - CDE Pácífico Salvamento",
-           "p": 8,
+           "p": null,
            "t": 0.0,
            "c": 1,
            "esp": true,
@@ -21020,7 +21020,7 @@
            "equipo": "ESP - ACN MARISMA",
            "calle": 1,
            "dorsal": null,
-           "puesto": 5,
+           "puesto": null,
            "total": 0.0,
            "parciales": {
             "1202058": [
@@ -21078,34 +21078,34 @@
           {
            "n": "EDUARDO HERRERÍA LIAÑO",
            "e": "ESP - ACN MARISMA",
-           "p": 5,
+           "p": null,
            "t": 0.0,
            "c": 1,
            "esp": true,
            "eq": false
           },
           {
-           "n": "Reino von Wielligh",
-           "e": "RSA - Harties Reflections Lifesaving Club",
-           "p": 5,
-           "t": 0.0,
-           "c": 3,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "ADRIANO REIS DE MATOS",
            "e": "BRA - Sobrasa RJ",
-           "p": 7,
+           "p": null,
            "t": 0.0,
            "c": 2,
            "esp": false,
            "eq": false
           },
           {
+           "n": "Reino von Wielligh",
+           "e": "RSA - Harties Reflections Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 3,
+           "esp": false,
+           "eq": false
+          },
+          {
            "n": "Hok Yee Terence Li",
            "e": "HKG - Tai Po Life Saving Club",
-           "p": 7,
+           "p": null,
            "t": 0.0,
            "c": 6,
            "esp": false,
@@ -21136,7 +21136,7 @@
            "equipo": "ESP - CDE Pácífico Salvamento",
            "calle": 5,
            "dorsal": null,
-           "puesto": 6,
+           "puesto": null,
            "total": 0.0,
            "parciales": {
             "1244612": [
@@ -21162,7 +21162,7 @@
            "equipo": "ESP - Loredo Surf Life Saving Club",
            "calle": 6,
            "dorsal": null,
-           "puesto": 6,
+           "puesto": null,
            "total": 0.0,
            "parciales": {
             "2229658": [
@@ -21229,7 +21229,7 @@
           {
            "n": "Jorge Serrano",
            "e": "ESP - CDE Pácífico Salvamento",
-           "p": 6,
+           "p": null,
            "t": 0.0,
            "c": 5,
            "esp": true,
@@ -21238,7 +21238,7 @@
           {
            "n": "MARCOS DIAZ PORTILLA",
            "e": "ESP - Loredo Surf Life Saving Club",
-           "p": 6,
+           "p": null,
            "t": 0.0,
            "c": 6,
            "esp": true,
@@ -21247,7 +21247,7 @@
           {
            "n": "Calum Briggs",
            "e": "GBR - Heanor Swimming and Lifesaving Club",
-           "p": 8,
+           "p": null,
            "t": 0.0,
            "c": 7,
            "esp": false,
@@ -21333,38 +21333,38 @@
            "eq": false
           },
           {
-           "n": "Braian Dimanche",
-           "e": "ARG - MDQLSC",
-           "p": 5,
-           "t": 0.0,
-           "c": 3,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Ricardo Peach",
-           "e": "RSA - Harties Reflections Lifesaving Club",
-           "p": 5,
-           "t": 0.0,
-           "c": 8,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Benjamin Geyer",
            "e": "GER - Bietigheim-Bissingen",
-           "p": 7,
+           "p": null,
            "t": 0.0,
            "c": 1,
            "esp": false,
            "eq": false
           },
           {
+           "n": "Braian Dimanche",
+           "e": "ARG - MDQLSC",
+           "p": null,
+           "t": 0.0,
+           "c": 3,
+           "esp": false,
+           "eq": false
+          },
+          {
            "n": "Átila de Freitas Brandão",
            "e": "BRA - Sobrasa RJ",
-           "p": 7,
+           "p": null,
            "t": 0.0,
            "c": 4,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Ricardo Peach",
+           "e": "RSA - Harties Reflections Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 8,
            "esp": false,
            "eq": false
           }
@@ -21468,7 +21468,7 @@
           {
            "n": "Maximilian Kühne",
            "e": "GER - Rheda-Wiedenbrueck",
-           "p": 7,
+           "p": null,
            "t": 0.0,
            "c": 3,
            "esp": false,
@@ -21477,7 +21477,7 @@
           {
            "n": "Yuri Alexsander da Silva Fernandes Marinho",
            "e": "BRA - Sobrasa RJ",
-           "p": 7,
+           "p": null,
            "t": 0.0,
            "c": 4,
            "esp": false,
@@ -22110,7 +22110,7 @@
           {
            "n": "Anet Kruger",
            "e": "RSA - Harties Reflections Lifesaving Club",
-           "p": 6,
+           "p": null,
            "t": 0.0,
            "c": 6,
            "esp": false,
@@ -22225,7 +22225,7 @@
           {
            "n": "Aliborton Mariela",
            "e": "ARG - FASA",
-           "p": 8,
+           "p": null,
            "t": 0.0,
            "c": 2,
            "esp": false,
@@ -22327,18 +22327,9 @@
            "eq": false
           },
           {
-           "n": "Byron Smith",
-           "e": "RSA - Umhlanga Rocks  Surf Lifesaving Club",
-           "p": 6,
-           "t": 0.0,
-           "c": 8,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Sergio Smith",
            "e": "RSA - Seagulls  Surf Lifesaving Club",
-           "p": 7,
+           "p": null,
            "t": 0.0,
            "c": 3,
            "esp": false,
@@ -22347,9 +22338,18 @@
           {
            "n": "Fazloen Bonnasse",
            "e": "RSA - Seagulls  Surf Lifesaving Club",
-           "p": 7,
+           "p": null,
            "t": 0.0,
            "c": 6,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Byron Smith",
+           "e": "RSA - Umhlanga Rocks  Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 8,
            "esp": false,
            "eq": false
           }
@@ -22442,9 +22442,18 @@
            "eq": false
           },
           {
+           "n": "Boyan Yanachkov",
+           "e": "BUL - Life Saving Veliko Tarnovo",
+           "p": null,
+           "t": 0.0,
+           "c": 2,
+           "esp": false,
+           "eq": false
+          },
+          {
            "n": "Garth Bruwer",
            "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": 6,
+           "p": null,
            "t": 0.0,
            "c": 4,
            "esp": false,
@@ -22453,18 +22462,9 @@
           {
            "n": "Troy Squires",
            "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": 7,
+           "p": null,
            "t": 0.0,
            "c": 5,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Boyan Yanachkov",
-           "e": "BUL - Life Saving Veliko Tarnovo",
-           "p": 8,
-           "t": 0.0,
-           "c": 2,
            "esp": false,
            "eq": false
           }
@@ -22493,7 +22493,7 @@
            "equipo": "ESP - ACN MARISMA",
            "calle": 8,
            "dorsal": null,
-           "puesto": 7,
+           "puesto": null,
            "total": 0.0,
            "parciales": {
             "1202048": [
@@ -22569,7 +22569,7 @@
           {
            "n": "Garry Cairns",
            "e": "GBR - Pen y bont Surf Life Saving Club",
-           "p": 7,
+           "p": null,
            "t": 0.0,
            "c": 4,
            "esp": false,
@@ -22578,7 +22578,7 @@
           {
            "n": "Juan Resines Gil",
            "e": "ESP - ACN MARISMA",
-           "p": 7,
+           "p": null,
            "t": 0.0,
            "c": 8,
            "esp": true,
@@ -22684,7 +22684,7 @@
           {
            "n": "RODRIGO PAIVA DE QUEIROZ",
            "e": "BRA - Sobrasa RJ",
-           "p": 7,
+           "p": null,
            "t": 0.0,
            "c": 4,
            "esp": false,
@@ -22693,7 +22693,7 @@
           {
            "n": "JOÃO PAULO MENEZES DOS SANTOS",
            "e": "BRA - Sobrasa RJ",
-           "p": 7,
+           "p": null,
            "t": 0.0,
            "c": 7,
            "esp": false,
@@ -22797,7 +22797,7 @@
           {
            "n": "Taryn Beaton",
            "e": "RSA - Kings Beach  Surf Lifesaving Club",
-           "p": 6,
+           "p": null,
            "t": 0.0,
            "c": 2,
            "esp": false,
@@ -23016,7 +23016,7 @@
           {
            "n": "Garth Bruwer",
            "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": 6,
+           "p": null,
            "t": 0.0,
            "c": 3,
            "esp": false,
@@ -23025,7 +23025,7 @@
           {
            "n": "Chad Noble",
            "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": 6,
+           "p": null,
            "t": 0.0,
            "c": 4,
            "esp": false,
@@ -23034,7 +23034,7 @@
           {
            "n": "Karl Woodward",
            "e": "AUS - Team Veteran Australia",
-           "p": 6,
+           "p": null,
            "t": 0.0,
            "c": 5,
            "esp": false,
@@ -23149,7 +23149,7 @@
           {
            "n": "Garry Cairns",
            "e": "GBR - Pen y bont Surf Life Saving Club",
-           "p": 8,
+           "p": null,
            "t": 0.0,
            "c": 1,
            "esp": false,
@@ -23255,7 +23255,7 @@
           {
            "n": "Mauricio Soares da Silva",
            "e": "BRA - Sobrasa RJ",
-           "p": 7,
+           "p": null,
            "t": 0.0,
            "c": 3,
            "esp": false,
@@ -23264,7 +23264,7 @@
           {
            "n": "Richard Watkins",
            "e": "GBR - Pen y bont Surf Life Saving Club",
-           "p": 7,
+           "p": null,
            "t": 0.0,
            "c": 4,
            "esp": false,
@@ -23409,7 +23409,7 @@
           {
            "n": "Elizabeth Buschek",
            "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": 8,
+           "p": null,
            "t": 0.0,
            "c": 3,
            "esp": false,
@@ -23585,7 +23585,7 @@
            "equipo": "ESP - Loredo Surf Life Saving Club",
            "calle": 6,
            "dorsal": null,
-           "puesto": 4,
+           "puesto": null,
            "total": 0.0,
            "parciales": {
             "2229660": [
@@ -23634,7 +23634,7 @@
           {
            "n": "Fazloen Bonnasse",
            "e": "RSA - Seagulls  Surf Lifesaving Club",
-           "p": 4,
+           "p": null,
            "t": 0.0,
            "c": 1,
            "esp": false,
@@ -23643,7 +23643,7 @@
           {
            "n": "James Thomson",
            "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": 4,
+           "p": null,
            "t": 0.0,
            "c": 2,
            "esp": false,
@@ -23652,7 +23652,7 @@
           {
            "n": "CESAR VAZQUEZ MONTERO",
            "e": "ESP - Loredo Surf Life Saving Club",
-           "p": 4,
+           "p": null,
            "t": 0.0,
            "c": 6,
            "esp": true,
@@ -23661,7 +23661,7 @@
           {
            "n": "Sergio Smith",
            "e": "RSA - Seagulls  Surf Lifesaving Club",
-           "p": 4,
+           "p": null,
            "t": 0.0,
            "c": 7,
            "esp": false,
@@ -23670,7 +23670,7 @@
           {
            "n": "EARL INGRAM",
            "e": "RSA - Seagulls  Surf Lifesaving Club",
-           "p": 4,
+           "p": null,
            "t": 0.0,
            "c": 8,
            "esp": false,
@@ -23756,38 +23756,38 @@
            "eq": false
           },
           {
-           "n": "Hauke Matthießen",
-           "e": "GER - Hemmingstedt",
-           "p": 5,
-           "t": 0.0,
-           "c": 3,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Humberto LAREDO",
-           "e": "ARG - FASA",
-           "p": 5,
-           "t": 0.0,
-           "c": 8,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Garry Cairns",
            "e": "GBR - Pen y bont Surf Life Saving Club",
-           "p": 7,
+           "p": null,
            "t": 0.0,
            "c": 1,
            "esp": false,
            "eq": false
           },
           {
+           "n": "Hauke Matthießen",
+           "e": "GER - Hemmingstedt",
+           "p": null,
+           "t": 0.0,
+           "c": 3,
+           "esp": false,
+           "eq": false
+          },
+          {
            "n": "Karl Woodward",
            "e": "AUS - Team Veteran Australia",
-           "p": 7,
+           "p": null,
            "t": 0.0,
            "c": 4,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Humberto LAREDO",
+           "e": "ARG - FASA",
+           "p": null,
+           "t": 0.0,
+           "c": 8,
            "esp": false,
            "eq": false
           }
@@ -23900,7 +23900,7 @@
           {
            "n": "Richard Watkins",
            "e": "GBR - Pen y bont Surf Life Saving Club",
-           "p": 8,
+           "p": null,
            "t": 0.0,
            "c": 5,
            "esp": false,
@@ -24013,7 +24013,7 @@
           {
            "n": "Lara Burkhardt",
            "e": "NZL - Omanu Surf Life Saving Club",
-           "p": 7,
+           "p": null,
            "t": 0.0,
            "c": 2,
            "esp": false,
@@ -24022,7 +24022,7 @@
           {
            "n": "Katrin Kaletsch",
            "e": "GER - Dissen-Bad-Rothenfelde",
-           "p": 7,
+           "p": null,
            "t": 0.0,
            "c": 7,
            "esp": false,
@@ -24280,7 +24280,7 @@
           {
            "n": "Rachel Larralde",
            "e": "FRA - Biarritz Sauvetage Cotier",
-           "p": 7,
+           "p": null,
            "t": 0.0,
            "c": 4,
            "esp": false,
@@ -24289,7 +24289,7 @@
           {
            "n": "Katrin Kaletsch",
            "e": "GER - Dissen-Bad-Rothenfelde",
-           "p": 7,
+           "p": null,
            "t": 0.0,
            "c": 5,
            "esp": false,
@@ -24350,7 +24350,7 @@
            "equipo": "ESP - Loredo Surf Life Saving Club",
            "calle": 5,
            "dorsal": null,
-           "puesto": 6,
+           "puesto": null,
            "total": 0.0,
            "parciales": {
             "2229656": [
@@ -24417,7 +24417,7 @@
           {
            "n": "Peter Kube",
            "e": "GER - Beckum-Lippetal",
-           "p": 6,
+           "p": null,
            "t": 0.0,
            "c": 1,
            "esp": false,
@@ -24426,7 +24426,7 @@
           {
            "n": "CHRISTOPHE ATTRAIT",
            "e": "ESP - Loredo Surf Life Saving Club",
-           "p": 6,
+           "p": null,
            "t": 0.0,
            "c": 5,
            "esp": true,
@@ -24435,7 +24435,7 @@
           {
            "n": "Craig Robinson",
            "e": "GBR - Pen y bont Surf Life Saving Club",
-           "p": 6,
+           "p": null,
            "t": 0.0,
            "c": 8,
            "esp": false,
@@ -24546,20 +24546,20 @@
            "eq": false
           },
           {
-           "n": "Irena Muenz",
-           "e": "GER - Wuppertal",
-           "p": 7,
+           "n": "Lara Burkhardt",
+           "e": "NZL - Omanu Surf Life Saving Club",
+           "p": null,
            "t": 0.0,
-           "c": 8,
+           "c": 4,
            "esp": false,
            "eq": false
           },
           {
-           "n": "Lara Burkhardt",
-           "e": "NZL - Omanu Surf Life Saving Club",
-           "p": 8,
+           "n": "Irena Muenz",
+           "e": "GER - Wuppertal",
+           "p": null,
            "t": 0.0,
-           "c": 4,
+           "c": 8,
            "esp": false,
            "eq": false
           }
@@ -24693,7 +24693,7 @@
           {
            "n": "Alexandre Magalhães",
            "e": "BRA - Life Saving Brazil",
-           "p": 7,
+           "p": null,
            "t": 0.0,
            "c": 6,
            "esp": false,
@@ -24991,7 +24991,7 @@
            "equipo": "ESP - Loredo Surf Life Saving Club",
            "calle": 1,
            "dorsal": null,
-           "puesto": 7,
+           "puesto": null,
            "total": 0.0,
            "parciales": {
             "1169607": [
@@ -25090,7 +25090,7 @@
           {
            "n": "ALBERTO PEREZ ARRIAGA",
            "e": "ESP - Loredo Surf Life Saving Club",
-           "p": 7,
+           "p": null,
            "t": 0.0,
            "c": 1,
            "esp": true,
@@ -25099,7 +25099,7 @@
           {
            "n": "Simon Oldham",
            "e": "NZL - Omanu Surf Life Saving Club",
-           "p": 7,
+           "p": null,
            "t": 0.0,
            "c": 7,
            "esp": false,
@@ -25214,7 +25214,7 @@
           {
            "n": "Jardiel Filho",
            "e": "BRA - Sobrasa RJ",
-           "p": 8,
+           "p": null,
            "t": 0.0,
            "c": 3,
            "esp": false,
@@ -25327,7 +25327,7 @@
           {
            "n": "Markus Vorrath",
            "e": "GER - Hemmingstedt",
-           "p": 7,
+           "p": null,
            "t": 0.0,
            "c": 7,
            "esp": false,
@@ -25336,7 +25336,7 @@
           {
            "n": "Mark Wisden",
            "e": "GBR - Pen y bont Surf Life Saving Club",
-           "p": 7,
+           "p": null,
            "t": 0.0,
            "c": 8,
            "esp": false,
@@ -25456,7 +25456,7 @@
           {
            "n": "Jardiel Filho",
            "e": "BRA - Sobrasa RJ",
-           "p": 6,
+           "p": null,
            "t": 0.0,
            "c": 1,
            "esp": false,
@@ -25465,7 +25465,7 @@
           {
            "n": "Alexander Cloete-Hopkins",
            "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": 6,
+           "p": null,
            "t": 0.0,
            "c": 3,
            "esp": false,
@@ -25474,7 +25474,7 @@
           {
            "n": "Georgi Slavov",
            "e": "BUL - Life Saving Veliko Tarnovo",
-           "p": 6,
+           "p": null,
            "t": 0.0,
            "c": 7,
            "esp": false,
@@ -25587,7 +25587,7 @@
           {
            "n": "Jardiel Filho",
            "e": "BRA - Sobrasa RJ",
-           "p": 7,
+           "p": null,
            "t": 0.0,
            "c": 2,
            "esp": false,
@@ -25596,7 +25596,7 @@
           {
            "n": "Marcelo COSTA",
            "e": "ARG - FASA",
-           "p": 7,
+           "p": null,
            "t": 0.0,
            "c": 7,
            "esp": false,
@@ -25707,7 +25707,7 @@
           {
            "n": "Jean-Marcel Navarro",
            "e": "FRA - Biarritz Sauvetage Cotier",
-           "p": 5,
+           "p": null,
            "t": 0.0,
            "c": 3,
            "esp": false,
@@ -25716,7 +25716,7 @@
           {
            "n": "Georgi Slavov",
            "e": "BUL - Life Saving Veliko Tarnovo",
-           "p": 6,
+           "p": null,
            "t": 0.0,
            "c": 6,
            "esp": false,
@@ -25725,7 +25725,7 @@
           {
            "n": "Alexander Cloete-Hopkins",
            "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": 6,
+           "p": null,
            "t": 0.0,
            "c": 7,
            "esp": false,
@@ -25734,7 +25734,7 @@
           {
            "n": "Warren Barber",
            "e": "RSA - Summerstrand  Surf Lifesaving Club",
-           "p": 6,
+           "p": null,
            "t": 0.0,
            "c": 8,
            "esp": false,
@@ -26003,11 +26003,7 @@
          "calles": true,
          "equipos": null,
          "participantes": 1,
-         "ganador": {
-          "nombre": "MACARENA ORTIZ DE DIEGO",
-          "equipo": "ESP - ACN MARISMA",
-          "total": 0.0
-         },
+         "ganador": null,
          "espanoles": [
           {
            "nombre": "MACARENA ORTIZ DE DIEGO",
@@ -26016,7 +26012,7 @@
            "equipo": "ESP - ACN MARISMA",
            "calle": 4,
            "dorsal": null,
-           "puesto": 1,
+           "puesto": null,
            "total": 0.0,
            "parciales": {
             "1202054": [
@@ -26038,7 +26034,7 @@
           {
            "n": "MACARENA ORTIZ DE DIEGO",
            "e": "ESP - ACN MARISMA",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 4,
            "esp": true,
@@ -26076,7 +26072,7 @@
            "equipo": "ESP - ACN MARISMA",
            "calle": 4,
            "dorsal": null,
-           "puesto": 7,
+           "puesto": null,
            "total": 0.0,
            "parciales": {
             "1202055": [
@@ -26132,27 +26128,9 @@
            "eq": false
           },
           {
-           "n": "Valentin Mitrev",
-           "e": "BUL - Life Saving Veliko Tarnovo",
-           "p": 5,
-           "t": 0.0,
-           "c": 8,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Stephan Geyer",
-           "e": "GER - Bietigheim-Bissingen",
-           "p": 6,
-           "t": 0.0,
-           "c": 6,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Bradley Edwards",
            "e": "AUS - Southport Surf Life Saving Club (QLD)",
-           "p": 7,
+           "p": null,
            "t": 0.0,
            "c": 3,
            "esp": false,
@@ -26161,10 +26139,28 @@
           {
            "n": "JOSÉ LUIS SAN ROMAN",
            "e": "ESP - ACN MARISMA",
-           "p": 7,
+           "p": null,
            "t": 0.0,
            "c": 4,
            "esp": true,
+           "eq": false
+          },
+          {
+           "n": "Stephan Geyer",
+           "e": "GER - Bietigheim-Bissingen",
+           "p": null,
+           "t": 0.0,
+           "c": 6,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Valentin Mitrev",
+           "e": "BUL - Life Saving Veliko Tarnovo",
+           "p": null,
+           "t": 0.0,
+           "c": 8,
+           "esp": false,
            "eq": false
           }
          ]
@@ -26321,7 +26317,7 @@
            "equipo": "ESP - ACN MARISMA",
            "calle": 2,
            "dorsal": null,
-           "puesto": 5,
+           "puesto": null,
            "total": 0.0,
            "parciales": {
             "1202054": [
@@ -26379,7 +26375,7 @@
           {
            "n": "MACARENA ORTIZ DE DIEGO",
            "e": "ESP - ACN MARISMA",
-           "p": 5,
+           "p": null,
            "t": 0.0,
            "c": 2,
            "esp": true,
@@ -26736,7 +26732,7 @@
           {
            "n": "Mirko Bahro",
            "e": "GER - Magdeburg",
-           "p": 7,
+           "p": null,
            "t": 0.0,
            "c": 1,
            "esp": false,
@@ -26745,7 +26741,7 @@
           {
            "n": "Derek Morris",
            "e": "RSA - Umhlanga Rocks  Surf Lifesaving Club",
-           "p": 7,
+           "p": null,
            "t": 0.0,
            "c": 8,
            "esp": false,
@@ -26971,7 +26967,7 @@
           {
            "n": "William Barry",
            "e": "AUS - Team Veteran Australia",
-           "p": 6,
+           "p": null,
            "t": 0.0,
            "c": 3,
            "esp": false,
@@ -26980,7 +26976,7 @@
           {
            "n": "Stephen Fry",
            "e": "AUS - BMD Northcliffe Surf Life Saving Club",
-           "p": 6,
+           "p": null,
            "t": 0.0,
            "c": 4,
            "esp": false,
@@ -26989,7 +26985,7 @@
           {
            "n": "Boyan Botev",
            "e": "BUL - Life Saving Veliko Tarnovo",
-           "p": 6,
+           "p": null,
            "t": 0.0,
            "c": 6,
            "esp": false,
@@ -27111,7 +27107,7 @@
           {
            "n": "Stacey Stanton",
            "e": "RSA - Milnerton  Surf Lifesaving Club",
-           "p": 8,
+           "p": null,
            "t": 0.0,
            "c": 8,
            "esp": false,
@@ -27197,7 +27193,7 @@
           {
            "n": "Artwell Ngcobo",
            "e": "RSA - Summerstrand  Surf Lifesaving Club",
-           "p": 4,
+           "p": null,
            "t": 0.0,
            "c": 6,
            "esp": false,
@@ -27303,7 +27299,7 @@
           {
            "n": "Hok Yee Terence Li",
            "e": "HKG - Tai Po Life Saving Club",
-           "p": 7,
+           "p": null,
            "t": 0.0,
            "c": 5,
            "esp": false,
@@ -27312,7 +27308,7 @@
           {
            "n": "ADRIANO REIS DE MATOS",
            "e": "BRA - Sobrasa RJ",
-           "p": 7,
+           "p": null,
            "t": 0.0,
            "c": 7,
            "esp": false,
@@ -27450,7 +27446,7 @@
           {
            "n": "Calum Briggs",
            "e": "GBR - Heanor Swimming and Lifesaving Club",
-           "p": 8,
+           "p": null,
            "t": 0.0,
            "c": 3,
            "esp": false,
@@ -27588,7 +27584,7 @@
           {
            "n": "Átila de Freitas Brandão",
            "e": "BRA - Sobrasa RJ",
-           "p": 8,
+           "p": null,
            "t": 0.0,
            "c": 1,
            "esp": false,
@@ -27855,7 +27851,7 @@
           {
            "n": "Leigh Anderson-Sheard",
            "e": "AUS - Tweed Heads Coolangata Surf Life Saving Club",
-           "p": 8,
+           "p": null,
            "t": 0.0,
            "c": 5,
            "esp": false,
@@ -27959,7 +27955,7 @@
           {
            "n": "Anet Kruger",
            "e": "RSA - Harties Reflections Lifesaving Club",
-           "p": 6,
+           "p": null,
            "t": 0.0,
            "c": 2,
            "esp": false,
@@ -28158,7 +28154,7 @@
            "equipo": "ESP - Loredo Surf Life Saving Club",
            "calle": 7,
            "dorsal": null,
-           "puesto": 8,
+           "puesto": null,
            "total": 0.0,
            "parciales": {
             "2229660": [
@@ -28243,7 +28239,7 @@
           {
            "n": "CESAR VAZQUEZ MONTERO",
            "e": "ESP - Loredo Surf Life Saving Club",
-           "p": 8,
+           "p": null,
            "t": 0.0,
            "c": 7,
            "esp": true,
@@ -28358,7 +28354,7 @@
           {
            "n": "Boyan Yanachkov",
            "e": "BUL - Life Saving Veliko Tarnovo",
-           "p": 8,
+           "p": null,
            "t": 0.0,
            "c": 1,
            "esp": false,
@@ -28473,7 +28469,7 @@
           {
            "n": "RODRIGO PAIVA DE QUEIROZ",
            "e": "BRA - Sobrasa RJ",
-           "p": 8,
+           "p": null,
            "t": 0.0,
            "c": 2,
            "esp": false,
@@ -28870,7 +28866,7 @@
           {
            "n": "RSA - Harties Reflections Lifesaving Club Team B - 30-34 - Women Line Throw",
            "e": "RSA - Harties Reflections Lifesaving Club",
-           "p": 6,
+           "p": null,
            "t": 0.0,
            "c": 1,
            "esp": false,
@@ -28879,7 +28875,7 @@
           {
            "n": "RSA - Harties Reflections Lifesaving Club Team A - 30-34 - Women Line Throw",
            "e": "RSA - Harties Reflections Lifesaving Club",
-           "p": 6,
+           "p": null,
            "t": 0.0,
            "c": 6,
            "esp": false,
@@ -28888,7 +28884,7 @@
           {
            "n": "RSA - Harties Reflections Lifesaving Club Team C - 30-34 - Women Line Throw",
            "e": "RSA - Harties Reflections Lifesaving Club",
-           "p": 6,
+           "p": null,
            "t": 0.0,
            "c": 8,
            "esp": false,
@@ -29002,20 +28998,20 @@
            "eq": true
           },
           {
-           "n": "BRA - Sobrasa RJ Team A - 30-34 - Men Line Throw",
-           "e": "BRA - Sobrasa RJ",
-           "p": 7,
+           "n": "GER - Ettlingen Team A - 30-34 - Men Line Throw",
+           "e": "GER - Ettlingen",
+           "p": null,
            "t": 0.0,
-           "c": 8,
+           "c": 4,
            "esp": false,
            "eq": true
           },
           {
-           "n": "GER - Ettlingen Team A - 30-34 - Men Line Throw",
-           "e": "GER - Ettlingen",
-           "p": 8,
+           "n": "BRA - Sobrasa RJ Team A - 30-34 - Men Line Throw",
+           "e": "BRA - Sobrasa RJ",
+           "p": null,
            "t": 0.0,
-           "c": 4,
+           "c": 8,
            "esp": false,
            "eq": true
           }
@@ -29047,7 +29043,7 @@
            "equipo": "ESP - CDE Pácífico Salvamento",
            "calle": 8,
            "dorsal": null,
-           "puesto": 6,
+           "puesto": null,
            "total": 0.0,
            "parciales": {
             "1244615": [
@@ -29114,9 +29110,18 @@
            "eq": true
           },
           {
+           "n": "GER - Rheda-Wiedenbrueck Team A - 30-34 - Men Line Throw",
+           "e": "GER - Rheda-Wiedenbrueck",
+           "p": null,
+           "t": 0.0,
+           "c": 4,
+           "esp": false,
+           "eq": true
+          },
+          {
            "n": "FRA - Formation Sauvetage et Secourisme Albigeois Team A - 30-34 - Men Line Throw",
            "e": "FRA - Formation Sauvetage et Secourisme Albigeois",
-           "p": 6,
+           "p": null,
            "t": 0.0,
            "c": 7,
            "esp": false,
@@ -29125,19 +29130,10 @@
           {
            "n": "ESP - CDE Pácífico Salvamento Team A - 30-34 - Men Line Throw",
            "e": "ESP - CDE Pácífico Salvamento",
-           "p": 6,
+           "p": null,
            "t": 0.0,
            "c": 8,
            "esp": true,
-           "eq": true
-          },
-          {
-           "n": "GER - Rheda-Wiedenbrueck Team A - 30-34 - Men Line Throw",
-           "e": "GER - Rheda-Wiedenbrueck",
-           "p": 8,
-           "t": 0.0,
-           "c": 4,
-           "esp": false,
            "eq": true
           }
          ]
@@ -29211,25 +29207,16 @@
           {
            "n": "RSA - Kings Beach  Surf Lifesaving Club Team A - 35-39 - Men Line Throw",
            "e": "RSA - Kings Beach  Surf Lifesaving Club",
-           "p": 3,
+           "p": null,
            "t": 0.0,
            "c": 1,
            "esp": false,
            "eq": true
           },
           {
-           "n": "RSA - Umhlanga Rocks  Surf Lifesaving Club Team A - 35-39 - Men Line Throw",
-           "e": "RSA - Umhlanga Rocks  Surf Lifesaving Club",
-           "p": 3,
-           "t": 0.0,
-           "c": 5,
-           "esp": false,
-           "eq": true
-          },
-          {
            "n": "RSA - Summerstrand  Surf Lifesaving Club Team B - 35-39 - Men Line Throw",
            "e": "RSA - Summerstrand  Surf Lifesaving Club",
-           "p": 5,
+           "p": null,
            "t": 0.0,
            "c": 2,
            "esp": false,
@@ -29238,16 +29225,25 @@
           {
            "n": "RSA - Seagulls  Surf Lifesaving Club Team A - 35-39 - Men Line Throw",
            "e": "RSA - Seagulls  Surf Lifesaving Club",
-           "p": 5,
+           "p": null,
            "t": 0.0,
            "c": 3,
            "esp": false,
            "eq": true
           },
           {
+           "n": "RSA - Umhlanga Rocks  Surf Lifesaving Club Team A - 35-39 - Men Line Throw",
+           "e": "RSA - Umhlanga Rocks  Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 5,
+           "esp": false,
+           "eq": true
+          },
+          {
            "n": "RSA - Harties Reflections Lifesaving Club Team B - 35-39 - Men Line Throw",
            "e": "RSA - Harties Reflections Lifesaving Club",
-           "p": 5,
+           "p": null,
            "t": 0.0,
            "c": 7,
            "esp": false,
@@ -29256,7 +29252,7 @@
           {
            "n": "RSA - Kings Beach  Surf Lifesaving Club Team B - 35-39 - Men Line Throw",
            "e": "RSA - Kings Beach  Surf Lifesaving Club",
-           "p": 5,
+           "p": null,
            "t": 0.0,
            "c": 8,
            "esp": false,
@@ -29281,11 +29277,7 @@
          "calles": true,
          "equipos": true,
          "participantes": 2,
-         "ganador": {
-          "nombre": "GER - Stadtlohn Team A - 40-44 - Women Line Throw",
-          "equipo": "GER - Stadtlohn",
-          "total": 0.0
-         },
+         "ganador": null,
          "espanoles": [
           {
            "nombre": "ESP - CDE Pácífico Salvamento Team A - 40-44 - Women Line Throw",
@@ -29294,7 +29286,7 @@
            "equipo": "ESP - CDE Pácífico Salvamento",
            "calle": 4,
            "dorsal": null,
-           "puesto": 2,
+           "puesto": null,
            "total": 0.0,
            "parciales": {
             "2219097": [
@@ -29314,21 +29306,21 @@
          ],
          "todos": [
           {
-           "n": "GER - Stadtlohn Team A - 40-44 - Women Line Throw",
-           "e": "GER - Stadtlohn",
-           "p": 1,
-           "t": 0.0,
-           "c": 5,
-           "esp": false,
-           "eq": true
-          },
-          {
            "n": "ESP - CDE Pácífico Salvamento Team A - 40-44 - Women Line Throw",
            "e": "ESP - CDE Pácífico Salvamento",
-           "p": 2,
+           "p": null,
            "t": 0.0,
            "c": 4,
            "esp": true,
+           "eq": true
+          },
+          {
+           "n": "GER - Stadtlohn Team A - 40-44 - Women Line Throw",
+           "e": "GER - Stadtlohn",
+           "p": null,
+           "t": 0.0,
+           "c": 5,
+           "esp": false,
            "eq": true
           }
          ]
@@ -29356,7 +29348,7 @@
            "equipo": "ESP - ACN MARISMA",
            "calle": 1,
            "dorsal": null,
-           "puesto": 4,
+           "puesto": null,
            "total": 0.0,
            "parciales": {
             "2264319": [
@@ -29405,16 +29397,25 @@
           {
            "n": "ESP - ACN MARISMA Team A - 40-44 - Women Line Throw",
            "e": "ESP - ACN MARISMA",
-           "p": 4,
+           "p": null,
            "t": 0.0,
            "c": 1,
            "esp": true,
            "eq": true
           },
           {
+           "n": "RSA - Summerstrand  Surf Lifesaving Club Team B - 40-44 - Women Line Throw",
+           "e": "RSA - Summerstrand  Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 3,
+           "esp": false,
+           "eq": true
+          },
+          {
            "n": "RSA - Harties Reflections Lifesaving Club Team A - 40-44 - Women Line Throw",
            "e": "RSA - Harties Reflections Lifesaving Club",
-           "p": 4,
+           "p": null,
            "t": 0.0,
            "c": 5,
            "esp": false,
@@ -29423,7 +29424,7 @@
           {
            "n": "RSA - Summerstrand  Surf Lifesaving Club Team A - 40-44 - Women Line Throw",
            "e": "RSA - Summerstrand  Surf Lifesaving Club",
-           "p": 4,
+           "p": null,
            "t": 0.0,
            "c": 6,
            "esp": false,
@@ -29432,18 +29433,9 @@
           {
            "n": "RSA - Umhlanga Rocks  Surf Lifesaving Club Team A - 40-44 - Women Line Throw",
            "e": "RSA - Umhlanga Rocks  Surf Lifesaving Club",
-           "p": 4,
+           "p": null,
            "t": 0.0,
            "c": 7,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "RSA - Summerstrand  Surf Lifesaving Club Team B - 40-44 - Women Line Throw",
-           "e": "RSA - Summerstrand  Surf Lifesaving Club",
-           "p": 8,
-           "t": 0.0,
-           "c": 3,
            "esp": false,
            "eq": true
           }
@@ -29482,7 +29474,7 @@
            "equipo": "ESP - ACN MARISMA",
            "calle": 3,
            "dorsal": null,
-           "puesto": 3,
+           "puesto": null,
            "total": 0.0,
            "parciales": {
             "1296695": [
@@ -29513,7 +29505,7 @@
           {
            "n": "RSA - Summerstrand  Surf Lifesaving Club Team B - 45-49 - Women Line Throw",
            "e": "RSA - Summerstrand  Surf Lifesaving Club",
-           "p": 2,
+           "p": null,
            "t": 0.0,
            "c": 1,
            "esp": false,
@@ -29522,25 +29514,43 @@
           {
            "n": "ESP - ACN MARISMA Team A - 45-49 - Women Line Throw",
            "e": "ESP - ACN MARISMA",
-           "p": 3,
+           "p": null,
            "t": 0.0,
            "c": 3,
            "esp": true,
            "eq": true
           },
           {
+           "n": "RSA - Clifton  Surf Lifesaving Club Team A - 45-49 - Women Line Throw",
+           "e": "RSA - Clifton  Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 4,
+           "esp": false,
+           "eq": true
+          },
+          {
            "n": "RSA - Clifton  Surf Lifesaving Club Team B - 45-49 - Women Line Throw",
            "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": 3,
+           "p": null,
            "t": 0.0,
            "c": 5,
            "esp": false,
            "eq": true
           },
           {
+           "n": "RSA - Umhlanga Rocks  Surf Lifesaving Club Team A - 45-49 - Women Line Throw",
+           "e": "RSA - Umhlanga Rocks  Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 6,
+           "esp": false,
+           "eq": true
+          },
+          {
            "n": "RSA - Summerstrand  Surf Lifesaving Club Team A - 45-49 - Women Line Throw",
            "e": "RSA - Summerstrand  Surf Lifesaving Club",
-           "p": 3,
+           "p": null,
            "t": 0.0,
            "c": 7,
            "esp": false,
@@ -29549,27 +29559,9 @@
           {
            "n": "RSA - Fish Hoek Surf Lifesaving Club Team A - 45-49 - Women Line Throw",
            "e": "RSA - Fish Hoek Surf Lifesaving Club",
-           "p": 3,
+           "p": null,
            "t": 0.0,
            "c": 8,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "RSA - Clifton  Surf Lifesaving Club Team A - 45-49 - Women Line Throw",
-           "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": 7,
-           "t": 0.0,
-           "c": 4,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "RSA - Umhlanga Rocks  Surf Lifesaving Club Team A - 45-49 - Women Line Throw",
-           "e": "RSA - Umhlanga Rocks  Surf Lifesaving Club",
-           "p": 8,
-           "t": 0.0,
-           "c": 6,
            "esp": false,
            "eq": true
           }
@@ -29807,7 +29799,7 @@
           {
            "n": "RSA - Seagulls  Surf Lifesaving Club Team B - 45-49 - Men Line Throw",
            "e": "RSA - Seagulls  Surf Lifesaving Club",
-           "p": 8,
+           "p": null,
            "t": 0.0,
            "c": 3,
            "esp": false,
@@ -29907,7 +29899,7 @@
           {
            "n": "GER - Magdeburg Team A - 45-49 - Men Line Throw",
            "e": "GER - Magdeburg",
-           "p": 6,
+           "p": null,
            "t": 0.0,
            "c": 2,
            "esp": false,
@@ -29916,7 +29908,7 @@
           {
            "n": "BRA - Sobrasa RJ Team A - 45-49 - Men Line Throw",
            "e": "BRA - Sobrasa RJ",
-           "p": 7,
+           "p": null,
            "t": 0.0,
            "c": 3,
            "esp": false,
@@ -29954,7 +29946,7 @@
            "equipo": "ESP - CDE Pácífico Salvamento",
            "calle": 5,
            "dorsal": null,
-           "puesto": 2,
+           "puesto": null,
            "total": 0.0,
            "parciales": {
             "2262321": [
@@ -29983,27 +29975,9 @@
            "eq": true
           },
           {
-           "n": "ESP - CDE Pácífico Salvamento Team A - 50-54 - Women Line Throw",
-           "e": "ESP - CDE Pácífico Salvamento",
-           "p": 2,
-           "t": 0.0,
-           "c": 5,
-           "esp": true,
-           "eq": true
-          },
-          {
-           "n": "RSA - Harties Reflections Lifesaving Club Team A - 50-54 - Women Line Throw",
-           "e": "RSA - Harties Reflections Lifesaving Club",
-           "p": 3,
-           "t": 0.0,
-           "c": 8,
-           "esp": false,
-           "eq": true
-          },
-          {
            "n": "RSA - Summerstrand  Surf Lifesaving Club Team B - 50-54 - Women Line Throw",
            "e": "RSA - Summerstrand  Surf Lifesaving Club",
-           "p": 4,
+           "p": null,
            "t": 0.0,
            "c": 1,
            "esp": false,
@@ -30012,7 +29986,7 @@
           {
            "n": "RSA - Umhlanga Rocks  Surf Lifesaving Club Team B - 50-54 - Women Line Throw",
            "e": "RSA - Umhlanga Rocks  Surf Lifesaving Club",
-           "p": 4,
+           "p": null,
            "t": 0.0,
            "c": 2,
            "esp": false,
@@ -30021,16 +29995,25 @@
           {
            "n": "AUS - Mordialloc Surf Life Saving Club Team B - 50-54 - Women Line Throw",
            "e": "AUS - Mordialloc Surf Life Saving Club",
-           "p": 4,
+           "p": null,
            "t": 0.0,
            "c": 3,
            "esp": false,
            "eq": true
           },
           {
+           "n": "ESP - CDE Pácífico Salvamento Team A - 50-54 - Women Line Throw",
+           "e": "ESP - CDE Pácífico Salvamento",
+           "p": null,
+           "t": 0.0,
+           "c": 5,
+           "esp": true,
+           "eq": true
+          },
+          {
            "n": "RSA - Umhlanga Rocks  Surf Lifesaving Club Team A - 50-54 - Women Line Throw",
            "e": "RSA - Umhlanga Rocks  Surf Lifesaving Club",
-           "p": 4,
+           "p": null,
            "t": 0.0,
            "c": 6,
            "esp": false,
@@ -30039,9 +30022,18 @@
           {
            "n": "RSA - Summerstrand  Surf Lifesaving Club Team A - 50-54 - Women Line Throw",
            "e": "RSA - Summerstrand  Surf Lifesaving Club",
-           "p": 4,
+           "p": null,
            "t": 0.0,
            "c": 7,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "RSA - Harties Reflections Lifesaving Club Team A - 50-54 - Women Line Throw",
+           "e": "RSA - Harties Reflections Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 8,
            "esp": false,
            "eq": true
           }
@@ -30190,7 +30182,7 @@
           {
            "n": "RSA - Umhlanga Rocks  Surf Lifesaving Club Team A - 50-54 - Men Line Throw",
            "e": "RSA - Umhlanga Rocks  Surf Lifesaving Club",
-           "p": 8,
+           "p": null,
            "t": 0.0,
            "c": 8,
            "esp": false,
@@ -30286,18 +30278,9 @@
            "eq": true
           },
           {
-           "n": "GER - Hemmingstedt Team B - 55-59 - Men Line Throw",
-           "e": "GER - Hemmingstedt",
-           "p": 5,
-           "t": 0.0,
-           "c": 7,
-           "esp": false,
-           "eq": true
-          },
-          {
            "n": "ARG - FASA Team A - 55-59 - Men Line Throw",
            "e": "ARG - FASA",
-           "p": 6,
+           "p": null,
            "t": 0.0,
            "c": 2,
            "esp": false,
@@ -30306,9 +30289,18 @@
           {
            "n": "NZL - Omanu Surf Life Saving Club Team A - 55-59 - Men Line Throw",
            "e": "NZL - Omanu Surf Life Saving Club",
-           "p": 6,
+           "p": null,
            "t": 0.0,
            "c": 5,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "GER - Hemmingstedt Team B - 55-59 - Men Line Throw",
+           "e": "GER - Hemmingstedt",
+           "p": null,
+           "t": 0.0,
+           "c": 7,
            "esp": false,
            "eq": true
           }
@@ -30349,7 +30341,7 @@
            "equipo": "ESP - ACN MARISMA",
            "calle": 3,
            "dorsal": null,
-           "puesto": 3,
+           "puesto": null,
            "total": 0.0,
            "parciales": {
             "2428911": [
@@ -30389,7 +30381,7 @@
           {
            "n": "ESP - ACN MARISMA Team A - 170-199 - Women 4x50m Medley Relay",
            "e": "ESP - ACN MARISMA",
-           "p": 3,
+           "p": null,
            "t": 0.0,
            "c": 3,
            "esp": true,
@@ -30637,7 +30629,7 @@
           {
            "n": "RSA - Llandudno Surf Lifesaving Club Team A - 170-199 - Men 4x50m Medley Relay",
            "e": "RSA - Llandudno Surf Lifesaving Club",
-           "p": 5,
+           "p": null,
            "t": 0.0,
            "c": 5,
            "esp": false,
@@ -30646,7 +30638,7 @@
           {
            "n": "AUS - Mordialloc Surf Life Saving Club Team A - 170-199 - Men 4x50m Medley Relay",
            "e": "AUS - Mordialloc Surf Life Saving Club",
-           "p": 5,
+           "p": null,
            "t": 0.0,
            "c": 6,
            "esp": false,
@@ -30839,7 +30831,7 @@
           {
            "n": "RSA - Fish Hoek Surf Lifesaving Club Team B - 170-199 - Women 4x25m Manikin Relay",
            "e": "RSA - Fish Hoek Surf Lifesaving Club",
-           "p": 2,
+           "p": null,
            "t": 0.0,
            "c": 5,
            "esp": false,
@@ -30959,7 +30951,7 @@
           {
            "n": "RSA - Umhlanga Rocks  Surf Lifesaving Club Team A - 170-199 - Women 4x25m Manikin Relay",
            "e": "RSA - Umhlanga Rocks  Surf Lifesaving Club",
-           "p": 8,
+           "p": null,
            "t": 0.0,
            "c": 1,
            "esp": false,
@@ -31078,7 +31070,7 @@
           {
            "n": "AUS - Mordialloc Surf Life Saving Club Team A - 170-199 - Men 4x25m Manikin Relay",
            "e": "AUS - Mordialloc Surf Life Saving Club",
-           "p": 4,
+           "p": null,
            "t": 0.0,
            "c": 5,
            "esp": false,
@@ -31280,7 +31272,7 @@
           {
            "n": "RSA - Umhlanga Rocks  Surf Lifesaving Club Team B - 170-199 - Women 4x50m Obstacle Relay",
            "e": "RSA - Umhlanga Rocks  Surf Lifesaving Club",
-           "p": 8,
+           "p": null,
            "t": 0.0,
            "c": 8,
            "esp": false,
@@ -31417,7 +31409,7 @@
           {
            "n": "RSA - Umhlanga Rocks  Surf Lifesaving Club Team B - 170-199 - Men 4x50m Obstacle Relay",
            "e": "RSA - Umhlanga Rocks  Surf Lifesaving Club",
-           "p": 6,
+           "p": null,
            "t": 0.0,
            "c": 4,
            "esp": false,
@@ -31426,7 +31418,7 @@
           {
            "n": "AUS - Mordialloc Surf Life Saving Club Team A - 170-199 - Men 4x50m Obstacle Relay",
            "e": "AUS - Mordialloc Surf Life Saving Club",
-           "p": 6,
+           "p": null,
            "t": 0.0,
            "c": 6,
            "esp": false,
@@ -31553,7 +31545,7 @@
           {
            "n": "BRA - Sobrasa RJ Team A - 200-229 - Men 4x25m Manikin Relay",
            "e": "BRA - Sobrasa RJ",
-           "p": 8,
+           "p": null,
            "t": 0.0,
            "c": 5,
            "esp": false,
@@ -31662,7 +31654,7 @@
           {
            "n": "RSA - Umhlanga Rocks  Surf Lifesaving Club Team B - 200-229 - Men 4x50m Obstacle Relay",
            "e": "RSA - Umhlanga Rocks  Surf Lifesaving Club",
-           "p": 6,
+           "p": null,
            "t": 0.0,
            "c": 1,
            "esp": false,
@@ -31671,7 +31663,7 @@
           {
            "n": "RSA - Summerstrand  Surf Lifesaving Club Team B - 200-229 - Men 4x50m Obstacle Relay",
            "e": "RSA - Summerstrand  Surf Lifesaving Club",
-           "p": 6,
+           "p": null,
            "t": 0.0,
            "c": 2,
            "esp": false,
@@ -31680,7 +31672,7 @@
           {
            "n": "RSA - Llandudno Surf Lifesaving Club Team A - 200-229 - Men 4x50m Obstacle Relay",
            "e": "RSA - Llandudno Surf Lifesaving Club",
-           "p": 6,
+           "p": null,
            "t": 0.0,
            "c": 6,
            "esp": false,
@@ -31898,27 +31890,9 @@
            "eq": true
           },
           {
-           "n": "AUS - Southport Surf Life Saving Club (QLD) Team A - 230+ - Men 4x50m Medley Relay",
-           "e": "AUS - Southport Surf Life Saving Club (QLD)",
-           "p": 5,
-           "t": 0.0,
-           "c": 7,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "RSA - Durban Surf Life Saving Club Team A - 230+ - Men 4x50m Medley Relay",
-           "e": "RSA - Durban Surf Life Saving Club",
-           "p": 5,
-           "t": 0.0,
-           "c": 8,
-           "esp": false,
-           "eq": true
-          },
-          {
            "n": "RSA - Fish Hoek Surf Lifesaving Club Team A - 230+ - Men 4x50m Medley Relay",
            "e": "RSA - Fish Hoek Surf Lifesaving Club",
-           "p": 7,
+           "p": null,
            "t": 0.0,
            "c": 2,
            "esp": false,
@@ -31927,9 +31901,27 @@
           {
            "n": "GER - Hemmingstedt Team A - 230+ - Men 4x50m Medley Relay",
            "e": "GER - Hemmingstedt",
-           "p": 7,
+           "p": null,
            "t": 0.0,
            "c": 6,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "AUS - Southport Surf Life Saving Club (QLD) Team A - 230+ - Men 4x50m Medley Relay",
+           "e": "AUS - Southport Surf Life Saving Club (QLD)",
+           "p": null,
+           "t": 0.0,
+           "c": 7,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "RSA - Durban Surf Life Saving Club Team A - 230+ - Men 4x50m Medley Relay",
+           "e": "RSA - Durban Surf Life Saving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 8,
            "esp": false,
            "eq": true
           }
@@ -40023,7 +40015,7 @@
           {
            "n": "Nicola Harcus",
            "e": "RSA - Fish Hoek Surf Lifesaving Club",
-           "p": 7,
+           "p": null,
            "t": 0.0,
            "c": 1,
            "esp": false,
@@ -40233,7 +40225,7 @@
           {
            "n": "Jake Smith",
            "e": "AUS - BMD Northcliffe Surf Life Saving Club",
-           "p": 8,
+           "p": null,
            "t": 0.0,
            "c": 6,
            "esp": false,
@@ -40258,11 +40250,7 @@
          "calles": true,
          "equipos": null,
          "participantes": 8,
-         "ganador": {
-          "nombre": "Sophie Koßmann",
-          "equipo": "GER - Alpen",
-          "total": 0.0
-         },
+         "ganador": null,
          "espanoles": [
           {
            "nombre": "JULIA GONZÁLEZ RODRÍGUEZ",
@@ -40271,7 +40259,7 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 2,
            "dorsal": null,
-           "puesto": 1,
+           "puesto": null,
            "total": 0.0,
            "parciales": {
             "2262548": []
@@ -40282,7 +40270,7 @@
           {
            "n": "Sophie Koßmann",
            "e": "GER - Alpen",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 1,
            "esp": false,
@@ -40291,7 +40279,7 @@
           {
            "n": "JULIA GONZÁLEZ RODRÍGUEZ",
            "e": "ESP - Alcarreno De Salvamento",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 2,
            "esp": true,
@@ -40300,7 +40288,7 @@
           {
            "n": "Amy Speer",
            "e": "SUI - Schaffhausen",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 3,
            "esp": false,
@@ -40309,7 +40297,7 @@
           {
            "n": "Jodi Wilson",
            "e": "RSA - Summerstrand  Surf Lifesaving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 4,
            "esp": false,
@@ -40318,7 +40306,7 @@
           {
            "n": "Nicki Langner",
            "e": "GER - Langenberg",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 5,
            "esp": false,
@@ -40327,7 +40315,7 @@
           {
            "n": "Sarah Goerke",
            "e": "GER - Kelkheim",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 6,
            "esp": false,
@@ -40336,7 +40324,7 @@
           {
            "n": "Livia Thalmann",
            "e": "SUI - Schaffhausen",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 7,
            "esp": false,
@@ -40345,7 +40333,7 @@
           {
            "n": "Julie Landmann",
            "e": "RSA - Harties Reflections Lifesaving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 8,
            "esp": false,
@@ -40363,11 +40351,7 @@
          "calles": true,
          "equipos": null,
          "participantes": 8,
-         "ganador": {
-          "nombre": "Waris Mills",
-          "equipo": "RSA - Fish Hoek Surf Lifesaving Club",
-          "total": 0.0
-         },
+         "ganador": null,
          "espanoles": [
           {
            "nombre": "CARLOTA SECADAS MERINO",
@@ -40376,7 +40360,7 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 6,
            "dorsal": null,
-           "puesto": 1,
+           "puesto": null,
            "total": 0.0,
            "parciales": {
             "2262550": []
@@ -40387,7 +40371,7 @@
           {
            "n": "Waris Mills",
            "e": "RSA - Fish Hoek Surf Lifesaving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 1,
            "esp": false,
@@ -40396,7 +40380,7 @@
           {
            "n": "Johanna Overmeyer",
            "e": "GER - Gelsenkirchen-Buer",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 2,
            "esp": false,
@@ -40405,7 +40389,7 @@
           {
            "n": "Lene Lotte Menzke",
            "e": "GER - Bietigheim-Bissingen",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 3,
            "esp": false,
@@ -40414,7 +40398,7 @@
           {
            "n": "Xanthe Nagel",
            "e": "RSA - Harties Reflections Lifesaving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 4,
            "esp": false,
@@ -40423,7 +40407,7 @@
           {
            "n": "Le Breton Agathe",
            "e": "FRA - Hossegor Sauvetage Cotier",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 5,
            "esp": false,
@@ -40432,7 +40416,7 @@
           {
            "n": "CARLOTA SECADAS MERINO",
            "e": "ESP - Alcarreno De Salvamento",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 6,
            "esp": true,
@@ -40441,7 +40425,7 @@
           {
            "n": "Malin Beuse",
            "e": "GER - Alpen",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 7,
            "esp": false,
@@ -40450,7 +40434,7 @@
           {
            "n": "Emelie Leicht",
            "e": "GER - Bietigheim-Bissingen",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 8,
            "esp": false,
@@ -40468,11 +40452,7 @@
          "calles": true,
          "equipos": null,
          "participantes": 8,
-         "ganador": {
-          "nombre": "Myrthe Bakker",
-          "equipo": "NED - Dordrecht Reddingsbrigade",
-          "total": 0.0
-         },
+         "ganador": null,
          "espanoles": [
           {
            "nombre": "Lola Caballero Fuset",
@@ -40481,7 +40461,7 @@
            "equipo": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
            "calle": 7,
            "dorsal": null,
-           "puesto": 1,
+           "puesto": null,
            "total": 0.0,
            "parciales": {
             "1335557": []
@@ -40492,7 +40472,7 @@
           {
            "n": "Myrthe Bakker",
            "e": "NED - Dordrecht Reddingsbrigade",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 1,
            "esp": false,
@@ -40501,7 +40481,7 @@
           {
            "n": "Cyra Bender",
            "e": "AUS - BMD Northcliffe Surf Life Saving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 2,
            "esp": false,
@@ -40510,7 +40490,7 @@
           {
            "n": "Johanna Seilner",
            "e": "GER - Harsewinkel",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 3,
            "esp": false,
@@ -40519,7 +40499,7 @@
           {
            "n": "Jessie Allott",
            "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 4,
            "esp": false,
@@ -40528,7 +40508,7 @@
           {
            "n": "Zoe Crawford",
            "e": "AUS - BMD Northcliffe Surf Life Saving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 5,
            "esp": false,
@@ -40537,7 +40517,7 @@
           {
            "n": "Chelsea Jones",
            "e": "AUS - Currumbin Beach Vikings SLSC",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 6,
            "esp": false,
@@ -40546,7 +40526,7 @@
           {
            "n": "Lola Caballero Fuset",
            "e": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 7,
            "esp": true,
@@ -40555,7 +40535,7 @@
           {
            "n": "Cristina Ghiringhelli",
            "e": "ITA - GS VVF Torino G Salza-Ona",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 8,
            "esp": false,
@@ -40580,11 +40560,7 @@
          "calles": true,
          "equipos": null,
          "participantes": 8,
-         "ganador": {
-          "nombre": "AQEEL ALHASHIM",
-          "equipo": "KSA - Saudi Arabia",
-          "total": 0.0
-         },
+         "ganador": null,
          "espanoles": [
           {
            "nombre": "Martin Viña Esmoris",
@@ -40593,7 +40569,7 @@
            "equipo": "ESP - Club Salvamento Arteixo",
            "calle": 4,
            "dorsal": null,
-           "puesto": 1,
+           "puesto": null,
            "total": 0.0,
            "parciales": {
             "2307767": []
@@ -40604,7 +40580,7 @@
           {
            "n": "AQEEL ALHASHIM",
            "e": "KSA - Saudi Arabia",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 1,
            "esp": false,
@@ -40613,7 +40589,7 @@
           {
            "n": "Nathan Ford",
            "e": "AUS - Cronulla Surf Life Saving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 2,
            "esp": false,
@@ -40622,7 +40598,7 @@
           {
            "n": "Cody Gaddes",
            "e": "AUS - Cronulla Surf Life Saving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 3,
            "esp": false,
@@ -40631,7 +40607,7 @@
           {
            "n": "Martin Viña Esmoris",
            "e": "ESP - Club Salvamento Arteixo",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 4,
            "esp": true,
@@ -40640,7 +40616,7 @@
           {
            "n": "Jack Robertson",
            "e": "AUS - Cronulla Surf Life Saving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 5,
            "esp": false,
@@ -40649,7 +40625,7 @@
           {
            "n": "Tim Ford",
            "e": "AUS - Cronulla Surf Life Saving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 6,
            "esp": false,
@@ -40658,7 +40634,7 @@
           {
            "n": "Brandon Ribbink",
            "e": "RSA - Durban Surf Life Saving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 7,
            "esp": false,
@@ -40667,7 +40643,7 @@
           {
            "n": "FAISAL ALQAHTANI",
            "e": "KSA - Saudi Arabia",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 8,
            "esp": false,
@@ -40685,11 +40661,7 @@
          "calles": true,
          "equipos": null,
          "participantes": 7,
-         "ganador": {
-          "nombre": "Barjo v Niekerk",
-          "equipo": "RSA - Harties Reflections Lifesaving Club",
-          "total": 0.0
-         },
+         "ganador": null,
          "espanoles": [
           {
            "nombre": "ENRIQUE PASTOR PAJARES",
@@ -40698,7 +40670,7 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 3,
            "dorsal": null,
-           "puesto": 1,
+           "puesto": null,
            "total": 0.0,
            "parciales": {
             "2262552": []
@@ -40709,7 +40681,7 @@
           {
            "n": "Barjo v Niekerk",
            "e": "RSA - Harties Reflections Lifesaving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 1,
            "esp": false,
@@ -40718,7 +40690,7 @@
           {
            "n": "Arne Hendrik Wulf",
            "e": "GER - Luckenwalde",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 2,
            "esp": false,
@@ -40727,7 +40699,7 @@
           {
            "n": "ENRIQUE PASTOR PAJARES",
            "e": "ESP - Alcarreno De Salvamento",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 3,
            "esp": true,
@@ -40736,7 +40708,7 @@
           {
            "n": "Roelof Stoetzer",
            "e": "AUS - Currumbin Beach Vikings SLSC",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 4,
            "esp": false,
@@ -40745,7 +40717,7 @@
           {
            "n": "Luca Magnus Müller",
            "e": "GER - Guetersloh",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 5,
            "esp": false,
@@ -40754,7 +40726,7 @@
           {
            "n": "Timo Zembold",
            "e": "GER - Lueneburg",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 6,
            "esp": false,
@@ -40763,7 +40735,7 @@
           {
            "n": "Robin Kuiphof",
            "e": "NED - Dordrecht Reddingsbrigade",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 8,
            "esp": false,
@@ -40788,11 +40760,7 @@
          "calles": true,
          "equipos": null,
          "participantes": 8,
-         "ganador": {
-          "nombre": "VEGA DOMINGUEZ-BLANCO MARIN",
-          "equipo": "ESP - Alcarreno De Salvamento",
-          "total": 0.0
-         },
+         "ganador": null,
          "espanoles": [
           {
            "nombre": "VEGA DOMINGUEZ-BLANCO MARIN",
@@ -40801,7 +40769,7 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 1,
            "dorsal": null,
-           "puesto": 1,
+           "puesto": null,
            "total": 0.0,
            "parciales": {
             "2262549": []
@@ -40812,7 +40780,7 @@
           {
            "n": "VEGA DOMINGUEZ-BLANCO MARIN",
            "e": "ESP - Alcarreno De Salvamento",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 1,
            "esp": true,
@@ -40821,7 +40789,7 @@
           {
            "n": "Annalena Grabow",
            "e": "GER - Bietigheim-Bissingen",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 2,
            "esp": false,
@@ -40830,7 +40798,7 @@
           {
            "n": "Nicola Nerine Herbst",
            "e": "RSA - Summerstrand  Surf Lifesaving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 3,
            "esp": false,
@@ -40839,7 +40807,7 @@
           {
            "n": "Christina Lehr",
            "e": "GER - Kelkheim",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 4,
            "esp": false,
@@ -40848,7 +40816,7 @@
           {
            "n": "Thelma Herry",
            "e": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 5,
            "esp": false,
@@ -40857,7 +40825,7 @@
           {
            "n": "Claire Sze Wei Roberts",
            "e": "SGP - National University of Singapore Lifesaving Team (NUS)",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 6,
            "esp": false,
@@ -40866,7 +40834,7 @@
           {
            "n": "Sydney Shemilt",
            "e": "CAN - Saugeen Shores Lifesaving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 7,
            "esp": false,
@@ -40875,7 +40843,7 @@
           {
            "n": "Tanya Pieterse",
            "e": "RSA - Harties Reflections Lifesaving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 8,
            "esp": false,
@@ -40893,11 +40861,7 @@
          "calles": true,
          "equipos": null,
          "participantes": 8,
-         "ganador": {
-          "nombre": "Thaís Bastos Xavier",
-          "equipo": "RSA - Mandeville Dolphins",
-          "total": 0.0
-         },
+         "ganador": null,
          "espanoles": [
           {
            "nombre": "Lola Caballero Fuset",
@@ -40906,7 +40870,7 @@
            "equipo": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
            "calle": 5,
            "dorsal": null,
-           "puesto": 1,
+           "puesto": null,
            "total": 0.0,
            "parciales": {
             "1335557": []
@@ -40917,7 +40881,7 @@
           {
            "n": "Thaís Bastos Xavier",
            "e": "RSA - Mandeville Dolphins",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 1,
            "esp": false,
@@ -40926,7 +40890,7 @@
           {
            "n": "Madison Kidd",
            "e": "AUS - BMD Northcliffe Surf Life Saving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 2,
            "esp": false,
@@ -40935,7 +40899,7 @@
           {
            "n": "Camille Julien",
            "e": "FRA - Hossegor Sauvetage Cotier",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 3,
            "esp": false,
@@ -40944,7 +40908,7 @@
           {
            "n": "Lucrezia Fabretti",
            "e": "ITA - Rane Rosse",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 4,
            "esp": false,
@@ -40953,7 +40917,7 @@
           {
            "n": "Lola Caballero Fuset",
            "e": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 5,
            "esp": true,
@@ -40962,7 +40926,7 @@
           {
            "n": "FRANCESCA SCARABOTTOLO",
            "e": "ITA - Rane Rosse",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 6,
            "esp": false,
@@ -40971,7 +40935,7 @@
           {
            "n": "Johanna Seilner",
            "e": "GER - Harsewinkel",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 7,
            "esp": false,
@@ -40980,7 +40944,7 @@
           {
            "n": "Kendra Du Toit",
            "e": "RSA - Mandeville Dolphins",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 8,
            "esp": false,
@@ -41005,11 +40969,7 @@
          "calles": true,
          "equipos": null,
          "participantes": 8,
-         "ganador": {
-          "nombre": "Timo Zembold",
-          "equipo": "GER - Lueneburg",
-          "total": 0.0
-         },
+         "ganador": null,
          "espanoles": [
           {
            "nombre": "ENRIQUE PASTOR PAJARES",
@@ -41018,7 +40978,7 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 8,
            "dorsal": null,
-           "puesto": 1,
+           "puesto": null,
            "total": 0.0,
            "parciales": {
             "2262552": []
@@ -41029,7 +40989,7 @@
           {
            "n": "Timo Zembold",
            "e": "GER - Lueneburg",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 1,
            "esp": false,
@@ -41038,7 +40998,7 @@
           {
            "n": "FRANCESCO FERRARO",
            "e": "ITA - Rane Rosse",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 2,
            "esp": false,
@@ -41047,7 +41007,7 @@
           {
            "n": "Harrison Hynes",
            "e": "AUS - Currumbin Beach Vikings SLSC",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 3,
            "esp": false,
@@ -41056,7 +41016,7 @@
           {
            "n": "Simone Locchi",
            "e": "ITA - Rane Rosse",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 4,
            "esp": false,
@@ -41065,7 +41025,7 @@
           {
            "n": "Jake Smith",
            "e": "AUS - BMD Northcliffe Surf Life Saving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 5,
            "esp": false,
@@ -41074,7 +41034,7 @@
           {
            "n": "Deffin Elouan",
            "e": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 6,
            "esp": false,
@@ -41083,7 +41043,7 @@
           {
            "n": "Florian Leineweber",
            "e": "GER - Halle-Saalkreis",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 7,
            "esp": false,
@@ -41092,7 +41052,7 @@
           {
            "n": "ENRIQUE PASTOR PAJARES",
            "e": "ESP - Alcarreno De Salvamento",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 8,
            "esp": true,
@@ -41111,16 +41071,16 @@
          "ronda": "Quarterfinal",
          "orden_ronda": 0,
          "serie": 5,
-         "hora": null,
-         "fin": null,
+         "hora": "2026-12-08T10:26:51Z",
+         "fin": "2026-12-08T10:29:48Z",
          "formato": "timing",
          "calles": true,
          "equipos": null,
          "participantes": 8,
          "ganador": {
-          "nombre": "Amy Speer",
-          "equipo": "SUI - Schaffhausen",
-          "total": 0.0
+          "nombre": "Zanje van Rensburg",
+          "equipo": "RSA - Harties Reflections Lifesaving Club",
+          "total": 59.76
          },
          "espanoles": [
           {
@@ -41130,84 +41090,95 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 5,
            "dorsal": null,
-           "puesto": 1,
+           "puesto": null,
            "total": 0.0,
            "parciales": {
-            "2262549": []
+            "2262549": [
+             {
+              "scores": null,
+              "total": null,
+              "modified_total": null,
+              "modifier": {
+               "id": 757037,
+               "type": "Modifiers::DNS",
+               "notes": null
+              }
+             }
+            ]
            }
           }
          ],
          "todos": [
           {
-           "n": "Amy Speer",
-           "e": "SUI - Schaffhausen",
+           "n": "Zanje van Rensburg",
+           "e": "RSA - Harties Reflections Lifesaving Club",
            "p": 1,
-           "t": 0.0,
-           "c": 1,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Amber-Rose Berry",
-           "e": "RSA - Macassar  Surf Lifesaving Club",
-           "p": 1,
-           "t": 0.0,
-           "c": 2,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Fenja Beckord",
-           "e": "GER - Beckum-Lippetal",
-           "p": 1,
-           "t": 0.0,
-           "c": 3,
+           "t": 59.76,
+           "c": 7,
            "esp": false,
            "eq": false
           },
           {
            "n": "Carolin Köder",
            "e": "GER - Bietigheim-Bissingen",
-           "p": 1,
-           "t": 0.0,
+           "p": 2,
+           "t": 60.27,
            "c": 4,
            "esp": false,
            "eq": false
           },
           {
-           "n": "VEGA DOMINGUEZ-BLANCO MARIN",
-           "e": "ESP - Alcarreno De Salvamento",
-           "p": 1,
-           "t": 0.0,
-           "c": 5,
-           "esp": true,
+           "n": "Amber-Rose Berry",
+           "e": "RSA - Macassar  Surf Lifesaving Club",
+           "p": 3,
+           "t": 62.52,
+           "c": 2,
+           "esp": false,
            "eq": false
           },
           {
            "n": "Nicola Harcus",
            "e": "RSA - Fish Hoek Surf Lifesaving Club",
-           "p": 1,
-           "t": 0.0,
+           "p": 4,
+           "t": 63.1,
            "c": 6,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Zanje van Rensburg",
-           "e": "RSA - Harties Reflections Lifesaving Club",
-           "p": 1,
-           "t": 0.0,
-           "c": 7,
            "esp": false,
            "eq": false
           },
           {
            "n": "Livia Thalmann",
            "e": "SUI - Schaffhausen",
-           "p": 1,
-           "t": 0.0,
+           "p": 5,
+           "t": 69.05,
            "c": 8,
            "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Amy Speer",
+           "e": "SUI - Schaffhausen",
+           "p": null,
+           "t": 0.0,
+           "c": 1,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Fenja Beckord",
+           "e": "GER - Beckum-Lippetal",
+           "p": null,
+           "t": 0.0,
+           "c": 3,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "VEGA DOMINGUEZ-BLANCO MARIN",
+           "e": "ESP - Alcarreno De Salvamento",
+           "p": null,
+           "t": 0.0,
+           "c": 5,
+           "esp": true,
            "eq": false
           }
          ]
@@ -41216,16 +41187,16 @@
          "ronda": "Quarterfinal",
          "orden_ronda": 0,
          "serie": 6,
-         "hora": null,
+         "hora": "2026-12-08T10:30:04Z",
          "fin": null,
          "formato": "timing",
          "calles": true,
          "equipos": null,
          "participantes": 8,
          "ganador": {
-          "nombre": "Bianca Opperman",
-          "equipo": "RSA - Harties Reflections Lifesaving Club",
-          "total": 0.0
+          "nombre": "Maria Hallinger",
+          "equipo": "GER - Kelkheim",
+          "total": 60.81
          },
          "espanoles": [
           {
@@ -41235,10 +41206,21 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 4,
            "dorsal": null,
-           "puesto": 1,
+           "puesto": null,
            "total": 0.0,
            "parciales": {
-            "2262548": []
+            "2262548": [
+             {
+              "scores": null,
+              "total": null,
+              "modified_total": null,
+              "modifier": {
+               "id": 757039,
+               "type": "Modifiers::DNS",
+               "notes": null
+              }
+             }
+            ]
            }
           },
           {
@@ -41248,7 +41230,7 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 7,
            "dorsal": null,
-           "puesto": 1,
+           "puesto": null,
            "total": 0.0,
            "parciales": {
             "2262550": []
@@ -41257,36 +41239,45 @@
          ],
          "todos": [
           {
-           "n": "Bianca Opperman",
-           "e": "RSA - Harties Reflections Lifesaving Club",
+           "n": "Maria Hallinger",
+           "e": "GER - Kelkheim",
            "p": 1,
-           "t": 0.0,
-           "c": 1,
+           "t": 60.81,
+           "c": 2,
            "esp": false,
            "eq": false
           },
           {
-           "n": "Maria Hallinger",
-           "e": "GER - Kelkheim",
-           "p": 1,
-           "t": 0.0,
-           "c": 2,
+           "n": "Jessie Allott",
+           "e": "RSA - Clifton  Surf Lifesaving Club",
+           "p": 2,
+           "t": 61.53,
+           "c": 8,
            "esp": false,
            "eq": false
           },
           {
            "n": "Jemma Holt",
            "e": "AUS - Mermaid Beach AEME Surf Life Saving Club Inc",
-           "p": 1,
-           "t": 0.0,
+           "p": 3,
+           "t": 63.26,
            "c": 3,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Bianca Opperman",
+           "e": "RSA - Harties Reflections Lifesaving Club",
+           "p": 4,
+           "t": 63.69,
+           "c": 1,
            "esp": false,
            "eq": false
           },
           {
            "n": "JULIA GONZÁLEZ RODRÍGUEZ",
            "e": "ESP - Alcarreno De Salvamento",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 4,
            "esp": true,
@@ -41295,7 +41286,7 @@
           {
            "n": "Ornella LONDON",
            "e": "ARG - MDQLSC",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 5,
            "esp": false,
@@ -41304,7 +41295,7 @@
           {
            "n": "Tanya Pieterse",
            "e": "RSA - Harties Reflections Lifesaving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 6,
            "esp": false,
@@ -41313,19 +41304,10 @@
           {
            "n": "CARLOTA SECADAS MERINO",
            "e": "ESP - Alcarreno De Salvamento",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 7,
            "esp": true,
-           "eq": false
-          },
-          {
-           "n": "Jessie Allott",
-           "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": 1,
-           "t": 0.0,
-           "c": 8,
-           "esp": false,
            "eq": false
           }
          ]
@@ -41340,11 +41322,7 @@
          "calles": true,
          "equipos": null,
          "participantes": 7,
-         "ganador": {
-          "nombre": "Cristina Ghiringhelli",
-          "equipo": "ITA - GS VVF Torino G Salza-Ona",
-          "total": 0.0
-         },
+         "ganador": null,
          "espanoles": [
           {
            "nombre": "Maria Rodriguez Rodriguez de la Sierra",
@@ -41353,7 +41331,7 @@
            "equipo": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
            "calle": 4,
            "dorsal": null,
-           "puesto": 1,
+           "puesto": null,
            "total": 0.0,
            "parciales": {
             "1335560": []
@@ -41364,7 +41342,7 @@
           {
            "n": "Cristina Ghiringhelli",
            "e": "ITA - GS VVF Torino G Salza-Ona",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 1,
            "esp": false,
@@ -41373,7 +41351,7 @@
           {
            "n": "Tsz Ching CHAN",
            "e": "RSA - Mandeville Dolphins",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 2,
            "esp": false,
@@ -41382,7 +41360,7 @@
           {
            "n": "Thaís Bastos Xavier",
            "e": "RSA - Mandeville Dolphins",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 3,
            "esp": false,
@@ -41391,7 +41369,7 @@
           {
            "n": "Maria Rodriguez Rodriguez de la Sierra",
            "e": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 4,
            "esp": true,
@@ -41400,7 +41378,7 @@
           {
            "n": "Johanna Seilner",
            "e": "GER - Harsewinkel",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 5,
            "esp": false,
@@ -41409,7 +41387,7 @@
           {
            "n": "Emma Durand",
            "e": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 6,
            "esp": false,
@@ -41418,7 +41396,7 @@
           {
            "n": "Jette Kuhrmann",
            "e": "GER - Luckenwalde",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 8,
            "esp": false,
@@ -41443,11 +41421,7 @@
          "calles": true,
          "equipos": null,
          "participantes": 8,
-         "ganador": {
-          "nombre": "MARIO PARADINAS GILABERTE",
-          "equipo": "ESP - Alcarreno De Salvamento",
-          "total": 0.0
-         },
+         "ganador": null,
          "espanoles": [
           {
            "nombre": "MARIO PARADINAS GILABERTE",
@@ -41456,7 +41430,7 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 1,
            "dorsal": null,
-           "puesto": 1,
+           "puesto": null,
            "total": 0.0,
            "parciales": {
             "2262551": []
@@ -41467,7 +41441,7 @@
           {
            "n": "MARIO PARADINAS GILABERTE",
            "e": "ESP - Alcarreno De Salvamento",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 1,
            "esp": true,
@@ -41476,7 +41450,7 @@
           {
            "n": "Nicholas Hodgers",
            "e": "AUS - The Hills Swimming and Lifesaving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 2,
            "esp": false,
@@ -41485,7 +41459,7 @@
           {
            "n": "Luca Magnus Müller",
            "e": "GER - Guetersloh",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 3,
            "esp": false,
@@ -41494,7 +41468,7 @@
           {
            "n": "Eliot Rakotondramanga",
            "e": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 4,
            "esp": false,
@@ -41503,7 +41477,7 @@
           {
            "n": "Steffen Honold",
            "e": "GER - Langenberg",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 5,
            "esp": false,
@@ -41512,7 +41486,7 @@
           {
            "n": "Bryce Minderon",
            "e": "RSA - Kings Beach  Surf Lifesaving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 6,
            "esp": false,
@@ -41521,7 +41495,7 @@
           {
            "n": "Willem Basson",
            "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 7,
            "esp": false,
@@ -41530,7 +41504,7 @@
           {
            "n": "Henrik Reiß",
            "e": "GER - Rheda-Wiedenbrueck",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 8,
            "esp": false,
@@ -41555,11 +41529,7 @@
          "calles": true,
          "equipos": null,
          "participantes": 8,
-         "ganador": {
-          "nombre": "Lieke Geraats",
-          "equipo": "NED - Heythuysen Reddingsbrigade",
-          "total": 0.0
-         },
+         "ganador": null,
          "espanoles": [
           {
            "nombre": "JULIA GONZÁLEZ RODRÍGUEZ",
@@ -41568,7 +41538,7 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 7,
            "dorsal": null,
-           "puesto": 1,
+           "puesto": null,
            "total": 0.0,
            "parciales": {
             "2262548": []
@@ -41579,7 +41549,7 @@
           {
            "n": "Lieke Geraats",
            "e": "NED - Heythuysen Reddingsbrigade",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 1,
            "esp": false,
@@ -41588,7 +41558,7 @@
           {
            "n": "Kathy Groot",
            "e": "NED - Dordrecht Reddingsbrigade",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 2,
            "esp": false,
@@ -41597,7 +41567,7 @@
           {
            "n": "Bianca Opperman",
            "e": "RSA - Harties Reflections Lifesaving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 3,
            "esp": false,
@@ -41606,7 +41576,7 @@
           {
            "n": "Nicola Harcus",
            "e": "RSA - Fish Hoek Surf Lifesaving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 4,
            "esp": false,
@@ -41615,7 +41585,7 @@
           {
            "n": "Myra Viduya",
            "e": "RSA - Summerstrand  Surf Lifesaving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 5,
            "esp": false,
@@ -41624,7 +41594,7 @@
           {
            "n": "Jessie Allott",
            "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 6,
            "esp": false,
@@ -41633,7 +41603,7 @@
           {
            "n": "JULIA GONZÁLEZ RODRÍGUEZ",
            "e": "ESP - Alcarreno De Salvamento",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 7,
            "esp": true,
@@ -41642,7 +41612,7 @@
           {
            "n": "Celina Seidel",
            "e": "GER - Alpen",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 8,
            "esp": false,
@@ -41660,11 +41630,7 @@
          "calles": true,
          "equipos": null,
          "participantes": 8,
-         "ganador": {
-          "nombre": "Amy Speer",
-          "equipo": "SUI - Schaffhausen",
-          "total": 0.0
-         },
+         "ganador": null,
          "espanoles": [
           {
            "nombre": "CARLOTA SECADAS MERINO",
@@ -41673,7 +41639,7 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 8,
            "dorsal": null,
-           "puesto": 1,
+           "puesto": null,
            "total": 0.0,
            "parciales": {
             "2262550": []
@@ -41684,7 +41650,7 @@
           {
            "n": "Amy Speer",
            "e": "SUI - Schaffhausen",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 1,
            "esp": false,
@@ -41693,7 +41659,7 @@
           {
            "n": "Sash Hemmens",
            "e": "RSA - Umhlanga Rocks  Surf Lifesaving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 2,
            "esp": false,
@@ -41702,7 +41668,7 @@
           {
            "n": "Maria Hallinger",
            "e": "GER - Kelkheim",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 3,
            "esp": false,
@@ -41711,7 +41677,7 @@
           {
            "n": "Madison Jones",
            "e": "AUS - Currumbin Beach Vikings SLSC",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 4,
            "esp": false,
@@ -41720,7 +41686,7 @@
           {
            "n": "Judith Houtvast",
            "e": "NED - Dordrecht Reddingsbrigade",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 5,
            "esp": false,
@@ -41729,7 +41695,7 @@
           {
            "n": "Elisa Nonnenbruch",
            "e": "GER - Luckenwalde",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 6,
            "esp": false,
@@ -41738,7 +41704,7 @@
           {
            "n": "Sophie Koßmann",
            "e": "GER - Alpen",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 7,
            "esp": false,
@@ -41747,7 +41713,7 @@
           {
            "n": "CARLOTA SECADAS MERINO",
            "e": "ESP - Alcarreno De Salvamento",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 8,
            "esp": true,
@@ -41765,11 +41731,7 @@
          "calles": true,
          "equipos": null,
          "participantes": 8,
-         "ganador": {
-          "nombre": "Finja Thoms",
-          "equipo": "GER - Langenberg",
-          "total": 0.0
-         },
+         "ganador": null,
          "espanoles": [
           {
            "nombre": "Maria Rodriguez Rodriguez de la Sierra",
@@ -41778,7 +41740,7 @@
            "equipo": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
            "calle": 4,
            "dorsal": null,
-           "puesto": 1,
+           "puesto": null,
            "total": 0.0,
            "parciales": {
             "1335560": []
@@ -41789,7 +41751,7 @@
           {
            "n": "Finja Thoms",
            "e": "GER - Langenberg",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 1,
            "esp": false,
@@ -41798,7 +41760,7 @@
           {
            "n": "Jessica Oates",
            "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 2,
            "esp": false,
@@ -41807,7 +41769,7 @@
           {
            "n": "Emma Durand",
            "e": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 3,
            "esp": false,
@@ -41816,7 +41778,7 @@
           {
            "n": "Maria Rodriguez Rodriguez de la Sierra",
            "e": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 4,
            "esp": true,
@@ -41825,7 +41787,7 @@
           {
            "n": "Lena Oppermann",
            "e": "AUS - Currumbin Beach Vikings SLSC",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 5,
            "esp": false,
@@ -41834,7 +41796,7 @@
           {
            "n": "Cyra Bender",
            "e": "AUS - BMD Northcliffe Surf Life Saving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 6,
            "esp": false,
@@ -41843,7 +41805,7 @@
           {
            "n": "Tatiana Dhondt",
            "e": "BEL - Brasschaatse Reddingsclub",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 7,
            "esp": false,
@@ -41852,7 +41814,7 @@
           {
            "n": "Tanya Pieterse",
            "e": "RSA - Harties Reflections Lifesaving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 8,
            "esp": false,
@@ -41877,11 +41839,7 @@
          "calles": true,
          "equipos": null,
          "participantes": 8,
-         "ganador": {
-          "nombre": "Len-Douglas Mac Kay",
-          "equipo": "RSA - Kings Beach  Surf Lifesaving Club",
-          "total": 0.0
-         },
+         "ganador": null,
          "espanoles": [
           {
            "nombre": "MARIO PARADINAS GILABERTE",
@@ -41890,7 +41848,7 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 7,
            "dorsal": null,
-           "puesto": 1,
+           "puesto": null,
            "total": 0.0,
            "parciales": {
             "2262551": []
@@ -41901,7 +41859,7 @@
           {
            "n": "Len-Douglas Mac Kay",
            "e": "RSA - Kings Beach  Surf Lifesaving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 1,
            "esp": false,
@@ -41910,7 +41868,7 @@
           {
            "n": "Noel Langer",
            "e": "GER - Langenberg",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 2,
            "esp": false,
@@ -41919,7 +41877,7 @@
           {
            "n": "Henrik Reiß",
            "e": "GER - Rheda-Wiedenbrueck",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 3,
            "esp": false,
@@ -41928,7 +41886,7 @@
           {
            "n": "FRANCESCO FERRARO",
            "e": "ITA - Rane Rosse",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 4,
            "esp": false,
@@ -41937,7 +41895,7 @@
           {
            "n": "Deffin Elouan",
            "e": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 5,
            "esp": false,
@@ -41946,7 +41904,7 @@
           {
            "n": "Marco Serano",
            "e": "ITA - GS VVF Torino G Salza-Ona",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 6,
            "esp": false,
@@ -41955,7 +41913,7 @@
           {
            "n": "MARIO PARADINAS GILABERTE",
            "e": "ESP - Alcarreno De Salvamento",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 7,
            "esp": true,
@@ -41964,7 +41922,7 @@
           {
            "n": "Max Kubler",
            "e": "GER - Halle-Saalkreis",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 8,
            "esp": false,
@@ -41989,11 +41947,7 @@
          "calles": true,
          "equipos": null,
          "participantes": 8,
-         "ganador": {
-          "nombre": "Marlise Ferreira",
-          "equipo": "RSA - Mandeville Dolphins",
-          "total": 0.0
-         },
+         "ganador": null,
          "espanoles": [
           {
            "nombre": "JULIA GONZÁLEZ RODRÍGUEZ",
@@ -42002,7 +41956,7 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 6,
            "dorsal": null,
-           "puesto": 1,
+           "puesto": null,
            "total": 0.0,
            "parciales": {
             "2262548": []
@@ -42013,7 +41967,7 @@
           {
            "n": "Marlise Ferreira",
            "e": "RSA - Mandeville Dolphins",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 1,
            "esp": false,
@@ -42022,7 +41976,7 @@
           {
            "n": "Malin Beuse",
            "e": "GER - Alpen",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 2,
            "esp": false,
@@ -42031,7 +41985,7 @@
           {
            "n": "Kathy Groot",
            "e": "NED - Dordrecht Reddingsbrigade",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 3,
            "esp": false,
@@ -42040,7 +41994,7 @@
           {
            "n": "Carolin Köder",
            "e": "GER - Bietigheim-Bissingen",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 4,
            "esp": false,
@@ -42049,7 +42003,7 @@
           {
            "n": "Sophie Koßmann",
            "e": "GER - Alpen",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 5,
            "esp": false,
@@ -42058,7 +42012,7 @@
           {
            "n": "JULIA GONZÁLEZ RODRÍGUEZ",
            "e": "ESP - Alcarreno De Salvamento",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 6,
            "esp": true,
@@ -42067,7 +42021,7 @@
           {
            "n": "Bianca Opperman",
            "e": "RSA - Harties Reflections Lifesaving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 7,
            "esp": false,
@@ -42076,7 +42030,7 @@
           {
            "n": "Nicki Langner",
            "e": "GER - Langenberg",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 8,
            "esp": false,
@@ -42094,11 +42048,7 @@
          "calles": true,
          "equipos": null,
          "participantes": 8,
-         "ganador": {
-          "nombre": "Lieke Geraats",
-          "equipo": "NED - Heythuysen Reddingsbrigade",
-          "total": 0.0
-         },
+         "ganador": null,
          "espanoles": [
           {
            "nombre": "VEGA DOMINGUEZ-BLANCO MARIN",
@@ -42107,7 +42057,7 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 5,
            "dorsal": null,
-           "puesto": 1,
+           "puesto": null,
            "total": 0.0,
            "parciales": {
             "2262549": []
@@ -42118,7 +42068,7 @@
           {
            "n": "Lieke Geraats",
            "e": "NED - Heythuysen Reddingsbrigade",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 1,
            "esp": false,
@@ -42127,7 +42077,7 @@
           {
            "n": "Erin Langenhoven",
            "e": "RSA - Mandeville Dolphins",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 2,
            "esp": false,
@@ -42136,7 +42086,7 @@
           {
            "n": "Nicola Nerine Herbst",
            "e": "RSA - Summerstrand  Surf Lifesaving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 3,
            "esp": false,
@@ -42145,7 +42095,7 @@
           {
            "n": "Celina Seidel",
            "e": "GER - Alpen",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 4,
            "esp": false,
@@ -42154,7 +42104,7 @@
           {
            "n": "VEGA DOMINGUEZ-BLANCO MARIN",
            "e": "ESP - Alcarreno De Salvamento",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 5,
            "esp": true,
@@ -42163,7 +42113,7 @@
           {
            "n": "Cara-Maleen Kurhofer",
            "e": "GER - Kelkheim",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 6,
            "esp": false,
@@ -42172,7 +42122,7 @@
           {
            "n": "Cassidy Sinclair",
            "e": "RSA - Summerstrand  Surf Lifesaving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 7,
            "esp": false,
@@ -42181,7 +42131,7 @@
           {
            "n": "Tanya Pieterse",
            "e": "RSA - Harties Reflections Lifesaving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 8,
            "esp": false,
@@ -42199,11 +42149,7 @@
          "calles": true,
          "equipos": null,
          "participantes": 8,
-         "ganador": {
-          "nombre": "Cyra Bender",
-          "equipo": "AUS - BMD Northcliffe Surf Life Saving Club",
-          "total": 0.0
-         },
+         "ganador": null,
          "espanoles": [
           {
            "nombre": "Maria Rodriguez Rodriguez de la Sierra",
@@ -42212,7 +42158,7 @@
            "equipo": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
            "calle": 5,
            "dorsal": null,
-           "puesto": 1,
+           "puesto": null,
            "total": 0.0,
            "parciales": {
             "1335560": []
@@ -42223,7 +42169,7 @@
           {
            "n": "Cyra Bender",
            "e": "AUS - BMD Northcliffe Surf Life Saving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 1,
            "esp": false,
@@ -42232,7 +42178,7 @@
           {
            "n": "Madison Kidd",
            "e": "AUS - BMD Northcliffe Surf Life Saving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 2,
            "esp": false,
@@ -42241,7 +42187,7 @@
           {
            "n": "Chelsea Jones",
            "e": "AUS - Currumbin Beach Vikings SLSC",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 3,
            "esp": false,
@@ -42250,7 +42196,7 @@
           {
            "n": "Zoe Crawford",
            "e": "AUS - BMD Northcliffe Surf Life Saving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 4,
            "esp": false,
@@ -42259,7 +42205,7 @@
           {
            "n": "Maria Rodriguez Rodriguez de la Sierra",
            "e": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 5,
            "esp": true,
@@ -42268,7 +42214,7 @@
           {
            "n": "Emma Durand",
            "e": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 6,
            "esp": false,
@@ -42277,7 +42223,7 @@
           {
            "n": "GELFMANN Soizic",
            "e": "FRA - Formation Sauvetage et Secourisme Albigeois",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 7,
            "esp": false,
@@ -42286,7 +42232,7 @@
           {
            "n": "Savannah Voigt",
            "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 8,
            "esp": false,
@@ -42311,11 +42257,7 @@
          "calles": true,
          "equipos": null,
          "participantes": 8,
-         "ganador": {
-          "nombre": "MARIO PARADINAS GILABERTE",
-          "equipo": "ESP - Alcarreno De Salvamento",
-          "total": 0.0
-         },
+         "ganador": null,
          "espanoles": [
           {
            "nombre": "MARIO PARADINAS GILABERTE",
@@ -42324,7 +42266,7 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 1,
            "dorsal": null,
-           "puesto": 1,
+           "puesto": null,
            "total": 0.0,
            "parciales": {
             "2262551": []
@@ -42335,7 +42277,7 @@
           {
            "n": "MARIO PARADINAS GILABERTE",
            "e": "ESP - Alcarreno De Salvamento",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 1,
            "esp": true,
@@ -42344,7 +42286,7 @@
           {
            "n": "Willem Basson",
            "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 2,
            "esp": false,
@@ -42353,7 +42295,7 @@
           {
            "n": "Lay Matelin",
            "e": "FRA - Hossegor Sauvetage Cotier",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 3,
            "esp": false,
@@ -42362,7 +42304,7 @@
           {
            "n": "Sandro Schleich",
            "e": "SUI - Schaffhausen",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 4,
            "esp": false,
@@ -42371,7 +42313,7 @@
           {
            "n": "Robin Kuiphof",
            "e": "NED - Dordrecht Reddingsbrigade",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 5,
            "esp": false,
@@ -42380,7 +42322,7 @@
           {
            "n": "Len-Douglas Mac Kay",
            "e": "RSA - Kings Beach  Surf Lifesaving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 6,
            "esp": false,
@@ -42389,7 +42331,7 @@
           {
            "n": "Cordoba Arnaud",
            "e": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 7,
            "esp": false,
@@ -42398,7 +42340,7 @@
           {
            "n": "Paul Wohlers",
            "e": "GER - Halle-Saalkreis",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 8,
            "esp": false,
@@ -42439,7 +42381,7 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 5,
            "dorsal": null,
-           "puesto": 6,
+           "puesto": null,
            "total": 0.0,
            "parciales": {
             "2264369": [
@@ -42506,7 +42448,7 @@
           {
            "n": "ESP - Alcarreno De Salvamento Team A - Open - Women Line Throw",
            "e": "ESP - Alcarreno De Salvamento",
-           "p": 6,
+           "p": null,
            "t": 0.0,
            "c": 5,
            "esp": true,
@@ -42515,7 +42457,7 @@
           {
            "n": "RSA - Mandeville Dolphins Team A - Open - Women Line Throw",
            "e": "RSA - Mandeville Dolphins",
-           "p": 7,
+           "p": null,
            "t": 0.0,
            "c": 7,
            "esp": false,
@@ -42524,7 +42466,7 @@
           {
            "n": "RSA - Umhlanga Rocks  Surf Lifesaving Club Team A - Open - Women Line Throw",
            "e": "RSA - Umhlanga Rocks  Surf Lifesaving Club",
-           "p": 8,
+           "p": null,
            "t": 0.0,
            "c": 8,
            "esp": false,
@@ -42565,7 +42507,7 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 1,
            "dorsal": null,
-           "puesto": 8,
+           "puesto": null,
            "total": 0.0,
            "parciales": {
             "2264371": [
@@ -42639,21 +42581,21 @@
            "eq": true
           },
           {
-           "n": "GER - Kernen im Remstal Team A - Open - Men Line Throw",
-           "e": "GER - Kernen im Remstal",
-           "p": 7,
-           "t": 0.0,
-           "c": 4,
-           "esp": false,
-           "eq": true
-          },
-          {
            "n": "ESP - Alcarreno De Salvamento Team A - Open - Men Line Throw",
            "e": "ESP - Alcarreno De Salvamento",
-           "p": 8,
+           "p": null,
            "t": 0.0,
            "c": 1,
            "esp": true,
+           "eq": true
+          },
+          {
+           "n": "GER - Kernen im Remstal Team A - Open - Men Line Throw",
+           "e": "GER - Kernen im Remstal",
+           "p": null,
+           "t": 0.0,
+           "c": 4,
+           "esp": false,
            "eq": true
           }
          ]
@@ -45002,7 +44944,7 @@
          "formato": "placing",
          "calles": false,
          "equipos": true,
-         "participantes": 5,
+         "participantes": 7,
          "ganador": null,
          "espanoles": [
           {
@@ -45044,6 +44986,15 @@
            "eq": true
           },
           {
+           "n": "GER - Rheda-Wiedenbrueck Team A - Youth - Men Rescue Tube Rescue",
+           "e": "GER - Rheda-Wiedenbrueck",
+           "p": null,
+           "t": 0.0,
+           "c": 2,
+           "esp": false,
+           "eq": true
+          },
+          {
            "n": "RSA - Macassar  Surf Lifesaving Club Team A - Youth - Men Rescue Tube Rescue",
            "e": "RSA - Macassar  Surf Lifesaving Club",
            "p": null,
@@ -45067,6 +45018,15 @@
            "p": null,
            "t": 0.0,
            "c": 6,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "GER - Langenberg Team A - Youth - Men Rescue Tube Rescue",
+           "e": "GER - Langenberg",
+           "p": null,
+           "t": 0.0,
+           "c": 8,
            "esp": false,
            "eq": true
           }
@@ -45546,11 +45506,7 @@
          "calles": true,
          "equipos": null,
          "participantes": 8,
-         "ganador": {
-          "nombre": "Mika Kuhlmann",
-          "equipo": "GER - Nieder-Olm/Woerrstadt",
-          "total": 0.0
-         },
+         "ganador": null,
          "espanoles": [
           {
            "nombre": "HANNIBAL GARCIA PLAZA",
@@ -45559,7 +45515,7 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 6,
            "dorsal": null,
-           "puesto": 1,
+           "puesto": null,
            "total": 0.0,
            "parciales": {
             "2262240": []
@@ -45570,7 +45526,7 @@
           {
            "n": "Mika Kuhlmann",
            "e": "GER - Nieder-Olm/Woerrstadt",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 1,
            "esp": false,
@@ -45579,7 +45535,7 @@
           {
            "n": "Valentino Mydla",
            "e": "GER - Luckenwalde",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 2,
            "esp": false,
@@ -45588,7 +45544,7 @@
           {
            "n": "Lars Menzke",
            "e": "GER - Bietigheim-Bissingen",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 3,
            "esp": false,
@@ -45597,7 +45553,7 @@
           {
            "n": "MATTIA MONTAGNANI",
            "e": "ITA - Maranello Nuoto",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 4,
            "esp": false,
@@ -45606,7 +45562,7 @@
           {
            "n": "Johann Stuka",
            "e": "GER - Bietigheim-Bissingen",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 5,
            "esp": false,
@@ -45615,7 +45571,7 @@
           {
            "n": "HANNIBAL GARCIA PLAZA",
            "e": "ESP - Alcarreno De Salvamento",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 6,
            "esp": true,
@@ -45624,7 +45580,7 @@
           {
            "n": "Ole Henkel",
            "e": "GER - DLRG Ortsgruppe Oberwartha",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 7,
            "esp": false,
@@ -45633,7 +45589,7 @@
           {
            "n": "Julian Haupert",
            "e": "GER - Bietigheim-Bissingen",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 8,
            "esp": false,
@@ -45651,11 +45607,7 @@
          "calles": true,
          "equipos": null,
          "participantes": 8,
-         "ganador": {
-          "nombre": "Anton Kirsch",
-          "equipo": "GER - Rheda-Wiedenbrueck",
-          "total": 0.0
-         },
+         "ganador": null,
          "espanoles": [
           {
            "nombre": "PABLO TORRES MARTIN",
@@ -45664,7 +45616,7 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 5,
            "dorsal": null,
-           "puesto": 1,
+           "puesto": null,
            "total": 0.0,
            "parciales": {
             "2262238": []
@@ -45675,7 +45627,7 @@
           {
            "n": "Anton Kirsch",
            "e": "GER - Rheda-Wiedenbrueck",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 1,
            "esp": false,
@@ -45684,7 +45636,7 @@
           {
            "n": "Cooper Hudson",
            "e": "AUS - Currumbin Beach Vikings SLSC",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 2,
            "esp": false,
@@ -45693,7 +45645,7 @@
           {
            "n": "Jackson Brennan",
            "e": "AUS - Currumbin Beach Vikings SLSC",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 3,
            "esp": false,
@@ -45702,7 +45654,7 @@
           {
            "n": "Leo Ilias Baumann",
            "e": "GER - Luckenwalde",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 4,
            "esp": false,
@@ -45711,7 +45663,7 @@
           {
            "n": "PABLO TORRES MARTIN",
            "e": "ESP - Alcarreno De Salvamento",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 5,
            "esp": true,
@@ -45720,7 +45672,7 @@
           {
            "n": "Christopher Callebaut",
            "e": "AUS - Mermaid Beach AEME Surf Life Saving Club Inc",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 6,
            "esp": false,
@@ -45729,7 +45681,7 @@
           {
            "n": "Samuel Nitschke",
            "e": "GER - Nieder-Olm/Woerrstadt",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 7,
            "esp": false,
@@ -45738,7 +45690,7 @@
           {
            "n": "Ben Brinkmann",
            "e": "GER - Harsewinkel",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 8,
            "esp": false,
@@ -45763,11 +45715,7 @@
          "calles": true,
          "equipos": null,
          "participantes": 8,
-         "ganador": {
-          "nombre": "HANNIBAL GARCIA PLAZA",
-          "equipo": "ESP - Alcarreno De Salvamento",
-          "total": 0.0
-         },
+         "ganador": null,
          "espanoles": [
           {
            "nombre": "HANNIBAL GARCIA PLAZA",
@@ -45776,7 +45724,7 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 1,
            "dorsal": null,
-           "puesto": 1,
+           "puesto": null,
            "total": 0.0,
            "parciales": {
             "2262240": []
@@ -45787,7 +45735,7 @@
           {
            "n": "HANNIBAL GARCIA PLAZA",
            "e": "ESP - Alcarreno De Salvamento",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 1,
            "esp": true,
@@ -45796,7 +45744,7 @@
           {
            "n": "Puneet Nagendrakumar",
            "e": "RSA - Big Bay Surf Lifesaving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 2,
            "esp": false,
@@ -45805,7 +45753,7 @@
           {
            "n": "Callum Merrills",
            "e": "GBR - Retford & District Lifesaving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 3,
            "esp": false,
@@ -45814,7 +45762,7 @@
           {
            "n": "Lennard Klaas",
            "e": "GER - Langenberg",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 4,
            "esp": false,
@@ -45823,7 +45771,7 @@
           {
            "n": "Leon Dupper",
            "e": "RSA - Summerstrand  Surf Lifesaving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 5,
            "esp": false,
@@ -45832,7 +45780,7 @@
           {
            "n": "Jakobus Reynolds",
            "e": "RSA - Summerstrand  Surf Lifesaving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 6,
            "esp": false,
@@ -45841,7 +45789,7 @@
           {
            "n": "Leo Hölscher",
            "e": "GER - Rheda-Wiedenbrueck",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 7,
            "esp": false,
@@ -45850,7 +45798,7 @@
           {
            "n": "Rourke Louw",
            "e": "RSA - Big Bay Surf Lifesaving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 8,
            "esp": false,
@@ -45868,11 +45816,7 @@
          "calles": true,
          "equipos": null,
          "participantes": 8,
-         "ganador": {
-          "nombre": "ALEJANDRO DOÑORO GONZALEZ",
-          "equipo": "ESP - Alcarreno De Salvamento",
-          "total": 0.0
-         },
+         "ganador": null,
          "espanoles": [
           {
            "nombre": "ALEJANDRO DOÑORO GONZALEZ",
@@ -45881,7 +45825,7 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 1,
            "dorsal": null,
-           "puesto": 1,
+           "puesto": null,
            "total": 0.0,
            "parciales": {
             "2262241": []
@@ -45894,7 +45838,7 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 3,
            "dorsal": null,
-           "puesto": 1,
+           "puesto": null,
            "total": 0.0,
            "parciales": {
             "2262238": []
@@ -45905,7 +45849,7 @@
           {
            "n": "ALEJANDRO DOÑORO GONZALEZ",
            "e": "ESP - Alcarreno De Salvamento",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 1,
            "esp": true,
@@ -45914,7 +45858,7 @@
           {
            "n": "Johann Stuka",
            "e": "GER - Bietigheim-Bissingen",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 2,
            "esp": false,
@@ -45923,7 +45867,7 @@
           {
            "n": "PABLO TORRES MARTIN",
            "e": "ESP - Alcarreno De Salvamento",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 3,
            "esp": true,
@@ -45932,7 +45876,7 @@
           {
            "n": "Cooper Hudson",
            "e": "AUS - Currumbin Beach Vikings SLSC",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 4,
            "esp": false,
@@ -45941,7 +45885,7 @@
           {
            "n": "Devin Gordon Michael",
            "e": "GER - Luckenwalde",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 5,
            "esp": false,
@@ -45950,7 +45894,7 @@
           {
            "n": "Nicholas Pretorius",
            "e": "RSA - Kings Beach  Surf Lifesaving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 6,
            "esp": false,
@@ -45959,7 +45903,7 @@
           {
            "n": "Jan-Lukas van der Westhuizen",
            "e": "RSA - Big Bay Surf Lifesaving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 7,
            "esp": false,
@@ -45968,7 +45912,7 @@
           {
            "n": "Max Young",
            "e": "GBR - Hayle Surf Life Saving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 8,
            "esp": false,
@@ -45986,11 +45930,7 @@
          "calles": true,
          "equipos": null,
          "participantes": 8,
-         "ganador": {
-          "nombre": "Hannes Niestroj",
-          "equipo": "GER - Halle-Saalkreis",
-          "total": 0.0
-         },
+         "ganador": null,
          "espanoles": [
           {
            "nombre": "ALEJANDRO POLO DEL PINO",
@@ -45999,7 +45939,7 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 6,
            "dorsal": null,
-           "puesto": 1,
+           "puesto": null,
            "total": 0.0,
            "parciales": {
             "2262239": []
@@ -46010,7 +45950,7 @@
           {
            "n": "Hannes Niestroj",
            "e": "GER - Halle-Saalkreis",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 1,
            "esp": false,
@@ -46019,7 +45959,7 @@
           {
            "n": "Florian Doll",
            "e": "GER - Kusel",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 2,
            "esp": false,
@@ -46028,7 +45968,7 @@
           {
            "n": "Finian Fuhr",
            "e": "GER - Guetersloh",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 3,
            "esp": false,
@@ -46037,7 +45977,7 @@
           {
            "n": "Leo Ilias Baumann",
            "e": "GER - Luckenwalde",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 4,
            "esp": false,
@@ -46046,7 +45986,7 @@
           {
            "n": "Moritz Kreutzheide",
            "e": "GER - Guetersloh",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 5,
            "esp": false,
@@ -46055,7 +45995,7 @@
           {
            "n": "ALEJANDRO POLO DEL PINO",
            "e": "ESP - Alcarreno De Salvamento",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 6,
            "esp": true,
@@ -46064,7 +46004,7 @@
           {
            "n": "Craig McClymont",
            "e": "GER - Harsewinkel",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 7,
            "esp": false,
@@ -46073,7 +46013,7 @@
           {
            "n": "Lucca Basson",
            "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 8,
            "esp": false,
@@ -46098,11 +46038,7 @@
          "calles": true,
          "equipos": null,
          "participantes": 8,
-         "ganador": {
-          "nombre": "Leon Dupper",
-          "equipo": "RSA - Summerstrand  Surf Lifesaving Club",
-          "total": 0.0
-         },
+         "ganador": null,
          "espanoles": [
           {
            "nombre": "HANNIBAL GARCIA PLAZA",
@@ -46111,7 +46047,7 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 2,
            "dorsal": null,
-           "puesto": 1,
+           "puesto": null,
            "total": 0.0,
            "parciales": {
             "2262240": []
@@ -46122,7 +46058,7 @@
           {
            "n": "Leon Dupper",
            "e": "RSA - Summerstrand  Surf Lifesaving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 1,
            "esp": false,
@@ -46131,7 +46067,7 @@
           {
            "n": "HANNIBAL GARCIA PLAZA",
            "e": "ESP - Alcarreno De Salvamento",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 2,
            "esp": true,
@@ -46140,7 +46076,7 @@
           {
            "n": "Christian van Heerden",
            "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 3,
            "esp": false,
@@ -46149,7 +46085,7 @@
           {
            "n": "Pieter Viviers",
            "e": "RSA - Mandeville Dolphins",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 4,
            "esp": false,
@@ -46158,7 +46094,7 @@
           {
            "n": "Lucca Basson",
            "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 5,
            "esp": false,
@@ -46167,7 +46103,7 @@
           {
            "n": "Rourke Louw",
            "e": "RSA - Big Bay Surf Lifesaving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 6,
            "esp": false,
@@ -46176,7 +46112,7 @@
           {
            "n": "Callan MacIntyre",
            "e": "RSA - Mandeville Dolphins",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 7,
            "esp": false,
@@ -46185,7 +46121,7 @@
           {
            "n": "Kellen Jones",
            "e": "RSA - Summerstrand  Surf Lifesaving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 8,
            "esp": false,
@@ -46203,11 +46139,7 @@
          "calles": true,
          "equipos": null,
          "participantes": 8,
-         "ganador": {
-          "nombre": "Ole Koenigs",
-          "equipo": "GER - Langenberg",
-          "total": 0.0
-         },
+         "ganador": null,
          "espanoles": [
           {
            "nombre": "ALEJANDRO POLO DEL PINO",
@@ -46216,7 +46148,7 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 3,
            "dorsal": null,
-           "puesto": 1,
+           "puesto": null,
            "total": 0.0,
            "parciales": {
             "2262239": []
@@ -46229,7 +46161,7 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 4,
            "dorsal": null,
-           "puesto": 1,
+           "puesto": null,
            "total": 0.0,
            "parciales": {
             "2262241": []
@@ -46240,7 +46172,7 @@
           {
            "n": "Ole Koenigs",
            "e": "GER - Langenberg",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 1,
            "esp": false,
@@ -46249,7 +46181,7 @@
           {
            "n": "MATTIA MONTAGNANI",
            "e": "ITA - Maranello Nuoto",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 2,
            "esp": false,
@@ -46258,7 +46190,7 @@
           {
            "n": "ALEJANDRO POLO DEL PINO",
            "e": "ESP - Alcarreno De Salvamento",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 3,
            "esp": true,
@@ -46267,7 +46199,7 @@
           {
            "n": "ALEJANDRO DOÑORO GONZALEZ",
            "e": "ESP - Alcarreno De Salvamento",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 4,
            "esp": true,
@@ -46276,7 +46208,7 @@
           {
            "n": "Moritz Kreutzheide",
            "e": "GER - Guetersloh",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 5,
            "esp": false,
@@ -46285,7 +46217,7 @@
           {
            "n": "Jack Rust",
            "e": "AUS - Currumbin Beach Vikings SLSC",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 6,
            "esp": false,
@@ -46294,7 +46226,7 @@
           {
            "n": "Paul Werneke",
            "e": "GER - Guetersloh",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 7,
            "esp": false,
@@ -46303,7 +46235,7 @@
           {
            "n": "Christopher Callebaut",
            "e": "AUS - Mermaid Beach AEME Surf Life Saving Club Inc",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 8,
            "esp": false,
@@ -46328,11 +46260,7 @@
          "calles": true,
          "equipos": null,
          "participantes": 8,
-         "ganador": {
-          "nombre": "Eric Germeshausen",
-          "equipo": "GER - Oder-Spree",
-          "total": 0.0
-         },
+         "ganador": null,
          "espanoles": [
           {
            "nombre": "HANNIBAL GARCIA PLAZA",
@@ -46341,7 +46269,7 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 2,
            "dorsal": null,
-           "puesto": 1,
+           "puesto": null,
            "total": 0.0,
            "parciales": {
             "2262240": []
@@ -46352,7 +46280,7 @@
           {
            "n": "Eric Germeshausen",
            "e": "GER - Oder-Spree",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 1,
            "esp": false,
@@ -46361,7 +46289,7 @@
           {
            "n": "HANNIBAL GARCIA PLAZA",
            "e": "ESP - Alcarreno De Salvamento",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 2,
            "esp": true,
@@ -46370,7 +46298,7 @@
           {
            "n": "Kellen Jones",
            "e": "RSA - Summerstrand  Surf Lifesaving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 3,
            "esp": false,
@@ -46379,7 +46307,7 @@
           {
            "n": "Piet Franke",
            "e": "GER - Luckenwalde",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 4,
            "esp": false,
@@ -46388,7 +46316,7 @@
           {
            "n": "Johannes Titze",
            "e": "GER - Nieder-Olm/Woerrstadt",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 5,
            "esp": false,
@@ -46397,7 +46325,7 @@
           {
            "n": "Lucca Basson",
            "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 6,
            "esp": false,
@@ -46406,7 +46334,7 @@
           {
            "n": "Caleb Jansen",
            "e": "RSA - Big Bay Surf Lifesaving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 7,
            "esp": false,
@@ -46415,7 +46343,7 @@
           {
            "n": "Christian van Heerden",
            "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 8,
            "esp": false,
@@ -46433,11 +46361,7 @@
          "calles": true,
          "equipos": null,
          "participantes": 8,
-         "ganador": {
-          "nombre": "Jack Allott",
-          "equipo": "RSA - Clifton  Surf Lifesaving Club",
-          "total": 0.0
-         },
+         "ganador": null,
          "espanoles": [
           {
            "nombre": "ALEJANDRO DOÑORO GONZALEZ",
@@ -46446,7 +46370,7 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 4,
            "dorsal": null,
-           "puesto": 1,
+           "puesto": null,
            "total": 0.0,
            "parciales": {
             "2262241": []
@@ -46459,7 +46383,7 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 6,
            "dorsal": null,
-           "puesto": 1,
+           "puesto": null,
            "total": 0.0,
            "parciales": {
             "2262239": []
@@ -46470,7 +46394,7 @@
           {
            "n": "Jack Allott",
            "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 1,
            "esp": false,
@@ -46479,7 +46403,7 @@
           {
            "n": "Valentino Mydla",
            "e": "GER - Luckenwalde",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 2,
            "esp": false,
@@ -46488,7 +46412,7 @@
           {
            "n": "Devin Gordon Michael",
            "e": "GER - Luckenwalde",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 3,
            "esp": false,
@@ -46497,7 +46421,7 @@
           {
            "n": "ALEJANDRO DOÑORO GONZALEZ",
            "e": "ESP - Alcarreno De Salvamento",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 4,
            "esp": true,
@@ -46506,7 +46430,7 @@
           {
            "n": "Jackson Brennan",
            "e": "AUS - Currumbin Beach Vikings SLSC",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 5,
            "esp": false,
@@ -46515,7 +46439,7 @@
           {
            "n": "ALEJANDRO POLO DEL PINO",
            "e": "ESP - Alcarreno De Salvamento",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 6,
            "esp": true,
@@ -46524,7 +46448,7 @@
           {
            "n": "Ole Koenigs",
            "e": "GER - Langenberg",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 7,
            "esp": false,
@@ -46533,7 +46457,7 @@
           {
            "n": "Christopher Callebaut",
            "e": "AUS - Mermaid Beach AEME Surf Life Saving Club Inc",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 8,
            "esp": false,
@@ -46558,11 +46482,7 @@
          "calles": true,
          "equipos": null,
          "participantes": 8,
-         "ganador": {
-          "nombre": "Caleb Jansen",
-          "equipo": "RSA - Big Bay Surf Lifesaving Club",
-          "total": 0.0
-         },
+         "ganador": null,
          "espanoles": [
           {
            "nombre": "HANNIBAL GARCIA PLAZA",
@@ -46571,7 +46491,7 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 7,
            "dorsal": null,
-           "puesto": 1,
+           "puesto": null,
            "total": 0.0,
            "parciales": {
             "2262240": []
@@ -46582,7 +46502,7 @@
           {
            "n": "Caleb Jansen",
            "e": "RSA - Big Bay Surf Lifesaving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 1,
            "esp": false,
@@ -46591,7 +46511,7 @@
           {
            "n": "Jan-Lukas van der Westhuizen",
            "e": "RSA - Big Bay Surf Lifesaving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 2,
            "esp": false,
@@ -46600,7 +46520,7 @@
           {
            "n": "Johannes Titze",
            "e": "GER - Nieder-Olm/Woerrstadt",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 3,
            "esp": false,
@@ -46609,7 +46529,7 @@
           {
            "n": "Valentino Mydla",
            "e": "GER - Luckenwalde",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 4,
            "esp": false,
@@ -46618,7 +46538,7 @@
           {
            "n": "Migael Reuven Van Der Merwe",
            "e": "RSA - Harties Reflections Lifesaving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 5,
            "esp": false,
@@ -46627,7 +46547,7 @@
           {
            "n": "Christian van Heerden",
            "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 6,
            "esp": false,
@@ -46636,7 +46556,7 @@
           {
            "n": "HANNIBAL GARCIA PLAZA",
            "e": "ESP - Alcarreno De Salvamento",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 7,
            "esp": true,
@@ -46645,7 +46565,7 @@
           {
            "n": "Lars Menzke",
            "e": "GER - Bietigheim-Bissingen",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 8,
            "esp": false,
@@ -46663,11 +46583,7 @@
          "calles": true,
          "equipos": null,
          "participantes": 8,
-         "ganador": {
-          "nombre": "Lucca Basson",
-          "equipo": "RSA - Clifton  Surf Lifesaving Club",
-          "total": 0.0
-         },
+         "ganador": null,
          "espanoles": [
           {
            "nombre": "ALEJANDRO POLO DEL PINO",
@@ -46676,7 +46592,7 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 5,
            "dorsal": null,
-           "puesto": 1,
+           "puesto": null,
            "total": 0.0,
            "parciales": {
             "2262239": []
@@ -46687,7 +46603,7 @@
           {
            "n": "Lucca Basson",
            "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 1,
            "esp": false,
@@ -46696,7 +46612,7 @@
           {
            "n": "Narvik Deylitz",
            "e": "GER - Nieder-Olm/Woerrstadt",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 2,
            "esp": false,
@@ -46705,7 +46621,7 @@
           {
            "n": "MATTIA MONTAGNANI",
            "e": "ITA - Maranello Nuoto",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 3,
            "esp": false,
@@ -46714,7 +46630,7 @@
           {
            "n": "Jackson Brennan",
            "e": "AUS - Currumbin Beach Vikings SLSC",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 4,
            "esp": false,
@@ -46723,7 +46639,7 @@
           {
            "n": "ALEJANDRO POLO DEL PINO",
            "e": "ESP - Alcarreno De Salvamento",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 5,
            "esp": true,
@@ -46732,7 +46648,7 @@
           {
            "n": "Christopher Callebaut",
            "e": "AUS - Mermaid Beach AEME Surf Life Saving Club Inc",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 6,
            "esp": false,
@@ -46741,7 +46657,7 @@
           {
            "n": "Ole Koenigs",
            "e": "GER - Langenberg",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 7,
            "esp": false,
@@ -46750,7 +46666,7 @@
           {
            "n": "Max Young",
            "e": "GBR - Hayle Surf Life Saving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 8,
            "esp": false,
@@ -46768,11 +46684,7 @@
          "calles": true,
          "equipos": null,
          "participantes": 8,
-         "ganador": {
-          "nombre": "Ole Brinkmann",
-          "equipo": "GER - Guetersloh",
-          "total": 0.0
-         },
+         "ganador": null,
          "espanoles": [
           {
            "nombre": "PABLO TORRES MARTIN",
@@ -46781,7 +46693,7 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 4,
            "dorsal": null,
-           "puesto": 1,
+           "puesto": null,
            "total": 0.0,
            "parciales": {
             "2262238": []
@@ -46792,7 +46704,7 @@
           {
            "n": "Ole Brinkmann",
            "e": "GER - Guetersloh",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 1,
            "esp": false,
@@ -46801,7 +46713,7 @@
           {
            "n": "Florian Anstipp",
            "e": "GER - Langenberg",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 2,
            "esp": false,
@@ -46810,7 +46722,7 @@
           {
            "n": "Jack Allott",
            "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 3,
            "esp": false,
@@ -46819,7 +46731,7 @@
           {
            "n": "PABLO TORRES MARTIN",
            "e": "ESP - Alcarreno De Salvamento",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 4,
            "esp": true,
@@ -46828,7 +46740,7 @@
           {
            "n": "Cooper Hudson",
            "e": "AUS - Currumbin Beach Vikings SLSC",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 5,
            "esp": false,
@@ -46837,7 +46749,7 @@
           {
            "n": "Bengt Zachert",
            "e": "GER - Harsewinkel",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 6,
            "esp": false,
@@ -46846,7 +46758,7 @@
           {
            "n": "Hannes Niestroj",
            "e": "GER - Halle-Saalkreis",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 7,
            "esp": false,
@@ -46855,7 +46767,7 @@
           {
            "n": "Samuel Nitschke",
            "e": "GER - Nieder-Olm/Woerrstadt",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 8,
            "esp": false,
@@ -46880,11 +46792,7 @@
          "calles": true,
          "equipos": true,
          "participantes": 8,
-         "ganador": {
-          "nombre": "GER - Oder-Spree Team A - Youth - Men Line Throw",
-          "equipo": "GER - Oder-Spree",
-          "total": 0.0
-         },
+         "ganador": null,
          "espanoles": [
           {
            "nombre": "ESP - Alcarreno De Salvamento Team A - Youth - Men Line Throw",
@@ -46896,7 +46804,7 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 6,
            "dorsal": null,
-           "puesto": 1,
+           "puesto": null,
            "total": 0.0,
            "parciales": {
             "2263389": []
@@ -46907,7 +46815,7 @@
           {
            "n": "GER - Oder-Spree Team A - Youth - Men Line Throw",
            "e": "GER - Oder-Spree",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 1,
            "esp": false,
@@ -46916,7 +46824,7 @@
           {
            "n": "GER - Bad Sobernheim Team A - Youth - Men Line Throw",
            "e": "GER - Bad Sobernheim",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 2,
            "esp": false,
@@ -46925,7 +46833,7 @@
           {
            "n": "GER - Halle-Saalkreis Team A - Youth - Men Line Throw",
            "e": "GER - Halle-Saalkreis",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 3,
            "esp": false,
@@ -46934,7 +46842,7 @@
           {
            "n": "GER - Gelsenkirchen-Buer Team A - Youth - Men Line Throw",
            "e": "GER - Gelsenkirchen-Buer",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 4,
            "esp": false,
@@ -46943,7 +46851,7 @@
           {
            "n": "FRA - Biarritz Sauvetage Cotier Team A - Youth - Men Line Throw",
            "e": "FRA - Biarritz Sauvetage Cotier",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 5,
            "esp": false,
@@ -46952,7 +46860,7 @@
           {
            "n": "ESP - Alcarreno De Salvamento Team A - Youth - Men Line Throw",
            "e": "ESP - Alcarreno De Salvamento",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 6,
            "esp": true,
@@ -46961,7 +46869,7 @@
           {
            "n": "GBR - Hayle Surf Life Saving Club Team A - Youth - Men Line Throw",
            "e": "GBR - Hayle Surf Life Saving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 7,
            "esp": false,
@@ -46970,7 +46878,7 @@
           {
            "n": "RSA - Summerstrand  Surf Lifesaving Club Team A - Youth - Men Line Throw",
            "e": "RSA - Summerstrand  Surf Lifesaving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 8,
            "esp": false,
@@ -47008,7 +46916,7 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 13,
            "dorsal": null,
-           "puesto": 22,
+           "puesto": null,
            "total": 0.0,
            "parciales": {
             "2263390": [
@@ -47208,18 +47116,9 @@
            "eq": true
           },
           {
-           "n": "RSA - Big Bay Surf Lifesaving Club Team A - Youth - SERC",
-           "e": "RSA - Big Bay Surf Lifesaving Club",
-           "p": 21,
-           "t": 0.0,
-           "c": 18,
-           "esp": false,
-           "eq": true
-          },
-          {
            "n": "GER - Beckum-Lippetal Team A - Youth - SERC",
            "e": "GER - Beckum-Lippetal",
-           "p": 22,
+           "p": null,
            "t": 0.0,
            "c": 4,
            "esp": false,
@@ -47228,7 +47127,7 @@
           {
            "n": "ESP - Alcarreno De Salvamento Team A - Youth - SERC",
            "e": "ESP - Alcarreno De Salvamento",
-           "p": 22,
+           "p": null,
            "t": 0.0,
            "c": 13,
            "esp": true,
@@ -47237,9 +47136,18 @@
           {
            "n": "RSA - Kings Beach  Surf Lifesaving Club Team A - Youth - SERC",
            "e": "RSA - Kings Beach  Surf Lifesaving Club",
-           "p": 22,
+           "p": null,
            "t": 0.0,
            "c": 17,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "RSA - Big Bay Surf Lifesaving Club Team A - Youth - SERC",
+           "e": "RSA - Big Bay Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 18,
            "esp": false,
            "eq": true
           }
@@ -47262,11 +47170,7 @@
          "calles": true,
          "equipos": true,
          "participantes": 7,
-         "ganador": {
-          "nombre": "RSA - Kings Beach  Surf Lifesaving Club Team A - Youth - Men 4x50m Obstacle Relay",
-          "equipo": "RSA - Kings Beach  Surf Lifesaving Club",
-          "total": 0.0
-         },
+         "ganador": null,
          "espanoles": [
           {
            "nombre": "ESP - Alcarreno De Salvamento Team A - Youth - Men 4x50m Obstacle Relay",
@@ -47280,7 +47184,7 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 4,
            "dorsal": null,
-           "puesto": 1,
+           "puesto": null,
            "total": 0.0,
            "parciales": {
             "2263391": []
@@ -47291,7 +47195,7 @@
           {
            "n": "RSA - Kings Beach  Surf Lifesaving Club Team A - Youth - Men 4x50m Obstacle Relay",
            "e": "RSA - Kings Beach  Surf Lifesaving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 1,
            "esp": false,
@@ -47300,7 +47204,7 @@
           {
            "n": "RSA - Mandeville Dolphins Team A - Youth - Men 4x50m Obstacle Relay",
            "e": "RSA - Mandeville Dolphins",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 2,
            "esp": false,
@@ -47309,7 +47213,7 @@
           {
            "n": "RSA - Summerstrand  Surf Lifesaving Club Team A - Youth - Men 4x50m Obstacle Relay",
            "e": "RSA - Summerstrand  Surf Lifesaving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 3,
            "esp": false,
@@ -47318,7 +47222,7 @@
           {
            "n": "ESP - Alcarreno De Salvamento Team A - Youth - Men 4x50m Obstacle Relay",
            "e": "ESP - Alcarreno De Salvamento",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 4,
            "esp": true,
@@ -47327,7 +47231,7 @@
           {
            "n": "RSA - Clifton  Surf Lifesaving Club Team A - Youth - Men 4x50m Obstacle Relay",
            "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 5,
            "esp": false,
@@ -47336,7 +47240,7 @@
           {
            "n": "GER - Bietigheim-Bissingen Team A - Youth - Men 4x50m Obstacle Relay",
            "e": "GER - Bietigheim-Bissingen",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 6,
            "esp": false,
@@ -47345,7 +47249,7 @@
           {
            "n": "GER - Bad Sobernheim Team A - Youth - Men 4x50m Obstacle Relay",
            "e": "GER - Bad Sobernheim",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 7,
            "esp": false,
@@ -47370,11 +47274,7 @@
          "calles": true,
          "equipos": true,
          "participantes": 7,
-         "ganador": {
-          "nombre": "RSA - Kings Beach  Surf Lifesaving Club Team A - Youth - Men 4x25m Manikin Relay",
-          "equipo": "RSA - Kings Beach  Surf Lifesaving Club",
-          "total": 0.0
-         },
+         "ganador": null,
          "espanoles": [
           {
            "nombre": "ESP - Alcarreno De Salvamento Team A - Youth - Men 4x25m Manikin Relay",
@@ -47388,7 +47288,7 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 4,
            "dorsal": null,
-           "puesto": 1,
+           "puesto": null,
            "total": 0.0,
            "parciales": {
             "2263392": []
@@ -47399,7 +47299,7 @@
           {
            "n": "RSA - Kings Beach  Surf Lifesaving Club Team A - Youth - Men 4x25m Manikin Relay",
            "e": "RSA - Kings Beach  Surf Lifesaving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 1,
            "esp": false,
@@ -47408,7 +47308,7 @@
           {
            "n": "RSA - Summerstrand  Surf Lifesaving Club Team A - Youth - Men 4x25m Manikin Relay",
            "e": "RSA - Summerstrand  Surf Lifesaving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 2,
            "esp": false,
@@ -47417,7 +47317,7 @@
           {
            "n": "GER - Rheda-Wiedenbrueck Team A - Youth - Men 4x25m Manikin Relay",
            "e": "GER - Rheda-Wiedenbrueck",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 3,
            "esp": false,
@@ -47426,7 +47326,7 @@
           {
            "n": "ESP - Alcarreno De Salvamento Team A - Youth - Men 4x25m Manikin Relay",
            "e": "ESP - Alcarreno De Salvamento",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 4,
            "esp": true,
@@ -47435,7 +47335,7 @@
           {
            "n": "GER - Langenberg Team A - Youth - Men 4x25m Manikin Relay",
            "e": "GER - Langenberg",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 5,
            "esp": false,
@@ -47444,7 +47344,7 @@
           {
            "n": "GER - Bietigheim-Bissingen Team A - Youth - Men 4x25m Manikin Relay",
            "e": "GER - Bietigheim-Bissingen",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 6,
            "esp": false,
@@ -47453,7 +47353,7 @@
           {
            "n": "RSA - Harties Reflections Lifesaving Club Team A - Youth - Men 4x25m Manikin Relay",
            "e": "RSA - Harties Reflections Lifesaving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 7,
            "esp": false,
@@ -47478,11 +47378,7 @@
          "calles": true,
          "equipos": true,
          "participantes": 6,
-         "ganador": {
-          "nombre": "GER - Harsewinkel Team A - Youth - Men 4x50m Medley Relay",
-          "equipo": "GER - Harsewinkel",
-          "total": 0.0
-         },
+         "ganador": null,
          "espanoles": [
           {
            "nombre": "ESP - Alcarreno De Salvamento Team A - Youth - Men 4x50m Medley Relay",
@@ -47496,7 +47392,7 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 4,
            "dorsal": null,
-           "puesto": 1,
+           "puesto": null,
            "total": 0.0,
            "parciales": {
             "2263397": []
@@ -47507,7 +47403,7 @@
           {
            "n": "GER - Harsewinkel Team A - Youth - Men 4x50m Medley Relay",
            "e": "GER - Harsewinkel",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 2,
            "esp": false,
@@ -47516,7 +47412,7 @@
           {
            "n": "GER - Bietigheim-Bissingen Team A - Youth - Men 4x50m Medley Relay",
            "e": "GER - Bietigheim-Bissingen",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 3,
            "esp": false,
@@ -47525,7 +47421,7 @@
           {
            "n": "ESP - Alcarreno De Salvamento Team A - Youth - Men 4x50m Medley Relay",
            "e": "ESP - Alcarreno De Salvamento",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 4,
            "esp": true,
@@ -47534,7 +47430,7 @@
           {
            "n": "GER - Guetersloh Team A - Youth - Men 4x50m Medley Relay",
            "e": "GER - Guetersloh",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 5,
            "esp": false,
@@ -47543,7 +47439,7 @@
           {
            "n": "GBR - Hayle Surf Life Saving Club Team A - Youth - Men 4x50m Medley Relay",
            "e": "GBR - Hayle Surf Life Saving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 6,
            "esp": false,
@@ -47552,7 +47448,7 @@
           {
            "n": "RSA - Macassar  Surf Lifesaving Club Team A - Youth - Men 4x50m Medley Relay",
            "e": "RSA - Macassar  Surf Lifesaving Club",
-           "p": 1,
+           "p": null,
            "t": 0.0,
            "c": 7,
            "esp": false,
@@ -48287,7 +48183,7 @@
           {
            "n": "Saaya NASUKAWA",
            "e": "JPN - Japan",
-           "p": 7,
+           "p": null,
            "t": 0.0,
            "c": 8,
            "esp": false,
@@ -49502,7 +49398,7 @@
           {
            "n": "Piper Asquith",
            "e": "AUS - Australia",
-           "p": 8,
+           "p": null,
            "t": 0.0,
            "c": 7,
            "esp": false,
@@ -49877,7 +49773,7 @@
           {
            "n": "Ryunosuke HANDA",
            "e": "JPN - Japan",
-           "p": 8,
+           "p": null,
            "t": 0.0,
            "c": 8,
            "esp": false,
@@ -50627,7 +50523,7 @@
           {
            "n": "Seyyedamirmohamma Kazemi",
            "e": "IRI - Iran",
-           "p": 8,
+           "p": null,
            "t": 0.0,
            "c": 1,
            "esp": false,
@@ -51575,7 +51471,7 @@
           {
            "n": "Torsten Goossens",
            "e": "BEL - Belgium",
-           "p": 8,
+           "p": null,
            "t": 0.0,
            "c": 1,
            "esp": false,
@@ -51681,7 +51577,7 @@
           {
            "n": "Louis Clark",
            "e": "NZL - New Zealand",
-           "p": 7,
+           "p": null,
            "t": 0.0,
            "c": 3,
            "esp": false,
@@ -51690,7 +51586,7 @@
           {
            "n": "Samuel Brown",
            "e": "NZL - New Zealand",
-           "p": 7,
+           "p": null,
            "t": 0.0,
            "c": 7,
            "esp": false,
@@ -51940,7 +51836,7 @@
           {
            "n": "AUS - Australia Team A - Open - Women Line Throw",
            "e": "AUS - Australia",
-           "p": 8,
+           "p": null,
            "t": 0.0,
            "c": 8,
            "esp": false,
@@ -52058,7 +51954,7 @@
           {
            "n": "CHN - China Team A - Open - Women Line Throw",
            "e": "CHN - China",
-           "p": 8,
+           "p": null,
            "t": 0.0,
            "c": 1,
            "esp": false,
@@ -52576,7 +52472,7 @@
           {
            "n": "NZL - New Zealand Team A - Open - Men 4x50m Medley Relay",
            "e": "NZL - New Zealand",
-           "p": 8,
+           "p": null,
            "t": 0.0,
            "c": 2,
            "esp": false,
@@ -52694,7 +52590,7 @@
           {
            "n": "NED - Netherlands Team A - Open - Women 4x50m Medley Relay",
            "e": "NED - Netherlands",
-           "p": 7,
+           "p": null,
            "t": 0.0,
            "c": 6,
            "esp": false,
@@ -53052,7 +52948,7 @@
           {
            "n": "FRA - France Team A - Open - Mixed 4x50m Lifesaver Relay",
            "e": "FRA - France",
-           "p": 8,
+           "p": null,
            "t": 0.0,
            "c": 6,
            "esp": false,
@@ -56473,7 +56369,7 @@
           {
            "n": "Agata Binelli",
            "e": "ITA - Italy",
-           "p": 8,
+           "p": null,
            "t": 0.0,
            "c": 5,
            "esp": false,
@@ -57315,7 +57211,7 @@
           {
            "n": "Kio YANAGI",
            "e": "JPN - Japan",
-           "p": 8,
+           "p": null,
            "t": 0.0,
            "c": 8,
            "esp": false,
@@ -57927,7 +57823,7 @@
           {
            "n": "Erika Orbell",
            "e": "FIN - Finland",
-           "p": 8,
+           "p": null,
            "t": 0.0,
            "c": 8,
            "esp": false,
@@ -58556,7 +58452,7 @@
           {
            "n": "DEN - Denmark Team A - Youth - Men Line Throw",
            "e": "DEN - Denmark",
-           "p": 7,
+           "p": null,
            "t": 0.0,
            "c": 7,
            "esp": false,
@@ -58663,7 +58559,7 @@
           {
            "n": "ARG - Argentina Team A - Youth - Women Line Throw",
            "e": "ARG - Argentina",
-           "p": 6,
+           "p": null,
            "t": 0.0,
            "c": 2,
            "esp": false,
@@ -58781,7 +58677,7 @@
           {
            "n": "HKG - Hong Kong Team A - Youth - Women Line Throw",
            "e": "HKG - Hong Kong",
-           "p": 8,
+           "p": null,
            "t": 0.0,
            "c": 8,
            "esp": false,
@@ -59275,7 +59171,7 @@
           {
            "n": "FRA - France Team A - Youth - Women 4x50m Medley Relay",
            "e": "FRA - France",
-           "p": 8,
+           "p": null,
            "t": 0.0,
            "c": 2,
            "esp": false,
@@ -60306,7 +60202,7 @@
           {
            "n": "USA - United States of America Team A - Youth - Women 4x25m Manikin Relay",
            "e": null,
-           "p": 8,
+           "p": null,
            "t": 0.0,
            "c": 8,
            "esp": false,
@@ -60426,7 +60322,7 @@
           {
            "n": "NZL - New Zealand Team A - Youth - Women 4x25m Manikin Relay",
            "e": "NZL - New Zealand",
-           "p": 8,
+           "p": null,
            "t": 0.0,
            "c": 7,
            "esp": false,
@@ -71227,5 +71123,5 @@
    ]
   }
  },
- "actualizado": "2026-12-08T10:16:34+00:00"
+ "actualizado": "2026-12-08T10:31:49+00:00"
 }
