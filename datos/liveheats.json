@@ -44137,9 +44137,9 @@
          "equipos": null,
          "participantes": 8,
          "ganador": {
-          "nombre": "Zanje van Rensburg",
-          "equipo": "RSA - Harties Reflections Lifesaving Club",
-          "total": 59.76
+          "nombre": "Carolin Köder",
+          "equipo": "GER - Bietigheim-Bissingen",
+          "total": 60.27
          },
          "espanoles": [
           {
@@ -44169,18 +44169,9 @@
          ],
          "todos": [
           {
-           "n": "Zanje van Rensburg",
-           "e": "RSA - Harties Reflections Lifesaving Club",
-           "p": 1,
-           "t": 59.76,
-           "c": 7,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Carolin Köder",
            "e": "GER - Bietigheim-Bissingen",
-           "p": 2,
+           "p": 1,
            "t": 60.27,
            "c": 4,
            "esp": false,
@@ -44189,7 +44180,7 @@
           {
            "n": "Amber-Rose Berry",
            "e": "RSA - Macassar  Surf Lifesaving Club",
-           "p": 3,
+           "p": 2,
            "t": 62.52,
            "c": 2,
            "esp": false,
@@ -44198,9 +44189,18 @@
           {
            "n": "Nicola Harcus",
            "e": "RSA - Fish Hoek Surf Lifesaving Club",
-           "p": 4,
+           "p": 3,
            "t": 63.1,
            "c": 6,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Zanje van Rensburg",
+           "e": "RSA - Harties Reflections Lifesaving Club",
+           "p": 4,
+           "t": 66.1,
+           "c": 7,
            "esp": false,
            "eq": false
           },
@@ -44253,9 +44253,9 @@
          "equipos": null,
          "participantes": 8,
          "ganador": {
-          "nombre": "Tanya Pieterse",
-          "equipo": "RSA - Harties Reflections Lifesaving Club",
-          "total": 57.97
+          "nombre": "Ornella LONDON",
+          "equipo": "ARG - MDQLSC",
+          "total": 58.27
          },
          "espanoles": [
           {
@@ -44308,20 +44308,20 @@
          ],
          "todos": [
           {
-           "n": "Tanya Pieterse",
-           "e": "RSA - Harties Reflections Lifesaving Club",
+           "n": "Ornella LONDON",
+           "e": "ARG - MDQLSC",
            "p": 1,
-           "t": 57.97,
-           "c": 6,
+           "t": 58.27,
+           "c": 5,
            "esp": false,
            "eq": false
           },
           {
-           "n": "Ornella LONDON",
-           "e": "ARG - MDQLSC",
+           "n": "Bianca Opperman",
+           "e": "RSA - Harties Reflections Lifesaving Club",
            "p": 2,
-           "t": 58.27,
-           "c": 5,
+           "t": 59.63,
+           "c": 1,
            "esp": false,
            "eq": false
           },
@@ -44347,26 +44347,26 @@
            "n": "Jessie Allott",
            "e": "RSA - Clifton  Surf Lifesaving Club",
            "p": 5,
-           "t": 61.53,
+           "t": 60.83,
            "c": 8,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Tanya Pieterse",
+           "e": "RSA - Harties Reflections Lifesaving Club",
+           "p": 6,
+           "t": 61.52,
+           "c": 6,
            "esp": false,
            "eq": false
           },
           {
            "n": "Jemma Holt",
            "e": "AUS - Mermaid Beach AEME Surf Life Saving Club Inc",
-           "p": 6,
+           "p": 7,
            "t": 63.26,
            "c": 3,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Bianca Opperman",
-           "e": "RSA - Harties Reflections Lifesaving Club",
-           "p": 7,
-           "t": 63.69,
-           "c": 1,
            "esp": false,
            "eq": false
           },
@@ -71442,5 +71442,5 @@
    ]
   }
  },
- "actualizado": "2026-12-08T13:31:52+00:00"
+ "actualizado": "2026-12-08T13:46:41+00:00"
 }
