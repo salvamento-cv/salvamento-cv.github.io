@@ -11,7 +11,7 @@ src, out = Path(sys.argv[1]), Path(sys.argv[2])
 cal = json.loads((src / "calendario.json").read_text(encoding="utf-8"))
 comps = []
 for p in sorted(src.glob("*.json")):
-    if p.name in ("calendario.json", "estado.json", "robot-log.json", "previstas.json", "ranking-rfess.json", "records-rfess.json", "minimas.json", "liveheats.json", "videos.json"):
+    if p.name in ("calendario.json", "estado.json", "robot-log.json", "previstas.json", "ranking-rfess.json", "records-rfess.json", "minimas.json", "liveheats.json", "videos.json", "retirados.json"):
         continue
     c = json.loads(p.read_text(encoding="utf-8"))
     c["id"] = p.stem
@@ -140,6 +140,29 @@ def abreviar(nombre, anio=None):
         ap, no = nombre.split(",", 1)
         return " ".join(_corta(ap.split(), n)) + ", " + no.strip()
     return " ".join(_corta(nombre.split(), n))        # RFESS: "NOMBRE APELLIDO1 APELLIDO2"
+# 0) Personas que han pedido no salir (datos/retirados.json): se quitan antes de todo lo demás
+ret_p = src / "retirados.json"
+RETIRADOS = {_clave(x["nombre"], x.get("anio")) for x in (json.loads(ret_p.read_text(encoding="utf-8")).get("personas", []) if ret_p.exists() else [])}
+RET_SIN_ANIO = {k.rsplit("|", 1)[0] for k in RETIRADOS}
+def retirado(nombre, anio=None):
+    if not nombre or not RETIRADOS: return False
+    return _clave(nombre, anio) in RETIRADOS if anio else _clave(nombre, "").rsplit("|", 1)[0] in RET_SIN_ANIO
+if RETIRADOS:
+    quitadas = 0
+    for c in comps:
+        antes = len(c.get("dorsales", []))
+        c["dorsales"] = [r for r in c.get("dorsales", []) if not retirado(r.get("nombre"), r.get("anio"))]
+        quitadas += antes - len(c["dorsales"])
+        for p in c.get("pruebas", []):
+            for k in ("resultados", "series"):
+                antes = len(p.get(k, []))
+                p[k] = [r for r in p.get(k, []) if not retirado(r.get("nombre"), r.get("anio"))]
+                quitadas += antes - len(p[k])
+                for r in p[k]:
+                    if r.get("integrantes"):
+                        r["integrantes"] = [n for n in r["integrantes"] if not retirado(n)]
+    print(f"{len(RETIRADOS)} personas retiradas a petición ({quitadas} filas quitadas)")
+
 # 1) Personas distintas que quedarían iguales (María Martínez Moreno y María Martínez Márquez, mismo año):
 #    a esas se les deja el segundo apellido con más letras hasta que se distingan ("Martínez Mor." / "Martínez Már.").
 #    Si los dos nombres son casi iguales es una errata del PDF y se tratan como la misma persona.
@@ -206,7 +229,10 @@ if lh_p.exists():
                     for t in se.get("todos") or []:
                         if " Team " in (t["n"] or ""): t["eq"] = True
                         if not t.get("eq"): t["n"] = corto3(t["n"])
+                    se["espanoles"] = [f for f in se["espanoles"] if f.get("relevo") or not retirado(f["nombre"])]
+                    if se.get("todos"): se["todos"] = [t for t in se["todos"] if t.get("eq") or not retirado(t["n"])]
                     for f in se["espanoles"]:
+                        f["miembros"] = [m for m in f.get("miembros") or [] if not retirado(m)]
                         f.pop("parciales", None)   # no se usan en la app y pesan mucho
                         if " Team " in (f["nombre"] or ""): f["relevo"] = True        # "ESP - Spain Team A - ...": es un equipo
                         if not f.get("relevo"): f["nombre"] = corto3(f["nombre"])   # el nombre de un club no se recorta
@@ -225,7 +251,8 @@ leer_js = lambda f: f.read_text(encoding="utf-8") if f.exists() else "null"
 def rfess_corto(f):
     if not f.exists(): return "null"
     rk = json.loads(f.read_text(encoding="utf-8"))
-    for filas in rk.get("pruebas", {}).values():
+    for k, filas in list(rk.get("pruebas", {}).items()):
+        filas[:] = [f for f in filas if not retirado(f[1], f[2])]
         for fila in filas: fila[1] = abreviar(fila[1], fila[2])
     return json.dumps(rk, ensure_ascii=False)
 (out.parent / "rfess.js").write_text("window.RFESS = " + rfess_corto(rk_p) + ";\nwindow.RECORDS = " + leer_js(rc_p) +
