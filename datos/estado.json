@@ -2050,21 +2050,27 @@
  },
  "2026-12-13-ii-jornada-de-liga-espanola-de-clubes-jo": {
   "huellas": {
+   "Circular": "54e759af675c32e3",
    "Series": "b2dbd72275b2f53f"
   },
   "http": {
+   "Circular": {
+    "etag": "\"79a28-6621cd48efeb7\"",
+    "lm": null
+   },
    "Series": {
     "etag": "\"3bb0e8-661bb6859b9ef\"",
     "lm": null
    }
   },
   "urls": {
+   "Circular": "https://fsscv.es/wp-content/uploads/2026/12/II-Jornada-Liga-Espanola-de-Clubes-Medianos_compressed.pdf",
    "Series": "https://fsscv.es/wp-content/uploads/2026/11/Listas-inscritos-Festival-Navidad-Jornada-liga-infcad-13122026.pdf"
   },
-  "lector": "533a3f127f12",
+  "lector": "8629661ef3ea",
   "estado": "ok",
   "resultados": 0,
-  "fecha_proceso": "2026-12-03T16:01:23+00:00"
+  "fecha_proceso": "2026-12-08T16:02:24+00:00"
  },
  "ranking_rfess": {
   "https://rfess.es/wp-content/uploads/2026/12/RankingJuvenil_031226.pdf": {

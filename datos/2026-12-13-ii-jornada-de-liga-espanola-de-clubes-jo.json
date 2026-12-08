@@ -11,7 +11,7 @@
    "sexo": "F",
    "relevo": false,
    "resultados": [],
-   "hora": null,
+   "hora": "10:00",
    "series": []
   },
   {
@@ -21,7 +21,7 @@
    "sexo": "M",
    "relevo": false,
    "resultados": [],
-   "hora": null,
+   "hora": "10:15",
    "series": []
   },
   {
@@ -31,7 +31,7 @@
    "sexo": "F",
    "relevo": false,
    "resultados": [],
-   "hora": null,
+   "hora": "10:25",
    "series": []
   },
   {
@@ -41,7 +41,7 @@
    "sexo": "M",
    "relevo": false,
    "resultados": [],
-   "hora": null,
+   "hora": "10:32",
    "series": []
   },
   {
@@ -51,7 +51,7 @@
    "sexo": "F",
    "relevo": false,
    "resultados": [],
-   "hora": null,
+   "hora": "10:54",
    "series": []
   },
   {
@@ -61,7 +61,7 @@
    "sexo": "M",
    "relevo": false,
    "resultados": [],
-   "hora": null,
+   "hora": "10:57",
    "series": []
   },
   {
@@ -71,7 +71,7 @@
    "sexo": "F",
    "relevo": false,
    "resultados": [],
-   "hora": null,
+   "hora": "10:58",
    "series": []
   },
   {
@@ -81,7 +81,7 @@
    "sexo": "M",
    "relevo": false,
    "resultados": [],
-   "hora": null,
+   "hora": "11:00",
    "series": []
   },
   {
@@ -91,7 +91,7 @@
    "sexo": "F",
    "relevo": false,
    "resultados": [],
-   "hora": null,
+   "hora": "11:10",
    "series": []
   },
   {
@@ -101,7 +101,7 @@
    "sexo": "M",
    "relevo": false,
    "resultados": [],
-   "hora": null,
+   "hora": "11:22",
    "series": []
   },
   {
@@ -111,7 +111,7 @@
    "sexo": "F",
    "relevo": false,
    "resultados": [],
-   "hora": null,
+   "hora": "11:34",
    "series": []
   },
   {
@@ -121,7 +121,7 @@
    "sexo": "M",
    "relevo": false,
    "resultados": [],
-   "hora": null,
+   "hora": "11:41",
    "series": []
   },
   {
@@ -131,7 +131,7 @@
    "sexo": "F",
    "relevo": false,
    "resultados": [],
-   "hora": null,
+   "hora": "11:50",
    "series": []
   },
   {
@@ -141,7 +141,7 @@
    "sexo": "M",
    "relevo": false,
    "resultados": [],
-   "hora": null,
+   "hora": "11:56",
    "series": []
   },
   {
@@ -151,7 +151,7 @@
    "sexo": "F",
    "relevo": false,
    "resultados": [],
-   "hora": null,
+   "hora": "12:02",
    "series": []
   },
   {
@@ -161,7 +161,7 @@
    "sexo": "M",
    "relevo": false,
    "resultados": [],
-   "hora": null,
+   "hora": "12:04",
    "series": []
   },
   {
@@ -171,7 +171,7 @@
    "sexo": "F",
    "relevo": false,
    "resultados": [],
-   "hora": null,
+   "hora": "12:06",
    "series": []
   },
   {
@@ -181,7 +181,7 @@
    "sexo": "M",
    "relevo": false,
    "resultados": [],
-   "hora": null,
+   "hora": "12:08",
    "series": []
   },
   {
@@ -191,7 +191,7 @@
    "sexo": "F",
    "relevo": true,
    "resultados": [],
-   "hora": null,
+   "hora": "12:09",
    "series": []
   },
   {
@@ -201,7 +201,7 @@
    "sexo": "M",
    "relevo": true,
    "resultados": [],
-   "hora": null,
+   "hora": "12:10",
    "series": []
   },
   {
@@ -211,7 +211,7 @@
    "sexo": "F",
    "relevo": true,
    "resultados": [],
-   "hora": null,
+   "hora": "12:12",
    "series": []
   },
   {
@@ -221,7 +221,7 @@
    "sexo": "M",
    "relevo": true,
    "resultados": [],
-   "hora": null,
+   "hora": "12:13",
    "series": []
   },
   {
@@ -231,7 +231,7 @@
    "sexo": "F",
    "relevo": true,
    "resultados": [],
-   "hora": null,
+   "hora": "17:00",
    "series": []
   },
   {
@@ -241,7 +241,7 @@
    "sexo": "M",
    "relevo": true,
    "resultados": [],
-   "hora": null,
+   "hora": "17:13",
    "series": []
   },
   {
@@ -251,7 +251,7 @@
    "sexo": "F",
    "relevo": true,
    "resultados": [],
-   "hora": null,
+   "hora": "17:27",
    "series": []
   },
   {
@@ -261,7 +261,7 @@
    "sexo": "M",
    "relevo": true,
    "resultados": [],
-   "hora": null,
+   "hora": "17:37",
    "series": []
   },
   {
@@ -271,7 +271,7 @@
    "sexo": "X",
    "relevo": true,
    "resultados": [],
-   "hora": null,
+   "hora": "17:49",
    "series": []
   },
   {
@@ -281,7 +281,7 @@
    "sexo": "X",
    "relevo": true,
    "resultados": [],
-   "hora": null,
+   "hora": "17:54",
    "series": []
   },
   {
@@ -291,7 +291,7 @@
    "sexo": "F",
    "relevo": true,
    "resultados": [],
-   "hora": null,
+   "hora": "17:58",
    "series": []
   },
   {
@@ -301,7 +301,7 @@
    "sexo": "M",
    "relevo": true,
    "resultados": [],
-   "hora": null,
+   "hora": "18:04",
    "series": []
   },
   {
@@ -311,7 +311,7 @@
    "sexo": "F",
    "relevo": true,
    "resultados": [],
-   "hora": null,
+   "hora": "18:14",
    "series": []
   },
   {
@@ -321,7 +321,7 @@
    "sexo": "M",
    "relevo": true,
    "resultados": [],
-   "hora": null,
+   "hora": "18:15",
    "series": []
   },
   {
@@ -331,7 +331,7 @@
    "sexo": "F",
    "relevo": true,
    "resultados": [],
-   "hora": null,
+   "hora": "18:17",
    "series": []
   },
   {
@@ -341,7 +341,7 @@
    "sexo": "M",
    "relevo": true,
    "resultados": [],
-   "hora": null,
+   "hora": "18:18",
    "series": []
   },
   {
@@ -351,7 +351,7 @@
    "sexo": "F",
    "relevo": true,
    "resultados": [],
-   "hora": null,
+   "hora": "18:20",
    "series": []
   },
   {
@@ -361,7 +361,7 @@
    "sexo": "M",
    "relevo": true,
    "resultados": [],
-   "hora": null,
+   "hora": "18:22",
    "series": []
   }
  ],
