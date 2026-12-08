@@ -44848,6 +44848,124 @@
          "ronda": "Quarterfinal",
          "orden_ronda": 1,
          "serie": 1,
+         "hora": "2026-12-08T08:49:22Z",
+         "fin": "2026-12-08T08:51:14Z",
+         "formato": "placing",
+         "calles": false,
+         "equipos": true,
+         "participantes": 8,
+         "ganador": {
+          "nombre": "AUS - Currumbin Beach Vikings SLSC Team A - Youth - Men Board Rescue",
+          "equipo": "AUS - Currumbin Beach Vikings SLSC",
+          "total": 1.0
+         },
+         "espanoles": [
+          {
+           "nombre": "ESP - Sysca Team A",
+           "relevo": true,
+           "miembros": [
+            "Lluc Pensado Albertí",
+            "Brais Pensado Albertí"
+           ],
+           "equipo": "ESP - Sysca",
+           "calle": 7,
+           "dorsal": null,
+           "puesto": 2,
+           "total": 2.0,
+           "parciales": {
+            "2413109": [
+             {
+              "scores": {
+               "70094": 2.0
+              },
+              "total": 2.0,
+              "modified_total": 2.0,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
+           }
+          }
+         ],
+         "todos": [
+          {
+           "n": "AUS - Currumbin Beach Vikings SLSC Team A - Youth - Men Board Rescue",
+           "e": "AUS - Currumbin Beach Vikings SLSC",
+           "p": 1,
+           "t": 1.0,
+           "c": 5,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "ESP - Sysca Team A",
+           "e": "ESP - Sysca",
+           "p": 2,
+           "t": 2.0,
+           "c": 7,
+           "esp": true,
+           "eq": true
+          },
+          {
+           "n": "FRA - Biarritz Sauvetage Cotier Team A - Youth - Men Board Rescue",
+           "e": "FRA - Biarritz Sauvetage Cotier",
+           "p": 3,
+           "t": 3.0,
+           "c": 1,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "RSA - Big Bay Surf Lifesaving Club Team A - Youth - Men Board Rescue",
+           "e": "RSA - Big Bay Surf Lifesaving Club",
+           "p": 4,
+           "t": 4.0,
+           "c": 4,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "RSA - Pirates Surf Lifesaving Club Team A - Youth - Men Board Rescue",
+           "e": "RSA - Pirates Surf Lifesaving Club",
+           "p": 5,
+           "t": 5.0,
+           "c": 2,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "RSA - Clifton  Surf Lifesaving Club Team A - Youth - Men Board Rescue",
+           "e": "RSA - Clifton  Surf Lifesaving Club",
+           "p": 6,
+           "t": 6.0,
+           "c": 6,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "GER - Harsewinkel Team A - Youth - Men Board Rescue",
+           "e": "GER - Harsewinkel",
+           "p": 7,
+           "t": 7.0,
+           "c": 0,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "GBR - Hayle Surf Life Saving Club Team A - Youth - Men Board Rescue",
+           "e": "GBR - Hayle Surf Life Saving Club",
+           "p": 8,
+           "t": 8.0,
+           "c": 3,
+           "esp": false,
+           "eq": true
+          }
+         ]
+        },
+        {
+         "ronda": "Final",
+         "orden_ronda": 3,
+         "serie": 0,
          "hora": null,
          "fin": null,
          "formato": "placing",
@@ -44875,8 +44993,8 @@
          ],
          "todos": [
           {
-           "n": "GER - Harsewinkel Team A - Youth - Men Board Rescue",
-           "e": "GER - Harsewinkel",
+           "n": "RSA - Kings Beach  Surf Lifesaving Club Team A - Youth - Men Board Rescue",
+           "e": "RSA - Kings Beach  Surf Lifesaving Club",
            "p": null,
            "t": 0.0,
            "c": 0,
@@ -44884,8 +45002,8 @@
            "eq": true
           },
           {
-           "n": "FRA - Biarritz Sauvetage Cotier Team A - Youth - Men Board Rescue",
-           "e": "FRA - Biarritz Sauvetage Cotier",
+           "n": "RSA - Summerstrand  Surf Lifesaving Club Team A - Youth - Men Board Rescue",
+           "e": "RSA - Summerstrand  Surf Lifesaving Club",
            "p": null,
            "t": 0.0,
            "c": 1,
@@ -44893,29 +45011,11 @@
            "eq": true
           },
           {
-           "n": "RSA - Pirates Surf Lifesaving Club Team A - Youth - Men Board Rescue",
-           "e": "RSA - Pirates Surf Lifesaving Club",
+           "n": "RSA - Fish Hoek Surf Lifesaving Club Team A - Youth - Men Board Rescue",
+           "e": "RSA - Fish Hoek Surf Lifesaving Club",
            "p": null,
            "t": 0.0,
            "c": 2,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "GBR - Hayle Surf Life Saving Club Team A - Youth - Men Board Rescue",
-           "e": "GBR - Hayle Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 3,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "RSA - Big Bay Surf Lifesaving Club Team A - Youth - Men Board Rescue",
-           "e": "RSA - Big Bay Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 4,
            "esp": false,
            "eq": true
           },
@@ -44924,13 +45024,31 @@
            "e": "AUS - Currumbin Beach Vikings SLSC",
            "p": null,
            "t": 0.0,
+           "c": 3,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "RSA - Llandudno Surf Lifesaving Club Team A - Youth - Men Board Rescue",
+           "e": "RSA - Llandudno Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 4,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "FRA - Biarritz Sauvetage Cotier Team A - Youth - Men Board Rescue",
+           "e": "FRA - Biarritz Sauvetage Cotier",
+           "p": null,
+           "t": 0.0,
            "c": 5,
            "esp": false,
            "eq": true
           },
           {
-           "n": "RSA - Clifton  Surf Lifesaving Club Team A - Youth - Men Board Rescue",
-           "e": "RSA - Clifton  Surf Lifesaving Club",
+           "n": "RSA - Big Bay Surf Lifesaving Club Team A - Youth - Men Board Rescue",
+           "e": "RSA - Big Bay Surf Lifesaving Club",
            "p": null,
            "t": 0.0,
            "c": 6,
@@ -70656,5 +70774,5 @@
    ]
   }
  },
- "actualizado": "2026-12-08T08:46:29+00:00"
+ "actualizado": "2026-12-08T09:02:02+00:00"
 }
