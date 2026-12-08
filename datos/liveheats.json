@@ -41964,7 +41964,7 @@
          "formato": "timing",
          "calles": true,
          "equipos": null,
-         "participantes": 8,
+         "participantes": 7,
          "ganador": {
           "nombre": "Nicola Harcus",
           "equipo": "RSA - Fish Hoek Surf Lifesaving Club",
@@ -42028,15 +42028,6 @@
            "p": 1,
            "t": 0.0,
            "c": 5,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Naomi Scott",
-           "e": "AUS - BMD Northcliffe Surf Life Saving Club",
-           "p": 1,
-           "t": 0.0,
-           "c": 6,
            "esp": false,
            "eq": false
           },
@@ -68348,5 +68339,5 @@
    ]
   }
  },
- "actualizado": "2026-12-08T05:01:59+00:00"
+ "actualizado": "2026-12-08T05:16:35+00:00"
 }
