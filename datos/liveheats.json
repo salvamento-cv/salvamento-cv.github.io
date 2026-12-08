@@ -45065,12 +45065,16 @@
          "orden_ronda": 1,
          "serie": 0,
          "hora": "2026-12-08T10:38:11Z",
-         "fin": null,
+         "fin": "2026-12-08T10:52:12Z",
          "formato": "placing",
          "calles": false,
          "equipos": true,
          "participantes": 9,
-         "ganador": null,
+         "ganador": {
+          "nombre": "AUS - Currumbin Beach Vikings SLSC Team A - Youth - Men Rescue Tube Rescue",
+          "equipo": "AUS - Currumbin Beach Vikings SLSC",
+          "total": 1.0
+         },
          "espanoles": [
           {
            "nombre": "ESP - Alcarreno De Salvamento Team A - Youth - Men Rescue Tube Rescue",
@@ -45084,6 +45088,131 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 1,
            "dorsal": null,
+           "puesto": 3,
+           "total": 3.0,
+           "parciales": {
+            "2263395": [
+             {
+              "scores": {
+               "70094": 3.0
+              },
+              "total": 3.0,
+              "modified_total": 3.0,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
+           }
+          }
+         ],
+         "todos": [
+          {
+           "n": "AUS - Currumbin Beach Vikings SLSC Team A - Youth - Men Rescue Tube Rescue",
+           "e": "AUS - Currumbin Beach Vikings SLSC",
+           "p": 1,
+           "t": 1.0,
+           "c": 4,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "RSA - Clifton  Surf Lifesaving Club Team A - Youth - Men Rescue Tube Rescue",
+           "e": "RSA - Clifton  Surf Lifesaving Club",
+           "p": 2,
+           "t": 2.0,
+           "c": 6,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "ESP - Alcarreno De Salvamento Team A - Youth - Men Rescue Tube Rescue",
+           "e": "ESP - Alcarreno De Salvamento",
+           "p": 3,
+           "t": 3.0,
+           "c": 1,
+           "esp": true,
+           "eq": true
+          },
+          {
+           "n": "GER - Nieder-Olm/Woerrstadt Team A - Youth - Men Rescue Tube Rescue",
+           "e": "GER - Nieder-Olm/Woerrstadt",
+           "p": 4,
+           "t": 4.0,
+           "c": 0,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "GER - Langenberg Team A - Youth - Men Rescue Tube Rescue",
+           "e": "GER - Langenberg",
+           "p": 5,
+           "t": 5.0,
+           "c": 8,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "RSA - Big Bay Surf Lifesaving Club Team A - Youth - Men Rescue Tube Rescue",
+           "e": "RSA - Big Bay Surf Lifesaving Club",
+           "p": 6,
+           "t": 6.0,
+           "c": 5,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "GER - Rheda-Wiedenbrueck Team A - Youth - Men Rescue Tube Rescue",
+           "e": "GER - Rheda-Wiedenbrueck",
+           "p": 7,
+           "t": 7.0,
+           "c": 2,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "RSA - Macassar  Surf Lifesaving Club Team A - Youth - Men Rescue Tube Rescue",
+           "e": "RSA - Macassar  Surf Lifesaving Club",
+           "p": 8,
+           "t": 8.0,
+           "c": 3,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "RSA - Harties Reflections Lifesaving Club Team A - Youth - Men Rescue Tube Rescue",
+           "e": "RSA - Harties Reflections Lifesaving Club",
+           "p": 9,
+           "t": 9.0,
+           "c": 7,
+           "esp": false,
+           "eq": true
+          }
+         ]
+        },
+        {
+         "ronda": "Final",
+         "orden_ronda": 3,
+         "serie": 0,
+         "hora": null,
+         "fin": null,
+         "formato": "placing",
+         "calles": false,
+         "equipos": true,
+         "participantes": 4,
+         "ganador": null,
+         "espanoles": [
+          {
+           "nombre": "ESP - Alcarreno De Salvamento Team A - Youth - Men Rescue Tube Rescue",
+           "relevo": true,
+           "miembros": [
+            "ALEJANDRO POLO DEL PINO",
+            "HANNIBAL GARCIA PLAZA",
+            "ALEJANDRO DOÑORO GONZALEZ",
+            "PABLO TORRES MARTIN"
+           ],
+           "equipo": "ESP - Alcarreno De Salvamento",
+           "calle": 0,
+           "dorsal": null,
            "puesto": null,
            "total": 0.0,
            "parciales": {
@@ -45093,38 +45222,20 @@
          ],
          "todos": [
           {
-           "n": "GER - Nieder-Olm/Woerrstadt Team A - Youth - Men Rescue Tube Rescue",
-           "e": "GER - Nieder-Olm/Woerrstadt",
-           "p": null,
-           "t": 0.0,
-           "c": 0,
-           "esp": false,
-           "eq": true
-          },
-          {
            "n": "ESP - Alcarreno De Salvamento Team A - Youth - Men Rescue Tube Rescue",
            "e": "ESP - Alcarreno De Salvamento",
            "p": null,
            "t": 0.0,
-           "c": 1,
+           "c": 0,
            "esp": true,
            "eq": true
           },
           {
-           "n": "GER - Rheda-Wiedenbrueck Team A - Youth - Men Rescue Tube Rescue",
-           "e": "GER - Rheda-Wiedenbrueck",
+           "n": "RSA - Clifton  Surf Lifesaving Club Team A - Youth - Men Rescue Tube Rescue",
+           "e": "RSA - Clifton  Surf Lifesaving Club",
            "p": null,
            "t": 0.0,
-           "c": 2,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "RSA - Macassar  Surf Lifesaving Club Team A - Youth - Men Rescue Tube Rescue",
-           "e": "RSA - Macassar  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 3,
+           "c": 1,
            "esp": false,
            "eq": true
           },
@@ -45133,43 +45244,16 @@
            "e": "AUS - Currumbin Beach Vikings SLSC",
            "p": null,
            "t": 0.0,
+           "c": 2,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "GER - Nieder-Olm/Woerrstadt Team A - Youth - Men Rescue Tube Rescue",
+           "e": "GER - Nieder-Olm/Woerrstadt",
+           "p": null,
+           "t": 0.0,
            "c": 4,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "RSA - Big Bay Surf Lifesaving Club Team A - Youth - Men Rescue Tube Rescue",
-           "e": "RSA - Big Bay Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 5,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "RSA - Clifton  Surf Lifesaving Club Team A - Youth - Men Rescue Tube Rescue",
-           "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 6,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "RSA - Harties Reflections Lifesaving Club Team A - Youth - Men Rescue Tube Rescue",
-           "e": "RSA - Harties Reflections Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 7,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "GER - Langenberg Team A - Youth - Men Rescue Tube Rescue",
-           "e": "GER - Langenberg",
-           "p": null,
-           "t": 0.0,
-           "c": 8,
            "esp": false,
            "eq": true
           }
@@ -71266,5 +71350,5 @@
    ]
   }
  },
- "actualizado": "2026-12-08T10:46:32+00:00"
+ "actualizado": "2026-12-08T11:02:15+00:00"
 }
