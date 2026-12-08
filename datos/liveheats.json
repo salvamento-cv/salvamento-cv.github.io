@@ -42434,300 +42434,175 @@
          "ronda": "Quarterfinal",
          "orden_ronda": 1,
          "serie": 0,
-         "hora": null,
-         "fin": null,
+         "hora": "2026-12-08T06:39:56Z",
+         "fin": "2026-12-08T06:45:30Z",
          "formato": "placing",
          "calles": false,
          "equipos": null,
-         "participantes": 29,
-         "ganador": null,
+         "participantes": 15,
+         "ganador": {
+          "nombre": "Noah Maggs",
+          "equipo": "AUS - Mermaid Beach AEME Surf Life Saving Club Inc",
+          "total": 1.0
+         },
          "espanoles": [
           {
            "nombre": "Lluc Pensado Albertí",
            "relevo": false,
            "miembros": [],
            "equipo": "ESP - Sysca",
-           "calle": 3,
+           "calle": 2,
            "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
+           "puesto": 6,
+           "total": 6.0,
            "parciales": {
-            "2318691": []
-           }
-          },
-          {
-           "nombre": "Brais Pensado Albertí",
-           "relevo": false,
-           "miembros": [],
-           "equipo": "ESP - Sysca",
-           "calle": 13,
-           "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
-           "parciales": {
-            "2342396": []
+            "2318691": [
+             {
+              "scores": {
+               "70094": 6.0
+              },
+              "total": 6.0,
+              "modified_total": 6.0,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
            }
           }
          ],
          "todos": [
           {
-           "n": "Kyle Vickers",
-           "e": "RSA - Big Bay Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 0,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "William Neill",
-           "e": "RSA - Llandudno Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 1,
+           "n": "Noah Maggs",
+           "e": "AUS - Mermaid Beach AEME Surf Life Saving Club Inc",
+           "p": 1,
+           "t": 1.0,
+           "c": 5,
            "esp": false,
            "eq": false
           },
           {
            "n": "Aidan Renford",
            "e": "AUS - Currumbin Beach Vikings SLSC",
-           "p": null,
-           "t": 0.0,
-           "c": 2,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Lluc Pensado Albertí",
-           "e": "ESP - Sysca",
-           "p": null,
-           "t": 0.0,
-           "c": 3,
-           "esp": true,
-           "eq": false
-          },
-          {
-           "n": "Daniel van Nieuwholtz",
-           "e": "RSA - Strandfontein Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 4,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Benjamin Horner",
-           "e": "RSA - Pirates Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 5,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Ryley Smith",
-           "e": "RSA - Llandudno Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 6,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Ethan O'Mara",
-           "e": "AUS - Currumbin Beach Vikings SLSC",
-           "p": null,
-           "t": 0.0,
-           "c": 7,
+           "p": 2,
+           "t": 2.0,
+           "c": 1,
            "esp": false,
            "eq": false
           },
           {
            "n": "Samuel Mocke",
            "e": "RSA - Fish Hoek Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 8,
+           "p": 3,
+           "t": 3.0,
+           "c": 4,
            "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Noah Maggs",
-           "e": "AUS - Mermaid Beach AEME Surf Life Saving Club Inc",
-           "p": null,
-           "t": 0.0,
-           "c": 9,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Jesse Cameron",
-           "e": "RSA - Summerstrand  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 10,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Archie Jacobs",
-           "e": "GBR - Hayle Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 11,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Ronan De Beer",
-           "e": "RSA - Kings Beach  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 12,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Brais Pensado Albertí",
-           "e": "ESP - Sysca",
-           "p": null,
-           "t": 0.0,
-           "c": 13,
-           "esp": true,
            "eq": false
           },
           {
            "n": "Christopher Callebaut",
            "e": "AUS - Mermaid Beach AEME Surf Life Saving Club Inc",
-           "p": null,
-           "t": 0.0,
-           "c": 14,
+           "p": 4,
+           "t": 4.0,
+           "c": 8,
            "esp": false,
            "eq": false
           },
           {
            "n": "Jarryd Cole",
            "e": "RSA - Fish Hoek Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 15,
+           "p": 5,
+           "t": 5.0,
+           "c": 9,
            "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Lluc Pensado Albertí",
+           "e": "ESP - Sysca",
+           "p": 6,
+           "t": 6.0,
+           "c": 2,
+           "esp": true,
            "eq": false
           },
           {
            "n": "Idreess Gamieldien",
            "e": "RSA - Strandfontein Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 16,
+           "p": 7,
+           "t": 7.0,
+           "c": 10,
            "esp": false,
            "eq": false
           },
           {
-           "n": "Dylan Froneman",
-           "e": "RSA - Big Bay Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 17,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Jan Willmann",
-           "e": "GER - Gelsenkirchen-Buer",
-           "p": null,
-           "t": 0.0,
-           "c": 18,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Oskar Fritzsche",
-           "e": "GER - Oder-Spree",
-           "p": null,
-           "t": 0.0,
-           "c": 19,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Diego Jansen",
-           "e": "RSA - Big Bay Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 20,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Noah Davis",
-           "e": "RSA - East London  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 21,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Ole Koenigs",
-           "e": "GER - Langenberg",
-           "p": null,
-           "t": 0.0,
-           "c": 22,
+           "n": "Ryley Smith",
+           "e": "RSA - Llandudno Surf Lifesaving Club",
+           "p": 8,
+           "t": 8.0,
+           "c": 3,
            "esp": false,
            "eq": false
           },
           {
            "n": "Leon Dupper",
            "e": "RSA - Summerstrand  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 23,
+           "p": 9,
+           "t": 9.0,
+           "c": 14,
            "esp": false,
            "eq": false
           },
           {
-           "n": "Rocco Colonnello",
-           "e": "RSA - Strandfontein Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 24,
+           "n": "Jesse Cameron",
+           "e": "RSA - Summerstrand  Surf Lifesaving Club",
+           "p": 10,
+           "t": 10.0,
+           "c": 6,
            "esp": false,
            "eq": false
           },
           {
-           "n": "Zac Matthew Sampson",
-           "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 25,
+           "n": "Archie Jacobs",
+           "e": "GBR - Hayle Surf Life Saving Club",
+           "p": 11,
+           "t": 11.0,
+           "c": 7,
            "esp": false,
            "eq": false
           },
           {
-           "n": "Narvik Deylitz",
-           "e": "GER - Nieder-Olm/Woerrstadt",
-           "p": null,
-           "t": 0.0,
-           "c": 26,
+           "n": "Kyle Vickers",
+           "e": "RSA - Big Bay Surf Lifesaving Club",
+           "p": 12,
+           "t": 12.0,
+           "c": 0,
            "esp": false,
            "eq": false
           },
           {
-           "n": "Liam Brownlee",
-           "e": "RSA - Macassar  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 27,
+           "n": "Jan Willmann",
+           "e": "GER - Gelsenkirchen-Buer",
+           "p": 13,
+           "t": 13.0,
+           "c": 11,
            "esp": false,
            "eq": false
           },
           {
-           "n": "Carl Andrews",
-           "e": "RSA - Kings Beach  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 28,
+           "n": "Oskar Fritzsche",
+           "e": "GER - Oder-Spree",
+           "p": 14,
+           "t": 14.0,
+           "c": 12,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Ole Koenigs",
+           "e": "GER - Langenberg",
+           "p": 15,
+           "t": 15.0,
+           "c": 13,
            "esp": false,
            "eq": false
           }
@@ -42742,7 +42617,7 @@
          "formato": "placing",
          "calles": false,
          "equipos": null,
-         "participantes": 16,
+         "participantes": 15,
          "ganador": null,
          "espanoles": [
           {
@@ -42887,20 +42762,175 @@
            "eq": false
           },
           {
-           "n": "Ben Brinkmann",
-           "e": "GER - Harsewinkel",
+           "n": "Christian van Heerden",
+           "e": "RSA - Clifton  Surf Lifesaving Club",
            "p": null,
            "t": 0.0,
            "c": 14,
            "esp": false,
            "eq": false
-          },
+          }
+         ]
+        },
+        {
+         "ronda": "Quarterfinal",
+         "orden_ronda": 1,
+         "serie": 2,
+         "hora": null,
+         "fin": null,
+         "formato": "placing",
+         "calles": false,
+         "equipos": null,
+         "participantes": 15,
+         "ganador": null,
+         "espanoles": [
           {
-           "n": "Christian van Heerden",
-           "e": "RSA - Clifton  Surf Lifesaving Club",
+           "nombre": "Brais Pensado Albertí",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Sysca",
+           "calle": 13,
+           "dorsal": null,
+           "puesto": null,
+           "total": 0.0,
+           "parciales": {
+            "2342396": []
+           }
+          }
+         ],
+         "todos": [
+          {
+           "n": "Cameron Brown",
+           "e": "RSA - Macassar  Surf Lifesaving Club",
            "p": null,
            "t": 0.0,
-           "c": 15,
+           "c": 0,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Joseph Brading",
+           "e": "RSA - Fish Hoek Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 1,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Caleb Jansen",
+           "e": "RSA - Big Bay Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 2,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Slade Davey",
+           "e": "RSA - Pirates Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 3,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Eden Whitaker",
+           "e": "RSA - Kings Beach  Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 4,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Noah Davis",
+           "e": "RSA - East London  Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 5,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Ethan O'Mara",
+           "e": "AUS - Currumbin Beach Vikings SLSC",
+           "p": null,
+           "t": 0.0,
+           "c": 6,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Michael Goodall",
+           "e": "RSA - Macassar  Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 7,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Ole Henkel",
+           "e": "GER - DLRG Ortsgruppe Oberwartha",
+           "p": null,
+           "t": 0.0,
+           "c": 8,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Samuel Nitschke",
+           "e": "GER - Nieder-Olm/Woerrstadt",
+           "p": null,
+           "t": 0.0,
+           "c": 9,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Cristobal Ordenes",
+           "e": "AUS - Cronulla Surf Life Saving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 10,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Dylan Froneman",
+           "e": "RSA - Big Bay Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 11,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Diego Jansen",
+           "e": "RSA - Big Bay Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 12,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Brais Pensado Albertí",
+           "e": "ESP - Sysca",
+           "p": null,
+           "t": 0.0,
+           "c": 13,
+           "esp": true,
+           "eq": false
+          },
+          {
+           "n": "Narvik Deylitz",
+           "e": "GER - Nieder-Olm/Woerrstadt",
+           "p": null,
+           "t": 0.0,
+           "c": 14,
            "esp": false,
            "eq": false
           }
@@ -42915,7 +42945,7 @@
          "formato": "placing",
          "calles": false,
          "equipos": null,
-         "participantes": 6,
+         "participantes": 15,
          "ganador": null,
          "espanoles": [
           {
@@ -42933,6 +42963,24 @@
           }
          ],
          "todos": [
+          {
+           "n": "Carl Andrews",
+           "e": "RSA - Kings Beach  Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 0,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "William Neill",
+           "e": "RSA - Llandudno Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 1,
+           "esp": false,
+           "eq": false
+          },
           {
            "n": "Ollie Deacon",
            "e": "GBR - Hayle Surf Life Saving Club",
@@ -42961,11 +43009,20 @@
            "eq": false
           },
           {
+           "n": "Ronan De Beer",
+           "e": "RSA - Kings Beach  Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 5,
+           "esp": false,
+           "eq": false
+          },
+          {
            "n": "Liam Stephenson",
            "e": "RSA - Summerstrand  Surf Lifesaving Club",
            "p": null,
            "t": 0.0,
-           "c": 10,
+           "c": 6,
            "esp": false,
            "eq": false
           },
@@ -42974,7 +43031,7 @@
            "e": "AUS - Wanda Surf Life Saving Club",
            "p": null,
            "t": 0.0,
-           "c": 11,
+           "c": 7,
            "esp": false,
            "eq": false
           },
@@ -42983,7 +43040,135 @@
            "e": "RSA - Durban Surf Life Saving Club",
            "p": null,
            "t": 0.0,
+           "c": 8,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Zac Matthew Sampson",
+           "e": "RSA - Clifton  Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 9,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Daniel van Nieuwholtz",
+           "e": "RSA - Strandfontein Surf Life Saving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 10,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Benjamin Horner",
+           "e": "RSA - Pirates Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 11,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Liam Brownlee",
+           "e": "RSA - Macassar  Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 12,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Ben Brinkmann",
+           "e": "GER - Harsewinkel",
+           "p": null,
+           "t": 0.0,
            "c": 13,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Rocco Colonnello",
+           "e": "RSA - Strandfontein Surf Life Saving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 14,
+           "esp": false,
+           "eq": false
+          }
+         ]
+        },
+        {
+         "ronda": "Semifinal",
+         "orden_ronda": 2,
+         "serie": 1,
+         "hora": null,
+         "fin": null,
+         "formato": "placing",
+         "calles": false,
+         "equipos": null,
+         "participantes": 5,
+         "ganador": null,
+         "espanoles": [
+          {
+           "nombre": "Lluc Pensado Albertí",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Sysca",
+           "calle": 0,
+           "dorsal": null,
+           "puesto": null,
+           "total": 0.0,
+           "parciales": {
+            "2318691": []
+           }
+          }
+         ],
+         "todos": [
+          {
+           "n": "Lluc Pensado Albertí",
+           "e": "ESP - Sysca",
+           "p": null,
+           "t": 0.0,
+           "c": 0,
+           "esp": true,
+           "eq": false
+          },
+          {
+           "n": "Jarryd Cole",
+           "e": "RSA - Fish Hoek Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 5,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Christopher Callebaut",
+           "e": "AUS - Mermaid Beach AEME Surf Life Saving Club Inc",
+           "p": null,
+           "t": 0.0,
+           "c": 10,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Aidan Renford",
+           "e": "AUS - Currumbin Beach Vikings SLSC",
+           "p": null,
+           "t": 0.0,
+           "c": 12,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Noah Maggs",
+           "e": "AUS - Mermaid Beach AEME Surf Life Saving Club Inc",
+           "p": null,
+           "t": 0.0,
+           "c": 15,
            "esp": false,
            "eq": false
           }
@@ -43010,16 +43195,16 @@
          "ronda": "Quarterfinal",
          "orden_ronda": 0,
          "serie": 4,
-         "hora": null,
-         "fin": null,
+         "hora": "2026-12-08T06:35:36Z",
+         "fin": "2026-12-08T06:39:23Z",
          "formato": "timing",
          "calles": true,
          "equipos": null,
          "participantes": 8,
          "ganador": {
-          "nombre": "Jessie Allott",
-          "equipo": "RSA - Clifton  Surf Lifesaving Club",
-          "total": 0.0
+          "nombre": "Tayler Morton",
+          "equipo": "RSA - Macassar  Surf Lifesaving Club",
+          "total": 148.91
          },
          "espanoles": [
           {
@@ -43029,83 +43214,93 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 7,
            "dorsal": null,
-           "puesto": 1,
-           "total": 0.0,
+           "puesto": 3,
+           "total": 153.74,
            "parciales": {
-            "2262550": []
+            "2262550": [
+             {
+              "scores": {
+               "796962": 153.74
+              },
+              "total": 153.74,
+              "modified_total": 153.74,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
            }
           }
          ],
          "todos": [
           {
-           "n": "Jessie Allott",
-           "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": 1,
-           "t": 0.0,
-           "c": 1,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "ANDREA SFONDRINI",
-           "e": "ITA - Maranello Nuoto",
-           "p": 1,
-           "t": 0.0,
-           "c": 2,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Tayler Morton",
            "e": "RSA - Macassar  Surf Lifesaving Club",
            "p": 1,
-           "t": 0.0,
+           "t": 148.91,
            "c": 3,
            "esp": false,
            "eq": false
           },
           {
-           "n": "Alex Leferve",
-           "e": "RSA - Macassar  Surf Lifesaving Club",
-           "p": 1,
-           "t": 0.0,
-           "c": 4,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Celina Seidel",
-           "e": "GER - Alpen",
-           "p": 1,
-           "t": 0.0,
-           "c": 5,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Malin Beuse",
-           "e": "GER - Alpen",
-           "p": 1,
-           "t": 0.0,
-           "c": 6,
+           "n": "Jessie Allott",
+           "e": "RSA - Clifton  Surf Lifesaving Club",
+           "p": 2,
+           "t": 150.37,
+           "c": 1,
            "esp": false,
            "eq": false
           },
           {
            "n": "CARLOTA SECADAS MERINO",
            "e": "ESP - Alcarreno De Salvamento",
-           "p": 1,
-           "t": 0.0,
+           "p": 3,
+           "t": 153.74,
            "c": 7,
            "esp": true,
            "eq": false
           },
           {
+           "n": "Alex Leferve",
+           "e": "RSA - Macassar  Surf Lifesaving Club",
+           "p": 4,
+           "t": 156.99,
+           "c": 4,
+           "esp": false,
+           "eq": false
+          },
+          {
            "n": "Sophie Koßmann",
            "e": "GER - Alpen",
-           "p": 1,
-           "t": 0.0,
+           "p": 5,
+           "t": 158.13,
            "c": 8,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "ANDREA SFONDRINI",
+           "e": "ITA - Maranello Nuoto",
+           "p": 6,
+           "t": 159.33,
+           "c": 2,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Malin Beuse",
+           "e": "GER - Alpen",
+           "p": 7,
+           "t": 159.39,
+           "c": 6,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Celina Seidel",
+           "e": "GER - Alpen",
+           "p": 8,
+           "t": 165.45,
+           "c": 5,
            "esp": false,
            "eq": false
           }
@@ -43115,16 +43310,16 @@
          "ronda": "Quarterfinal",
          "orden_ronda": 0,
          "serie": 6,
-         "hora": null,
-         "fin": null,
+         "hora": "2026-12-08T06:40:43Z",
+         "fin": "2026-12-08T06:42:45Z",
          "formato": "timing",
          "calles": true,
          "equipos": null,
          "participantes": 8,
          "ganador": {
-          "nombre": "Xanthe Nagel",
-          "equipo": "RSA - Harties Reflections Lifesaving Club",
-          "total": 0.0
+          "nombre": "Sydney Shemilt",
+          "equipo": "CAN - Saugeen Shores Lifesaving Club",
+          "total": 144.32
          },
          "espanoles": [
           {
@@ -43134,19 +43329,65 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 8,
            "dorsal": null,
-           "puesto": 1,
-           "total": 0.0,
+           "puesto": 7,
+           "total": 153.0,
            "parciales": {
-            "2262549": []
+            "2262549": [
+             {
+              "scores": {
+               "796962": 153.0
+              },
+              "total": 153.0,
+              "modified_total": 153.0,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
            }
           }
          ],
          "todos": [
           {
+           "n": "Sydney Shemilt",
+           "e": "CAN - Saugeen Shores Lifesaving Club",
+           "p": 1,
+           "t": 144.32,
+           "c": 5,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Thelma Herry",
+           "e": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
+           "p": 2,
+           "t": 146.78,
+           "c": 4,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Erin Langenhoven",
+           "e": "RSA - Mandeville Dolphins",
+           "p": 3,
+           "t": 149.98,
+           "c": 3,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Nicola Nerine Herbst",
+           "e": "RSA - Summerstrand  Surf Lifesaving Club",
+           "p": 4,
+           "t": 150.16,
+           "c": 7,
+           "esp": false,
+           "eq": false
+          },
+          {
            "n": "Xanthe Nagel",
            "e": "RSA - Harties Reflections Lifesaving Club",
-           "p": 1,
-           "t": 0.0,
+           "p": 5,
+           "t": 151.8,
            "c": 1,
            "esp": false,
            "eq": false
@@ -43154,64 +43395,28 @@
           {
            "n": "Jessica Booth",
            "e": "RSA - Kings Beach  Surf Lifesaving Club",
-           "p": 1,
-           "t": 0.0,
+           "p": 6,
+           "t": 152.18,
            "c": 2,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Erin Langenhoven",
-           "e": "RSA - Mandeville Dolphins",
-           "p": 1,
-           "t": 0.0,
-           "c": 3,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Thelma Herry",
-           "e": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
-           "p": 1,
-           "t": 0.0,
-           "c": 4,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Sydney Shemilt",
-           "e": "CAN - Saugeen Shores Lifesaving Club",
-           "p": 1,
-           "t": 0.0,
-           "c": 5,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Sarah Haude",
-           "e": "GER - Kelkheim",
-           "p": 1,
-           "t": 0.0,
-           "c": 6,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Nicola Nerine Herbst",
-           "e": "RSA - Summerstrand  Surf Lifesaving Club",
-           "p": 1,
-           "t": 0.0,
-           "c": 7,
            "esp": false,
            "eq": false
           },
           {
            "n": "VEGA DOMINGUEZ-BLANCO MARIN",
            "e": "ESP - Alcarreno De Salvamento",
-           "p": 1,
-           "t": 0.0,
+           "p": 7,
+           "t": 153.0,
            "c": 8,
            "esp": true,
+           "eq": false
+          },
+          {
+           "n": "Sarah Haude",
+           "e": "GER - Kelkheim",
+           "p": 8,
+           "t": 156.51,
+           "c": 6,
+           "esp": false,
            "eq": false
           }
          ]
@@ -43328,7 +43533,7 @@
          "formato": "timing",
          "calles": true,
          "equipos": null,
-         "participantes": 6,
+         "participantes": 5,
          "ganador": {
           "nombre": "Daniel Miller",
           "equipo": "RSA - Clifton  Surf Lifesaving Club",
@@ -43384,15 +43589,6 @@
            "t": 0.0,
            "c": 5,
            "esp": true,
-           "eq": false
-          },
-          {
-           "n": "Nicholas Hodgers",
-           "e": "AUS - The Hills Swimming and Lifesaving Club",
-           "p": 1,
-           "t": 0.0,
-           "c": 6,
-           "esp": false,
            "eq": false
           },
           {
@@ -69564,5 +69760,5 @@
    ]
   }
  },
- "actualizado": "2026-12-08T06:31:50+00:00"
+ "actualizado": "2026-12-08T06:46:31+00:00"
 }
