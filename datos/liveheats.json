@@ -47982,12 +47982,16 @@
          "orden_ronda": 0,
          "serie": 0,
          "hora": "2026-12-09T12:34:50Z",
-         "fin": null,
+         "fin": "2026-12-09T12:59:14Z",
          "formato": "placing",
          "calles": false,
          "equipos": true,
          "participantes": 15,
-         "ganador": null,
+         "ganador": {
+          "nombre": "RSA - Fish Hoek Surf Lifesaving Club Team A - Youth - Men Oceanman Relay",
+          "equipo": "RSA - Fish Hoek Surf Lifesaving Club",
+          "total": 1.0
+         },
          "espanoles": [
           {
            "nombre": "ESP - Alcarreno De Salvamento Team A - Youth - Men Oceanman Relay",
@@ -48001,14 +48005,132 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 11,
            "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
+           "puesto": 7,
+           "total": 7.0,
            "parciales": {
-            "2263393": []
+            "2263393": [
+             {
+              "scores": {
+               "1957325": 8.0
+              },
+              "total": 8.0,
+              "modified_total": 7,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
            }
           }
          ],
          "todos": [
+          {
+           "n": "RSA - Fish Hoek Surf Lifesaving Club Team A - Youth - Men Oceanman Relay",
+           "e": "RSA - Fish Hoek Surf Lifesaving Club",
+           "p": 1,
+           "t": 1.0,
+           "c": 9,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "AUS - Currumbin Beach Vikings SLSC Team A - Youth - Men Oceanman Relay",
+           "e": "AUS - Currumbin Beach Vikings SLSC",
+           "p": 2,
+           "t": 2.0,
+           "c": 12,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "RSA - Llandudno Surf Lifesaving Club Team A - Youth - Men Oceanman Relay",
+           "e": "RSA - Llandudno Surf Lifesaving Club",
+           "p": 3,
+           "t": 3.0,
+           "c": 5,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "RSA - Clifton  Surf Lifesaving Club Team A - Youth - Men Oceanman Relay",
+           "e": "RSA - Clifton  Surf Lifesaving Club",
+           "p": 4,
+           "t": 4.0,
+           "c": 4,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "GER - Harsewinkel Team A - Youth - Men Oceanman Relay",
+           "e": "GER - Harsewinkel",
+           "p": 5,
+           "t": 5.0,
+           "c": 3,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "GBR - Hayle Surf Life Saving Club Team A - Youth - Men Oceanman Relay",
+           "e": "GBR - Hayle Surf Life Saving Club",
+           "p": 6,
+           "t": 6.0,
+           "c": 10,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "ESP - Alcarreno De Salvamento Team A - Youth - Men Oceanman Relay",
+           "e": "ESP - Alcarreno De Salvamento",
+           "p": 7,
+           "t": 7.0,
+           "c": 11,
+           "esp": true,
+           "eq": true
+          },
+          {
+           "n": "RSA - Big Bay Surf Lifesaving Club Team A - Youth - Men Oceanman Relay",
+           "e": "RSA - Big Bay Surf Lifesaving Club",
+           "p": 8,
+           "t": 8.0,
+           "c": 8,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "RSA - Strandfontein Surf Life Saving Club Team A - Youth - Men Oceanman Relay",
+           "e": "RSA - Strandfontein Surf Life Saving Club",
+           "p": 9,
+           "t": 9.0,
+           "c": 1,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "GER - Gelsenkirchen - Buer Team A - Youth - Men Oceanman relay",
+           "e": "GER - Gelsenkirchen-Buer",
+           "p": 10,
+           "t": 10.0,
+           "c": 6,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "RSA - Kings Beach  Surf Lifesaving Club Team A - Youth - Men Oceanman Relay",
+           "e": "RSA - Kings Beach  Surf Lifesaving Club",
+           "p": 11,
+           "t": 11.0,
+           "c": 2,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "GER - Langenberg Team A - Youth - Men Oceanman Relay",
+           "e": "GER - Langenberg",
+           "p": 12,
+           "t": 12.0,
+           "c": 13,
+           "esp": false,
+           "eq": true
+          },
           {
            "n": "GER - Nieder-Olm/Woerrstadt Team A - Youth - Men Oceanman Relay",
            "e": "GER - Nieder-Olm/Woerrstadt",
@@ -48019,119 +48141,11 @@
            "eq": true
           },
           {
-           "n": "RSA - Strandfontein Surf Life Saving Club Team A - Youth - Men Oceanman Relay",
-           "e": "RSA - Strandfontein Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 1,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "RSA - Kings Beach  Surf Lifesaving Club Team A - Youth - Men Oceanman Relay",
-           "e": "RSA - Kings Beach  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 2,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "GER - Harsewinkel Team A - Youth - Men Oceanman Relay",
-           "e": "GER - Harsewinkel",
-           "p": null,
-           "t": 0.0,
-           "c": 3,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "RSA - Clifton  Surf Lifesaving Club Team A - Youth - Men Oceanman Relay",
-           "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 4,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "RSA - Llandudno Surf Lifesaving Club Team A - Youth - Men Oceanman Relay",
-           "e": "RSA - Llandudno Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 5,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "GER - Gelsenkirchen - Buer Team A - Youth - Men Oceanman relay",
-           "e": "GER - Gelsenkirchen-Buer",
-           "p": null,
-           "t": 0.0,
-           "c": 6,
-           "esp": false,
-           "eq": true
-          },
-          {
            "n": "RSA - Summerstrand  Surf Lifesaving Club Team A - Youth - Men Oceanman Relay",
            "e": "RSA - Summerstrand  Surf Lifesaving Club",
            "p": null,
            "t": 0.0,
            "c": 7,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "RSA - Big Bay Surf Lifesaving Club Team A - Youth - Men Oceanman Relay",
-           "e": "RSA - Big Bay Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 8,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "RSA - Fish Hoek Surf Lifesaving Club Team A - Youth - Men Oceanman Relay",
-           "e": "RSA - Fish Hoek Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 9,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "GBR - Hayle Surf Life Saving Club Team A - Youth - Men Oceanman Relay",
-           "e": "GBR - Hayle Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 10,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "ESP - Alcarreno De Salvamento Team A - Youth - Men Oceanman Relay",
-           "e": "ESP - Alcarreno De Salvamento",
-           "p": null,
-           "t": 0.0,
-           "c": 11,
-           "esp": true,
-           "eq": true
-          },
-          {
-           "n": "AUS - Currumbin Beach Vikings SLSC Team A - Youth - Men Oceanman Relay",
-           "e": "AUS - Currumbin Beach Vikings SLSC",
-           "p": null,
-           "t": 0.0,
-           "c": 12,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "GER - Langenberg Team A - Youth - Men Oceanman Relay",
-           "e": "GER - Langenberg",
-           "p": null,
-           "t": 0.0,
-           "c": 13,
            "esp": false,
            "eq": true
           },
@@ -50789,7 +50803,7 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 5,
            "dorsal": null,
-           "puesto": 6,
+           "puesto": 7,
            "total": 65.48,
            "parciales": {
             "2262549": [
@@ -50844,9 +50858,18 @@
            "eq": false
           },
           {
+           "n": "Fenja Beckord",
+           "e": "GER - Beckum-Lippetal",
+           "p": 5,
+           "t": 64.37,
+           "c": 3,
+           "esp": false,
+           "eq": false
+          },
+          {
            "n": "Livia Thalmann",
            "e": "SUI - Schaffhausen",
-           "p": 5,
+           "p": 6,
            "t": 65.2,
            "c": 8,
            "esp": false,
@@ -50855,7 +50878,7 @@
           {
            "n": "VEGA DOMINGUEZ-BLANCO MARIN",
            "e": "ESP - Alcarreno De Salvamento",
-           "p": 6,
+           "p": 7,
            "t": 65.48,
            "c": 5,
            "esp": true,
@@ -50864,18 +50887,9 @@
           {
            "n": "Zanje van Rensburg",
            "e": "RSA - Harties Reflections Lifesaving Club",
-           "p": 7,
+           "p": 8,
            "t": 66.1,
            "c": 7,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Fenja Beckord",
-           "e": "GER - Beckum-Lippetal",
-           "p": null,
-           "t": 0.0,
-           "c": 3,
            "esp": false,
            "eq": false
           }
@@ -76234,5 +76248,5 @@
    ]
   }
  },
- "actualizado": "2026-12-09T12:46:38+00:00"
+ "actualizado": "2026-12-09T13:02:05+00:00"
 }
