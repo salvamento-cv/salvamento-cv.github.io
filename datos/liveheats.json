@@ -13,15 +13,6 @@
      "paises": []
     },
     {
-     "id": "491219",
-     "nombre": "Interclub - Open and Youth 2km Beach Run & 1km Beach Run Relays",
-     "fecha": "2026-12-08T06:00:00Z",
-     "estado": "finished",
-     "url": "https://liveheats.com/events/491219",
-     "pruebas": [],
-     "paises": []
-    },
-    {
      "id": "591064",
      "nombre": "Interclub Masters Ocean",
      "fecha": "2026-12-01T06:00:00Z",
@@ -47804,6 +47795,15 @@
      "paises": []
     },
     {
+     "id": "491219",
+     "nombre": "Interclub - Open and Youth 2km Beach Run & 1km Beach Run Relays",
+     "fecha": "2026-12-08T06:00:00Z",
+     "estado": "on",
+     "url": "https://liveheats.com/events/491219",
+     "pruebas": [],
+     "paises": []
+    },
+    {
      "id": "591069",
      "nombre": "Open National Teams Pool",
      "fecha": "2026-12-02T06:00:00Z",
@@ -71456,5 +71456,5 @@
    ]
   }
  },
- "actualizado": "2026-12-08T14:32:00+00:00"
+ "actualizado": "2026-12-09T05:02:00+00:00"
 }
