@@ -24855,7 +24855,7 @@
          "formato": "timing",
          "calles": true,
          "equipos": null,
-         "participantes": 8,
+         "participantes": 9,
          "ganador": {
           "nombre": "Alexander Cloete-Hopkins",
           "equipo": "RSA - Clifton  Surf Lifesaving Club",
@@ -24951,9 +24951,18 @@
            "eq": false
           },
           {
+           "n": "Deon Berning",
+           "e": "RSA - Kings Beach  Surf Lifesaving Club",
+           "p": 8,
+           "t": 75.95,
+           "c": 9,
+           "esp": false,
+           "eq": false
+          },
+          {
            "n": "Eric Dumas",
            "e": "NED - Gouda Reddingsbrigade",
-           "p": 8,
+           "p": 9,
            "t": 85.52,
            "c": 8,
            "esp": false,
@@ -76248,5 +76257,5 @@
    ]
   }
  },
- "actualizado": "2026-12-09T13:31:54+00:00"
+ "actualizado": "2026-12-09T16:46:41+00:00"
 }
