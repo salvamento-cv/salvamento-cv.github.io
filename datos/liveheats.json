@@ -50474,12 +50474,16 @@
          "orden_ronda": 1,
          "serie": 0,
          "hora": "2026-12-09T09:30:23Z",
-         "fin": null,
+         "fin": "2026-12-09T09:34:51Z",
          "formato": "placing",
          "calles": false,
          "equipos": null,
          "participantes": 8,
-         "ganador": null,
+         "ganador": {
+          "nombre": "Hudson Lloyd",
+          "equipo": "AUS - North Cottesloe Surf Life Saving Club",
+          "total": 1.0
+         },
          "espanoles": [
           {
            "nombre": "Brais Pensado Albertí",
@@ -50488,73 +50492,29 @@
            "equipo": "ESP - Sysca",
            "calle": 5,
            "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
+           "puesto": 5,
+           "total": 5.0,
            "parciales": {
-            "2342396": []
+            "2342396": [
+             {
+              "scores": {
+               "1957325": 5.0
+              },
+              "total": 5.0,
+              "modified_total": 5.0,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
            }
           }
          ],
          "todos": [
           {
-           "n": "Jake Farrenkothen",
-           "e": "RSA - Llandudno Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 0,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Philip Krebs",
-           "e": "GER - Kusel",
-           "p": null,
-           "t": 0.0,
-           "c": 1,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "James Rockey",
-           "e": "UAE - Viking Surf Sports",
-           "p": null,
-           "t": 0.0,
-           "c": 2,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Harrison Scurrah",
-           "e": "AUS - Mordialloc Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 3,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Joshua Chown",
-           "e": "RSA - Fish Hoek Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 4,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Brais Pensado Albertí",
-           "e": "ESP - Sysca",
-           "p": null,
-           "t": 0.0,
-           "c": 5,
-           "esp": true,
-           "eq": false
-          },
-          {
            "n": "Hudson Lloyd",
            "e": "AUS - North Cottesloe Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
+           "p": 1,
+           "t": 1.0,
            "c": 6,
            "esp": false,
            "eq": false
@@ -50562,9 +50522,63 @@
           {
            "n": "Nadeem Fillies",
            "e": "RSA - Marlin Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
+           "p": 2,
+           "t": 2.0,
            "c": 7,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Harrison Scurrah",
+           "e": "AUS - Mordialloc Surf Life Saving Club",
+           "p": 3,
+           "t": 3.0,
+           "c": 3,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Jake Farrenkothen",
+           "e": "RSA - Llandudno Surf Lifesaving Club",
+           "p": 4,
+           "t": 4.0,
+           "c": 0,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Brais Pensado Albertí",
+           "e": "ESP - Sysca",
+           "p": 5,
+           "t": 5.0,
+           "c": 5,
+           "esp": true,
+           "eq": false
+          },
+          {
+           "n": "Joshua Chown",
+           "e": "RSA - Fish Hoek Surf Lifesaving Club",
+           "p": 6,
+           "t": 6.0,
+           "c": 4,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "James Rockey",
+           "e": "UAE - Viking Surf Sports",
+           "p": 7,
+           "t": 7.0,
+           "c": 2,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Philip Krebs",
+           "e": "GER - Kusel",
+           "p": 8,
+           "t": 8.0,
+           "c": 1,
            "esp": false,
            "eq": false
           }
@@ -50574,13 +50588,17 @@
          "ronda": "Round 2",
          "orden_ronda": 1,
          "serie": 4,
-         "hora": null,
-         "fin": null,
+         "hora": "2026-12-09T09:40:01Z",
+         "fin": "2026-12-09T09:42:59Z",
          "formato": "placing",
          "calles": false,
          "equipos": null,
-         "participantes": 8,
-         "ganador": null,
+         "participantes": 9,
+         "ganador": {
+          "nombre": "Quewin Pieterse",
+          "equipo": "RSA - Fish Hoek Surf Lifesaving Club",
+          "total": 1.0
+         },
          "espanoles": [
           {
            "nombre": "Brais García Pampin",
@@ -50589,19 +50607,83 @@
            "equipo": "ESP - Club Salvamento Arteixo",
            "calle": 3,
            "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
+           "puesto": 4,
+           "total": 4.0,
            "parciales": {
-            "2310495": []
+            "2310495": [
+             {
+              "scores": {
+               "1957325": 4.0
+              },
+              "total": 4.0,
+              "modified_total": 4.0,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
            }
           }
          ],
          "todos": [
           {
+           "n": "Quewin Pieterse",
+           "e": "RSA - Fish Hoek Surf Lifesaving Club",
+           "p": 1,
+           "t": 1.0,
+           "c": 7,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "ABDULLAH ALBISHI",
+           "e": "KSA - Saudi Arabia",
+           "p": 2,
+           "t": 2.0,
+           "c": 6,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "ABDULLAH ALMUAWI",
+           "e": "KSA - Saudi Arabia",
+           "p": 3,
+           "t": 3.0,
+           "c": 4,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Brais García Pampin",
+           "e": "ESP - Club Salvamento Arteixo",
+           "p": 4,
+           "t": 4.0,
+           "c": 3,
+           "esp": true,
+           "eq": false
+          },
+          {
+           "n": "Slade Davey",
+           "e": "RSA - Pirates Surf Lifesaving Club",
+           "p": 5,
+           "t": 5.0,
+           "c": 8,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Liam Brownlee",
+           "e": "RSA - Macassar  Surf Lifesaving Club",
+           "p": 6,
+           "t": 6.0,
+           "c": 2,
+           "esp": false,
+           "eq": false
+          },
+          {
            "n": "Zack Briesies",
            "e": "RSA - Marlin Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
+           "p": 7,
+           "t": 7.0,
            "c": 0,
            "esp": false,
            "eq": false
@@ -50609,36 +50691,9 @@
           {
            "n": "Benjamin Venter",
            "e": "RSA - Llandudno Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
+           "p": 8,
+           "t": 8.0,
            "c": 1,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Liam Brownlee",
-           "e": "RSA - Macassar  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 2,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Brais García Pampin",
-           "e": "ESP - Club Salvamento Arteixo",
-           "p": null,
-           "t": 0.0,
-           "c": 3,
-           "esp": true,
-           "eq": false
-          },
-          {
-           "n": "ABDULLAH ALMUAWI",
-           "e": "KSA - Saudi Arabia",
-           "p": null,
-           "t": 0.0,
-           "c": 4,
            "esp": false,
            "eq": false
           },
@@ -50650,22 +50705,96 @@
            "c": 5,
            "esp": false,
            "eq": false
-          },
+          }
+         ]
+        },
+        {
+         "ronda": "Quarter Final",
+         "orden_ronda": 2,
+         "serie": 2,
+         "hora": null,
+         "fin": null,
+         "formato": "placing",
+         "calles": false,
+         "equipos": null,
+         "participantes": 7,
+         "ganador": null,
+         "espanoles": [
           {
-           "n": "ABDULLAH ALBISHI",
-           "e": "KSA - Saudi Arabia",
+           "nombre": "Brais García Pampin",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Club Salvamento Arteixo",
+           "calle": 1,
+           "dorsal": null,
+           "puesto": null,
+           "total": 0.0,
+           "parciales": {
+            "2310495": []
+           }
+          }
+         ],
+         "todos": [
+          {
+           "n": "Zane Briesies",
+           "e": "RSA - Marlin Surf Lifesaving Club",
            "p": null,
            "t": 0.0,
-           "c": 6,
+           "c": 0,
            "esp": false,
            "eq": false
           },
           {
-           "n": "Quewin Pieterse",
-           "e": "RSA - Fish Hoek Surf Lifesaving Club",
+           "n": "Brais García Pampin",
+           "e": "ESP - Club Salvamento Arteixo",
            "p": null,
            "t": 0.0,
-           "c": 7,
+           "c": 1,
+           "esp": true,
+           "eq": false
+          },
+          {
+           "n": "Rory Muldowney",
+           "e": "AUS - South Maroubra Surf Life Saving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 2,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Joshua Huntingford",
+           "e": "RSA - Clifton  Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 3,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Hudson Lloyd",
+           "e": "AUS - North Cottesloe Surf Life Saving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 4,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Cezar Twigg",
+           "e": "RSA - Marlin Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 5,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Ethan O'Mara",
+           "e": "AUS - Currumbin Beach Vikings SLSC",
+           "p": null,
+           "t": 0.0,
+           "c": 6,
            "esp": false,
            "eq": false
           }
@@ -75413,5 +75542,5 @@
    ]
   }
  },
- "actualizado": "2026-12-09T09:32:11+00:00"
+ "actualizado": "2026-12-09T09:46:40+00:00"
 }
