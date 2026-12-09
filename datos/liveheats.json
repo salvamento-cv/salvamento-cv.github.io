@@ -45377,7 +45377,7 @@
          "ronda": "Final",
          "orden_ronda": 2,
          "serie": 0,
-         "hora": null,
+         "hora": "2026-12-09T11:15:27Z",
          "fin": null,
          "formato": "placing",
          "calles": false,
@@ -75978,5 +75978,5 @@
    ]
   }
  },
- "actualizado": "2026-12-09T11:02:07+00:00"
+ "actualizado": "2026-12-09T11:16:46+00:00"
 }
