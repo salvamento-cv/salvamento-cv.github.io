@@ -45896,7 +45896,7 @@
          "formato": "timing",
          "calles": true,
          "equipos": null,
-         "participantes": 8,
+         "participantes": 7,
          "ganador": null,
          "espanoles": [
           {
@@ -45920,15 +45920,6 @@
            "p": null,
            "t": 0.0,
            "c": 1,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Madison Kidd",
-           "e": "AUS - BMD Northcliffe Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 2,
            "esp": false,
            "eq": false
           },
@@ -47328,7 +47319,7 @@
          "formato": "timing",
          "calles": true,
          "equipos": null,
-         "participantes": 7,
+         "participantes": 5,
          "ganador": null,
          "espanoles": [
           {
@@ -47346,15 +47337,6 @@
           }
          ],
          "todos": [
-          {
-           "n": "Cyra Bender",
-           "e": "AUS - BMD Northcliffe Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 1,
-           "esp": false,
-           "eq": false
-          },
           {
            "n": "Chelsea Jones",
            "e": "AUS - Currumbin Beach Vikings SLSC",
@@ -47397,15 +47379,6 @@
            "p": null,
            "t": 0.0,
            "c": 7,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Savannah Voigt",
-           "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 8,
            "esp": false,
            "eq": false
           }
@@ -47780,7 +47753,7 @@
      "id": "491219",
      "nombre": "Interclub - Open and Youth 2km Beach Run & 1km Beach Run Relays",
      "fecha": "2026-12-08T06:00:00Z",
-     "estado": "on",
+     "estado": "finished",
      "url": "https://liveheats.com/events/491219",
      "pruebas": [],
      "paises": []
@@ -71438,5 +71411,5 @@
    ]
   }
  },
- "actualizado": "2026-12-09T05:16:41+00:00"
+ "actualizado": "2026-12-09T05:31:45+00:00"
 }
