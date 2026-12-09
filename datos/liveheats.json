@@ -42985,8 +42985,8 @@
          ],
          "todos": [
           {
-           "n": "Romane Boudes",
-           "e": "FRA - Formation Sauvetage et Secourisme Albigeois",
+           "n": "Pippa Nicol",
+           "e": "AUS - BMD Northcliffe Surf Life Saving Club",
            "p": null,
            "t": 0.0,
            "c": 1,
@@ -43039,8 +43039,8 @@
            "eq": false
           },
           {
-           "n": "Camille Julien",
-           "e": "FRA - Hossegor Sauvetage Cotier",
+           "n": "Romane Boudes",
+           "e": "FRA - Formation Sauvetage et Secourisme Albigeois",
            "p": null,
            "t": 0.0,
            "c": 7,
@@ -43048,8 +43048,8 @@
            "eq": false
           },
           {
-           "n": "Pippa Nicol",
-           "e": "AUS - BMD Northcliffe Surf Life Saving Club",
+           "n": "Jemma Holt",
+           "e": "AUS - Mermaid Beach AEME Surf Life Saving Club Inc",
            "p": null,
            "t": 0.0,
            "c": 8,
@@ -44620,13 +44620,17 @@
          "ronda": "Quarterfinal",
          "orden_ronda": 0,
          "serie": 11,
-         "hora": null,
-         "fin": null,
+         "hora": "2026-12-09T09:47:16Z",
+         "fin": "2026-12-09T09:48:31Z",
          "formato": "timing",
          "calles": true,
          "equipos": null,
          "participantes": 7,
-         "ganador": null,
+         "ganador": {
+          "nombre": "Lay Matelin",
+          "equipo": "FRA - Hossegor Sauvetage Cotier",
+          "total": 131.69
+         },
          "espanoles": [
           {
            "nombre": "MARIO PARADINAS GILABERTE",
@@ -44635,64 +44639,38 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 1,
            "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
+           "puesto": 4,
+           "total": 139.55,
            "parciales": {
-            "2262551": []
+            "2262551": [
+             {
+              "scores": {
+               "796962": 139.55
+              },
+              "total": 139.55,
+              "modified_total": 139.55,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
            }
           }
          ],
          "todos": [
           {
-           "n": "MARIO PARADINAS GILABERTE",
-           "e": "ESP - Alcarreno De Salvamento",
-           "p": null,
-           "t": 0.0,
-           "c": 1,
-           "esp": true,
-           "eq": false
-          },
-          {
-           "n": "Willem Basson",
-           "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 2,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Lay Matelin",
            "e": "FRA - Hossegor Sauvetage Cotier",
-           "p": null,
-           "t": 0.0,
+           "p": 1,
+           "t": 131.69,
            "c": 3,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Robin Kuiphof",
-           "e": "NED - Dordrecht Reddingsbrigade",
-           "p": null,
-           "t": 0.0,
-           "c": 5,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Len-Douglas Mac Kay",
-           "e": "RSA - Kings Beach  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 6,
            "esp": false,
            "eq": false
           },
           {
            "n": "Cordoba Arnaud",
            "e": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
-           "p": null,
-           "t": 0.0,
+           "p": 2,
+           "t": 133.62,
            "c": 7,
            "esp": false,
            "eq": false
@@ -44700,9 +44678,45 @@
           {
            "n": "Paul Wohlers",
            "e": "GER - Halle-Saalkreis",
-           "p": null,
-           "t": 0.0,
+           "p": 3,
+           "t": 135.81,
            "c": 8,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "MARIO PARADINAS GILABERTE",
+           "e": "ESP - Alcarreno De Salvamento",
+           "p": 4,
+           "t": 139.55,
+           "c": 1,
+           "esp": true,
+           "eq": false
+          },
+          {
+           "n": "Robin Kuiphof",
+           "e": "NED - Dordrecht Reddingsbrigade",
+           "p": 5,
+           "t": 139.88,
+           "c": 5,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Willem Basson",
+           "e": "RSA - Clifton  Surf Lifesaving Club",
+           "p": 6,
+           "t": 142.18,
+           "c": 2,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Len-Douglas Mac Kay",
+           "e": "RSA - Kings Beach  Surf Lifesaving Club",
+           "p": 7,
+           "t": 143.61,
+           "c": 6,
            "esp": false,
            "eq": false
           }
@@ -50711,13 +50725,13 @@
         {
          "ronda": "Quarter Final",
          "orden_ronda": 2,
-         "serie": 2,
+         "serie": 3,
          "hora": null,
          "fin": null,
          "formato": "placing",
          "calles": false,
          "equipos": null,
-         "participantes": 7,
+         "participantes": 6,
          "ganador": null,
          "espanoles": [
           {
@@ -50725,7 +50739,7 @@
            "relevo": false,
            "miembros": [],
            "equipo": "ESP - Club Salvamento Arteixo",
-           "calle": 1,
+           "calle": 4,
            "dorsal": null,
            "puesto": null,
            "total": 0.0,
@@ -50736,56 +50750,11 @@
          ],
          "todos": [
           {
-           "n": "Zane Briesies",
-           "e": "RSA - Marlin Surf Lifesaving Club",
+           "n": "ABDULLAH ALBISHI",
+           "e": "KSA - Saudi Arabia",
            "p": null,
            "t": 0.0,
            "c": 0,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Brais García Pampin",
-           "e": "ESP - Club Salvamento Arteixo",
-           "p": null,
-           "t": 0.0,
-           "c": 1,
-           "esp": true,
-           "eq": false
-          },
-          {
-           "n": "Rory Muldowney",
-           "e": "AUS - South Maroubra Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 2,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Joshua Huntingford",
-           "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 3,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Hudson Lloyd",
-           "e": "AUS - North Cottesloe Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 4,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Cezar Twigg",
-           "e": "RSA - Marlin Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 5,
            "esp": false,
            "eq": false
           },
@@ -50794,7 +50763,43 @@
            "e": "AUS - Currumbin Beach Vikings SLSC",
            "p": null,
            "t": 0.0,
-           "c": 6,
+           "c": 1,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Louis Ludik",
+           "e": "RSA - Llandudno Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 2,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Matt McCraw",
+           "e": "RSA - Milnerton  Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 3,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Brais García Pampin",
+           "e": "ESP - Club Salvamento Arteixo",
+           "p": null,
+           "t": 0.0,
+           "c": 4,
+           "esp": true,
+           "eq": false
+          },
+          {
+           "n": "Noah Davis",
+           "e": "RSA - East London  Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 5,
            "esp": false,
            "eq": false
           }
@@ -75542,5 +75547,5 @@
    ]
   }
  },
- "actualizado": "2026-12-09T09:46:40+00:00"
+ "actualizado": "2026-12-09T10:02:02+00:00"
 }
