@@ -43585,7 +43585,7 @@
          "orden_ronda": 0,
          "serie": 0,
          "hora": "2026-12-09T07:45:40Z",
-         "fin": null,
+         "fin": "2026-12-09T08:03:05Z",
          "formato": "placing",
          "calles": false,
          "equipos": null,
@@ -43603,10 +43603,20 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 3,
            "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
+           "puesto": 12,
+           "total": 12.0,
            "parciales": {
-            "2262238": []
+            "2262238": [
+             {
+              "scores": {
+               "1957325": 12.0
+              },
+              "total": 12.0,
+              "modified_total": 12.0,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
            }
           },
           {
@@ -43736,62 +43746,53 @@
           {
            "n": "PABLO TORRES MARTIN",
            "e": "ESP - Alcarreno De Salvamento",
-           "p": null,
-           "t": 0.0,
+           "p": 12,
+           "t": 12.0,
            "c": 3,
            "esp": true,
            "eq": false
           },
           {
-           "n": "Diego Jansen",
-           "e": "RSA - Big Bay Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 5,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Michael Goodall",
            "e": "RSA - Macassar  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
+           "p": 13,
+           "t": 13.0,
            "c": 8,
            "esp": false,
            "eq": false
           },
           {
-           "n": "Jan Willmann",
-           "e": "GER - Gelsenkirchen-Buer",
-           "p": null,
-           "t": 0.0,
-           "c": 10,
+           "n": "Diego Jansen",
+           "e": "RSA - Big Bay Surf Lifesaving Club",
+           "p": 14,
+           "t": 14.0,
+           "c": 5,
            "esp": false,
            "eq": false
           },
           {
            "n": "Mika Kuhlmann",
            "e": "GER - Nieder-Olm/Woerrstadt",
-           "p": null,
-           "t": 0.0,
+           "p": 15,
+           "t": 15.0,
            "c": 11,
            "esp": false,
            "eq": false
           },
           {
-           "n": "Pierre Goulet",
+           "n": "Jan Willmann",
            "e": "GER - Gelsenkirchen-Buer",
-           "p": null,
-           "t": 0.0,
-           "c": 14,
+           "p": 16,
+           "t": 16.0,
+           "c": 10,
            "esp": false,
            "eq": false
           },
           {
            "n": "Kyle Vickers",
            "e": "RSA - Big Bay Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
+           "p": 17,
+           "t": 17.0,
            "c": 16,
            "esp": false,
            "eq": false
@@ -43799,9 +43800,18 @@
           {
            "n": "Samuel Nitschke",
            "e": "GER - Nieder-Olm/Woerrstadt",
-           "p": null,
-           "t": 0.0,
+           "p": 18,
+           "t": 18.0,
            "c": 18,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Pierre Goulet",
+           "e": "GER - Gelsenkirchen-Buer",
+           "p": 19,
+           "t": 19.0,
+           "c": 14,
            "esp": false,
            "eq": false
           }
@@ -43811,13 +43821,17 @@
          "ronda": "Quarterfinal",
          "orden_ronda": 0,
          "serie": 1,
-         "hora": null,
+         "hora": "2026-12-09T08:04:00Z",
          "fin": null,
          "formato": "placing",
          "calles": false,
          "equipos": null,
          "participantes": 18,
-         "ganador": null,
+         "ganador": {
+          "nombre": "Christopher Callebaut",
+          "equipo": "AUS - Mermaid Beach AEME Surf Life Saving Club Inc",
+          "total": 1.0
+         },
          "espanoles": [
           {
            "nombre": "ALEJANDRO POLO DEL PINO",
@@ -43847,6 +43861,15 @@
           }
          ],
          "todos": [
+          {
+           "n": "Christopher Callebaut",
+           "e": "AUS - Mermaid Beach AEME Surf Life Saving Club Inc",
+           "p": 1,
+           "t": 1.0,
+           "c": 11,
+           "esp": false,
+           "eq": false
+          },
           {
            "n": "Jack Mcmahon",
            "e": "GER - Gelsenkirchen-Buer",
@@ -43943,15 +43966,6 @@
            "p": null,
            "t": 0.0,
            "c": 10,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Christopher Callebaut",
-           "e": "AUS - Mermaid Beach AEME Surf Life Saving Club Inc",
-           "p": null,
-           "t": 0.0,
-           "c": 11,
            "esp": false,
            "eq": false
           },
@@ -44207,6 +44221,98 @@
            "t": 0.0,
            "c": 18,
            "esp": true,
+           "eq": false
+          }
+         ]
+        },
+        {
+         "ronda": "Semifinal",
+         "orden_ronda": 1,
+         "serie": 1,
+         "hora": null,
+         "fin": null,
+         "formato": "placing",
+         "calles": false,
+         "equipos": null,
+         "participantes": 7,
+         "ganador": null,
+         "espanoles": [
+          {
+           "nombre": "Lluc Pensado Albertí",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Sysca",
+           "calle": 2,
+           "dorsal": null,
+           "puesto": null,
+           "total": 0.0,
+           "parciales": {
+            "2318691": []
+           }
+          }
+         ],
+         "todos": [
+          {
+           "n": "Ethan O'Mara",
+           "e": "AUS - Currumbin Beach Vikings SLSC",
+           "p": null,
+           "t": 0.0,
+           "c": 1,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Lluc Pensado Albertí",
+           "e": "ESP - Sysca",
+           "p": null,
+           "t": 0.0,
+           "c": 2,
+           "esp": true,
+           "eq": false
+          },
+          {
+           "n": "Max Young",
+           "e": "GBR - Hayle Surf Life Saving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 7,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Jake Singe",
+           "e": "RSA - Fish Hoek Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 8,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Joseph Brading",
+           "e": "RSA - Fish Hoek Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 9,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Dane Sutton",
+           "e": "AUS - Wanda Surf Life Saving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 11,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Aidan Renford",
+           "e": "AUS - Currumbin Beach Vikings SLSC",
+           "p": null,
+           "t": 0.0,
+           "c": 12,
+           "esp": false,
            "eq": false
           }
          ]
@@ -50180,13 +50286,17 @@
          "ronda": "Quarterfinal",
          "orden_ronda": 0,
          "serie": 6,
-         "hora": null,
-         "fin": null,
+         "hora": "2026-12-09T08:13:11Z",
+         "fin": "2026-12-09T08:14:02Z",
          "formato": "timing",
          "calles": true,
          "equipos": null,
          "participantes": 7,
-         "ganador": null,
+         "ganador": {
+          "nombre": "Erin Langenhoven",
+          "equipo": "RSA - Mandeville Dolphins",
+          "total": 162.33
+         },
          "espanoles": [
           {
            "nombre": "VEGA DOMINGUEZ-BLANCO MARIN",
@@ -50195,37 +50305,65 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 5,
            "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
+           "puesto": 4,
+           "total": 170.87,
            "parciales": {
-            "2262549": []
+            "2262549": [
+             {
+              "scores": {
+               "796962": 170.87
+              },
+              "total": 170.87,
+              "modified_total": 170.87,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
            }
           }
          ],
          "todos": [
           {
-           "n": "Lieke Geraats",
-           "e": "NED - Heythuysen Reddingsbrigade",
-           "p": null,
-           "t": 0.0,
-           "c": 1,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Erin Langenhoven",
            "e": "RSA - Mandeville Dolphins",
-           "p": null,
-           "t": 0.0,
+           "p": 1,
+           "t": 162.33,
            "c": 2,
            "esp": false,
            "eq": false
           },
           {
+           "n": "Cara-Maleen Kurhofer",
+           "e": "GER - Kelkheim",
+           "p": 2,
+           "t": 162.84,
+           "c": 6,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Lieke Geraats",
+           "e": "NED - Heythuysen Reddingsbrigade",
+           "p": 3,
+           "t": 169.7,
+           "c": 1,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "VEGA DOMINGUEZ-BLANCO MARIN",
+           "e": "ESP - Alcarreno De Salvamento",
+           "p": 4,
+           "t": 170.87,
+           "c": 5,
+           "esp": true,
+           "eq": false
+          },
+          {
            "n": "Nicola Nerine Herbst",
            "e": "RSA - Summerstrand  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
+           "p": 5,
+           "t": 174.6,
            "c": 3,
            "esp": false,
            "eq": false
@@ -50233,35 +50371,17 @@
           {
            "n": "Celina Seidel",
            "e": "GER - Alpen",
-           "p": null,
-           "t": 0.0,
+           "p": 6,
+           "t": 178.03,
            "c": 4,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "VEGA DOMINGUEZ-BLANCO MARIN",
-           "e": "ESP - Alcarreno De Salvamento",
-           "p": null,
-           "t": 0.0,
-           "c": 5,
-           "esp": true,
-           "eq": false
-          },
-          {
-           "n": "Cara-Maleen Kurhofer",
-           "e": "GER - Kelkheim",
-           "p": null,
-           "t": 0.0,
-           "c": 6,
            "esp": false,
            "eq": false
           },
           {
            "n": "Cassidy Sinclair",
            "e": "RSA - Summerstrand  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
+           "p": 7,
+           "t": 190.42,
            "c": 7,
            "esp": false,
            "eq": false
@@ -74351,5 +74471,5 @@
    ]
   }
  },
- "actualizado": "2026-12-09T08:02:05+00:00"
+ "actualizado": "2026-12-09T08:16:33+00:00"
 }
