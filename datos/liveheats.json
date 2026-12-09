@@ -39676,6 +39676,1983 @@
      "paises": []
     },
     {
+     "id": "591071",
+     "nombre": "Youth Interclub Pool",
+     "fecha": "2026-12-07T06:00:00Z",
+     "estado": "published",
+     "url": "https://liveheats.com/events/591071",
+     "pruebas": [
+      {
+       "prueba": "Youth - Men 200m Obstacle Swim",
+       "id": "867460",
+       "estado": "drawn",
+       "series": [
+        {
+         "ronda": "Quarterfinal",
+         "orden_ronda": 0,
+         "serie": 6,
+         "hora": null,
+         "fin": null,
+         "formato": "timing",
+         "calles": true,
+         "equipos": null,
+         "participantes": 8,
+         "ganador": null,
+         "espanoles": [
+          {
+           "nombre": "HANNIBAL GARCIA PLAZA",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Alcarreno De Salvamento",
+           "calle": 6,
+           "dorsal": null,
+           "puesto": null,
+           "total": 0.0,
+           "parciales": {
+            "2262240": []
+           }
+          }
+         ],
+         "todos": [
+          {
+           "n": "Mika Kuhlmann",
+           "e": "GER - Nieder-Olm/Woerrstadt",
+           "p": null,
+           "t": 0.0,
+           "c": 1,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Valentino Mydla",
+           "e": "GER - Luckenwalde",
+           "p": null,
+           "t": 0.0,
+           "c": 2,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Lars Menzke",
+           "e": "GER - Bietigheim-Bissingen",
+           "p": null,
+           "t": 0.0,
+           "c": 3,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "MATTIA MONTAGNANI",
+           "e": "ITA - Maranello Nuoto",
+           "p": null,
+           "t": 0.0,
+           "c": 4,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Johann Stuka",
+           "e": "GER - Bietigheim-Bissingen",
+           "p": null,
+           "t": 0.0,
+           "c": 5,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "HANNIBAL GARCIA PLAZA",
+           "e": "ESP - Alcarreno De Salvamento",
+           "p": null,
+           "t": 0.0,
+           "c": 6,
+           "esp": true,
+           "eq": false
+          },
+          {
+           "n": "Ole Henkel",
+           "e": "GER - DLRG Ortsgruppe Oberwartha",
+           "p": null,
+           "t": 0.0,
+           "c": 7,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Julian Haupert",
+           "e": "GER - Bietigheim-Bissingen",
+           "p": null,
+           "t": 0.0,
+           "c": 8,
+           "esp": false,
+           "eq": false
+          }
+         ]
+        },
+        {
+         "ronda": "Quarterfinal",
+         "orden_ronda": 0,
+         "serie": 8,
+         "hora": null,
+         "fin": null,
+         "formato": "timing",
+         "calles": true,
+         "equipos": null,
+         "participantes": 8,
+         "ganador": null,
+         "espanoles": [
+          {
+           "nombre": "PABLO TORRES MARTIN",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Alcarreno De Salvamento",
+           "calle": 5,
+           "dorsal": null,
+           "puesto": null,
+           "total": 0.0,
+           "parciales": {
+            "2262238": []
+           }
+          }
+         ],
+         "todos": [
+          {
+           "n": "Anton Kirsch",
+           "e": "GER - Rheda-Wiedenbrueck",
+           "p": null,
+           "t": 0.0,
+           "c": 1,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Cooper Hudson",
+           "e": "AUS - Currumbin Beach Vikings SLSC",
+           "p": null,
+           "t": 0.0,
+           "c": 2,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Jackson Brennan",
+           "e": "AUS - Currumbin Beach Vikings SLSC",
+           "p": null,
+           "t": 0.0,
+           "c": 3,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Leo Ilias Baumann",
+           "e": "GER - Luckenwalde",
+           "p": null,
+           "t": 0.0,
+           "c": 4,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "PABLO TORRES MARTIN",
+           "e": "ESP - Alcarreno De Salvamento",
+           "p": null,
+           "t": 0.0,
+           "c": 5,
+           "esp": true,
+           "eq": false
+          },
+          {
+           "n": "Christopher Callebaut",
+           "e": "AUS - Mermaid Beach AEME Surf Life Saving Club Inc",
+           "p": null,
+           "t": 0.0,
+           "c": 6,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Samuel Nitschke",
+           "e": "GER - Nieder-Olm/Woerrstadt",
+           "p": null,
+           "t": 0.0,
+           "c": 7,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Ben Brinkmann",
+           "e": "GER - Harsewinkel",
+           "p": null,
+           "t": 0.0,
+           "c": 8,
+           "esp": false,
+           "eq": false
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "prueba": "Youth - Men 50m Manikin Carry",
+       "id": "867462",
+       "estado": "drawn",
+       "series": [
+        {
+         "ronda": "Quarterfinal",
+         "orden_ronda": 0,
+         "serie": 6,
+         "hora": null,
+         "fin": null,
+         "formato": "timing",
+         "calles": true,
+         "equipos": null,
+         "participantes": 8,
+         "ganador": null,
+         "espanoles": [
+          {
+           "nombre": "HANNIBAL GARCIA PLAZA",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Alcarreno De Salvamento",
+           "calle": 1,
+           "dorsal": null,
+           "puesto": null,
+           "total": 0.0,
+           "parciales": {
+            "2262240": []
+           }
+          }
+         ],
+         "todos": [
+          {
+           "n": "HANNIBAL GARCIA PLAZA",
+           "e": "ESP - Alcarreno De Salvamento",
+           "p": null,
+           "t": 0.0,
+           "c": 1,
+           "esp": true,
+           "eq": false
+          },
+          {
+           "n": "Puneet Nagendrakumar",
+           "e": "RSA - Big Bay Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 2,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Callum Merrills",
+           "e": "GBR - Retford & District Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 3,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Lennard Klaas",
+           "e": "GER - Langenberg",
+           "p": null,
+           "t": 0.0,
+           "c": 4,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Leon Dupper",
+           "e": "RSA - Summerstrand  Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 5,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Jakobus Reynolds",
+           "e": "RSA - Summerstrand  Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 6,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Leo Hölscher",
+           "e": "GER - Rheda-Wiedenbrueck",
+           "p": null,
+           "t": 0.0,
+           "c": 7,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Rourke Louw",
+           "e": "RSA - Big Bay Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 8,
+           "esp": false,
+           "eq": false
+          }
+         ]
+        },
+        {
+         "ronda": "Quarterfinal",
+         "orden_ronda": 0,
+         "serie": 10,
+         "hora": null,
+         "fin": null,
+         "formato": "timing",
+         "calles": true,
+         "equipos": null,
+         "participantes": 8,
+         "ganador": null,
+         "espanoles": [
+          {
+           "nombre": "ALEJANDRO DOÑORO GONZALEZ",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Alcarreno De Salvamento",
+           "calle": 1,
+           "dorsal": null,
+           "puesto": null,
+           "total": 0.0,
+           "parciales": {
+            "2262241": []
+           }
+          },
+          {
+           "nombre": "PABLO TORRES MARTIN",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Alcarreno De Salvamento",
+           "calle": 3,
+           "dorsal": null,
+           "puesto": null,
+           "total": 0.0,
+           "parciales": {
+            "2262238": []
+           }
+          }
+         ],
+         "todos": [
+          {
+           "n": "ALEJANDRO DOÑORO GONZALEZ",
+           "e": "ESP - Alcarreno De Salvamento",
+           "p": null,
+           "t": 0.0,
+           "c": 1,
+           "esp": true,
+           "eq": false
+          },
+          {
+           "n": "Johann Stuka",
+           "e": "GER - Bietigheim-Bissingen",
+           "p": null,
+           "t": 0.0,
+           "c": 2,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "PABLO TORRES MARTIN",
+           "e": "ESP - Alcarreno De Salvamento",
+           "p": null,
+           "t": 0.0,
+           "c": 3,
+           "esp": true,
+           "eq": false
+          },
+          {
+           "n": "Cooper Hudson",
+           "e": "AUS - Currumbin Beach Vikings SLSC",
+           "p": null,
+           "t": 0.0,
+           "c": 4,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Devin Gordon Michael",
+           "e": "GER - Luckenwalde",
+           "p": null,
+           "t": 0.0,
+           "c": 5,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Nicholas Pretorius",
+           "e": "RSA - Kings Beach  Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 6,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Jan-Lukas van der Westhuizen",
+           "e": "RSA - Big Bay Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 7,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Max Young",
+           "e": "GBR - Hayle Surf Life Saving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 8,
+           "esp": false,
+           "eq": false
+          }
+         ]
+        },
+        {
+         "ronda": "Quarterfinal",
+         "orden_ronda": 0,
+         "serie": 12,
+         "hora": null,
+         "fin": null,
+         "formato": "timing",
+         "calles": true,
+         "equipos": null,
+         "participantes": 8,
+         "ganador": null,
+         "espanoles": [
+          {
+           "nombre": "ALEJANDRO POLO DEL PINO",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Alcarreno De Salvamento",
+           "calle": 6,
+           "dorsal": null,
+           "puesto": null,
+           "total": 0.0,
+           "parciales": {
+            "2262239": []
+           }
+          }
+         ],
+         "todos": [
+          {
+           "n": "Hannes Niestroj",
+           "e": "GER - Halle-Saalkreis",
+           "p": null,
+           "t": 0.0,
+           "c": 1,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Florian Doll",
+           "e": "GER - Kusel",
+           "p": null,
+           "t": 0.0,
+           "c": 2,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Finian Fuhr",
+           "e": "GER - Guetersloh",
+           "p": null,
+           "t": 0.0,
+           "c": 3,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Leo Ilias Baumann",
+           "e": "GER - Luckenwalde",
+           "p": null,
+           "t": 0.0,
+           "c": 4,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Moritz Kreutzheide",
+           "e": "GER - Guetersloh",
+           "p": null,
+           "t": 0.0,
+           "c": 5,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "ALEJANDRO POLO DEL PINO",
+           "e": "ESP - Alcarreno De Salvamento",
+           "p": null,
+           "t": 0.0,
+           "c": 6,
+           "esp": true,
+           "eq": false
+          },
+          {
+           "n": "Craig McClymont",
+           "e": "GER - Harsewinkel",
+           "p": null,
+           "t": 0.0,
+           "c": 7,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Lucca Basson",
+           "e": "RSA - Clifton  Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 8,
+           "esp": false,
+           "eq": false
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "prueba": "Youth - Men 100m Manikin Carry with Fins",
+       "id": "867466",
+       "estado": "drawn",
+       "series": [
+        {
+         "ronda": "Quarterfinal",
+         "orden_ronda": 0,
+         "serie": 6,
+         "hora": null,
+         "fin": null,
+         "formato": "timing",
+         "calles": true,
+         "equipos": null,
+         "participantes": 8,
+         "ganador": null,
+         "espanoles": [
+          {
+           "nombre": "HANNIBAL GARCIA PLAZA",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Alcarreno De Salvamento",
+           "calle": 2,
+           "dorsal": null,
+           "puesto": null,
+           "total": 0.0,
+           "parciales": {
+            "2262240": []
+           }
+          }
+         ],
+         "todos": [
+          {
+           "n": "Leon Dupper",
+           "e": "RSA - Summerstrand  Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 1,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "HANNIBAL GARCIA PLAZA",
+           "e": "ESP - Alcarreno De Salvamento",
+           "p": null,
+           "t": 0.0,
+           "c": 2,
+           "esp": true,
+           "eq": false
+          },
+          {
+           "n": "Christian van Heerden",
+           "e": "RSA - Clifton  Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 3,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Pieter Viviers",
+           "e": "RSA - Mandeville Dolphins",
+           "p": null,
+           "t": 0.0,
+           "c": 4,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Lucca Basson",
+           "e": "RSA - Clifton  Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 5,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Rourke Louw",
+           "e": "RSA - Big Bay Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 6,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Callan MacIntyre",
+           "e": "RSA - Mandeville Dolphins",
+           "p": null,
+           "t": 0.0,
+           "c": 7,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Kellen Jones",
+           "e": "RSA - Summerstrand  Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 8,
+           "esp": false,
+           "eq": false
+          }
+         ]
+        },
+        {
+         "ronda": "Quarterfinal",
+         "orden_ronda": 0,
+         "serie": 8,
+         "hora": null,
+         "fin": null,
+         "formato": "timing",
+         "calles": true,
+         "equipos": null,
+         "participantes": 8,
+         "ganador": null,
+         "espanoles": [
+          {
+           "nombre": "ALEJANDRO POLO DEL PINO",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Alcarreno De Salvamento",
+           "calle": 3,
+           "dorsal": null,
+           "puesto": null,
+           "total": 0.0,
+           "parciales": {
+            "2262239": []
+           }
+          },
+          {
+           "nombre": "ALEJANDRO DOÑORO GONZALEZ",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Alcarreno De Salvamento",
+           "calle": 4,
+           "dorsal": null,
+           "puesto": null,
+           "total": 0.0,
+           "parciales": {
+            "2262241": []
+           }
+          }
+         ],
+         "todos": [
+          {
+           "n": "Ole Koenigs",
+           "e": "GER - Langenberg",
+           "p": null,
+           "t": 0.0,
+           "c": 1,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "MATTIA MONTAGNANI",
+           "e": "ITA - Maranello Nuoto",
+           "p": null,
+           "t": 0.0,
+           "c": 2,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "ALEJANDRO POLO DEL PINO",
+           "e": "ESP - Alcarreno De Salvamento",
+           "p": null,
+           "t": 0.0,
+           "c": 3,
+           "esp": true,
+           "eq": false
+          },
+          {
+           "n": "ALEJANDRO DOÑORO GONZALEZ",
+           "e": "ESP - Alcarreno De Salvamento",
+           "p": null,
+           "t": 0.0,
+           "c": 4,
+           "esp": true,
+           "eq": false
+          },
+          {
+           "n": "Moritz Kreutzheide",
+           "e": "GER - Guetersloh",
+           "p": null,
+           "t": 0.0,
+           "c": 5,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Jack Rust",
+           "e": "AUS - Currumbin Beach Vikings SLSC",
+           "p": null,
+           "t": 0.0,
+           "c": 6,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Paul Werneke",
+           "e": "GER - Guetersloh",
+           "p": null,
+           "t": 0.0,
+           "c": 7,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Christopher Callebaut",
+           "e": "AUS - Mermaid Beach AEME Surf Life Saving Club Inc",
+           "p": null,
+           "t": 0.0,
+           "c": 8,
+           "esp": false,
+           "eq": false
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "prueba": "Youth - Men 100m Manikin Tow with Fins",
+       "id": "867468",
+       "estado": "drawn",
+       "series": [
+        {
+         "ronda": "Quarterfinal",
+         "orden_ronda": 0,
+         "serie": 8,
+         "hora": null,
+         "fin": null,
+         "formato": "timing",
+         "calles": true,
+         "equipos": null,
+         "participantes": 8,
+         "ganador": null,
+         "espanoles": [
+          {
+           "nombre": "HANNIBAL GARCIA PLAZA",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Alcarreno De Salvamento",
+           "calle": 2,
+           "dorsal": null,
+           "puesto": null,
+           "total": 0.0,
+           "parciales": {
+            "2262240": []
+           }
+          }
+         ],
+         "todos": [
+          {
+           "n": "Eric Germeshausen",
+           "e": "GER - Oder-Spree",
+           "p": null,
+           "t": 0.0,
+           "c": 1,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "HANNIBAL GARCIA PLAZA",
+           "e": "ESP - Alcarreno De Salvamento",
+           "p": null,
+           "t": 0.0,
+           "c": 2,
+           "esp": true,
+           "eq": false
+          },
+          {
+           "n": "Kellen Jones",
+           "e": "RSA - Summerstrand  Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 3,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Piet Franke",
+           "e": "GER - Luckenwalde",
+           "p": null,
+           "t": 0.0,
+           "c": 4,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Johannes Titze",
+           "e": "GER - Nieder-Olm/Woerrstadt",
+           "p": null,
+           "t": 0.0,
+           "c": 5,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Lucca Basson",
+           "e": "RSA - Clifton  Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 6,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Caleb Jansen",
+           "e": "RSA - Big Bay Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 7,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Christian van Heerden",
+           "e": "RSA - Clifton  Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 8,
+           "esp": false,
+           "eq": false
+          }
+         ]
+        },
+        {
+         "ronda": "Quarterfinal",
+         "orden_ronda": 0,
+         "serie": 11,
+         "hora": null,
+         "fin": null,
+         "formato": "timing",
+         "calles": true,
+         "equipos": null,
+         "participantes": 8,
+         "ganador": null,
+         "espanoles": [
+          {
+           "nombre": "ALEJANDRO DOÑORO GONZALEZ",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Alcarreno De Salvamento",
+           "calle": 4,
+           "dorsal": null,
+           "puesto": null,
+           "total": 0.0,
+           "parciales": {
+            "2262241": []
+           }
+          },
+          {
+           "nombre": "ALEJANDRO POLO DEL PINO",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Alcarreno De Salvamento",
+           "calle": 6,
+           "dorsal": null,
+           "puesto": null,
+           "total": 0.0,
+           "parciales": {
+            "2262239": []
+           }
+          }
+         ],
+         "todos": [
+          {
+           "n": "Jack Allott",
+           "e": "RSA - Clifton  Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 1,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Valentino Mydla",
+           "e": "GER - Luckenwalde",
+           "p": null,
+           "t": 0.0,
+           "c": 2,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Devin Gordon Michael",
+           "e": "GER - Luckenwalde",
+           "p": null,
+           "t": 0.0,
+           "c": 3,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "ALEJANDRO DOÑORO GONZALEZ",
+           "e": "ESP - Alcarreno De Salvamento",
+           "p": null,
+           "t": 0.0,
+           "c": 4,
+           "esp": true,
+           "eq": false
+          },
+          {
+           "n": "Jackson Brennan",
+           "e": "AUS - Currumbin Beach Vikings SLSC",
+           "p": null,
+           "t": 0.0,
+           "c": 5,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "ALEJANDRO POLO DEL PINO",
+           "e": "ESP - Alcarreno De Salvamento",
+           "p": null,
+           "t": 0.0,
+           "c": 6,
+           "esp": true,
+           "eq": false
+          },
+          {
+           "n": "Ole Koenigs",
+           "e": "GER - Langenberg",
+           "p": null,
+           "t": 0.0,
+           "c": 7,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Christopher Callebaut",
+           "e": "AUS - Mermaid Beach AEME Surf Life Saving Club Inc",
+           "p": null,
+           "t": 0.0,
+           "c": 8,
+           "esp": false,
+           "eq": false
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "prueba": "Youth - Men 200m Super Lifesaver",
+       "id": "867470",
+       "estado": "drawn",
+       "series": [
+        {
+         "ronda": "Quarterfinal",
+         "orden_ronda": 0,
+         "serie": 7,
+         "hora": null,
+         "fin": null,
+         "formato": "timing",
+         "calles": true,
+         "equipos": null,
+         "participantes": 8,
+         "ganador": null,
+         "espanoles": [
+          {
+           "nombre": "HANNIBAL GARCIA PLAZA",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Alcarreno De Salvamento",
+           "calle": 7,
+           "dorsal": null,
+           "puesto": null,
+           "total": 0.0,
+           "parciales": {
+            "2262240": []
+           }
+          }
+         ],
+         "todos": [
+          {
+           "n": "Caleb Jansen",
+           "e": "RSA - Big Bay Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 1,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Jan-Lukas van der Westhuizen",
+           "e": "RSA - Big Bay Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 2,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Johannes Titze",
+           "e": "GER - Nieder-Olm/Woerrstadt",
+           "p": null,
+           "t": 0.0,
+           "c": 3,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Valentino Mydla",
+           "e": "GER - Luckenwalde",
+           "p": null,
+           "t": 0.0,
+           "c": 4,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Migael Reuven Van Der Merwe",
+           "e": "RSA - Harties Reflections Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 5,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Christian van Heerden",
+           "e": "RSA - Clifton  Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 6,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "HANNIBAL GARCIA PLAZA",
+           "e": "ESP - Alcarreno De Salvamento",
+           "p": null,
+           "t": 0.0,
+           "c": 7,
+           "esp": true,
+           "eq": false
+          },
+          {
+           "n": "Lars Menzke",
+           "e": "GER - Bietigheim-Bissingen",
+           "p": null,
+           "t": 0.0,
+           "c": 8,
+           "esp": false,
+           "eq": false
+          }
+         ]
+        },
+        {
+         "ronda": "Quarterfinal",
+         "orden_ronda": 0,
+         "serie": 8,
+         "hora": null,
+         "fin": null,
+         "formato": "timing",
+         "calles": true,
+         "equipos": null,
+         "participantes": 8,
+         "ganador": null,
+         "espanoles": [
+          {
+           "nombre": "ALEJANDRO POLO DEL PINO",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Alcarreno De Salvamento",
+           "calle": 5,
+           "dorsal": null,
+           "puesto": null,
+           "total": 0.0,
+           "parciales": {
+            "2262239": []
+           }
+          }
+         ],
+         "todos": [
+          {
+           "n": "Lucca Basson",
+           "e": "RSA - Clifton  Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 1,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Narvik Deylitz",
+           "e": "GER - Nieder-Olm/Woerrstadt",
+           "p": null,
+           "t": 0.0,
+           "c": 2,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "MATTIA MONTAGNANI",
+           "e": "ITA - Maranello Nuoto",
+           "p": null,
+           "t": 0.0,
+           "c": 3,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Jackson Brennan",
+           "e": "AUS - Currumbin Beach Vikings SLSC",
+           "p": null,
+           "t": 0.0,
+           "c": 4,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "ALEJANDRO POLO DEL PINO",
+           "e": "ESP - Alcarreno De Salvamento",
+           "p": null,
+           "t": 0.0,
+           "c": 5,
+           "esp": true,
+           "eq": false
+          },
+          {
+           "n": "Christopher Callebaut",
+           "e": "AUS - Mermaid Beach AEME Surf Life Saving Club Inc",
+           "p": null,
+           "t": 0.0,
+           "c": 6,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Ole Koenigs",
+           "e": "GER - Langenberg",
+           "p": null,
+           "t": 0.0,
+           "c": 7,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Max Young",
+           "e": "GBR - Hayle Surf Life Saving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 8,
+           "esp": false,
+           "eq": false
+          }
+         ]
+        },
+        {
+         "ronda": "Quarterfinal",
+         "orden_ronda": 0,
+         "serie": 9,
+         "hora": null,
+         "fin": null,
+         "formato": "timing",
+         "calles": true,
+         "equipos": null,
+         "participantes": 8,
+         "ganador": null,
+         "espanoles": [
+          {
+           "nombre": "PABLO TORRES MARTIN",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Alcarreno De Salvamento",
+           "calle": 4,
+           "dorsal": null,
+           "puesto": null,
+           "total": 0.0,
+           "parciales": {
+            "2262238": []
+           }
+          }
+         ],
+         "todos": [
+          {
+           "n": "Ole Brinkmann",
+           "e": "GER - Guetersloh",
+           "p": null,
+           "t": 0.0,
+           "c": 1,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Florian Anstipp",
+           "e": "GER - Langenberg",
+           "p": null,
+           "t": 0.0,
+           "c": 2,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Jack Allott",
+           "e": "RSA - Clifton  Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 3,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "PABLO TORRES MARTIN",
+           "e": "ESP - Alcarreno De Salvamento",
+           "p": null,
+           "t": 0.0,
+           "c": 4,
+           "esp": true,
+           "eq": false
+          },
+          {
+           "n": "Cooper Hudson",
+           "e": "AUS - Currumbin Beach Vikings SLSC",
+           "p": null,
+           "t": 0.0,
+           "c": 5,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Bengt Zachert",
+           "e": "GER - Harsewinkel",
+           "p": null,
+           "t": 0.0,
+           "c": 6,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Hannes Niestroj",
+           "e": "GER - Halle-Saalkreis",
+           "p": null,
+           "t": 0.0,
+           "c": 7,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Samuel Nitschke",
+           "e": "GER - Nieder-Olm/Woerrstadt",
+           "p": null,
+           "t": 0.0,
+           "c": 8,
+           "esp": false,
+           "eq": false
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "prueba": "Youth - Men Line Throw",
+       "id": "903429",
+       "estado": "drawn",
+       "series": [
+        {
+         "ronda": "Quarterfinal",
+         "orden_ronda": 0,
+         "serie": 1,
+         "hora": null,
+         "fin": null,
+         "formato": "timing",
+         "calles": true,
+         "equipos": true,
+         "participantes": 8,
+         "ganador": null,
+         "espanoles": [
+          {
+           "nombre": "ESP - Alcarreno De Salvamento Team A - Youth - Men Line Throw",
+           "relevo": true,
+           "miembros": [
+            "ALEJANDRO POLO DEL PINO",
+            "PABLO TORRES MARTIN"
+           ],
+           "equipo": "ESP - Alcarreno De Salvamento",
+           "calle": 6,
+           "dorsal": null,
+           "puesto": null,
+           "total": 0.0,
+           "parciales": {
+            "2263389": []
+           }
+          }
+         ],
+         "todos": [
+          {
+           "n": "GER - Oder-Spree Team A - Youth - Men Line Throw",
+           "e": "GER - Oder-Spree",
+           "p": null,
+           "t": 0.0,
+           "c": 1,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "GER - Bad Sobernheim Team A - Youth - Men Line Throw",
+           "e": "GER - Bad Sobernheim",
+           "p": null,
+           "t": 0.0,
+           "c": 2,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "GER - Halle-Saalkreis Team A - Youth - Men Line Throw",
+           "e": "GER - Halle-Saalkreis",
+           "p": null,
+           "t": 0.0,
+           "c": 3,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "GER - Gelsenkirchen-Buer Team A - Youth - Men Line Throw",
+           "e": "GER - Gelsenkirchen-Buer",
+           "p": null,
+           "t": 0.0,
+           "c": 4,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "FRA - Biarritz Sauvetage Cotier Team A - Youth - Men Line Throw",
+           "e": "FRA - Biarritz Sauvetage Cotier",
+           "p": null,
+           "t": 0.0,
+           "c": 5,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "ESP - Alcarreno De Salvamento Team A - Youth - Men Line Throw",
+           "e": "ESP - Alcarreno De Salvamento",
+           "p": null,
+           "t": 0.0,
+           "c": 6,
+           "esp": true,
+           "eq": true
+          },
+          {
+           "n": "GBR - Hayle Surf Life Saving Club Team A - Youth - Men Line Throw",
+           "e": "GBR - Hayle Surf Life Saving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 7,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "RSA - Summerstrand  Surf Lifesaving Club Team A - Youth - Men Line Throw",
+           "e": "RSA - Summerstrand  Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 8,
+           "esp": false,
+           "eq": true
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "prueba": "Youth - SERC",
+       "id": "903431",
+       "estado": "drawn",
+       "series": [
+        {
+         "ronda": "Final",
+         "orden_ronda": 0,
+         "serie": 0,
+         "hora": "2026-12-08T06:23:57Z",
+         "fin": "2026-12-08T06:23:58Z",
+         "formato": null,
+         "calles": false,
+         "equipos": true,
+         "participantes": 24,
+         "ganador": {
+          "nombre": "GBR - Retford & District Lifesaving Club Team A - Youth - SERC",
+          "equipo": "GBR - Retford & District Lifesaving Club",
+          "total": 304.2
+         },
+         "espanoles": [
+          {
+           "nombre": "ESP - Alcarreno De Salvamento Team A - Youth - SERC",
+           "relevo": true,
+           "miembros": [],
+           "equipo": "ESP - Alcarreno De Salvamento",
+           "calle": 13,
+           "dorsal": null,
+           "puesto": null,
+           "total": 0.0,
+           "parciales": {
+            "2263390": [
+             {
+              "scores": null,
+              "total": null,
+              "modified_total": null,
+              "modifier": {
+               "id": 756138,
+               "type": "Modifiers::DNS",
+               "notes": null
+              }
+             }
+            ]
+           }
+          }
+         ],
+         "todos": [
+          {
+           "n": "GBR - Retford & District Lifesaving Club Team A - Youth - SERC",
+           "e": "GBR - Retford & District Lifesaving Club",
+           "p": 1,
+           "t": 304.2,
+           "c": 3,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "RSA - Clifton  Surf Lifesaving Club Team A - Youth - SERC",
+           "e": "RSA - Clifton  Surf Lifesaving Club",
+           "p": 2,
+           "t": 302.2,
+           "c": 6,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "RSA - Mandeville Dolphins Team A - Youth - SERC",
+           "e": "RSA - Mandeville Dolphins",
+           "p": 3,
+           "t": 299.1,
+           "c": 21,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "AUS - Currumbin Beach Vikings SLSC Team A - Youth - SERC",
+           "e": "AUS - Currumbin Beach Vikings SLSC",
+           "p": 4,
+           "t": 283.1,
+           "c": 12,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "GER - Ingolstadt Team A - Youth - SERC",
+           "e": "GER - Ingolstadt",
+           "p": 5,
+           "t": 257.0,
+           "c": 1,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "RSA - Harties Reflections Lifesaving Club Team A - Youth - SERC",
+           "e": "RSA - Harties Reflections Lifesaving Club",
+           "p": 6,
+           "t": 245.8,
+           "c": 16,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "GER - Nieder-Olm/Woerrstadt Team A - Youth - SERC",
+           "e": "GER - Nieder-Olm/Woerrstadt",
+           "p": 7,
+           "t": 244.8,
+           "c": 15,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "GER - Gelsenkirchen-Buer Team A - Youth - SERC",
+           "e": "GER - Gelsenkirchen-Buer",
+           "p": 8,
+           "t": 239.1,
+           "c": 19,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "SWE - Jönköpings Simsällskap Team A - Youth - SERC",
+           "e": "SWE - Jönköpings Simsällskap",
+           "p": 9,
+           "t": 228.2,
+           "c": 23,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "GER - Kusel Team A - Youth - SERC",
+           "e": "GER - Kusel",
+           "p": 10,
+           "t": 226.0,
+           "c": 22,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "GER - DLRG Vallendar Team A - Youth - SERC",
+           "e": "GER - DLRG Vallendar",
+           "p": 11,
+           "t": 223.2,
+           "c": 0,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "GER - Luckenwalde Team A - Youth - SERC",
+           "e": "GER - Luckenwalde",
+           "p": 12,
+           "t": 209.7,
+           "c": 10,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "GER - Halle-Saalkreis Team A - Youth - SERC",
+           "e": "GER - Halle-Saalkreis",
+           "p": 13,
+           "t": 203.1,
+           "c": 11,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "RSA - Summerstrand  Surf Lifesaving Club Team A - Youth - SERC",
+           "e": "RSA - Summerstrand  Surf Lifesaving Club",
+           "p": 14,
+           "t": 195.3,
+           "c": 9,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "GER - Bietigheim-Bissingen Team A - Youth - SERC",
+           "e": "GER - Bietigheim-Bissingen",
+           "p": 15,
+           "t": 185.7,
+           "c": 5,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "GBR - Hayle Surf Life Saving Club Team A - Youth - SERC",
+           "e": "GBR - Hayle Surf Life Saving Club",
+           "p": 16,
+           "t": 185.1,
+           "c": 20,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "RSA - Macassar  Surf Lifesaving Club Team A - Youth - SERC",
+           "e": "RSA - Macassar  Surf Lifesaving Club",
+           "p": 17,
+           "t": 184.6,
+           "c": 8,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "GER - Harsewinkel Team A - Youth - SERC",
+           "e": "GER - Harsewinkel",
+           "p": 18,
+           "t": 183.6,
+           "c": 2,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "GER - Langenberg Team A - Youth - SERC",
+           "e": "GER - Langenberg",
+           "p": 19,
+           "t": 182.5,
+           "c": 14,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "GER - Rheda-Wiedenbrueck Team A - Youth - SERC",
+           "e": "GER - Rheda-Wiedenbrueck",
+           "p": 20,
+           "t": 158.1,
+           "c": 7,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "GER - Beckum-Lippetal Team A - Youth - SERC",
+           "e": "GER - Beckum-Lippetal",
+           "p": null,
+           "t": 0.0,
+           "c": 4,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "ESP - Alcarreno De Salvamento Team A - Youth - SERC",
+           "e": "ESP - Alcarreno De Salvamento",
+           "p": null,
+           "t": 0.0,
+           "c": 13,
+           "esp": true,
+           "eq": true
+          },
+          {
+           "n": "RSA - Kings Beach  Surf Lifesaving Club Team A - Youth - SERC",
+           "e": "RSA - Kings Beach  Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 17,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "RSA - Big Bay Surf Lifesaving Club Team A - Youth - SERC",
+           "e": "RSA - Big Bay Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 18,
+           "esp": false,
+           "eq": true
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "prueba": "Youth - Men 4x50m Obstacle Relay",
+       "id": "903434",
+       "estado": "drawn",
+       "series": [
+        {
+         "ronda": "Quarterfinal",
+         "orden_ronda": 0,
+         "serie": 1,
+         "hora": null,
+         "fin": null,
+         "formato": "timing",
+         "calles": true,
+         "equipos": true,
+         "participantes": 7,
+         "ganador": null,
+         "espanoles": [
+          {
+           "nombre": "ESP - Alcarreno De Salvamento Team A - Youth - Men 4x50m Obstacle Relay",
+           "relevo": true,
+           "miembros": [
+            "ALEJANDRO DOÑORO GONZALEZ",
+            "ALEJANDRO POLO DEL PINO",
+            "HANNIBAL GARCIA PLAZA",
+            "PABLO TORRES MARTIN"
+           ],
+           "equipo": "ESP - Alcarreno De Salvamento",
+           "calle": 4,
+           "dorsal": null,
+           "puesto": null,
+           "total": 0.0,
+           "parciales": {
+            "2263391": []
+           }
+          }
+         ],
+         "todos": [
+          {
+           "n": "RSA - Kings Beach  Surf Lifesaving Club Team A - Youth - Men 4x50m Obstacle Relay",
+           "e": "RSA - Kings Beach  Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 1,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "RSA - Mandeville Dolphins Team A - Youth - Men 4x50m Obstacle Relay",
+           "e": "RSA - Mandeville Dolphins",
+           "p": null,
+           "t": 0.0,
+           "c": 2,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "RSA - Summerstrand  Surf Lifesaving Club Team A - Youth - Men 4x50m Obstacle Relay",
+           "e": "RSA - Summerstrand  Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 3,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "ESP - Alcarreno De Salvamento Team A - Youth - Men 4x50m Obstacle Relay",
+           "e": "ESP - Alcarreno De Salvamento",
+           "p": null,
+           "t": 0.0,
+           "c": 4,
+           "esp": true,
+           "eq": true
+          },
+          {
+           "n": "RSA - Clifton  Surf Lifesaving Club Team A - Youth - Men 4x50m Obstacle Relay",
+           "e": "RSA - Clifton  Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 5,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "GER - Bietigheim-Bissingen Team A - Youth - Men 4x50m Obstacle Relay",
+           "e": "GER - Bietigheim-Bissingen",
+           "p": null,
+           "t": 0.0,
+           "c": 6,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "GER - Bad Sobernheim Team A - Youth - Men 4x50m Obstacle Relay",
+           "e": "GER - Bad Sobernheim",
+           "p": null,
+           "t": 0.0,
+           "c": 7,
+           "esp": false,
+           "eq": true
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "prueba": "Youth - Men 4x25m Manikin Relay",
+       "id": "903436",
+       "estado": "drawn",
+       "series": [
+        {
+         "ronda": "Quarterfinal",
+         "orden_ronda": 0,
+         "serie": 2,
+         "hora": null,
+         "fin": null,
+         "formato": "timing",
+         "calles": true,
+         "equipos": true,
+         "participantes": 7,
+         "ganador": null,
+         "espanoles": [
+          {
+           "nombre": "ESP - Alcarreno De Salvamento Team A - Youth - Men 4x25m Manikin Relay",
+           "relevo": true,
+           "miembros": [
+            "PABLO TORRES MARTIN",
+            "HANNIBAL GARCIA PLAZA",
+            "ALEJANDRO DOÑORO GONZALEZ",
+            "ALEJANDRO POLO DEL PINO"
+           ],
+           "equipo": "ESP - Alcarreno De Salvamento",
+           "calle": 4,
+           "dorsal": null,
+           "puesto": null,
+           "total": 0.0,
+           "parciales": {
+            "2263392": []
+           }
+          }
+         ],
+         "todos": [
+          {
+           "n": "RSA - Kings Beach  Surf Lifesaving Club Team A - Youth - Men 4x25m Manikin Relay",
+           "e": "RSA - Kings Beach  Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 1,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "RSA - Summerstrand  Surf Lifesaving Club Team A - Youth - Men 4x25m Manikin Relay",
+           "e": "RSA - Summerstrand  Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 2,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "GER - Rheda-Wiedenbrueck Team A - Youth - Men 4x25m Manikin Relay",
+           "e": "GER - Rheda-Wiedenbrueck",
+           "p": null,
+           "t": 0.0,
+           "c": 3,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "ESP - Alcarreno De Salvamento Team A - Youth - Men 4x25m Manikin Relay",
+           "e": "ESP - Alcarreno De Salvamento",
+           "p": null,
+           "t": 0.0,
+           "c": 4,
+           "esp": true,
+           "eq": true
+          },
+          {
+           "n": "GER - Langenberg Team A - Youth - Men 4x25m Manikin Relay",
+           "e": "GER - Langenberg",
+           "p": null,
+           "t": 0.0,
+           "c": 5,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "GER - Bietigheim-Bissingen Team A - Youth - Men 4x25m Manikin Relay",
+           "e": "GER - Bietigheim-Bissingen",
+           "p": null,
+           "t": 0.0,
+           "c": 6,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "RSA - Harties Reflections Lifesaving Club Team A - Youth - Men 4x25m Manikin Relay",
+           "e": "RSA - Harties Reflections Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 7,
+           "esp": false,
+           "eq": true
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "prueba": "Youth - Men 4x50m Medley Relay",
+       "id": "903446",
+       "estado": "drawn",
+       "series": [
+        {
+         "ronda": "Quarterfinal",
+         "orden_ronda": 0,
+         "serie": 1,
+         "hora": null,
+         "fin": null,
+         "formato": "timing",
+         "calles": true,
+         "equipos": true,
+         "participantes": 6,
+         "ganador": null,
+         "espanoles": [
+          {
+           "nombre": "ESP - Alcarreno De Salvamento Team A - Youth - Men 4x50m Medley Relay",
+           "relevo": true,
+           "miembros": [
+            "ALEJANDRO DOÑORO GONZALEZ",
+            "ALEJANDRO POLO DEL PINO",
+            "HANNIBAL GARCIA PLAZA",
+            "PABLO TORRES MARTIN"
+           ],
+           "equipo": "ESP - Alcarreno De Salvamento",
+           "calle": 4,
+           "dorsal": null,
+           "puesto": null,
+           "total": 0.0,
+           "parciales": {
+            "2263397": []
+           }
+          }
+         ],
+         "todos": [
+          {
+           "n": "GER - Harsewinkel Team A - Youth - Men 4x50m Medley Relay",
+           "e": "GER - Harsewinkel",
+           "p": null,
+           "t": 0.0,
+           "c": 2,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "GER - Bietigheim-Bissingen Team A - Youth - Men 4x50m Medley Relay",
+           "e": "GER - Bietigheim-Bissingen",
+           "p": null,
+           "t": 0.0,
+           "c": 3,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "ESP - Alcarreno De Salvamento Team A - Youth - Men 4x50m Medley Relay",
+           "e": "ESP - Alcarreno De Salvamento",
+           "p": null,
+           "t": 0.0,
+           "c": 4,
+           "esp": true,
+           "eq": true
+          },
+          {
+           "n": "GER - Guetersloh Team A - Youth - Men 4x50m Medley Relay",
+           "e": "GER - Guetersloh",
+           "p": null,
+           "t": 0.0,
+           "c": 5,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "GBR - Hayle Surf Life Saving Club Team A - Youth - Men 4x50m Medley Relay",
+           "e": "GBR - Hayle Surf Life Saving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 6,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "RSA - Macassar  Surf Lifesaving Club Team A - Youth - Men 4x50m Medley Relay",
+           "e": "RSA - Macassar  Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 7,
+           "esp": false,
+           "eq": true
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "paises": []
+    },
+    {
      "id": "591070",
      "nombre": "Youth Interclub Ocean",
      "fecha": "2026-12-07T06:00:00Z",
@@ -43581,7 +45558,7 @@
        "estado": "drawn",
        "series": [
         {
-         "ronda": "Quarterfinal",
+         "ronda": "Round 1",
          "orden_ronda": 0,
          "serie": 0,
          "hora": "2026-12-09T07:45:40Z",
@@ -43818,11 +45795,11 @@
          ]
         },
         {
-         "ronda": "Quarterfinal",
+         "ronda": "Round 1",
          "orden_ronda": 0,
          "serie": 1,
          "hora": "2026-12-09T08:04:00Z",
-         "fin": null,
+         "fin": "2026-12-09T08:21:03Z",
          "formato": "placing",
          "calles": false,
          "equipos": null,
@@ -43843,7 +45820,20 @@
            "puesto": null,
            "total": 0.0,
            "parciales": {
-            "2262239": []
+            "2262239": [
+             {
+              "scores": {
+               "1957325": 15.0
+              },
+              "total": null,
+              "modified_total": null,
+              "modifier": {
+               "id": 757591,
+               "type": "Modifiers::DNF",
+               "notes": null
+              }
+             }
+            ]
            }
           },
           {
@@ -43853,10 +45843,20 @@
            "equipo": "ESP - Sysca",
            "calle": 12,
            "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
+           "puesto": 7,
+           "total": 7.0,
            "parciales": {
-            "2342396": []
+            "2342396": [
+             {
+              "scores": {
+               "1957325": 7.0
+              },
+              "total": 7.0,
+              "modified_total": 7.0,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
            }
           }
          ],
@@ -43871,11 +45871,119 @@
            "eq": false
           },
           {
+           "n": "Leon Dupper",
+           "e": "RSA - Summerstrand  Surf Lifesaving Club",
+           "p": 2,
+           "t": 2.0,
+           "c": 10,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Daniel van Nieuwholtz",
+           "e": "RSA - Strandfontein Surf Life Saving Club",
+           "p": 3,
+           "t": 3.0,
+           "c": 2,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Bengt Zachert",
+           "e": "GER - Harsewinkel",
+           "p": 4,
+           "t": 4.0,
+           "c": 4,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Grée Eliott",
+           "e": "FRA - Biarritz Sauvetage Cotier",
+           "p": 5,
+           "t": 5.0,
+           "c": 13,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Evan Nefdt",
+           "e": "RSA - Strandfontein Surf Life Saving Club",
+           "p": 6,
+           "t": 6.0,
+           "c": 3,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Brais Pensado Albertí",
+           "e": "ESP - Sysca",
+           "p": 7,
+           "t": 7.0,
+           "c": 12,
+           "esp": true,
+           "eq": false
+          },
+          {
+           "n": "Jörn Tophinke",
+           "e": "GER - Harsewinkel",
+           "p": 8,
+           "t": 8.0,
+           "c": 9,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Jakobus Reynolds",
+           "e": "RSA - Summerstrand  Surf Lifesaving Club",
+           "p": 9,
+           "t": 9.0,
+           "c": 14,
+           "esp": false,
+           "eq": false
+          },
+          {
            "n": "Jack Mcmahon",
            "e": "GER - Gelsenkirchen-Buer",
-           "p": null,
-           "t": 0.0,
+           "p": 10,
+           "t": 10.0,
            "c": 0,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Aaron Ivey",
+           "e": "GBR - Hayle Surf Life Saving Club",
+           "p": 11,
+           "t": 11.0,
+           "c": 7,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Zac Matthew Sampson",
+           "e": "RSA - Clifton  Surf Lifesaving Club",
+           "p": 12,
+           "t": 12.0,
+           "c": 8,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Rocco Colonnello",
+           "e": "RSA - Strandfontein Surf Life Saving Club",
+           "p": 13,
+           "t": 13.0,
+           "c": 18,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Harry Chadwick",
+           "e": "SWE - Jönköpings Simsällskap",
+           "p": 14,
+           "t": 14.0,
+           "c": 16,
            "esp": false,
            "eq": false
           },
@@ -43885,33 +45993,6 @@
            "p": null,
            "t": 0.0,
            "c": 1,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Daniel van Nieuwholtz",
-           "e": "RSA - Strandfontein Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 2,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Evan Nefdt",
-           "e": "RSA - Strandfontein Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 3,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Bengt Zachert",
-           "e": "GER - Harsewinkel",
-           "p": null,
-           "t": 0.0,
-           "c": 4,
            "esp": false,
            "eq": false
           },
@@ -43934,78 +46015,6 @@
            "eq": false
           },
           {
-           "n": "Aaron Ivey",
-           "e": "GBR - Hayle Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 7,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Zac Matthew Sampson",
-           "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 8,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Jörn Tophinke",
-           "e": "GER - Harsewinkel",
-           "p": null,
-           "t": 0.0,
-           "c": 9,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Leon Dupper",
-           "e": "RSA - Summerstrand  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 10,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Brais Pensado Albertí",
-           "e": "ESP - Sysca",
-           "p": null,
-           "t": 0.0,
-           "c": 12,
-           "esp": true,
-           "eq": false
-          },
-          {
-           "n": "Grée Eliott",
-           "e": "FRA - Biarritz Sauvetage Cotier",
-           "p": null,
-           "t": 0.0,
-           "c": 13,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Jakobus Reynolds",
-           "e": "RSA - Summerstrand  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 14,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Harry Chadwick",
-           "e": "SWE - Jönköpings Simsällskap",
-           "p": null,
-           "t": 0.0,
-           "c": 16,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Daniel Moynihan",
            "e": "RSA - Durban Surf Life Saving Club",
            "p": null,
@@ -44013,23 +46022,14 @@
            "c": 17,
            "esp": false,
            "eq": false
-          },
-          {
-           "n": "Rocco Colonnello",
-           "e": "RSA - Strandfontein Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 18,
-           "esp": false,
-           "eq": false
           }
          ]
         },
         {
-         "ronda": "Quarterfinal",
+         "ronda": "Round 1",
          "orden_ronda": 0,
          "serie": 2,
-         "hora": null,
+         "hora": "2026-12-09T08:21:41Z",
          "fin": null,
          "formato": "placing",
          "calles": false,
@@ -44226,7 +46226,126 @@
          ]
         },
         {
-         "ronda": "Semifinal",
+         "ronda": "Semi Finals",
+         "orden_ronda": 1,
+         "serie": 0,
+         "hora": null,
+         "fin": null,
+         "formato": "placing",
+         "calles": false,
+         "equipos": null,
+         "participantes": 10,
+         "ganador": null,
+         "espanoles": [
+          {
+           "nombre": "Brais Pensado Albertí",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Sysca",
+           "calle": 13,
+           "dorsal": null,
+           "puesto": null,
+           "total": 0.0,
+           "parciales": {
+            "2342396": []
+           }
+          }
+         ],
+         "todos": [
+          {
+           "n": "Leon Dupper",
+           "e": "RSA - Summerstrand  Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 0,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Bengt Zachert",
+           "e": "GER - Harsewinkel",
+           "p": null,
+           "t": 0.0,
+           "c": 1,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Benjamin Horner",
+           "e": "RSA - Pirates Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 2,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Jack Mcmahon",
+           "e": "GER - Gelsenkirchen-Buer",
+           "p": null,
+           "t": 0.0,
+           "c": 5,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Jörn Tophinke",
+           "e": "GER - Harsewinkel",
+           "p": null,
+           "t": 0.0,
+           "c": 7,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Jakobus Reynolds",
+           "e": "RSA - Summerstrand  Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 8,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Christopher Callebaut",
+           "e": "AUS - Mermaid Beach AEME Surf Life Saving Club Inc",
+           "p": null,
+           "t": 0.0,
+           "c": 9,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Jarryd Cole",
+           "e": "RSA - Fish Hoek Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 10,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Brais Pensado Albertí",
+           "e": "ESP - Sysca",
+           "p": null,
+           "t": 0.0,
+           "c": 13,
+           "esp": true,
+           "eq": false
+          },
+          {
+           "n": "Ben Brinkmann",
+           "e": "GER - Harsewinkel",
+           "p": null,
+           "t": 0.0,
+           "c": 15,
+           "esp": false,
+           "eq": false
+          }
+         ]
+        },
+        {
+         "ronda": "Semi Finals",
          "orden_ronda": 1,
          "serie": 1,
          "hora": null,
@@ -44234,7 +46353,7 @@
          "formato": "placing",
          "calles": false,
          "equipos": null,
-         "participantes": 7,
+         "participantes": 10,
          "ganador": null,
          "espanoles": [
           {
@@ -44253,6 +46372,15 @@
          ],
          "todos": [
           {
+           "n": "Evan Nefdt",
+           "e": "RSA - Strandfontein Surf Life Saving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 0,
+           "esp": false,
+           "eq": false
+          },
+          {
            "n": "Ethan O'Mara",
            "e": "AUS - Currumbin Beach Vikings SLSC",
            "p": null,
@@ -44268,6 +46396,15 @@
            "t": 0.0,
            "c": 2,
            "esp": true,
+           "eq": false
+          },
+          {
+           "n": "Grée Eliott",
+           "e": "FRA - Biarritz Sauvetage Cotier",
+           "p": null,
+           "t": 0.0,
+           "c": 6,
+           "esp": false,
            "eq": false
           },
           {
@@ -44312,6 +46449,15 @@
            "p": null,
            "t": 0.0,
            "c": 12,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Daniel van Nieuwholtz",
+           "e": "RSA - Strandfontein Surf Life Saving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 14,
            "esp": false,
            "eq": false
           }
@@ -45641,1992 +47787,6 @@
        ]
       }
      ],
-     "paises": []
-    },
-    {
-     "id": "591071",
-     "nombre": "Youth Interclub Pool",
-     "fecha": "2026-12-07T06:00:00Z",
-     "estado": "published",
-     "url": "https://liveheats.com/events/591071",
-     "pruebas": [
-      {
-       "prueba": "Youth - Men 200m Obstacle Swim",
-       "id": "867460",
-       "estado": "drawn",
-       "series": [
-        {
-         "ronda": "Quarterfinal",
-         "orden_ronda": 0,
-         "serie": 6,
-         "hora": null,
-         "fin": null,
-         "formato": "timing",
-         "calles": true,
-         "equipos": null,
-         "participantes": 8,
-         "ganador": null,
-         "espanoles": [
-          {
-           "nombre": "HANNIBAL GARCIA PLAZA",
-           "relevo": false,
-           "miembros": [],
-           "equipo": "ESP - Alcarreno De Salvamento",
-           "calle": 6,
-           "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
-           "parciales": {
-            "2262240": []
-           }
-          }
-         ],
-         "todos": [
-          {
-           "n": "Mika Kuhlmann",
-           "e": "GER - Nieder-Olm/Woerrstadt",
-           "p": null,
-           "t": 0.0,
-           "c": 1,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Valentino Mydla",
-           "e": "GER - Luckenwalde",
-           "p": null,
-           "t": 0.0,
-           "c": 2,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Lars Menzke",
-           "e": "GER - Bietigheim-Bissingen",
-           "p": null,
-           "t": 0.0,
-           "c": 3,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "MATTIA MONTAGNANI",
-           "e": "ITA - Maranello Nuoto",
-           "p": null,
-           "t": 0.0,
-           "c": 4,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Johann Stuka",
-           "e": "GER - Bietigheim-Bissingen",
-           "p": null,
-           "t": 0.0,
-           "c": 5,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "HANNIBAL GARCIA PLAZA",
-           "e": "ESP - Alcarreno De Salvamento",
-           "p": null,
-           "t": 0.0,
-           "c": 6,
-           "esp": true,
-           "eq": false
-          },
-          {
-           "n": "Ole Henkel",
-           "e": "GER - DLRG Ortsgruppe Oberwartha",
-           "p": null,
-           "t": 0.0,
-           "c": 7,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Julian Haupert",
-           "e": "GER - Bietigheim-Bissingen",
-           "p": null,
-           "t": 0.0,
-           "c": 8,
-           "esp": false,
-           "eq": false
-          }
-         ]
-        },
-        {
-         "ronda": "Quarterfinal",
-         "orden_ronda": 0,
-         "serie": 8,
-         "hora": null,
-         "fin": null,
-         "formato": "timing",
-         "calles": true,
-         "equipos": null,
-         "participantes": 8,
-         "ganador": null,
-         "espanoles": [
-          {
-           "nombre": "PABLO TORRES MARTIN",
-           "relevo": false,
-           "miembros": [],
-           "equipo": "ESP - Alcarreno De Salvamento",
-           "calle": 5,
-           "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
-           "parciales": {
-            "2262238": []
-           }
-          }
-         ],
-         "todos": [
-          {
-           "n": "Anton Kirsch",
-           "e": "GER - Rheda-Wiedenbrueck",
-           "p": null,
-           "t": 0.0,
-           "c": 1,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Cooper Hudson",
-           "e": "AUS - Currumbin Beach Vikings SLSC",
-           "p": null,
-           "t": 0.0,
-           "c": 2,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Jackson Brennan",
-           "e": "AUS - Currumbin Beach Vikings SLSC",
-           "p": null,
-           "t": 0.0,
-           "c": 3,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Leo Ilias Baumann",
-           "e": "GER - Luckenwalde",
-           "p": null,
-           "t": 0.0,
-           "c": 4,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "PABLO TORRES MARTIN",
-           "e": "ESP - Alcarreno De Salvamento",
-           "p": null,
-           "t": 0.0,
-           "c": 5,
-           "esp": true,
-           "eq": false
-          },
-          {
-           "n": "Christopher Callebaut",
-           "e": "AUS - Mermaid Beach AEME Surf Life Saving Club Inc",
-           "p": null,
-           "t": 0.0,
-           "c": 6,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Samuel Nitschke",
-           "e": "GER - Nieder-Olm/Woerrstadt",
-           "p": null,
-           "t": 0.0,
-           "c": 7,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Ben Brinkmann",
-           "e": "GER - Harsewinkel",
-           "p": null,
-           "t": 0.0,
-           "c": 8,
-           "esp": false,
-           "eq": false
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "prueba": "Youth - Men 50m Manikin Carry",
-       "id": "867462",
-       "estado": "drawn",
-       "series": [
-        {
-         "ronda": "Quarterfinal",
-         "orden_ronda": 0,
-         "serie": 6,
-         "hora": null,
-         "fin": null,
-         "formato": "timing",
-         "calles": true,
-         "equipos": null,
-         "participantes": 8,
-         "ganador": null,
-         "espanoles": [
-          {
-           "nombre": "HANNIBAL GARCIA PLAZA",
-           "relevo": false,
-           "miembros": [],
-           "equipo": "ESP - Alcarreno De Salvamento",
-           "calle": 1,
-           "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
-           "parciales": {
-            "2262240": []
-           }
-          }
-         ],
-         "todos": [
-          {
-           "n": "HANNIBAL GARCIA PLAZA",
-           "e": "ESP - Alcarreno De Salvamento",
-           "p": null,
-           "t": 0.0,
-           "c": 1,
-           "esp": true,
-           "eq": false
-          },
-          {
-           "n": "Puneet Nagendrakumar",
-           "e": "RSA - Big Bay Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 2,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Callum Merrills",
-           "e": "GBR - Retford & District Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 3,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Lennard Klaas",
-           "e": "GER - Langenberg",
-           "p": null,
-           "t": 0.0,
-           "c": 4,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Leon Dupper",
-           "e": "RSA - Summerstrand  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 5,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Jakobus Reynolds",
-           "e": "RSA - Summerstrand  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 6,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Leo Hölscher",
-           "e": "GER - Rheda-Wiedenbrueck",
-           "p": null,
-           "t": 0.0,
-           "c": 7,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Rourke Louw",
-           "e": "RSA - Big Bay Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 8,
-           "esp": false,
-           "eq": false
-          }
-         ]
-        },
-        {
-         "ronda": "Quarterfinal",
-         "orden_ronda": 0,
-         "serie": 10,
-         "hora": null,
-         "fin": null,
-         "formato": "timing",
-         "calles": true,
-         "equipos": null,
-         "participantes": 8,
-         "ganador": null,
-         "espanoles": [
-          {
-           "nombre": "ALEJANDRO DOÑORO GONZALEZ",
-           "relevo": false,
-           "miembros": [],
-           "equipo": "ESP - Alcarreno De Salvamento",
-           "calle": 1,
-           "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
-           "parciales": {
-            "2262241": []
-           }
-          },
-          {
-           "nombre": "PABLO TORRES MARTIN",
-           "relevo": false,
-           "miembros": [],
-           "equipo": "ESP - Alcarreno De Salvamento",
-           "calle": 3,
-           "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
-           "parciales": {
-            "2262238": []
-           }
-          }
-         ],
-         "todos": [
-          {
-           "n": "ALEJANDRO DOÑORO GONZALEZ",
-           "e": "ESP - Alcarreno De Salvamento",
-           "p": null,
-           "t": 0.0,
-           "c": 1,
-           "esp": true,
-           "eq": false
-          },
-          {
-           "n": "Johann Stuka",
-           "e": "GER - Bietigheim-Bissingen",
-           "p": null,
-           "t": 0.0,
-           "c": 2,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "PABLO TORRES MARTIN",
-           "e": "ESP - Alcarreno De Salvamento",
-           "p": null,
-           "t": 0.0,
-           "c": 3,
-           "esp": true,
-           "eq": false
-          },
-          {
-           "n": "Cooper Hudson",
-           "e": "AUS - Currumbin Beach Vikings SLSC",
-           "p": null,
-           "t": 0.0,
-           "c": 4,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Devin Gordon Michael",
-           "e": "GER - Luckenwalde",
-           "p": null,
-           "t": 0.0,
-           "c": 5,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Nicholas Pretorius",
-           "e": "RSA - Kings Beach  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 6,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Jan-Lukas van der Westhuizen",
-           "e": "RSA - Big Bay Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 7,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Max Young",
-           "e": "GBR - Hayle Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 8,
-           "esp": false,
-           "eq": false
-          }
-         ]
-        },
-        {
-         "ronda": "Quarterfinal",
-         "orden_ronda": 0,
-         "serie": 12,
-         "hora": null,
-         "fin": null,
-         "formato": "timing",
-         "calles": true,
-         "equipos": null,
-         "participantes": 8,
-         "ganador": null,
-         "espanoles": [
-          {
-           "nombre": "ALEJANDRO POLO DEL PINO",
-           "relevo": false,
-           "miembros": [],
-           "equipo": "ESP - Alcarreno De Salvamento",
-           "calle": 6,
-           "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
-           "parciales": {
-            "2262239": []
-           }
-          }
-         ],
-         "todos": [
-          {
-           "n": "Hannes Niestroj",
-           "e": "GER - Halle-Saalkreis",
-           "p": null,
-           "t": 0.0,
-           "c": 1,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Florian Doll",
-           "e": "GER - Kusel",
-           "p": null,
-           "t": 0.0,
-           "c": 2,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Finian Fuhr",
-           "e": "GER - Guetersloh",
-           "p": null,
-           "t": 0.0,
-           "c": 3,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Leo Ilias Baumann",
-           "e": "GER - Luckenwalde",
-           "p": null,
-           "t": 0.0,
-           "c": 4,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Moritz Kreutzheide",
-           "e": "GER - Guetersloh",
-           "p": null,
-           "t": 0.0,
-           "c": 5,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "ALEJANDRO POLO DEL PINO",
-           "e": "ESP - Alcarreno De Salvamento",
-           "p": null,
-           "t": 0.0,
-           "c": 6,
-           "esp": true,
-           "eq": false
-          },
-          {
-           "n": "Craig McClymont",
-           "e": "GER - Harsewinkel",
-           "p": null,
-           "t": 0.0,
-           "c": 7,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Lucca Basson",
-           "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 8,
-           "esp": false,
-           "eq": false
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "prueba": "Youth - Men 100m Manikin Carry with Fins",
-       "id": "867466",
-       "estado": "drawn",
-       "series": [
-        {
-         "ronda": "Quarterfinal",
-         "orden_ronda": 0,
-         "serie": 6,
-         "hora": null,
-         "fin": null,
-         "formato": "timing",
-         "calles": true,
-         "equipos": null,
-         "participantes": 8,
-         "ganador": null,
-         "espanoles": [
-          {
-           "nombre": "HANNIBAL GARCIA PLAZA",
-           "relevo": false,
-           "miembros": [],
-           "equipo": "ESP - Alcarreno De Salvamento",
-           "calle": 2,
-           "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
-           "parciales": {
-            "2262240": []
-           }
-          }
-         ],
-         "todos": [
-          {
-           "n": "Leon Dupper",
-           "e": "RSA - Summerstrand  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 1,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "HANNIBAL GARCIA PLAZA",
-           "e": "ESP - Alcarreno De Salvamento",
-           "p": null,
-           "t": 0.0,
-           "c": 2,
-           "esp": true,
-           "eq": false
-          },
-          {
-           "n": "Christian van Heerden",
-           "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 3,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Pieter Viviers",
-           "e": "RSA - Mandeville Dolphins",
-           "p": null,
-           "t": 0.0,
-           "c": 4,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Lucca Basson",
-           "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 5,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Rourke Louw",
-           "e": "RSA - Big Bay Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 6,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Callan MacIntyre",
-           "e": "RSA - Mandeville Dolphins",
-           "p": null,
-           "t": 0.0,
-           "c": 7,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Kellen Jones",
-           "e": "RSA - Summerstrand  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 8,
-           "esp": false,
-           "eq": false
-          }
-         ]
-        },
-        {
-         "ronda": "Quarterfinal",
-         "orden_ronda": 0,
-         "serie": 8,
-         "hora": null,
-         "fin": null,
-         "formato": "timing",
-         "calles": true,
-         "equipos": null,
-         "participantes": 8,
-         "ganador": null,
-         "espanoles": [
-          {
-           "nombre": "ALEJANDRO POLO DEL PINO",
-           "relevo": false,
-           "miembros": [],
-           "equipo": "ESP - Alcarreno De Salvamento",
-           "calle": 3,
-           "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
-           "parciales": {
-            "2262239": []
-           }
-          },
-          {
-           "nombre": "ALEJANDRO DOÑORO GONZALEZ",
-           "relevo": false,
-           "miembros": [],
-           "equipo": "ESP - Alcarreno De Salvamento",
-           "calle": 4,
-           "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
-           "parciales": {
-            "2262241": []
-           }
-          }
-         ],
-         "todos": [
-          {
-           "n": "Ole Koenigs",
-           "e": "GER - Langenberg",
-           "p": null,
-           "t": 0.0,
-           "c": 1,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "MATTIA MONTAGNANI",
-           "e": "ITA - Maranello Nuoto",
-           "p": null,
-           "t": 0.0,
-           "c": 2,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "ALEJANDRO POLO DEL PINO",
-           "e": "ESP - Alcarreno De Salvamento",
-           "p": null,
-           "t": 0.0,
-           "c": 3,
-           "esp": true,
-           "eq": false
-          },
-          {
-           "n": "ALEJANDRO DOÑORO GONZALEZ",
-           "e": "ESP - Alcarreno De Salvamento",
-           "p": null,
-           "t": 0.0,
-           "c": 4,
-           "esp": true,
-           "eq": false
-          },
-          {
-           "n": "Moritz Kreutzheide",
-           "e": "GER - Guetersloh",
-           "p": null,
-           "t": 0.0,
-           "c": 5,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Jack Rust",
-           "e": "AUS - Currumbin Beach Vikings SLSC",
-           "p": null,
-           "t": 0.0,
-           "c": 6,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Paul Werneke",
-           "e": "GER - Guetersloh",
-           "p": null,
-           "t": 0.0,
-           "c": 7,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Christopher Callebaut",
-           "e": "AUS - Mermaid Beach AEME Surf Life Saving Club Inc",
-           "p": null,
-           "t": 0.0,
-           "c": 8,
-           "esp": false,
-           "eq": false
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "prueba": "Youth - Men 100m Manikin Tow with Fins",
-       "id": "867468",
-       "estado": "drawn",
-       "series": [
-        {
-         "ronda": "Quarterfinal",
-         "orden_ronda": 0,
-         "serie": 8,
-         "hora": null,
-         "fin": null,
-         "formato": "timing",
-         "calles": true,
-         "equipos": null,
-         "participantes": 8,
-         "ganador": null,
-         "espanoles": [
-          {
-           "nombre": "HANNIBAL GARCIA PLAZA",
-           "relevo": false,
-           "miembros": [],
-           "equipo": "ESP - Alcarreno De Salvamento",
-           "calle": 2,
-           "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
-           "parciales": {
-            "2262240": []
-           }
-          }
-         ],
-         "todos": [
-          {
-           "n": "Eric Germeshausen",
-           "e": "GER - Oder-Spree",
-           "p": null,
-           "t": 0.0,
-           "c": 1,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "HANNIBAL GARCIA PLAZA",
-           "e": "ESP - Alcarreno De Salvamento",
-           "p": null,
-           "t": 0.0,
-           "c": 2,
-           "esp": true,
-           "eq": false
-          },
-          {
-           "n": "Kellen Jones",
-           "e": "RSA - Summerstrand  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 3,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Piet Franke",
-           "e": "GER - Luckenwalde",
-           "p": null,
-           "t": 0.0,
-           "c": 4,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Johannes Titze",
-           "e": "GER - Nieder-Olm/Woerrstadt",
-           "p": null,
-           "t": 0.0,
-           "c": 5,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Lucca Basson",
-           "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 6,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Caleb Jansen",
-           "e": "RSA - Big Bay Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 7,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Christian van Heerden",
-           "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 8,
-           "esp": false,
-           "eq": false
-          }
-         ]
-        },
-        {
-         "ronda": "Quarterfinal",
-         "orden_ronda": 0,
-         "serie": 11,
-         "hora": null,
-         "fin": null,
-         "formato": "timing",
-         "calles": true,
-         "equipos": null,
-         "participantes": 8,
-         "ganador": null,
-         "espanoles": [
-          {
-           "nombre": "ALEJANDRO DOÑORO GONZALEZ",
-           "relevo": false,
-           "miembros": [],
-           "equipo": "ESP - Alcarreno De Salvamento",
-           "calle": 4,
-           "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
-           "parciales": {
-            "2262241": []
-           }
-          },
-          {
-           "nombre": "ALEJANDRO POLO DEL PINO",
-           "relevo": false,
-           "miembros": [],
-           "equipo": "ESP - Alcarreno De Salvamento",
-           "calle": 6,
-           "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
-           "parciales": {
-            "2262239": []
-           }
-          }
-         ],
-         "todos": [
-          {
-           "n": "Jack Allott",
-           "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 1,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Valentino Mydla",
-           "e": "GER - Luckenwalde",
-           "p": null,
-           "t": 0.0,
-           "c": 2,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Devin Gordon Michael",
-           "e": "GER - Luckenwalde",
-           "p": null,
-           "t": 0.0,
-           "c": 3,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "ALEJANDRO DOÑORO GONZALEZ",
-           "e": "ESP - Alcarreno De Salvamento",
-           "p": null,
-           "t": 0.0,
-           "c": 4,
-           "esp": true,
-           "eq": false
-          },
-          {
-           "n": "Jackson Brennan",
-           "e": "AUS - Currumbin Beach Vikings SLSC",
-           "p": null,
-           "t": 0.0,
-           "c": 5,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "ALEJANDRO POLO DEL PINO",
-           "e": "ESP - Alcarreno De Salvamento",
-           "p": null,
-           "t": 0.0,
-           "c": 6,
-           "esp": true,
-           "eq": false
-          },
-          {
-           "n": "Ole Koenigs",
-           "e": "GER - Langenberg",
-           "p": null,
-           "t": 0.0,
-           "c": 7,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Christopher Callebaut",
-           "e": "AUS - Mermaid Beach AEME Surf Life Saving Club Inc",
-           "p": null,
-           "t": 0.0,
-           "c": 8,
-           "esp": false,
-           "eq": false
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "prueba": "Youth - Men 200m Super Lifesaver",
-       "id": "867470",
-       "estado": "drawn",
-       "series": [
-        {
-         "ronda": "Quarterfinal",
-         "orden_ronda": 0,
-         "serie": 7,
-         "hora": null,
-         "fin": null,
-         "formato": "timing",
-         "calles": true,
-         "equipos": null,
-         "participantes": 8,
-         "ganador": null,
-         "espanoles": [
-          {
-           "nombre": "HANNIBAL GARCIA PLAZA",
-           "relevo": false,
-           "miembros": [],
-           "equipo": "ESP - Alcarreno De Salvamento",
-           "calle": 7,
-           "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
-           "parciales": {
-            "2262240": []
-           }
-          }
-         ],
-         "todos": [
-          {
-           "n": "Caleb Jansen",
-           "e": "RSA - Big Bay Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 1,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Jan-Lukas van der Westhuizen",
-           "e": "RSA - Big Bay Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 2,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Johannes Titze",
-           "e": "GER - Nieder-Olm/Woerrstadt",
-           "p": null,
-           "t": 0.0,
-           "c": 3,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Valentino Mydla",
-           "e": "GER - Luckenwalde",
-           "p": null,
-           "t": 0.0,
-           "c": 4,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Migael Reuven Van Der Merwe",
-           "e": "RSA - Harties Reflections Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 5,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Christian van Heerden",
-           "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 6,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "HANNIBAL GARCIA PLAZA",
-           "e": "ESP - Alcarreno De Salvamento",
-           "p": null,
-           "t": 0.0,
-           "c": 7,
-           "esp": true,
-           "eq": false
-          },
-          {
-           "n": "Lars Menzke",
-           "e": "GER - Bietigheim-Bissingen",
-           "p": null,
-           "t": 0.0,
-           "c": 8,
-           "esp": false,
-           "eq": false
-          }
-         ]
-        },
-        {
-         "ronda": "Quarterfinal",
-         "orden_ronda": 0,
-         "serie": 8,
-         "hora": null,
-         "fin": null,
-         "formato": "timing",
-         "calles": true,
-         "equipos": null,
-         "participantes": 8,
-         "ganador": null,
-         "espanoles": [
-          {
-           "nombre": "ALEJANDRO POLO DEL PINO",
-           "relevo": false,
-           "miembros": [],
-           "equipo": "ESP - Alcarreno De Salvamento",
-           "calle": 5,
-           "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
-           "parciales": {
-            "2262239": []
-           }
-          }
-         ],
-         "todos": [
-          {
-           "n": "Lucca Basson",
-           "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 1,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Narvik Deylitz",
-           "e": "GER - Nieder-Olm/Woerrstadt",
-           "p": null,
-           "t": 0.0,
-           "c": 2,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "MATTIA MONTAGNANI",
-           "e": "ITA - Maranello Nuoto",
-           "p": null,
-           "t": 0.0,
-           "c": 3,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Jackson Brennan",
-           "e": "AUS - Currumbin Beach Vikings SLSC",
-           "p": null,
-           "t": 0.0,
-           "c": 4,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "ALEJANDRO POLO DEL PINO",
-           "e": "ESP - Alcarreno De Salvamento",
-           "p": null,
-           "t": 0.0,
-           "c": 5,
-           "esp": true,
-           "eq": false
-          },
-          {
-           "n": "Christopher Callebaut",
-           "e": "AUS - Mermaid Beach AEME Surf Life Saving Club Inc",
-           "p": null,
-           "t": 0.0,
-           "c": 6,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Ole Koenigs",
-           "e": "GER - Langenberg",
-           "p": null,
-           "t": 0.0,
-           "c": 7,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Max Young",
-           "e": "GBR - Hayle Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 8,
-           "esp": false,
-           "eq": false
-          }
-         ]
-        },
-        {
-         "ronda": "Quarterfinal",
-         "orden_ronda": 0,
-         "serie": 9,
-         "hora": null,
-         "fin": null,
-         "formato": "timing",
-         "calles": true,
-         "equipos": null,
-         "participantes": 8,
-         "ganador": null,
-         "espanoles": [
-          {
-           "nombre": "PABLO TORRES MARTIN",
-           "relevo": false,
-           "miembros": [],
-           "equipo": "ESP - Alcarreno De Salvamento",
-           "calle": 4,
-           "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
-           "parciales": {
-            "2262238": []
-           }
-          }
-         ],
-         "todos": [
-          {
-           "n": "Ole Brinkmann",
-           "e": "GER - Guetersloh",
-           "p": null,
-           "t": 0.0,
-           "c": 1,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Florian Anstipp",
-           "e": "GER - Langenberg",
-           "p": null,
-           "t": 0.0,
-           "c": 2,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Jack Allott",
-           "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 3,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "PABLO TORRES MARTIN",
-           "e": "ESP - Alcarreno De Salvamento",
-           "p": null,
-           "t": 0.0,
-           "c": 4,
-           "esp": true,
-           "eq": false
-          },
-          {
-           "n": "Cooper Hudson",
-           "e": "AUS - Currumbin Beach Vikings SLSC",
-           "p": null,
-           "t": 0.0,
-           "c": 5,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Bengt Zachert",
-           "e": "GER - Harsewinkel",
-           "p": null,
-           "t": 0.0,
-           "c": 6,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Hannes Niestroj",
-           "e": "GER - Halle-Saalkreis",
-           "p": null,
-           "t": 0.0,
-           "c": 7,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Samuel Nitschke",
-           "e": "GER - Nieder-Olm/Woerrstadt",
-           "p": null,
-           "t": 0.0,
-           "c": 8,
-           "esp": false,
-           "eq": false
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "prueba": "Youth - Men Line Throw",
-       "id": "903429",
-       "estado": "drawn",
-       "series": [
-        {
-         "ronda": "Quarterfinal",
-         "orden_ronda": 0,
-         "serie": 1,
-         "hora": null,
-         "fin": null,
-         "formato": "timing",
-         "calles": true,
-         "equipos": true,
-         "participantes": 8,
-         "ganador": null,
-         "espanoles": [
-          {
-           "nombre": "ESP - Alcarreno De Salvamento Team A - Youth - Men Line Throw",
-           "relevo": true,
-           "miembros": [
-            "ALEJANDRO POLO DEL PINO",
-            "PABLO TORRES MARTIN"
-           ],
-           "equipo": "ESP - Alcarreno De Salvamento",
-           "calle": 6,
-           "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
-           "parciales": {
-            "2263389": []
-           }
-          }
-         ],
-         "todos": [
-          {
-           "n": "GER - Oder-Spree Team A - Youth - Men Line Throw",
-           "e": "GER - Oder-Spree",
-           "p": null,
-           "t": 0.0,
-           "c": 1,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "GER - Bad Sobernheim Team A - Youth - Men Line Throw",
-           "e": "GER - Bad Sobernheim",
-           "p": null,
-           "t": 0.0,
-           "c": 2,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "GER - Halle-Saalkreis Team A - Youth - Men Line Throw",
-           "e": "GER - Halle-Saalkreis",
-           "p": null,
-           "t": 0.0,
-           "c": 3,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "GER - Gelsenkirchen-Buer Team A - Youth - Men Line Throw",
-           "e": "GER - Gelsenkirchen-Buer",
-           "p": null,
-           "t": 0.0,
-           "c": 4,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "FRA - Biarritz Sauvetage Cotier Team A - Youth - Men Line Throw",
-           "e": "FRA - Biarritz Sauvetage Cotier",
-           "p": null,
-           "t": 0.0,
-           "c": 5,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "ESP - Alcarreno De Salvamento Team A - Youth - Men Line Throw",
-           "e": "ESP - Alcarreno De Salvamento",
-           "p": null,
-           "t": 0.0,
-           "c": 6,
-           "esp": true,
-           "eq": true
-          },
-          {
-           "n": "GBR - Hayle Surf Life Saving Club Team A - Youth - Men Line Throw",
-           "e": "GBR - Hayle Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 7,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "RSA - Summerstrand  Surf Lifesaving Club Team A - Youth - Men Line Throw",
-           "e": "RSA - Summerstrand  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 8,
-           "esp": false,
-           "eq": true
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "prueba": "Youth - SERC",
-       "id": "903431",
-       "estado": "drawn",
-       "series": [
-        {
-         "ronda": "Final",
-         "orden_ronda": 0,
-         "serie": 0,
-         "hora": "2026-12-08T06:23:57Z",
-         "fin": "2026-12-08T06:23:58Z",
-         "formato": null,
-         "calles": false,
-         "equipos": true,
-         "participantes": 24,
-         "ganador": {
-          "nombre": "GBR - Retford & District Lifesaving Club Team A - Youth - SERC",
-          "equipo": "GBR - Retford & District Lifesaving Club",
-          "total": 304.2
-         },
-         "espanoles": [
-          {
-           "nombre": "ESP - Alcarreno De Salvamento Team A - Youth - SERC",
-           "relevo": true,
-           "miembros": [],
-           "equipo": "ESP - Alcarreno De Salvamento",
-           "calle": 13,
-           "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
-           "parciales": {
-            "2263390": [
-             {
-              "scores": null,
-              "total": null,
-              "modified_total": null,
-              "modifier": {
-               "id": 756138,
-               "type": "Modifiers::DNS",
-               "notes": null
-              }
-             }
-            ]
-           }
-          }
-         ],
-         "todos": [
-          {
-           "n": "GBR - Retford & District Lifesaving Club Team A - Youth - SERC",
-           "e": "GBR - Retford & District Lifesaving Club",
-           "p": 1,
-           "t": 304.2,
-           "c": 3,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "RSA - Clifton  Surf Lifesaving Club Team A - Youth - SERC",
-           "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": 2,
-           "t": 302.2,
-           "c": 6,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "RSA - Mandeville Dolphins Team A - Youth - SERC",
-           "e": "RSA - Mandeville Dolphins",
-           "p": 3,
-           "t": 299.1,
-           "c": 21,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "AUS - Currumbin Beach Vikings SLSC Team A - Youth - SERC",
-           "e": "AUS - Currumbin Beach Vikings SLSC",
-           "p": 4,
-           "t": 283.1,
-           "c": 12,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "GER - Ingolstadt Team A - Youth - SERC",
-           "e": "GER - Ingolstadt",
-           "p": 5,
-           "t": 257.0,
-           "c": 1,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "RSA - Harties Reflections Lifesaving Club Team A - Youth - SERC",
-           "e": "RSA - Harties Reflections Lifesaving Club",
-           "p": 6,
-           "t": 245.8,
-           "c": 16,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "GER - Nieder-Olm/Woerrstadt Team A - Youth - SERC",
-           "e": "GER - Nieder-Olm/Woerrstadt",
-           "p": 7,
-           "t": 244.8,
-           "c": 15,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "GER - Gelsenkirchen-Buer Team A - Youth - SERC",
-           "e": "GER - Gelsenkirchen-Buer",
-           "p": 8,
-           "t": 239.1,
-           "c": 19,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "SWE - Jönköpings Simsällskap Team A - Youth - SERC",
-           "e": "SWE - Jönköpings Simsällskap",
-           "p": 9,
-           "t": 228.2,
-           "c": 23,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "GER - Kusel Team A - Youth - SERC",
-           "e": "GER - Kusel",
-           "p": 10,
-           "t": 226.0,
-           "c": 22,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "GER - DLRG Vallendar Team A - Youth - SERC",
-           "e": "GER - DLRG Vallendar",
-           "p": 11,
-           "t": 223.2,
-           "c": 0,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "GER - Luckenwalde Team A - Youth - SERC",
-           "e": "GER - Luckenwalde",
-           "p": 12,
-           "t": 209.7,
-           "c": 10,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "GER - Halle-Saalkreis Team A - Youth - SERC",
-           "e": "GER - Halle-Saalkreis",
-           "p": 13,
-           "t": 203.1,
-           "c": 11,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "RSA - Summerstrand  Surf Lifesaving Club Team A - Youth - SERC",
-           "e": "RSA - Summerstrand  Surf Lifesaving Club",
-           "p": 14,
-           "t": 195.3,
-           "c": 9,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "GER - Bietigheim-Bissingen Team A - Youth - SERC",
-           "e": "GER - Bietigheim-Bissingen",
-           "p": 15,
-           "t": 185.7,
-           "c": 5,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "GBR - Hayle Surf Life Saving Club Team A - Youth - SERC",
-           "e": "GBR - Hayle Surf Life Saving Club",
-           "p": 16,
-           "t": 185.1,
-           "c": 20,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "RSA - Macassar  Surf Lifesaving Club Team A - Youth - SERC",
-           "e": "RSA - Macassar  Surf Lifesaving Club",
-           "p": 17,
-           "t": 184.6,
-           "c": 8,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "GER - Harsewinkel Team A - Youth - SERC",
-           "e": "GER - Harsewinkel",
-           "p": 18,
-           "t": 183.6,
-           "c": 2,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "GER - Langenberg Team A - Youth - SERC",
-           "e": "GER - Langenberg",
-           "p": 19,
-           "t": 182.5,
-           "c": 14,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "GER - Rheda-Wiedenbrueck Team A - Youth - SERC",
-           "e": "GER - Rheda-Wiedenbrueck",
-           "p": 20,
-           "t": 158.1,
-           "c": 7,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "GER - Beckum-Lippetal Team A - Youth - SERC",
-           "e": "GER - Beckum-Lippetal",
-           "p": null,
-           "t": 0.0,
-           "c": 4,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "ESP - Alcarreno De Salvamento Team A - Youth - SERC",
-           "e": "ESP - Alcarreno De Salvamento",
-           "p": null,
-           "t": 0.0,
-           "c": 13,
-           "esp": true,
-           "eq": true
-          },
-          {
-           "n": "RSA - Kings Beach  Surf Lifesaving Club Team A - Youth - SERC",
-           "e": "RSA - Kings Beach  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 17,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "RSA - Big Bay Surf Lifesaving Club Team A - Youth - SERC",
-           "e": "RSA - Big Bay Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 18,
-           "esp": false,
-           "eq": true
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "prueba": "Youth - Men 4x50m Obstacle Relay",
-       "id": "903434",
-       "estado": "drawn",
-       "series": [
-        {
-         "ronda": "Quarterfinal",
-         "orden_ronda": 0,
-         "serie": 1,
-         "hora": null,
-         "fin": null,
-         "formato": "timing",
-         "calles": true,
-         "equipos": true,
-         "participantes": 7,
-         "ganador": null,
-         "espanoles": [
-          {
-           "nombre": "ESP - Alcarreno De Salvamento Team A - Youth - Men 4x50m Obstacle Relay",
-           "relevo": true,
-           "miembros": [
-            "ALEJANDRO DOÑORO GONZALEZ",
-            "ALEJANDRO POLO DEL PINO",
-            "HANNIBAL GARCIA PLAZA",
-            "PABLO TORRES MARTIN"
-           ],
-           "equipo": "ESP - Alcarreno De Salvamento",
-           "calle": 4,
-           "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
-           "parciales": {
-            "2263391": []
-           }
-          }
-         ],
-         "todos": [
-          {
-           "n": "RSA - Kings Beach  Surf Lifesaving Club Team A - Youth - Men 4x50m Obstacle Relay",
-           "e": "RSA - Kings Beach  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 1,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "RSA - Mandeville Dolphins Team A - Youth - Men 4x50m Obstacle Relay",
-           "e": "RSA - Mandeville Dolphins",
-           "p": null,
-           "t": 0.0,
-           "c": 2,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "RSA - Summerstrand  Surf Lifesaving Club Team A - Youth - Men 4x50m Obstacle Relay",
-           "e": "RSA - Summerstrand  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 3,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "ESP - Alcarreno De Salvamento Team A - Youth - Men 4x50m Obstacle Relay",
-           "e": "ESP - Alcarreno De Salvamento",
-           "p": null,
-           "t": 0.0,
-           "c": 4,
-           "esp": true,
-           "eq": true
-          },
-          {
-           "n": "RSA - Clifton  Surf Lifesaving Club Team A - Youth - Men 4x50m Obstacle Relay",
-           "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 5,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "GER - Bietigheim-Bissingen Team A - Youth - Men 4x50m Obstacle Relay",
-           "e": "GER - Bietigheim-Bissingen",
-           "p": null,
-           "t": 0.0,
-           "c": 6,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "GER - Bad Sobernheim Team A - Youth - Men 4x50m Obstacle Relay",
-           "e": "GER - Bad Sobernheim",
-           "p": null,
-           "t": 0.0,
-           "c": 7,
-           "esp": false,
-           "eq": true
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "prueba": "Youth - Men 4x25m Manikin Relay",
-       "id": "903436",
-       "estado": "drawn",
-       "series": [
-        {
-         "ronda": "Quarterfinal",
-         "orden_ronda": 0,
-         "serie": 2,
-         "hora": null,
-         "fin": null,
-         "formato": "timing",
-         "calles": true,
-         "equipos": true,
-         "participantes": 7,
-         "ganador": null,
-         "espanoles": [
-          {
-           "nombre": "ESP - Alcarreno De Salvamento Team A - Youth - Men 4x25m Manikin Relay",
-           "relevo": true,
-           "miembros": [
-            "PABLO TORRES MARTIN",
-            "HANNIBAL GARCIA PLAZA",
-            "ALEJANDRO DOÑORO GONZALEZ",
-            "ALEJANDRO POLO DEL PINO"
-           ],
-           "equipo": "ESP - Alcarreno De Salvamento",
-           "calle": 4,
-           "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
-           "parciales": {
-            "2263392": []
-           }
-          }
-         ],
-         "todos": [
-          {
-           "n": "RSA - Kings Beach  Surf Lifesaving Club Team A - Youth - Men 4x25m Manikin Relay",
-           "e": "RSA - Kings Beach  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 1,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "RSA - Summerstrand  Surf Lifesaving Club Team A - Youth - Men 4x25m Manikin Relay",
-           "e": "RSA - Summerstrand  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 2,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "GER - Rheda-Wiedenbrueck Team A - Youth - Men 4x25m Manikin Relay",
-           "e": "GER - Rheda-Wiedenbrueck",
-           "p": null,
-           "t": 0.0,
-           "c": 3,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "ESP - Alcarreno De Salvamento Team A - Youth - Men 4x25m Manikin Relay",
-           "e": "ESP - Alcarreno De Salvamento",
-           "p": null,
-           "t": 0.0,
-           "c": 4,
-           "esp": true,
-           "eq": true
-          },
-          {
-           "n": "GER - Langenberg Team A - Youth - Men 4x25m Manikin Relay",
-           "e": "GER - Langenberg",
-           "p": null,
-           "t": 0.0,
-           "c": 5,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "GER - Bietigheim-Bissingen Team A - Youth - Men 4x25m Manikin Relay",
-           "e": "GER - Bietigheim-Bissingen",
-           "p": null,
-           "t": 0.0,
-           "c": 6,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "RSA - Harties Reflections Lifesaving Club Team A - Youth - Men 4x25m Manikin Relay",
-           "e": "RSA - Harties Reflections Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 7,
-           "esp": false,
-           "eq": true
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "prueba": "Youth - Men 4x50m Medley Relay",
-       "id": "903446",
-       "estado": "drawn",
-       "series": [
-        {
-         "ronda": "Quarterfinal",
-         "orden_ronda": 0,
-         "serie": 1,
-         "hora": null,
-         "fin": null,
-         "formato": "timing",
-         "calles": true,
-         "equipos": true,
-         "participantes": 6,
-         "ganador": null,
-         "espanoles": [
-          {
-           "nombre": "ESP - Alcarreno De Salvamento Team A - Youth - Men 4x50m Medley Relay",
-           "relevo": true,
-           "miembros": [
-            "ALEJANDRO DOÑORO GONZALEZ",
-            "ALEJANDRO POLO DEL PINO",
-            "HANNIBAL GARCIA PLAZA",
-            "PABLO TORRES MARTIN"
-           ],
-           "equipo": "ESP - Alcarreno De Salvamento",
-           "calle": 4,
-           "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
-           "parciales": {
-            "2263397": []
-           }
-          }
-         ],
-         "todos": [
-          {
-           "n": "GER - Harsewinkel Team A - Youth - Men 4x50m Medley Relay",
-           "e": "GER - Harsewinkel",
-           "p": null,
-           "t": 0.0,
-           "c": 2,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "GER - Bietigheim-Bissingen Team A - Youth - Men 4x50m Medley Relay",
-           "e": "GER - Bietigheim-Bissingen",
-           "p": null,
-           "t": 0.0,
-           "c": 3,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "ESP - Alcarreno De Salvamento Team A - Youth - Men 4x50m Medley Relay",
-           "e": "ESP - Alcarreno De Salvamento",
-           "p": null,
-           "t": 0.0,
-           "c": 4,
-           "esp": true,
-           "eq": true
-          },
-          {
-           "n": "GER - Guetersloh Team A - Youth - Men 4x50m Medley Relay",
-           "e": "GER - Guetersloh",
-           "p": null,
-           "t": 0.0,
-           "c": 5,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "GBR - Hayle Surf Life Saving Club Team A - Youth - Men 4x50m Medley Relay",
-           "e": "GBR - Hayle Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 6,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "RSA - Macassar  Surf Lifesaving Club Team A - Youth - Men 4x50m Medley Relay",
-           "e": "RSA - Macassar  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 7,
-           "esp": false,
-           "eq": true
-          }
-         ]
-        }
-       ]
-      }
-     ],
-     "paises": []
-    },
-    {
-     "id": "491219",
-     "nombre": "Interclub - Open and Youth 2km Beach Run & 1km Beach Run Relays",
-     "fecha": "2026-12-08T06:00:00Z",
-     "estado": "finished",
-     "url": "https://liveheats.com/events/491219",
-     "pruebas": [],
      "paises": []
     },
     {
@@ -50816,6 +50976,15 @@
        ]
       }
      ],
+     "paises": []
+    },
+    {
+     "id": "491219",
+     "nombre": "Interclub - Open and Youth 2km Beach Run & 1km Beach Run Relays",
+     "fecha": "2026-12-08T06:00:00Z",
+     "estado": "finished",
+     "url": "https://liveheats.com/events/491219",
+     "pruebas": [],
      "paises": []
     },
     {
@@ -74471,5 +74640,5 @@
    ]
   }
  },
- "actualizado": "2026-12-09T08:16:33+00:00"
+ "actualizado": "2026-12-09T08:31:55+00:00"
 }
