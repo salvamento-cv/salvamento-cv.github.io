@@ -50243,7 +50243,237 @@
          "ronda": "Round 1",
          "orden_ronda": 0,
          "serie": 7,
-         "hora": null,
+         "hora": "2026-12-09T09:18:31Z",
+         "fin": "2026-12-09T09:21:23Z",
+         "formato": "placing",
+         "calles": false,
+         "equipos": null,
+         "participantes": 8,
+         "ganador": {
+          "nombre": "Noah Davis",
+          "equipo": "RSA - East London  Surf Lifesaving Club",
+          "total": 1.0
+         },
+         "espanoles": [
+          {
+           "nombre": "Brais Pensado Albertí",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Sysca",
+           "calle": 0,
+           "dorsal": null,
+           "puesto": 4,
+           "total": 4.0,
+           "parciales": {
+            "2342396": [
+             {
+              "scores": {
+               "1957325": 4.0
+              },
+              "total": 4.0,
+              "modified_total": 4.0,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
+           }
+          }
+         ],
+         "todos": [
+          {
+           "n": "Noah Davis",
+           "e": "RSA - East London  Surf Lifesaving Club",
+           "p": 1,
+           "t": 1.0,
+           "c": 5,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Benjamin Venter",
+           "e": "RSA - Llandudno Surf Lifesaving Club",
+           "p": 2,
+           "t": 2.0,
+           "c": 4,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Damian van deb Berg",
+           "e": "UAE - Viking Surf Sports",
+           "p": 3,
+           "t": 3.0,
+           "c": 2,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Brais Pensado Albertí",
+           "e": "ESP - Sysca",
+           "p": 4,
+           "t": 4.0,
+           "c": 0,
+           "esp": true,
+           "eq": false
+          },
+          {
+           "n": "Brynn Isaacs",
+           "e": "RSA - Kings Beach  Surf Lifesaving Club",
+           "p": 5,
+           "t": 5.0,
+           "c": 7,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Lennard Klaas",
+           "e": "GER - Langenberg",
+           "p": 6,
+           "t": 6.0,
+           "c": 6,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Rocco Colonnello",
+           "e": "RSA - Strandfontein Surf Life Saving Club",
+           "p": 7,
+           "t": 7.0,
+           "c": 1,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Valentino Mydla",
+           "e": "GER - Luckenwalde",
+           "p": 8,
+           "t": 8.0,
+           "c": 3,
+           "esp": false,
+           "eq": false
+          }
+         ]
+        },
+        {
+         "ronda": "Round 1",
+         "orden_ronda": 0,
+         "serie": 9,
+         "hora": "2026-12-09T09:21:48Z",
+         "fin": "2026-12-09T09:24:57Z",
+         "formato": "placing",
+         "calles": false,
+         "equipos": null,
+         "participantes": 8,
+         "ganador": {
+          "nombre": "Tyler Lodge",
+          "equipo": "AUS - Currumbin Beach Vikings SLSC",
+          "total": 1.0
+         },
+         "espanoles": [
+          {
+           "nombre": "Lluc Pensado Albertí",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Sysca",
+           "calle": 4,
+           "dorsal": null,
+           "puesto": 8,
+           "total": 8.0,
+           "parciales": {
+            "2318691": [
+             {
+              "scores": {
+               "1957325": 8.0
+              },
+              "total": 8.0,
+              "modified_total": 8.0,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
+           }
+          }
+         ],
+         "todos": [
+          {
+           "n": "Tyler Lodge",
+           "e": "AUS - Currumbin Beach Vikings SLSC",
+           "p": 1,
+           "t": 1.0,
+           "c": 6,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "James Rockey",
+           "e": "UAE - Viking Surf Sports",
+           "p": 2,
+           "t": 2.0,
+           "c": 2,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Quewin Pieterse",
+           "e": "RSA - Fish Hoek Surf Lifesaving Club",
+           "p": 3,
+           "t": 3.0,
+           "c": 1,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Slade Davey",
+           "e": "RSA - Pirates Surf Lifesaving Club",
+           "p": 4,
+           "t": 4.0,
+           "c": 0,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Justus Panten",
+           "e": "GER - DLRG Vallendar",
+           "p": 5,
+           "t": 5.0,
+           "c": 7,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Anton Kirsch",
+           "e": "GER - Rheda-Wiedenbrueck",
+           "p": 6,
+           "t": 6.0,
+           "c": 5,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Heiner Vorderbrüggen",
+           "e": "GER - Langenberg",
+           "p": 7,
+           "t": 7.0,
+           "c": 3,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Lluc Pensado Albertí",
+           "e": "ESP - Sysca",
+           "p": 8,
+           "t": 8.0,
+           "c": 4,
+           "esp": true,
+           "eq": false
+          }
+         ]
+        },
+        {
+         "ronda": "Round 2",
+         "orden_ronda": 1,
+         "serie": 0,
+         "hora": "2026-12-09T09:30:23Z",
          "fin": null,
          "formato": "placing",
          "calles": false,
@@ -50256,7 +50486,7 @@
            "relevo": false,
            "miembros": [],
            "equipo": "ESP - Sysca",
-           "calle": 0,
+           "calle": 5,
            "dorsal": null,
            "puesto": null,
            "total": 0.0,
@@ -50267,118 +50497,17 @@
          ],
          "todos": [
           {
-           "n": "Brais Pensado Albertí",
-           "e": "ESP - Sysca",
-           "p": null,
-           "t": 0.0,
-           "c": 0,
-           "esp": true,
-           "eq": false
-          },
-          {
-           "n": "Rocco Colonnello",
-           "e": "RSA - Strandfontein Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 1,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Damian van deb Berg",
-           "e": "UAE - Viking Surf Sports",
-           "p": null,
-           "t": 0.0,
-           "c": 2,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Valentino Mydla",
-           "e": "GER - Luckenwalde",
-           "p": null,
-           "t": 0.0,
-           "c": 3,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Benjamin Venter",
+           "n": "Jake Farrenkothen",
            "e": "RSA - Llandudno Surf Lifesaving Club",
            "p": null,
            "t": 0.0,
-           "c": 4,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Noah Davis",
-           "e": "RSA - East London  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 5,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Lennard Klaas",
-           "e": "GER - Langenberg",
-           "p": null,
-           "t": 0.0,
-           "c": 6,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Brynn Isaacs",
-           "e": "RSA - Kings Beach  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 7,
-           "esp": false,
-           "eq": false
-          }
-         ]
-        },
-        {
-         "ronda": "Round 1",
-         "orden_ronda": 0,
-         "serie": 9,
-         "hora": null,
-         "fin": null,
-         "formato": "placing",
-         "calles": false,
-         "equipos": null,
-         "participantes": 8,
-         "ganador": null,
-         "espanoles": [
-          {
-           "nombre": "Lluc Pensado Albertí",
-           "relevo": false,
-           "miembros": [],
-           "equipo": "ESP - Sysca",
-           "calle": 4,
-           "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
-           "parciales": {
-            "2318691": []
-           }
-          }
-         ],
-         "todos": [
-          {
-           "n": "Slade Davey",
-           "e": "RSA - Pirates Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
            "c": 0,
            "esp": false,
            "eq": false
           },
           {
-           "n": "Quewin Pieterse",
-           "e": "RSA - Fish Hoek Surf Lifesaving Club",
+           "n": "Philip Krebs",
+           "e": "GER - Kusel",
            "p": null,
            "t": 0.0,
            "c": 1,
@@ -50395,8 +50524,8 @@
            "eq": false
           },
           {
-           "n": "Heiner Vorderbrüggen",
-           "e": "GER - Langenberg",
+           "n": "Harrison Scurrah",
+           "e": "AUS - Mordialloc Surf Life Saving Club",
            "p": null,
            "t": 0.0,
            "c": 3,
@@ -50404,26 +50533,26 @@
            "eq": false
           },
           {
-           "n": "Lluc Pensado Albertí",
-           "e": "ESP - Sysca",
+           "n": "Joshua Chown",
+           "e": "RSA - Fish Hoek Surf Lifesaving Club",
            "p": null,
            "t": 0.0,
            "c": 4,
-           "esp": true,
-           "eq": false
-          },
-          {
-           "n": "Anton Kirsch",
-           "e": "GER - Rheda-Wiedenbrueck",
-           "p": null,
-           "t": 0.0,
-           "c": 5,
            "esp": false,
            "eq": false
           },
           {
-           "n": "Tyler Lodge",
-           "e": "AUS - Currumbin Beach Vikings SLSC",
+           "n": "Brais Pensado Albertí",
+           "e": "ESP - Sysca",
+           "p": null,
+           "t": 0.0,
+           "c": 5,
+           "esp": true,
+           "eq": false
+          },
+          {
+           "n": "Hudson Lloyd",
+           "e": "AUS - North Cottesloe Surf Life Saving Club",
            "p": null,
            "t": 0.0,
            "c": 6,
@@ -50431,8 +50560,8 @@
            "eq": false
           },
           {
-           "n": "Justus Panten",
-           "e": "GER - DLRG Vallendar",
+           "n": "Nadeem Fillies",
+           "e": "RSA - Marlin Surf Lifesaving Club",
            "p": null,
            "t": 0.0,
            "c": 7,
@@ -50450,7 +50579,7 @@
          "formato": "placing",
          "calles": false,
          "equipos": null,
-         "participantes": 3,
+         "participantes": 8,
          "ganador": null,
          "espanoles": [
           {
@@ -50468,6 +50597,24 @@
           }
          ],
          "todos": [
+          {
+           "n": "Zack Briesies",
+           "e": "RSA - Marlin Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 0,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Benjamin Venter",
+           "e": "RSA - Llandudno Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 1,
+           "esp": false,
+           "eq": false
+          },
           {
            "n": "Liam Brownlee",
            "e": "RSA - Macassar  Surf Lifesaving Club",
@@ -50487,11 +50634,38 @@
            "eq": false
           },
           {
+           "n": "ABDULLAH ALMUAWI",
+           "e": "KSA - Saudi Arabia",
+           "p": null,
+           "t": 0.0,
+           "c": 4,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Noah Davis",
+           "e": "RSA - East London  Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 5,
+           "esp": false,
+           "eq": false
+          },
+          {
            "n": "ABDULLAH ALBISHI",
            "e": "KSA - Saudi Arabia",
            "p": null,
            "t": 0.0,
            "c": 6,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Quewin Pieterse",
+           "e": "RSA - Fish Hoek Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 7,
            "esp": false,
            "eq": false
           }
@@ -75239,5 +75413,5 @@
    ]
   }
  },
- "actualizado": "2026-12-09T09:16:40+00:00"
+ "actualizado": "2026-12-09T09:32:11+00:00"
 }
