@@ -46431,7 +46431,7 @@
          "orden_ronda": 1,
          "serie": 1,
          "hora": "2026-12-09T10:33:05Z",
-         "fin": null,
+         "fin": "2026-12-09T10:47:59Z",
          "formato": "placing",
          "calles": false,
          "equipos": null,
@@ -46449,10 +46449,20 @@
            "equipo": "ESP - Sysca",
            "calle": 2,
            "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
+           "puesto": 14,
+           "total": 14.0,
            "parciales": {
-            "2318691": []
+            "2318691": [
+             {
+              "scores": {
+               "1957325": 14.0
+              },
+              "total": 14.0,
+              "modified_total": 14.0,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
            }
           }
          ],
@@ -46512,37 +46522,55 @@
            "eq": false
           },
           {
-           "n": "Evan Nefdt",
-           "e": "RSA - Strandfontein Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 0,
+           "n": "Joseph Brading",
+           "e": "RSA - Fish Hoek Surf Lifesaving Club",
+           "p": 7,
+           "t": 7.0,
+           "c": 9,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Grée Eliott",
+           "e": "FRA - Biarritz Sauvetage Cotier",
+           "p": 8,
+           "t": 8.0,
+           "c": 6,
            "esp": false,
            "eq": false
           },
           {
            "n": "Ethan O'Mara",
            "e": "AUS - Currumbin Beach Vikings SLSC",
-           "p": null,
-           "t": 0.0,
+           "p": 9,
+           "t": 9.0,
            "c": 1,
            "esp": false,
            "eq": false
           },
           {
-           "n": "Lluc Pensado Albertí",
-           "e": "ESP - Sysca",
-           "p": null,
-           "t": 0.0,
-           "c": 2,
-           "esp": true,
+           "n": "Daniel van Nieuwholtz",
+           "e": "RSA - Strandfontein Surf Life Saving Club",
+           "p": 10,
+           "t": 10.0,
+           "c": 14,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Evan Nefdt",
+           "e": "RSA - Strandfontein Surf Life Saving Club",
+           "p": 11,
+           "t": 11.0,
+           "c": 0,
+           "esp": false,
            "eq": false
           },
           {
            "n": "Piran Ivey",
            "e": "GBR - Hayle Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
+           "p": 12,
+           "t": 12.0,
            "c": 3,
            "esp": false,
            "eq": false
@@ -46550,45 +46578,27 @@
           {
            "n": "Archie Jacobs",
            "e": "GBR - Hayle Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
+           "p": 13,
+           "t": 13.0,
            "c": 4,
            "esp": false,
            "eq": false
           },
           {
+           "n": "Lluc Pensado Albertí",
+           "e": "ESP - Sysca",
+           "p": 14,
+           "t": 14.0,
+           "c": 2,
+           "esp": true,
+           "eq": false
+          },
+          {
            "n": "Nicholas Brown",
            "e": "RSA - Llandudno Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
+           "p": 15,
+           "t": 15.0,
            "c": 5,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Grée Eliott",
-           "e": "FRA - Biarritz Sauvetage Cotier",
-           "p": null,
-           "t": 0.0,
-           "c": 6,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Joseph Brading",
-           "e": "RSA - Fish Hoek Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 9,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Daniel van Nieuwholtz",
-           "e": "RSA - Strandfontein Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 14,
            "esp": false,
            "eq": false
           }
@@ -46603,7 +46613,7 @@
          "formato": "placing",
          "calles": false,
          "equipos": null,
-         "participantes": 8,
+         "participantes": 16,
          "ganador": null,
          "espanoles": [
           {
@@ -46621,6 +46631,15 @@
           }
          ],
          "todos": [
+          {
+           "n": "Tyler Lodge",
+           "e": "AUS - Currumbin Beach Vikings SLSC",
+           "p": null,
+           "t": 0.0,
+           "c": 0,
+           "esp": false,
+           "eq": false
+          },
           {
            "n": "Jakobus Reynolds",
            "e": "RSA - Summerstrand  Surf Lifesaving Club",
@@ -46640,11 +46659,38 @@
            "eq": false
           },
           {
+           "n": "Aidan Renford",
+           "e": "AUS - Currumbin Beach Vikings SLSC",
+           "p": null,
+           "t": 0.0,
+           "c": 3,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Dane Sutton",
+           "e": "AUS - Wanda Surf Life Saving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 4,
+           "esp": false,
+           "eq": false
+          },
+          {
            "n": "Noah Maggs",
            "e": "AUS - Mermaid Beach AEME Surf Life Saving Club Inc",
            "p": null,
            "t": 0.0,
            "c": 5,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Leon Walther-Kotzé",
+           "e": "RSA - Clifton  Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 6,
            "esp": false,
            "eq": false
           },
@@ -46685,12 +46731,48 @@
            "eq": false
           },
           {
+           "n": "Max Young",
+           "e": "GBR - Hayle Surf Life Saving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 11,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Grée Eliott",
+           "e": "FRA - Biarritz Sauvetage Cotier",
+           "p": null,
+           "t": 0.0,
+           "c": 12,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Jake Singe",
+           "e": "RSA - Fish Hoek Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 13,
+           "esp": false,
+           "eq": false
+          },
+          {
            "n": "Brais Pensado Albertí",
            "e": "ESP - Sysca",
            "p": null,
            "t": 0.0,
            "c": 14,
            "esp": true,
+           "eq": false
+          },
+          {
+           "n": "Joseph Brading",
+           "e": "RSA - Fish Hoek Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 15,
+           "esp": false,
            "eq": false
           }
          ]
@@ -75896,5 +75978,5 @@
    ]
   }
  },
- "actualizado": "2026-12-09T10:46:40+00:00"
+ "actualizado": "2026-12-09T11:02:07+00:00"
 }
