@@ -50128,13 +50128,17 @@
          "ronda": "Round 1",
          "orden_ronda": 0,
          "serie": 2,
-         "hora": null,
-         "fin": null,
+         "hora": "2026-12-09T09:06:47Z",
+         "fin": "2026-12-09T09:10:44Z",
          "formato": "placing",
          "calles": false,
          "equipos": null,
          "participantes": 8,
-         "ganador": null,
+         "ganador": {
+          "nombre": "Harrison Scurrah",
+          "equipo": "AUS - Mordialloc Surf Life Saving Club",
+          "total": 1.0
+         },
          "espanoles": [
           {
            "nombre": "Brais García Pampin",
@@ -50143,83 +50147,93 @@
            "equipo": "ESP - Club Salvamento Arteixo",
            "calle": 1,
            "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
+           "puesto": 4,
+           "total": 4.0,
            "parciales": {
-            "2310495": []
+            "2310495": [
+             {
+              "scores": {
+               "1957325": 4.0
+              },
+              "total": 4.0,
+              "modified_total": 4.0,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
            }
           }
          ],
          "todos": [
           {
-           "n": "Oscar Munnery",
-           "e": "UAE - Viking Surf Sports",
-           "p": null,
-           "t": 0.0,
-           "c": 0,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Brais García Pampin",
-           "e": "ESP - Club Salvamento Arteixo",
-           "p": null,
-           "t": 0.0,
-           "c": 1,
-           "esp": true,
-           "eq": false
-          },
-          {
-           "n": "Jonah Bendix Hüllbrock",
-           "e": "GER - Rheda-Wiedenbrueck",
-           "p": null,
-           "t": 0.0,
-           "c": 2,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Idreess Gamieldien",
-           "e": "RSA - Strandfontein Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 3,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Joshua Chown",
-           "e": "RSA - Fish Hoek Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 4,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Mika Kuhlmann",
-           "e": "GER - Nieder-Olm/Woerrstadt",
-           "p": null,
-           "t": 0.0,
-           "c": 5,
+           "n": "Harrison Scurrah",
+           "e": "AUS - Mordialloc Surf Life Saving Club",
+           "p": 1,
+           "t": 1.0,
+           "c": 7,
            "esp": false,
            "eq": false
           },
           {
            "n": "Nadeem Fillies",
            "e": "RSA - Marlin Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
+           "p": 2,
+           "t": 2.0,
            "c": 6,
            "esp": false,
            "eq": false
           },
           {
-           "n": "Harrison Scurrah",
-           "e": "AUS - Mordialloc Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 7,
+           "n": "Joshua Chown",
+           "e": "RSA - Fish Hoek Surf Lifesaving Club",
+           "p": 3,
+           "t": 3.0,
+           "c": 4,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Brais García Pampin",
+           "e": "ESP - Club Salvamento Arteixo",
+           "p": 4,
+           "t": 4.0,
+           "c": 1,
+           "esp": true,
+           "eq": false
+          },
+          {
+           "n": "Mika Kuhlmann",
+           "e": "GER - Nieder-Olm/Woerrstadt",
+           "p": 5,
+           "t": 5.0,
+           "c": 5,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Idreess Gamieldien",
+           "e": "RSA - Strandfontein Surf Life Saving Club",
+           "p": 6,
+           "t": 6.0,
+           "c": 3,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Jonah Bendix Hüllbrock",
+           "e": "GER - Rheda-Wiedenbrueck",
+           "p": 7,
+           "t": 7.0,
+           "c": 2,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Oscar Munnery",
+           "e": "UAE - Viking Surf Sports",
+           "p": 8,
+           "t": 8.0,
+           "c": 0,
            "esp": false,
            "eq": false
           }
@@ -50422,6 +50436,62 @@
            "p": null,
            "t": 0.0,
            "c": 7,
+           "esp": false,
+           "eq": false
+          }
+         ]
+        },
+        {
+         "ronda": "Round 2",
+         "orden_ronda": 1,
+         "serie": 4,
+         "hora": null,
+         "fin": null,
+         "formato": "placing",
+         "calles": false,
+         "equipos": null,
+         "participantes": 3,
+         "ganador": null,
+         "espanoles": [
+          {
+           "nombre": "Brais García Pampin",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Club Salvamento Arteixo",
+           "calle": 3,
+           "dorsal": null,
+           "puesto": null,
+           "total": 0.0,
+           "parciales": {
+            "2310495": []
+           }
+          }
+         ],
+         "todos": [
+          {
+           "n": "Liam Brownlee",
+           "e": "RSA - Macassar  Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 2,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Brais García Pampin",
+           "e": "ESP - Club Salvamento Arteixo",
+           "p": null,
+           "t": 0.0,
+           "c": 3,
+           "esp": true,
+           "eq": false
+          },
+          {
+           "n": "ABDULLAH ALBISHI",
+           "e": "KSA - Saudi Arabia",
+           "p": null,
+           "t": 0.0,
+           "c": 6,
            "esp": false,
            "eq": false
           }
@@ -75169,5 +75239,5 @@
    ]
   }
  },
- "actualizado": "2026-12-09T09:02:09+00:00"
+ "actualizado": "2026-12-09T09:16:40+00:00"
 }
