@@ -51924,13 +51924,17 @@
          "ronda": "Final",
          "orden_ronda": 2,
          "serie": 0,
-         "hora": null,
-         "fin": null,
+         "hora": "2026-12-09T12:28:05Z",
+         "fin": "2026-12-09T12:29:17Z",
          "formato": "timing",
          "calles": true,
          "equipos": null,
          "participantes": 8,
-         "ganador": null,
+         "ganador": {
+          "nombre": "Zoe Crawford",
+          "equipo": "AUS - BMD Northcliffe Surf Life Saving Club",
+          "total": 140.31
+         },
          "espanoles": [
           {
            "nombre": "Maria Rodriguez Rodriguez de la Sierra",
@@ -51939,55 +51943,47 @@
            "equipo": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
            "calle": 8,
            "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
+           "puesto": 6,
+           "total": 146.89,
            "parciales": {
-            "1335560": []
+            "1335560": [
+             {
+              "scores": {
+               "796962": 146.89
+              },
+              "total": 146.89,
+              "modified_total": 146.89,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
            }
           }
          ],
          "todos": [
           {
-           "n": "Camille Bouteloup",
-           "e": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
-           "p": null,
-           "t": 0.0,
-           "c": 1,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Chelsea Jones",
-           "e": "AUS - Currumbin Beach Vikings SLSC",
-           "p": null,
-           "t": 0.0,
-           "c": 2,
+           "n": "Zoe Crawford",
+           "e": "AUS - BMD Northcliffe Surf Life Saving Club",
+           "p": 1,
+           "t": 140.31,
+           "c": 7,
            "esp": false,
            "eq": false
           },
           {
            "n": "Anna-Fiona Volz",
            "e": "AUS - Currumbin Beach Vikings SLSC",
-           "p": null,
-           "t": 0.0,
+           "p": 2,
+           "t": 142.49,
            "c": 3,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "CHIARA COSTAGLI",
-           "e": "ITA - Rane Rosse",
-           "p": null,
-           "t": 0.0,
-           "c": 4,
            "esp": false,
            "eq": false
           },
           {
            "n": "Camille Julien",
            "e": "FRA - Hossegor Sauvetage Cotier",
-           "p": null,
-           "t": 0.0,
+           "p": 3,
+           "t": 142.51,
            "c": 5,
            "esp": false,
            "eq": false
@@ -51995,28 +51991,46 @@
           {
            "n": "Pippa Nicol",
            "e": "AUS - BMD Northcliffe Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
+           "p": 4,
+           "t": 143.07,
            "c": 6,
            "esp": false,
            "eq": false
           },
           {
-           "n": "Zoe Crawford",
-           "e": "AUS - BMD Northcliffe Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 7,
+           "n": "Camille Bouteloup",
+           "e": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
+           "p": 5,
+           "t": 143.14,
+           "c": 1,
            "esp": false,
            "eq": false
           },
           {
            "n": "Maria Rodriguez Rodriguez de la Sierra",
            "e": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
-           "p": null,
-           "t": 0.0,
+           "p": 6,
+           "t": 146.89,
            "c": 8,
            "esp": true,
+           "eq": false
+          },
+          {
+           "n": "Chelsea Jones",
+           "e": "AUS - Currumbin Beach Vikings SLSC",
+           "p": 7,
+           "t": 148.44,
+           "c": 2,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "CHIARA COSTAGLI",
+           "e": "ITA - Rane Rosse",
+           "p": 8,
+           "t": 149.28,
+           "c": 4,
+           "esp": false,
            "eq": false
           }
          ]
@@ -76044,5 +76058,5 @@
    ]
   }
  },
- "actualizado": "2026-12-09T12:16:45+00:00"
+ "actualizado": "2026-12-09T12:31:53+00:00"
 }
