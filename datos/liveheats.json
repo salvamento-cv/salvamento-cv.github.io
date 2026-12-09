@@ -47236,7 +47236,7 @@
          "formato": "timing",
          "calles": true,
          "equipos": null,
-         "participantes": 8,
+         "participantes": 7,
          "ganador": null,
          "espanoles": [
           {
@@ -47316,15 +47316,6 @@
            "c": 7,
            "esp": false,
            "eq": false
-          },
-          {
-           "n": "Tanya Pieterse",
-           "e": "RSA - Harties Reflections Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 8,
-           "esp": false,
-           "eq": false
           }
          ]
         },
@@ -47337,7 +47328,7 @@
          "formato": "timing",
          "calles": true,
          "equipos": null,
-         "participantes": 8,
+         "participantes": 7,
          "ganador": null,
          "espanoles": [
           {
@@ -47361,15 +47352,6 @@
            "p": null,
            "t": 0.0,
            "c": 1,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Madison Kidd",
-           "e": "AUS - BMD Northcliffe Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 2,
            "esp": false,
            "eq": false
           },
@@ -71456,5 +71438,5 @@
    ]
   }
  },
- "actualizado": "2026-12-09T05:02:00+00:00"
+ "actualizado": "2026-12-09T05:16:41+00:00"
 }
