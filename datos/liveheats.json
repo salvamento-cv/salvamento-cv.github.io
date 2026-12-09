@@ -47219,7 +47219,7 @@
          "ronda": "Round 1",
          "orden_ronda": 0,
          "serie": 3,
-         "hora": null,
+         "hora": "2026-12-09T06:02:15Z",
          "fin": null,
          "formato": "placing",
          "calles": false,
@@ -72058,5 +72058,5 @@
    ]
   }
  },
- "actualizado": "2026-12-09T06:02:02+00:00"
+ "actualizado": "2026-12-09T06:03:21+00:00"
 }

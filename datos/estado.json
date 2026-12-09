@@ -2050,27 +2050,33 @@
  },
  "2026-12-13-ii-jornada-de-liga-espanola-de-clubes-jo": {
   "huellas": {
-   "Circular": "54e759af675c32e3",
-   "Series": "b2dbd72275b2f53f"
+   "Dorsales": "493c39c7306b762e",
+   "Series": "20888d30500d62d3",
+   "Circular": "54e759af675c32e3"
   },
   "http": {
    "Circular": {
     "etag": "\"79a28-6621cd48efeb7\"",
     "lm": null
    },
+   "Dorsales": {
+    "etag": "\"a19df-66221e02a1525\"",
+    "lm": null
+   },
    "Series": {
-    "etag": "\"3bb0e8-661bb6859b9ef\"",
+    "etag": "\"436fe7-66221e2594965\"",
     "lm": null
    }
   },
   "urls": {
    "Circular": "https://fsscv.es/wp-content/uploads/2026/12/II-Jornada-Liga-Espanola-de-Clubes-Medianos_compressed.pdf",
-   "Series": "https://fsscv.es/wp-content/uploads/2026/11/Listas-inscritos-Festival-Navidad-Jornada-liga-infcad-13122026.pdf"
+   "Dorsales": "https://fsscv.es/wp-content/uploads/2026/11/Dorsales-Festival-Navidad-Jornada-liga-infcad-13122026.pdf",
+   "Series": "https://fsscv.es/wp-content/uploads/2026/11/Series-Festival-Navidad-Jornada-liga-infcad-13122026.pdf"
   },
   "lector": "8629661ef3ea",
   "estado": "ok",
   "resultados": 0,
-  "fecha_proceso": "2026-12-08T16:02:24+00:00"
+  "fecha_proceso": "2026-12-09T06:03:45+00:00"
  },
  "ranking_rfess": {
   "https://rfess.es/wp-content/uploads/2026/12/RankingJuvenil_031226.pdf": {
