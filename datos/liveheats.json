@@ -49832,7 +49832,7 @@
          "formato": "timing",
          "calles": true,
          "equipos": null,
-         "participantes": 8,
+         "participantes": 7,
          "ganador": null,
          "espanoles": [
           {
@@ -49874,15 +49874,6 @@
            "p": null,
            "t": 0.0,
            "c": 3,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Jodi Wilson",
-           "e": "RSA - Summerstrand  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 4,
            "esp": false,
            "eq": false
           },
@@ -76257,5 +76248,5 @@
    ]
   }
  },
- "actualizado": "2026-12-09T16:46:41+00:00"
+ "actualizado": "2026-12-10T05:31:54+00:00"
 }
