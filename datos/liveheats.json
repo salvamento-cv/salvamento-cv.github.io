@@ -47116,7 +47116,7 @@
          "orden_ronda": 0,
          "serie": 0,
          "hora": "2026-12-10T06:16:06Z",
-         "fin": "2026-12-10T10:11:06Z",
+         "fin": "2026-12-10T10:27:56Z",
          "formato": "placing",
          "calles": false,
          "equipos": null,
@@ -47167,15 +47167,6 @@
            "p": 2,
            "t": 2.0,
            "c": 6,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Zara Hall",
-           "e": "AUS - Moruya Surf Life Saving Club",
-           "p": 2,
-           "t": 2.0,
-           "c": 61,
            "esp": false,
            "eq": false
           },
@@ -47707,6 +47698,15 @@
            "p": null,
            "t": 0.0,
            "c": 37,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Zara Hall",
+           "e": "AUS - Moruya Surf Life Saving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 61,
            "esp": false,
            "eq": false
           }
@@ -78266,5 +78266,5 @@
    ]
   }
  },
- "actualizado": "2026-12-10T10:16:41+00:00"
+ "actualizado": "2026-12-10T10:31:55+00:00"
 }
