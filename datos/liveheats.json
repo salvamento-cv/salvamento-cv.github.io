@@ -46859,20 +46859,164 @@
          ],
          "todos": [
           {
-           "n": "Mia Stapelfeldt",
-           "e": "GER - Alpen",
-           "p": null,
-           "t": 0.0,
-           "c": 0,
+           "n": "Thandi Bosman",
+           "e": "RSA - East London  Surf Lifesaving Club",
+           "p": 44,
+           "t": 44.0,
+           "c": 44,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Marilú Toimil Spilker",
+           "e": "GER - Nieder-Olm/Woerrstadt",
+           "p": 45,
+           "t": 45.0,
+           "c": 18,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Hannah Didas",
+           "e": "GER - Kusel",
+           "p": 46,
+           "t": 46.0,
+           "c": 30,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Clara Müller",
+           "e": "GER - DLRG Vallendar",
+           "p": 47,
+           "t": 47.0,
+           "c": 56,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Isabella Scarpa",
+           "e": "RSA - Llandudno Surf Lifesaving Club",
+           "p": 48,
+           "t": 48.0,
+           "c": 48,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Alexa Schwuntek",
+           "e": "GER - Beckum-Lippetal",
+           "p": 49,
+           "t": 49.0,
+           "c": 11,
            "esp": false,
            "eq": false
           },
           {
            "n": "Emily Remmer",
            "e": "GBR - Retford & District Lifesaving Club",
+           "p": 50,
+           "t": 50.0,
+           "c": 1,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Helene Klein",
+           "e": "GER - Bietigheim-Bissingen",
+           "p": 51,
+           "t": 51.0,
+           "c": 42,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Viveca Herrmann",
+           "e": "GER - Harsewinkel",
+           "p": 52,
+           "t": 52.0,
+           "c": 32,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Annelie Stein",
+           "e": "GER - DLRG Vallendar",
+           "p": 53,
+           "t": 53.0,
+           "c": 26,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Nila Grabowski",
+           "e": "GER - Nieder-Olm/Woerrstadt",
+           "p": 54,
+           "t": 54.0,
+           "c": 52,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Emma Brownlee",
+           "e": "RSA - Macassar  Surf Lifesaving Club",
+           "p": 55,
+           "t": 55.0,
+           "c": 57,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Sophie Charlotte Graf",
+           "e": "GER - Oder-Spree",
+           "p": 56,
+           "t": 56.0,
+           "c": 28,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Hanna Hinkelmann",
+           "e": "GER - Kusel",
+           "p": 57,
+           "t": 57.0,
+           "c": 39,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Johanna Fleischhauer",
+           "e": "GER - Verl",
+           "p": 58,
+           "t": 58.0,
+           "c": 46,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Ashley Smith",
+           "e": "RSA - Umhlanga Rocks  Surf Lifesaving Club",
+           "p": 59,
+           "t": 59.0,
+           "c": 4,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Francesca Richards",
+           "e": "GBR - Retford & District Lifesaving Club",
+           "p": 60,
+           "t": 60.0,
+           "c": 10,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Mia Stapelfeldt",
+           "e": "GER - Alpen",
            "p": null,
            "t": 0.0,
-           "c": 1,
+           "c": 0,
            "esp": false,
            "eq": false
           },
@@ -46891,15 +47035,6 @@
            "p": null,
            "t": 0.0,
            "c": 3,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Ashley Smith",
-           "e": "RSA - Umhlanga Rocks  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 4,
            "esp": false,
            "eq": false
           },
@@ -46945,24 +47080,6 @@
            "p": null,
            "t": 0.0,
            "c": 9,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Francesca Richards",
-           "e": "GBR - Retford & District Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 10,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Alexa Schwuntek",
-           "e": "GER - Beckum-Lippetal",
-           "p": null,
-           "t": 0.0,
-           "c": 11,
            "esp": false,
            "eq": false
           },
@@ -47017,15 +47134,6 @@
            "p": null,
            "t": 0.0,
            "c": 17,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Marilú Toimil Spilker",
-           "e": "GER - Nieder-Olm/Woerrstadt",
-           "p": null,
-           "t": 0.0,
-           "c": 18,
            "esp": false,
            "eq": false
           },
@@ -47093,29 +47201,11 @@
            "eq": false
           },
           {
-           "n": "Annelie Stein",
-           "e": "GER - DLRG Vallendar",
-           "p": null,
-           "t": 0.0,
-           "c": 26,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Bailey Thomson",
            "e": "RSA - Clifton  Surf Lifesaving Club",
            "p": null,
            "t": 0.0,
            "c": 27,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Sophie Charlotte Graf",
-           "e": "GER - Oder-Spree",
-           "p": null,
-           "t": 0.0,
-           "c": 28,
            "esp": false,
            "eq": false
           },
@@ -47129,29 +47219,11 @@
            "eq": false
           },
           {
-           "n": "Hannah Didas",
-           "e": "GER - Kusel",
-           "p": null,
-           "t": 0.0,
-           "c": 30,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Jule Erdmann",
            "e": "GER - Harsewinkel",
            "p": null,
            "t": 0.0,
            "c": 31,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Viveca Herrmann",
-           "e": "GER - Harsewinkel",
-           "p": null,
-           "t": 0.0,
-           "c": 32,
            "esp": false,
            "eq": false
           },
@@ -47210,15 +47282,6 @@
            "eq": false
           },
           {
-           "n": "Hanna Hinkelmann",
-           "e": "GER - Kusel",
-           "p": null,
-           "t": 0.0,
-           "c": 39,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Alina Trautmann",
            "e": "GER - Kusel",
            "p": null,
@@ -47237,29 +47300,11 @@
            "eq": false
           },
           {
-           "n": "Helene Klein",
-           "e": "GER - Bietigheim-Bissingen",
-           "p": null,
-           "t": 0.0,
-           "c": 42,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Sophia Pooley",
            "e": "RSA - Macassar  Surf Lifesaving Club",
            "p": null,
            "t": 0.0,
            "c": 43,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Thandi Bosman",
-           "e": "RSA - East London  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 44,
            "esp": false,
            "eq": false
           },
@@ -47273,29 +47318,11 @@
            "eq": false
           },
           {
-           "n": "Johanna Fleischhauer",
-           "e": "GER - Verl",
-           "p": null,
-           "t": 0.0,
-           "c": 46,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Hannah-Maria Danz",
            "e": "GER - Luckenwalde",
            "p": null,
            "t": 0.0,
            "c": 47,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Isabella Scarpa",
-           "e": "RSA - Llandudno Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 48,
            "esp": false,
            "eq": false
           },
@@ -47327,15 +47354,6 @@
            "eq": false
           },
           {
-           "n": "Nila Grabowski",
-           "e": "GER - Nieder-Olm/Woerrstadt",
-           "p": null,
-           "t": 0.0,
-           "c": 52,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Isabella Wener",
            "e": "RSA - Macassar  Surf Lifesaving Club",
            "p": null,
@@ -47359,24 +47377,6 @@
            "p": null,
            "t": 0.0,
            "c": 55,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Clara Müller",
-           "e": "GER - DLRG Vallendar",
-           "p": null,
-           "t": 0.0,
-           "c": 56,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Emma Brownlee",
-           "e": "RSA - Macassar  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 57,
            "esp": false,
            "eq": false
           },
@@ -63604,7 +63604,7 @@
          "orden_ronda": 0,
          "serie": 6,
          "hora": "2026-12-10T06:16:02Z",
-         "fin": null,
+         "fin": "2026-12-10T06:16:51Z",
          "formato": "timing",
          "calles": true,
          "equipos": null,
@@ -63622,16 +63622,16 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 6,
            "dorsal": null,
-           "puesto": 4,
-           "total": 41.0,
+           "puesto": 5,
+           "total": 41.53,
            "parciales": {
             "2262550": [
              {
               "scores": {
-               "796962": 41.0
+               "796962": 41.53
               },
-              "total": 41.0,
-              "modified_total": 41.0,
+              "total": 41.53,
+              "modified_total": 41.53,
               "modifier": null,
               "scoring_ride": true
              }
@@ -63668,10 +63668,19 @@
            "eq": false
           },
           {
+           "n": "Malin Beuse",
+           "e": "GER - Alpen",
+           "p": 4,
+           "t": 40.89,
+           "c": 7,
+           "esp": false,
+           "eq": false
+          },
+          {
            "n": "CARLOTA SECADAS MERINO",
            "e": "ESP - Alcarreno De Salvamento",
-           "p": 4,
-           "t": 41.0,
+           "p": 5,
+           "t": 41.53,
            "c": 6,
            "esp": true,
            "eq": false
@@ -63679,9 +63688,18 @@
           {
            "n": "Johanna Overmeyer",
            "e": "GER - Gelsenkirchen-Buer",
-           "p": 5,
+           "p": 6,
            "t": 43.14,
            "c": 2,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Emelie Leicht",
+           "e": "GER - Bietigheim-Bissingen",
+           "p": 7,
+           "t": 43.91,
+           "c": 8,
            "esp": false,
            "eq": false
           },
@@ -63693,24 +63711,6 @@
            "c": 1,
            "esp": false,
            "eq": false
-          },
-          {
-           "n": "Malin Beuse",
-           "e": "GER - Alpen",
-           "p": null,
-           "t": 0.0,
-           "c": 7,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Emelie Leicht",
-           "e": "GER - Bietigheim-Bissingen",
-           "p": null,
-           "t": 0.0,
-           "c": 8,
-           "esp": false,
-           "eq": false
           }
          ]
         },
@@ -63718,7 +63718,7 @@
          "ronda": "Quarterfinal",
          "orden_ronda": 0,
          "serie": 12,
-         "hora": null,
+         "hora": "2026-12-10T06:31:21Z",
          "fin": null,
          "formato": "timing",
          "calles": true,
@@ -76852,5 +76852,5 @@
    ]
   }
  },
- "actualizado": "2026-12-10T06:16:47+00:00"
+ "actualizado": "2026-12-10T06:31:52+00:00"
 }
