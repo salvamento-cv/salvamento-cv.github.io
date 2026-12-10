@@ -63596,7 +63596,7 @@
          "orden_ronda": 4,
          "serie": 0,
          "hora": "2026-12-10T07:36:13Z",
-         "fin": null,
+         "fin": "2026-12-10T07:47:34Z",
          "formato": "placing",
          "calles": false,
          "equipos": null,
@@ -63614,10 +63614,20 @@
            "equipo": "ESP - Sysca",
            "calle": 5,
            "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
+           "puesto": 8,
+           "total": 8.0,
            "parciales": {
-            "2342396": []
+            "2342396": [
+             {
+              "scores": {
+               "70092": 8.0
+              },
+              "total": 8.0,
+              "modified_total": 8.0,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
            }
           }
          ],
@@ -63688,8 +63698,8 @@
           {
            "n": "Brais Pensado Albertí",
            "e": "ESP - Sysca",
-           "p": null,
-           "t": 0.0,
+           "p": 8,
+           "t": 8.0,
            "c": 5,
            "esp": true,
            "eq": false
@@ -64340,6 +64350,132 @@
          ],
          "todos": [
           {
+           "n": "Samuel Jung",
+           "e": "FRA - Biarritz Sauvetage Cotier",
+           "p": 35,
+           "t": 35.0,
+           "c": 29,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Shetar Reid",
+           "e": "RSA - Kings Beach  Surf Lifesaving Club",
+           "p": 36,
+           "t": 36.0,
+           "c": 9,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Slade Davey",
+           "e": "RSA - Pirates Surf Lifesaving Club",
+           "p": 37,
+           "t": 37.0,
+           "c": 13,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Florian Doll",
+           "e": "GER - Kusel",
+           "p": 38,
+           "t": 38.0,
+           "c": 14,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Evan Nefdt",
+           "e": "RSA - Strandfontein Surf Life Saving Club",
+           "p": 39,
+           "t": 39.0,
+           "c": 49,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Daniel van Nieuwholtz",
+           "e": "RSA - Strandfontein Surf Life Saving Club",
+           "p": 40,
+           "t": 40.0,
+           "c": 75,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Louis Ludik",
+           "e": "RSA - Llandudno Surf Lifesaving Club",
+           "p": 41,
+           "t": 41.0,
+           "c": 20,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Damian van deb Berg",
+           "e": "UAE - Viking Surf Sports",
+           "p": 42,
+           "t": 42.0,
+           "c": 71,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Jesse Cameron",
+           "e": "RSA - Summerstrand  Surf Lifesaving Club",
+           "p": 43,
+           "t": 43.0,
+           "c": 6,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Idreess Gamieldien",
+           "e": "RSA - Strandfontein Surf Life Saving Club",
+           "p": 44,
+           "t": 44.0,
+           "c": 57,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Rasheed Rajaal",
+           "e": "RSA - Seagulls  Surf Lifesaving Club",
+           "p": 45,
+           "t": 45.0,
+           "c": 5,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Felkers Diveroux",
+           "e": "RSA - Seagulls  Surf Lifesaving Club",
+           "p": 46,
+           "t": 46.0,
+           "c": 30,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Heiner Vorderbrüggen",
+           "e": "GER - Langenberg",
+           "p": 47,
+           "t": 47.0,
+           "c": 79,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Keagan White",
+           "e": "RSA - Durban Surf Life Saving Club",
+           "p": 48,
+           "t": 48.0,
+           "c": 2,
+           "esp": false,
+           "eq": false
+          },
+          {
            "n": "Jonas Grimm",
            "e": "GER - Bad Sobernheim",
            "p": 49,
@@ -64664,15 +64800,6 @@
            "eq": false
           },
           {
-           "n": "Keagan White",
-           "e": "RSA - Durban Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 2,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Luke Greeff",
            "e": "RSA - Umhlanga Rocks  Surf Lifesaving Club",
            "p": null,
@@ -64682,56 +64809,11 @@
            "eq": false
           },
           {
-           "n": "Rasheed Rajaal",
-           "e": "RSA - Seagulls  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 5,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Jesse Cameron",
-           "e": "RSA - Summerstrand  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 6,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Benjamin Venter",
            "e": "RSA - Llandudno Surf Lifesaving Club",
            "p": null,
            "t": 0.0,
            "c": 8,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Shetar Reid",
-           "e": "RSA - Kings Beach  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 9,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Slade Davey",
-           "e": "RSA - Pirates Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 13,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Florian Doll",
-           "e": "GER - Kusel",
-           "p": null,
-           "t": 0.0,
-           "c": 14,
            "esp": false,
            "eq": false
           },
@@ -64750,15 +64832,6 @@
            "p": null,
            "t": 0.0,
            "c": 17,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Louis Ludik",
-           "e": "RSA - Llandudno Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 20,
            "esp": false,
            "eq": false
           },
@@ -64795,24 +64868,6 @@
            "p": null,
            "t": 0.0,
            "c": 26,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Samuel Jung",
-           "e": "FRA - Biarritz Sauvetage Cotier",
-           "p": null,
-           "t": 0.0,
-           "c": 29,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Felkers Diveroux",
-           "e": "RSA - Seagulls  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 30,
            "esp": false,
            "eq": false
           },
@@ -64907,15 +64962,6 @@
            "eq": false
           },
           {
-           "n": "Evan Nefdt",
-           "e": "RSA - Strandfontein Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 49,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Ethan Curtis",
            "e": "RSA - Clifton  Surf Lifesaving Club",
            "p": null,
@@ -64948,15 +64994,6 @@
            "p": null,
            "t": 0.0,
            "c": 56,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Idreess Gamieldien",
-           "e": "RSA - Strandfontein Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 57,
            "esp": false,
            "eq": false
           },
@@ -65024,15 +65061,6 @@
            "eq": false
           },
           {
-           "n": "Damian van deb Berg",
-           "e": "UAE - Viking Surf Sports",
-           "p": null,
-           "t": 0.0,
-           "c": 71,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Lion Röwer",
            "e": "GER - Halle-Saalkreis",
            "p": null,
@@ -65042,29 +65070,11 @@
            "eq": false
           },
           {
-           "n": "Daniel van Nieuwholtz",
-           "e": "RSA - Strandfontein Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 75,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Mika Kuhlmann",
            "e": "GER - Nieder-Olm/Woerrstadt",
            "p": null,
            "t": 0.0,
            "c": 76,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Heiner Vorderbrüggen",
-           "e": "GER - Langenberg",
-           "p": null,
-           "t": 0.0,
-           "c": 79,
            "esp": false,
            "eq": false
           },
@@ -78081,5 +78091,5 @@
    ]
   }
  },
- "actualizado": "2026-12-10T07:46:34+00:00"
+ "actualizado": "2026-12-10T08:02:10+00:00"
 }
