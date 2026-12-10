@@ -908,13 +908,17 @@
          "ronda": "B Final",
          "orden_ronda": 1,
          "serie": 0,
-         "hora": null,
-         "fin": null,
+         "hora": "2026-12-10T12:03:58Z",
+         "fin": "2026-12-10T12:08:21Z",
          "formato": "timing",
          "calles": true,
          "equipos": null,
          "participantes": 8,
-         "ganador": null,
+         "ganador": {
+          "nombre": "Camille Julien",
+          "equipo": "FRA - Hossegor Sauvetage Cotier",
+          "total": 33.9
+         },
          "espanoles": [
           {
            "nombre": "Lola Caballero Fuset",
@@ -923,19 +927,83 @@
            "equipo": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
            "calle": 3,
            "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
+           "puesto": 5,
+           "total": 34.97,
            "parciales": {
-            "1335557": []
+            "1335557": [
+             {
+              "scores": {
+               "796962": 34.97
+              },
+              "total": 34.97,
+              "modified_total": 34.97,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
            }
           }
          ],
          "todos": [
           {
+           "n": "Camille Julien",
+           "e": "FRA - Hossegor Sauvetage Cotier",
+           "p": 1,
+           "t": 33.9,
+           "c": 5,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Savannah Voigt",
+           "e": "RSA - Clifton  Surf Lifesaving Club",
+           "p": 2,
+           "t": 34.66,
+           "c": 4,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Cyra Bender",
+           "e": "AUS - BMD Northcliffe Surf Life Saving Club",
+           "p": 3,
+           "t": 34.68,
+           "c": 7,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "FRANCESCA SCARABOTTOLO",
+           "e": "ITA - Rane Rosse",
+           "p": 4,
+           "t": 34.91,
+           "c": 6,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Lola Caballero Fuset",
+           "e": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
+           "p": 5,
+           "t": 34.97,
+           "c": 3,
+           "esp": true,
+           "eq": false
+          },
+          {
+           "n": "Keira van Heerden",
+           "e": "RSA - Clifton  Surf Lifesaving Club",
+           "p": 6,
+           "t": 35.49,
+           "c": 8,
+           "esp": false,
+           "eq": false
+          },
+          {
            "n": "Romane Boudes",
            "e": "FRA - Formation Sauvetage et Secourisme Albigeois",
-           "p": null,
-           "t": 0.0,
+           "p": 7,
+           "t": 35.74,
            "c": 1,
            "esp": false,
            "eq": false
@@ -943,63 +1011,9 @@
           {
            "n": "CHIARA COSTAGLI",
            "e": "ITA - Rane Rosse",
-           "p": null,
-           "t": 0.0,
+           "p": 8,
+           "t": 36.07,
            "c": 2,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Lola Caballero Fuset",
-           "e": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
-           "p": null,
-           "t": 0.0,
-           "c": 3,
-           "esp": true,
-           "eq": false
-          },
-          {
-           "n": "Savannah Voigt",
-           "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 4,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Camille Julien",
-           "e": "FRA - Hossegor Sauvetage Cotier",
-           "p": null,
-           "t": 0.0,
-           "c": 5,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "FRANCESCA SCARABOTTOLO",
-           "e": "ITA - Rane Rosse",
-           "p": null,
-           "t": 0.0,
-           "c": 6,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Cyra Bender",
-           "e": "AUS - BMD Northcliffe Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 7,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Keira van Heerden",
-           "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 8,
            "esp": false,
            "eq": false
           }
@@ -78266,5 +78280,5 @@
    ]
   }
  },
- "actualizado": "2026-12-10T11:31:53+00:00"
+ "actualizado": "2026-12-10T12:16:39+00:00"
 }
