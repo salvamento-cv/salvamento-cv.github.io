@@ -66536,13 +66536,17 @@
          "ronda": "Quarterfinal",
          "orden_ronda": 0,
          "serie": 10,
-         "hora": null,
-         "fin": null,
+         "hora": "2026-12-10T08:35:56Z",
+         "fin": "2026-12-10T08:36:49Z",
          "formato": "timing",
          "calles": true,
          "equipos": null,
          "participantes": 8,
-         "ganador": null,
+         "ganador": {
+          "nombre": "Lena Oppermann",
+          "equipo": "AUS - Currumbin Beach Vikings SLSC",
+          "total": 58.71
+         },
          "espanoles": [
           {
            "nombre": "Maria Rodriguez Rodriguez de la Sierra",
@@ -66551,28 +66555,65 @@
            "equipo": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
            "calle": 4,
            "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
+           "puesto": 2,
+           "total": 59.9,
            "parciales": {
-            "1335560": []
+            "1335560": [
+             {
+              "scores": {
+               "796962": 59.9
+              },
+              "total": 59.9,
+              "modified_total": 59.9,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
            }
           }
          ],
          "todos": [
           {
+           "n": "Lena Oppermann",
+           "e": "AUS - Currumbin Beach Vikings SLSC",
+           "p": 1,
+           "t": 58.71,
+           "c": 5,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Maria Rodriguez Rodriguez de la Sierra",
+           "e": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
+           "p": 2,
+           "t": 59.9,
+           "c": 4,
+           "esp": true,
+           "eq": false
+          },
+          {
            "n": "Finja Thoms",
            "e": "GER - Langenberg",
-           "p": null,
-           "t": 0.0,
+           "p": 3,
+           "t": 61.91,
            "c": 1,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Cyra Bender",
+           "e": "AUS - BMD Northcliffe Surf Life Saving Club",
+           "p": 4,
+           "t": 62.37,
+           "c": 6,
            "esp": false,
            "eq": false
           },
           {
            "n": "Jessica Oates",
            "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
+           "p": 5,
+           "t": 63.39,
            "c": 2,
            "esp": false,
            "eq": false
@@ -66580,54 +66621,27 @@
           {
            "n": "Emma Durand",
            "e": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
-           "p": null,
-           "t": 0.0,
+           "p": 6,
+           "t": 63.76,
            "c": 3,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Maria Rodriguez Rodriguez de la Sierra",
-           "e": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
-           "p": null,
-           "t": 0.0,
-           "c": 4,
-           "esp": true,
-           "eq": false
-          },
-          {
-           "n": "Lena Oppermann",
-           "e": "AUS - Currumbin Beach Vikings SLSC",
-           "p": null,
-           "t": 0.0,
-           "c": 5,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Cyra Bender",
-           "e": "AUS - BMD Northcliffe Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 6,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Tatiana Dhondt",
-           "e": "BEL - Brasschaatse Reddingsclub",
-           "p": null,
-           "t": 0.0,
-           "c": 7,
            "esp": false,
            "eq": false
           },
           {
            "n": "Tanya Pieterse",
            "e": "RSA - Harties Reflections Lifesaving Club",
-           "p": null,
-           "t": 0.0,
+           "p": 7,
+           "t": 65.15,
            "c": 8,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Tatiana Dhondt",
+           "e": "BEL - Brasschaatse Reddingsclub",
+           "p": 8,
+           "t": 66.59,
+           "c": 7,
            "esp": false,
            "eq": false
           }
@@ -78101,5 +78115,5 @@
    ]
   }
  },
- "actualizado": "2026-12-10T08:31:55+00:00"
+ "actualizado": "2026-12-10T08:46:38+00:00"
 }
