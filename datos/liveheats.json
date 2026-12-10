@@ -2644,13 +2644,17 @@
          "ronda": "Final",
          "orden_ronda": 2,
          "serie": 0,
-         "hora": null,
+         "hora": "2026-12-10T12:45:15Z",
          "fin": null,
          "formato": "timing",
          "calles": true,
          "equipos": null,
          "participantes": 8,
-         "ganador": null,
+         "ganador": {
+          "nombre": "Zoe Crawford",
+          "equipo": "AUS - BMD Northcliffe Surf Life Saving Club",
+          "total": 55.22
+         },
          "espanoles": [
           {
            "nombre": "Maria Rodriguez Rodriguez de la Sierra",
@@ -2668,38 +2672,38 @@
          ],
          "todos": [
           {
-           "n": "FRANCESCA SCARABOTTOLO",
-           "e": "ITA - Rane Rosse",
-           "p": null,
-           "t": 0.0,
-           "c": 1,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Simeon Knaebel Lilie",
-           "e": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
-           "p": null,
-           "t": 0.0,
-           "c": 2,
+           "n": "Zoe Crawford",
+           "e": "AUS - BMD Northcliffe Surf Life Saving Club",
+           "p": 1,
+           "t": 55.22,
+           "c": 4,
            "esp": false,
            "eq": false
           },
           {
            "n": "Lena Oppermann",
            "e": "AUS - Currumbin Beach Vikings SLSC",
-           "p": null,
-           "t": 0.0,
+           "p": 2,
+           "t": 59.28,
            "c": 3,
            "esp": false,
            "eq": false
           },
           {
-           "n": "Zoe Crawford",
-           "e": "AUS - BMD Northcliffe Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 4,
+           "n": "Simeon Knaebel Lilie",
+           "e": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
+           "p": 3,
+           "t": 59.4,
+           "c": 2,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "FRANCESCA SCARABOTTOLO",
+           "e": "ITA - Rane Rosse",
+           "p": 4,
+           "t": 59.88,
+           "c": 1,
            "esp": false,
            "eq": false
           },
@@ -78280,5 +78284,5 @@
    ]
   }
  },
- "actualizado": "2026-12-10T12:16:39+00:00"
+ "actualizado": "2026-12-10T12:46:42+00:00"
 }
