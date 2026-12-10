@@ -46850,14 +46850,141 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 24,
            "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
+           "puesto": 34,
+           "total": 34.0,
            "parciales": {
-            "2262242": []
+            "2262242": [
+             {
+              "scores": {
+               "1957325": 34.0
+              },
+              "total": 34.0,
+              "modified_total": 34.0,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
            }
           }
          ],
          "todos": [
+          {
+           "n": "Greta Rischmüller",
+           "e": "GER - Beckum-Lippetal",
+           "p": 31,
+           "t": 31.0,
+           "c": 20,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Emily McKeown",
+           "e": "RSA - Llandudno Surf Lifesaving Club",
+           "p": 32,
+           "t": 32.0,
+           "c": 49,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Hannah Tittel",
+           "e": "GER - Luckenwalde",
+           "p": 33,
+           "t": 33.0,
+           "c": 23,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "CAROLINA GONZALEZ RODRIGUEZ",
+           "e": "ESP - Alcarreno De Salvamento",
+           "p": 34,
+           "t": 34.0,
+           "c": 24,
+           "esp": true,
+           "eq": false
+          },
+          {
+           "n": "Svea Brockmann",
+           "e": "GER - Harsewinkel",
+           "p": 35,
+           "t": 35.0,
+           "c": 16,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Lea Kurz",
+           "e": "GER - Nieder-Olm/Woerrstadt",
+           "p": 36,
+           "t": 36.0,
+           "c": 5,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Jasmin Haupert",
+           "e": "GER - Bietigheim-Bissingen",
+           "p": 37,
+           "t": 37.0,
+           "c": 17,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Elli Gretzschel",
+           "e": "GER - Kusel",
+           "p": 38,
+           "t": 38.0,
+           "c": 19,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Shaylee Powell",
+           "e": "RSA - Fish Hoek Surf Lifesaving Club",
+           "p": 39,
+           "t": 39.0,
+           "c": 15,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Bella Stallard",
+           "e": "RSA - Fish Hoek Surf Lifesaving Club",
+           "p": 40,
+           "t": 40.0,
+           "c": 59,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "BERTHELOT Youna",
+           "e": "FRA - ASCE Dinard",
+           "p": 41,
+           "t": 41.0,
+           "c": 2,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Mia Stapelfeldt",
+           "e": "GER - Alpen",
+           "p": 42,
+           "t": 42.0,
+           "c": 0,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Viktoria Kulovits",
+           "e": "GER - Bietigheim-Bissingen",
+           "p": 43,
+           "t": 43.0,
+           "c": 45,
+           "esp": false,
+           "eq": false
+          },
           {
            "n": "Thandi Bosman",
            "e": "RSA - East London  Surf Lifesaving Club",
@@ -47012,38 +47139,11 @@
            "eq": false
           },
           {
-           "n": "Mia Stapelfeldt",
-           "e": "GER - Alpen",
-           "p": null,
-           "t": 0.0,
-           "c": 0,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "BERTHELOT Youna",
-           "e": "FRA - ASCE Dinard",
-           "p": null,
-           "t": 0.0,
-           "c": 2,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Bellame Mostert",
            "e": "RSA - Kings Beach  Surf Lifesaving Club",
            "p": null,
            "t": 0.0,
            "c": 3,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Lea Kurz",
-           "e": "GER - Nieder-Olm/Woerrstadt",
-           "p": null,
-           "t": 0.0,
-           "c": 5,
            "esp": false,
            "eq": false
           },
@@ -47111,51 +47211,6 @@
            "eq": false
           },
           {
-           "n": "Shaylee Powell",
-           "e": "RSA - Fish Hoek Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 15,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Svea Brockmann",
-           "e": "GER - Harsewinkel",
-           "p": null,
-           "t": 0.0,
-           "c": 16,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Jasmin Haupert",
-           "e": "GER - Bietigheim-Bissingen",
-           "p": null,
-           "t": 0.0,
-           "c": 17,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Elli Gretzschel",
-           "e": "GER - Kusel",
-           "p": null,
-           "t": 0.0,
-           "c": 19,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Greta Rischmüller",
-           "e": "GER - Beckum-Lippetal",
-           "p": null,
-           "t": 0.0,
-           "c": 20,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Riziki Magotsi",
            "e": "RSA - Clifton  Surf Lifesaving Club",
            "p": null,
@@ -47171,24 +47226,6 @@
            "t": 0.0,
            "c": 22,
            "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Hannah Tittel",
-           "e": "GER - Luckenwalde",
-           "p": null,
-           "t": 0.0,
-           "c": 23,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "CAROLINA GONZALEZ RODRIGUEZ",
-           "e": "ESP - Alcarreno De Salvamento",
-           "p": null,
-           "t": 0.0,
-           "c": 24,
-           "esp": true,
            "eq": false
           },
           {
@@ -47309,29 +47346,11 @@
            "eq": false
           },
           {
-           "n": "Viktoria Kulovits",
-           "e": "GER - Bietigheim-Bissingen",
-           "p": null,
-           "t": 0.0,
-           "c": 45,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Hannah-Maria Danz",
            "e": "GER - Luckenwalde",
            "p": null,
            "t": 0.0,
            "c": 47,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Emily McKeown",
-           "e": "RSA - Llandudno Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 49,
            "esp": false,
            "eq": false
           },
@@ -47386,15 +47405,6 @@
            "p": null,
            "t": 0.0,
            "c": 58,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Bella Stallard",
-           "e": "RSA - Fish Hoek Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 59,
            "esp": false,
            "eq": false
           }
@@ -63719,12 +63729,16 @@
          "orden_ronda": 0,
          "serie": 12,
          "hora": "2026-12-10T06:31:21Z",
-         "fin": null,
+         "fin": "2026-12-10T06:33:21Z",
          "formato": "timing",
          "calles": true,
          "equipos": null,
          "participantes": 8,
-         "ganador": null,
+         "ganador": {
+          "nombre": "Chelsea Jones",
+          "equipo": "AUS - Currumbin Beach Vikings SLSC",
+          "total": 33.66
+         },
          "espanoles": [
           {
            "nombre": "Lola Caballero Fuset",
@@ -63733,29 +63747,75 @@
            "equipo": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
            "calle": 7,
            "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
+           "puesto": 4,
+           "total": 35.13,
            "parciales": {
-            "1335557": []
+            "1335557": [
+             {
+              "scores": {
+               "796962": 35.13
+              },
+              "total": 35.13,
+              "modified_total": 35.13,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
            }
           }
          ],
          "todos": [
           {
+           "n": "Chelsea Jones",
+           "e": "AUS - Currumbin Beach Vikings SLSC",
+           "p": 1,
+           "t": 33.66,
+           "c": 6,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Zoe Crawford",
+           "e": "AUS - BMD Northcliffe Surf Life Saving Club",
+           "p": 2,
+           "t": 34.7,
+           "c": 5,
+           "esp": false,
+           "eq": false
+          },
+          {
            "n": "Myrthe Bakker",
            "e": "NED - Dordrecht Reddingsbrigade",
-           "p": null,
-           "t": 0.0,
+           "p": 3,
+           "t": 34.73,
            "c": 1,
            "esp": false,
            "eq": false
           },
           {
+           "n": "Lola Caballero Fuset",
+           "e": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
+           "p": 4,
+           "t": 35.13,
+           "c": 7,
+           "esp": true,
+           "eq": false
+          },
+          {
            "n": "Cyra Bender",
            "e": "AUS - BMD Northcliffe Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
+           "p": 5,
+           "t": 35.39,
            "c": 2,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Cristina Ghiringhelli",
+           "e": "ITA - GS VVF Torino G Salza-Ona",
+           "p": 6,
+           "t": 36.54,
+           "c": 8,
            "esp": false,
            "eq": false
           },
@@ -63776,22 +63836,51 @@
            "c": 4,
            "esp": false,
            "eq": false
-          },
+          }
+         ]
+        },
+        {
+         "ronda": "B Final",
+         "orden_ronda": 1,
+         "serie": 0,
+         "hora": null,
+         "fin": null,
+         "formato": "timing",
+         "calles": true,
+         "equipos": null,
+         "participantes": 8,
+         "ganador": null,
+         "espanoles": [
           {
-           "n": "Zoe Crawford",
-           "e": "AUS - BMD Northcliffe Surf Life Saving Club",
+           "nombre": "Lola Caballero Fuset",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
+           "calle": 3,
+           "dorsal": null,
+           "puesto": null,
+           "total": 0.0,
+           "parciales": {
+            "1335557": []
+           }
+          }
+         ],
+         "todos": [
+          {
+           "n": "Romane Boudes",
+           "e": "FRA - Formation Sauvetage et Secourisme Albigeois",
            "p": null,
            "t": 0.0,
-           "c": 5,
+           "c": 1,
            "esp": false,
            "eq": false
           },
           {
-           "n": "Chelsea Jones",
-           "e": "AUS - Currumbin Beach Vikings SLSC",
+           "n": "CHIARA COSTAGLI",
+           "e": "ITA - Rane Rosse",
            "p": null,
            "t": 0.0,
-           "c": 6,
+           "c": 2,
            "esp": false,
            "eq": false
           },
@@ -63800,13 +63889,49 @@
            "e": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
            "p": null,
            "t": 0.0,
-           "c": 7,
+           "c": 3,
            "esp": true,
            "eq": false
           },
           {
-           "n": "Cristina Ghiringhelli",
-           "e": "ITA - GS VVF Torino G Salza-Ona",
+           "n": "Savannah Voigt",
+           "e": "RSA - Clifton  Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 4,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Camille Julien",
+           "e": "FRA - Hossegor Sauvetage Cotier",
+           "p": null,
+           "t": 0.0,
+           "c": 5,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "FRANCESCA SCARABOTTOLO",
+           "e": "ITA - Rane Rosse",
+           "p": null,
+           "t": 0.0,
+           "c": 6,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Cyra Bender",
+           "e": "AUS - BMD Northcliffe Surf Life Saving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 7,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Keira van Heerden",
+           "e": "RSA - Clifton  Surf Lifesaving Club",
            "p": null,
            "t": 0.0,
            "c": 8,
@@ -63826,13 +63951,17 @@
          "ronda": "Quarterfinal",
          "orden_ronda": 0,
          "serie": 0,
-         "hora": null,
-         "fin": null,
+         "hora": "2026-12-10T06:38:23Z",
+         "fin": "2026-12-10T06:39:09Z",
          "formato": "timing",
          "calles": true,
          "equipos": null,
          "participantes": 8,
-         "ganador": null,
+         "ganador": {
+          "nombre": "Martin Viña Esmoris",
+          "equipo": "ESP - Club Salvamento Arteixo",
+          "total": 33.9
+         },
          "espanoles": [
           {
            "nombre": "Martin Viña Esmoris",
@@ -63841,19 +63970,47 @@
            "equipo": "ESP - Club Salvamento Arteixo",
            "calle": 4,
            "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
+           "puesto": 1,
+           "total": 33.9,
            "parciales": {
-            "2307767": []
+            "2307767": [
+             {
+              "scores": {
+               "796962": 33.9
+              },
+              "total": 33.9,
+              "modified_total": 33.9,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
            }
           }
          ],
          "todos": [
           {
+           "n": "Martin Viña Esmoris",
+           "e": "ESP - Club Salvamento Arteixo",
+           "p": 1,
+           "t": 33.9,
+           "c": 4,
+           "esp": true,
+           "eq": false
+          },
+          {
+           "n": "FAISAL ALQAHTANI",
+           "e": "KSA - Saudi Arabia",
+           "p": 2,
+           "t": 38.25,
+           "c": 8,
+           "esp": false,
+           "eq": false
+          },
+          {
            "n": "AQEEL ALHASHIM",
            "e": "KSA - Saudi Arabia",
-           "p": null,
-           "t": 0.0,
+           "p": 3,
+           "t": 38.61,
            "c": 1,
            "esp": false,
            "eq": false
@@ -63874,15 +64031,6 @@
            "t": 0.0,
            "c": 3,
            "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Martin Viña Esmoris",
-           "e": "ESP - Club Salvamento Arteixo",
-           "p": null,
-           "t": 0.0,
-           "c": 4,
-           "esp": true,
            "eq": false
           },
           {
@@ -63909,15 +64057,6 @@
            "p": null,
            "t": 0.0,
            "c": 7,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "FAISAL ALQAHTANI",
-           "e": "KSA - Saudi Arabia",
-           "p": null,
-           "t": 0.0,
-           "c": 8,
            "esp": false,
            "eq": false
           }
@@ -76852,5 +76991,5 @@
    ]
   }
  },
- "actualizado": "2026-12-10T06:31:52+00:00"
+ "actualizado": "2026-12-10T06:46:38+00:00"
 }
