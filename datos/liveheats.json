@@ -47116,12 +47116,16 @@
          "orden_ronda": 0,
          "serie": 0,
          "hora": "2026-12-10T06:16:06Z",
-         "fin": null,
+         "fin": "2026-12-10T10:11:06Z",
          "formato": "placing",
          "calles": false,
          "equipos": null,
-         "participantes": 61,
-         "ganador": null,
+         "participantes": 62,
+         "ganador": {
+          "nombre": "Rosie Chick",
+          "equipo": "GBR - Pen y bont Surf Life Saving Club",
+          "total": 1.0
+         },
          "espanoles": [
           {
            "nombre": "CAROLINA GONZALEZ RODRIGUEZ",
@@ -47148,6 +47152,60 @@
           }
          ],
          "todos": [
+          {
+           "n": "Rosie Chick",
+           "e": "GBR - Pen y bont Surf Life Saving Club",
+           "p": 1,
+           "t": 1.0,
+           "c": 55,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Zara Hall",
+           "e": "AUS - Moruya Surf Life Saving Club",
+           "p": 2,
+           "t": 2.0,
+           "c": 6,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Zara Hall",
+           "e": "AUS - Moruya Surf Life Saving Club",
+           "p": 2,
+           "t": 2.0,
+           "c": 61,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Rachelle Soine",
+           "e": "RSA - Summerstrand  Surf Lifesaving Club",
+           "p": 3,
+           "t": 3.0,
+           "c": 29,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Nina Watts",
+           "e": "RSA - Clifton  Surf Lifesaving Club",
+           "p": 4,
+           "t": 4.0,
+           "c": 9,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Sophia Pooley",
+           "e": "RSA - Macassar  Surf Lifesaving Club",
+           "p": 5,
+           "t": 5.0,
+           "c": 43,
+           "esp": false,
+           "eq": false
+          },
           {
            "n": "Tahlia Goy",
            "e": "AUS - Shelly Beach Surf Life Saving Club",
@@ -47644,56 +47702,11 @@
            "eq": false
           },
           {
-           "n": "Zara Hall",
-           "e": "AUS - Moruya Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 6,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Nina Watts",
-           "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 9,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Rachelle Soine",
-           "e": "RSA - Summerstrand  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 29,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Tahlia Goy",
            "e": "AUS - Shelly Beach Surf Life Saving Club",
            "p": null,
            "t": 0.0,
            "c": 37,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Sophia Pooley",
-           "e": "RSA - Macassar  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 43,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Rosie Chick",
-           "e": "GBR - Pen y bont Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 55,
            "esp": false,
            "eq": false
           }
@@ -47711,12 +47724,16 @@
          "orden_ronda": 0,
          "serie": 0,
          "hora": "2026-12-10T07:29:32Z",
-         "fin": null,
+         "fin": "2026-12-10T10:16:04Z",
          "formato": "placing",
          "calles": false,
          "equipos": null,
          "participantes": 83,
-         "ganador": null,
+         "ganador": {
+          "nombre": "Harrison Scurrah",
+          "equipo": "AUS - Mordialloc Surf Life Saving Club",
+          "total": 1.0
+         },
          "espanoles": [
           {
            "nombre": "Lluc Pensado Albertí",
@@ -47766,6 +47783,60 @@
           }
          ],
          "todos": [
+          {
+           "n": "Harrison Scurrah",
+           "e": "AUS - Mordialloc Surf Life Saving Club",
+           "p": 1,
+           "t": 1.0,
+           "c": 47,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Marcel November",
+           "e": "RSA - Clifton  Surf Lifesaving Club",
+           "p": 2,
+           "t": 2.0,
+           "c": 53,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Kyto Tuohy",
+           "e": "RSA - Clifton  Surf Lifesaving Club",
+           "p": 3,
+           "t": 3.0,
+           "c": 45,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Matt McCraw",
+           "e": "RSA - Milnerton  Surf Lifesaving Club",
+           "p": 4,
+           "t": 4.0,
+           "c": 43,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Ethan Curtis",
+           "e": "RSA - Clifton  Surf Lifesaving Club",
+           "p": 5,
+           "t": 5.0,
+           "c": 51,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Len Brandes",
+           "e": "RSA - Macassar  Surf Lifesaving Club",
+           "p": 6,
+           "t": 6.0,
+           "c": 36,
+           "esp": false,
+           "eq": false
+          },
           {
            "n": "Jake Farrenkothen",
            "e": "RSA - Llandudno Surf Lifesaving Club",
@@ -48456,60 +48527,6 @@
            "p": 83,
            "t": 83.0,
            "c": 0,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Len Brandes",
-           "e": "RSA - Macassar  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 36,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Matt McCraw",
-           "e": "RSA - Milnerton  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 43,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Kyto Tuohy",
-           "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 45,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Harrison Scurrah",
-           "e": "AUS - Mordialloc Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 47,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Ethan Curtis",
-           "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 51,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Marcel November",
-           "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 53,
            "esp": false,
            "eq": false
           }
@@ -78249,5 +78266,5 @@
    ]
   }
  },
- "actualizado": "2026-12-10T10:02:04+00:00"
+ "actualizado": "2026-12-10T10:16:41+00:00"
 }
