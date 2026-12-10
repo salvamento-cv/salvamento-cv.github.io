@@ -2645,7 +2645,7 @@
          "orden_ronda": 2,
          "serie": 0,
          "hora": "2026-12-10T12:45:15Z",
-         "fin": null,
+         "fin": "2026-12-10T12:46:07Z",
          "formato": "timing",
          "calles": true,
          "equipos": null,
@@ -2663,10 +2663,20 @@
            "equipo": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
            "calle": 7,
            "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
+           "puesto": 2,
+           "total": 56.82,
            "parciales": {
-            "1335560": []
+            "1335560": [
+             {
+              "scores": {
+               "796962": 56.82
+              },
+              "total": 56.82,
+              "modified_total": 56.82,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
            }
           }
          ],
@@ -2681,9 +2691,27 @@
            "eq": false
           },
           {
+           "n": "Maria Rodriguez Rodriguez de la Sierra",
+           "e": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
+           "p": 2,
+           "t": 56.82,
+           "c": 7,
+           "esp": true,
+           "eq": false
+          },
+          {
+           "n": "MASHA GIORDANO",
+           "e": "ITA - Rane Rosse",
+           "p": 3,
+           "t": 56.84,
+           "c": 5,
+           "esp": false,
+           "eq": false
+          },
+          {
            "n": "Lena Oppermann",
            "e": "AUS - Currumbin Beach Vikings SLSC",
-           "p": 2,
+           "p": 4,
            "t": 59.28,
            "c": 3,
            "esp": false,
@@ -2692,7 +2720,7 @@
           {
            "n": "Simeon Knaebel Lilie",
            "e": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
-           "p": 3,
+           "p": 5,
            "t": 59.4,
            "c": 2,
            "esp": false,
@@ -2701,44 +2729,26 @@
           {
            "n": "FRANCESCA SCARABOTTOLO",
            "e": "ITA - Rane Rosse",
-           "p": 4,
+           "p": 6,
            "t": 59.88,
            "c": 1,
            "esp": false,
            "eq": false
           },
           {
-           "n": "MASHA GIORDANO",
-           "e": "ITA - Rane Rosse",
-           "p": null,
-           "t": 0.0,
-           "c": 5,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Lucrezia Fabretti",
            "e": "ITA - Rane Rosse",
-           "p": null,
-           "t": 0.0,
+           "p": 7,
+           "t": 62.52,
            "c": 6,
            "esp": false,
            "eq": false
           },
           {
-           "n": "Maria Rodriguez Rodriguez de la Sierra",
-           "e": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
-           "p": null,
-           "t": 0.0,
-           "c": 7,
-           "esp": true,
-           "eq": false
-          },
-          {
            "n": "CHIARA COSTAGLI",
            "e": "ITA - Rane Rosse",
-           "p": null,
-           "t": 0.0,
+           "p": 8,
+           "t": 64.24,
            "c": 8,
            "esp": false,
            "eq": false
@@ -78284,5 +78294,5 @@
    ]
   }
  },
- "actualizado": "2026-12-10T12:46:42+00:00"
+ "actualizado": "2026-12-10T13:02:09+00:00"
 }
