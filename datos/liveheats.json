@@ -47149,6 +47149,15 @@
          ],
          "todos": [
           {
+           "n": "Tessa Rückert",
+           "e": "GER - Oder-Spree",
+           "p": 12,
+           "t": 12.0,
+           "c": 51,
+           "esp": false,
+           "eq": false
+          },
+          {
            "n": "Isabella Greenfield",
            "e": "RSA - Clifton  Surf Lifesaving Club",
            "p": 13,
@@ -47671,15 +47680,6 @@
            "eq": false
           },
           {
-           "n": "Tessa Rückert",
-           "e": "GER - Oder-Spree",
-           "p": null,
-           "t": 0.0,
-           "c": 51,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Rosie Chick",
            "e": "GBR - Pen y bont Surf Life Saving Club",
            "p": null,
@@ -47747,6 +47747,24 @@
           }
          ],
          "todos": [
+          {
+           "n": "Ty Fourie",
+           "e": "RSA - Big Bay Surf Lifesaving Club",
+           "p": 13,
+           "t": 13.0,
+           "c": 17,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Quewin Pieterse",
+           "e": "RSA - Fish Hoek Surf Lifesaving Club",
+           "p": 14,
+           "t": 14.0,
+           "c": 60,
+           "esp": false,
+           "eq": false
+          },
           {
            "n": "Nadeem Fillies",
            "e": "RSA - Marlin Surf Lifesaving Club",
@@ -48369,15 +48387,6 @@
            "eq": false
           },
           {
-           "n": "Ty Fourie",
-           "e": "RSA - Big Bay Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 17,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Len Brandes",
            "e": "RSA - Macassar  Surf Lifesaving Club",
            "p": null,
@@ -48464,15 +48473,6 @@
            "p": null,
            "t": 0.0,
            "c": 56,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Quewin Pieterse",
-           "e": "RSA - Fish Hoek Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 60,
            "esp": false,
            "eq": false
           },
@@ -78216,5 +78216,5 @@
    ]
   }
  },
- "actualizado": "2026-12-10T09:16:48+00:00"
+ "actualizado": "2026-12-10T09:31:55+00:00"
 }
