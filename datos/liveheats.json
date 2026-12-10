@@ -59749,13 +59749,17 @@
          "ronda": "Eliminator 1",
          "orden_ronda": 2,
          "serie": 0,
-         "hora": null,
-         "fin": null,
+         "hora": "2026-12-10T07:01:48Z",
+         "fin": "2026-12-10T07:15:48Z",
          "formato": "placing",
          "calles": false,
          "equipos": null,
          "participantes": 16,
-         "ganador": null,
+         "ganador": {
+          "nombre": "Noah Maggs",
+          "equipo": "AUS - Mermaid Beach AEME Surf Life Saving Club Inc",
+          "total": 1.0
+         },
          "espanoles": [
           {
            "nombre": "Brais Pensado Albertí",
@@ -59763,6 +59767,189 @@
            "miembros": [],
            "equipo": "ESP - Sysca",
            "calle": 14,
+           "dorsal": null,
+           "puesto": 7,
+           "total": 7.0,
+           "parciales": {
+            "2342396": [
+             {
+              "scores": {
+               "70092": 8.0
+              },
+              "total": 8.0,
+              "modified_total": 7,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
+           }
+          }
+         ],
+         "todos": [
+          {
+           "n": "Noah Maggs",
+           "e": "AUS - Mermaid Beach AEME Surf Life Saving Club Inc",
+           "p": 1,
+           "t": 1.0,
+           "c": 5,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Dane Sutton",
+           "e": "AUS - Wanda Surf Life Saving Club",
+           "p": 2,
+           "t": 2.0,
+           "c": 4,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Christopher Callebaut",
+           "e": "AUS - Mermaid Beach AEME Surf Life Saving Club Inc",
+           "p": 3,
+           "t": 3.0,
+           "c": 2,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Aidan Renford",
+           "e": "AUS - Currumbin Beach Vikings SLSC",
+           "p": 4,
+           "t": 4.0,
+           "c": 3,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Leon Dupper",
+           "e": "RSA - Summerstrand  Surf Lifesaving Club",
+           "p": 5,
+           "t": 5.0,
+           "c": 8,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Ryley Smith",
+           "e": "RSA - Llandudno Surf Lifesaving Club",
+           "p": 6,
+           "t": 6.0,
+           "c": 7,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Brais Pensado Albertí",
+           "e": "ESP - Sysca",
+           "p": 7,
+           "t": 7.0,
+           "c": 14,
+           "esp": true,
+           "eq": false
+          },
+          {
+           "n": "Joseph Brading",
+           "e": "RSA - Fish Hoek Surf Lifesaving Club",
+           "p": 8,
+           "t": 8.0,
+           "c": 15,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Grée Eliott",
+           "e": "FRA - Biarritz Sauvetage Cotier",
+           "p": 9,
+           "t": 9.0,
+           "c": 12,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Tyler Lodge",
+           "e": "AUS - Currumbin Beach Vikings SLSC",
+           "p": 10,
+           "t": 10.0,
+           "c": 0,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Leon Walther-Kotzé",
+           "e": "RSA - Clifton  Surf Lifesaving Club",
+           "p": 11,
+           "t": 11.0,
+           "c": 6,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Jake Singe",
+           "e": "RSA - Fish Hoek Surf Lifesaving Club",
+           "p": 12,
+           "t": 12.0,
+           "c": 13,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Jakobus Reynolds",
+           "e": "RSA - Summerstrand  Surf Lifesaving Club",
+           "p": 13,
+           "t": 13.0,
+           "c": 1,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Christian van Heerden",
+           "e": "RSA - Clifton  Surf Lifesaving Club",
+           "p": 14,
+           "t": 14.0,
+           "c": 10,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Jarryd Cole",
+           "e": "RSA - Fish Hoek Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 9,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Max Young",
+           "e": "GBR - Hayle Surf Life Saving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 11,
+           "esp": false,
+           "eq": false
+          }
+         ]
+        },
+        {
+         "ronda": "Eliminator 2",
+         "orden_ronda": 3,
+         "serie": 0,
+         "hora": null,
+         "fin": null,
+         "formato": "placing",
+         "calles": false,
+         "equipos": null,
+         "participantes": 12,
+         "ganador": null,
+         "espanoles": [
+          {
+           "nombre": "Brais Pensado Albertí",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Sysca",
+           "calle": 11,
            "dorsal": null,
            "puesto": null,
            "total": 0.0,
@@ -59773,8 +59960,8 @@
          ],
          "todos": [
           {
-           "n": "Tyler Lodge",
-           "e": "AUS - Currumbin Beach Vikings SLSC",
+           "n": "Dane Sutton",
+           "e": "AUS - Wanda Surf Life Saving Club",
            "p": null,
            "t": 0.0,
            "c": 0,
@@ -59782,8 +59969,8 @@
            "eq": false
           },
           {
-           "n": "Jakobus Reynolds",
-           "e": "RSA - Summerstrand  Surf Lifesaving Club",
+           "n": "Joseph Brading",
+           "e": "RSA - Fish Hoek Surf Lifesaving Club",
            "p": null,
            "t": 0.0,
            "c": 1,
@@ -59800,8 +59987,8 @@
            "eq": false
           },
           {
-           "n": "Aidan Renford",
-           "e": "AUS - Currumbin Beach Vikings SLSC",
+           "n": "Callan MacIntyre",
+           "e": "RSA - Mandeville Dolphins",
            "p": null,
            "t": 0.0,
            "c": 3,
@@ -59809,8 +59996,8 @@
            "eq": false
           },
           {
-           "n": "Dane Sutton",
-           "e": "AUS - Wanda Surf Life Saving Club",
+           "n": "Tyler Lodge",
+           "e": "AUS - Currumbin Beach Vikings SLSC",
            "p": null,
            "t": 0.0,
            "c": 4,
@@ -59827,8 +60014,8 @@
            "eq": false
           },
           {
-           "n": "Leon Walther-Kotzé",
-           "e": "RSA - Clifton  Surf Lifesaving Club",
+           "n": "Leon Dupper",
+           "e": "RSA - Summerstrand  Surf Lifesaving Club",
            "p": null,
            "t": 0.0,
            "c": 6,
@@ -59836,47 +60023,11 @@
            "eq": false
           },
           {
-           "n": "Ryley Smith",
-           "e": "RSA - Llandudno Surf Lifesaving Club",
+           "n": "Aidan Renford",
+           "e": "AUS - Currumbin Beach Vikings SLSC",
            "p": null,
            "t": 0.0,
            "c": 7,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Leon Dupper",
-           "e": "RSA - Summerstrand  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 8,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Jarryd Cole",
-           "e": "RSA - Fish Hoek Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 9,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Christian van Heerden",
-           "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 10,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Max Young",
-           "e": "GBR - Hayle Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 11,
            "esp": false,
            "eq": false
           },
@@ -59885,16 +60036,25 @@
            "e": "FRA - Biarritz Sauvetage Cotier",
            "p": null,
            "t": 0.0,
-           "c": 12,
+           "c": 8,
            "esp": false,
            "eq": false
           },
           {
-           "n": "Jake Singe",
-           "e": "RSA - Fish Hoek Surf Lifesaving Club",
+           "n": "Ryley Smith",
+           "e": "RSA - Llandudno Surf Lifesaving Club",
            "p": null,
            "t": 0.0,
-           "c": 13,
+           "c": 9,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Leon Walther-Kotzé",
+           "e": "RSA - Clifton  Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 10,
            "esp": false,
            "eq": false
           },
@@ -59903,17 +60063,8 @@
            "e": "ESP - Sysca",
            "p": null,
            "t": 0.0,
-           "c": 14,
+           "c": 11,
            "esp": true,
-           "eq": false
-          },
-          {
-           "n": "Joseph Brading",
-           "e": "RSA - Fish Hoek Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 15,
-           "esp": false,
            "eq": false
           }
          ]
@@ -64066,13 +64217,17 @@
          "ronda": "Quarterfinal",
          "orden_ronda": 0,
          "serie": 14,
-         "hora": null,
-         "fin": null,
+         "hora": "2026-12-10T07:15:04Z",
+         "fin": "2026-12-10T07:15:08Z",
          "formato": "timing",
          "calles": true,
          "equipos": null,
          "participantes": 7,
-         "ganador": null,
+         "ganador": {
+          "nombre": "Roelof Stoetzer",
+          "equipo": "AUS - Currumbin Beach Vikings SLSC",
+          "total": 30.37
+         },
          "espanoles": [
           {
            "nombre": "ENRIQUE PASTOR PAJARES",
@@ -64081,28 +64236,56 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 3,
            "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
+           "puesto": 5,
+           "total": 32.96,
            "parciales": {
-            "2262552": []
+            "2262552": [
+             {
+              "scores": {
+               "796962": 32.96
+              },
+              "total": 32.96,
+              "modified_total": 32.96,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
            }
           }
          ],
          "todos": [
           {
+           "n": "Roelof Stoetzer",
+           "e": "AUS - Currumbin Beach Vikings SLSC",
+           "p": 1,
+           "t": 30.37,
+           "c": 4,
+           "esp": false,
+           "eq": false
+          },
+          {
            "n": "Barjo v Niekerk",
            "e": "RSA - Harties Reflections Lifesaving Club",
-           "p": null,
-           "t": 0.0,
+           "p": 2,
+           "t": 31.71,
            "c": 1,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Timo Zembold",
+           "e": "GER - Lueneburg",
+           "p": 3,
+           "t": 31.9,
+           "c": 6,
            "esp": false,
            "eq": false
           },
           {
            "n": "Arne Hendrik Wulf",
            "e": "GER - Luckenwalde",
-           "p": null,
-           "t": 0.0,
+           "p": 4,
+           "t": 32.61,
            "c": 2,
            "esp": false,
            "eq": false
@@ -64110,44 +64293,26 @@
           {
            "n": "ENRIQUE PASTOR PAJARES",
            "e": "ESP - Alcarreno De Salvamento",
-           "p": null,
-           "t": 0.0,
+           "p": 5,
+           "t": 32.96,
            "c": 3,
            "esp": true,
            "eq": false
           },
           {
-           "n": "Roelof Stoetzer",
-           "e": "AUS - Currumbin Beach Vikings SLSC",
-           "p": null,
-           "t": 0.0,
-           "c": 4,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Luca Magnus Müller",
            "e": "GER - Guetersloh",
-           "p": null,
-           "t": 0.0,
+           "p": 6,
+           "t": 33.14,
            "c": 5,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Timo Zembold",
-           "e": "GER - Lueneburg",
-           "p": null,
-           "t": 0.0,
-           "c": 6,
            "esp": false,
            "eq": false
           },
           {
            "n": "Robin Kuiphof",
            "e": "NED - Dordrecht Reddingsbrigade",
-           "p": null,
-           "t": 0.0,
+           "p": 7,
+           "t": 33.49,
            "c": 8,
            "esp": false,
            "eq": false
@@ -76991,5 +77156,5 @@
    ]
   }
  },
- "actualizado": "2026-12-10T07:02:06+00:00"
+ "actualizado": "2026-12-10T07:16:44+00:00"
 }
