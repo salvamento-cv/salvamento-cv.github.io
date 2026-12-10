@@ -47120,7 +47120,7 @@
          "formato": "placing",
          "calles": false,
          "equipos": null,
-         "participantes": 60,
+         "participantes": 61,
          "ganador": null,
          "espanoles": [
           {
@@ -47148,6 +47148,33 @@
           }
          ],
          "todos": [
+          {
+           "n": "Tahlia Goy",
+           "e": "AUS - Shelly Beach Surf Life Saving Club",
+           "p": 6,
+           "t": 6.0,
+           "c": 60,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Jule Erdmann",
+           "e": "GER - Harsewinkel",
+           "p": 7,
+           "t": 7.0,
+           "c": 31,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Kezia Forbes",
+           "e": "RSA - Summerstrand  Surf Lifesaving Club",
+           "p": 8,
+           "t": 8.0,
+           "c": 38,
+           "esp": false,
+           "eq": false
+          },
           {
            "n": "Bailey Thomson",
            "e": "RSA - Clifton  Surf Lifesaving Club",
@@ -47644,29 +47671,11 @@
            "eq": false
           },
           {
-           "n": "Jule Erdmann",
-           "e": "GER - Harsewinkel",
-           "p": null,
-           "t": 0.0,
-           "c": 31,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Tahlia Goy",
            "e": "AUS - Shelly Beach Surf Life Saving Club",
            "p": null,
            "t": 0.0,
            "c": 37,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Kezia Forbes",
-           "e": "RSA - Summerstrand  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 38,
            "esp": false,
            "eq": false
           },
@@ -47757,6 +47766,33 @@
           }
          ],
          "todos": [
+          {
+           "n": "Jake Farrenkothen",
+           "e": "RSA - Llandudno Surf Lifesaving Club",
+           "p": 7,
+           "t": 7.0,
+           "c": 42,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Noah Davis",
+           "e": "RSA - East London  Surf Lifesaving Club",
+           "p": 8,
+           "t": 8.0,
+           "c": 56,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Cezar Twigg",
+           "e": "RSA - Marlin Surf Lifesaving Club",
+           "p": 9,
+           "t": 9.0,
+           "c": 41,
+           "esp": false,
+           "eq": false
+          },
           {
            "n": "Brais García Pampin",
            "e": "ESP - Club Salvamento Arteixo",
@@ -48433,24 +48469,6 @@
            "eq": false
           },
           {
-           "n": "Cezar Twigg",
-           "e": "RSA - Marlin Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 41,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Jake Farrenkothen",
-           "e": "RSA - Llandudno Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 42,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Matt McCraw",
            "e": "RSA - Milnerton  Surf Lifesaving Club",
            "p": null,
@@ -48492,15 +48510,6 @@
            "p": null,
            "t": 0.0,
            "c": 53,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Noah Davis",
-           "e": "RSA - East London  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 56,
            "esp": false,
            "eq": false
           }
@@ -78240,5 +78249,5 @@
    ]
   }
  },
- "actualizado": "2026-12-10T09:46:35+00:00"
+ "actualizado": "2026-12-10T10:02:04+00:00"
 }
