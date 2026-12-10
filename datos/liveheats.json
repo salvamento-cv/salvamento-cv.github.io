@@ -47149,6 +47149,42 @@
          ],
          "todos": [
           {
+           "n": "Isabella Greenfield",
+           "e": "RSA - Clifton  Surf Lifesaving Club",
+           "p": 13,
+           "t": 13.0,
+           "c": 35,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Sabrina Krige",
+           "e": "RSA - Big Bay Surf Lifesaving Club",
+           "p": 14,
+           "t": 14.0,
+           "c": 14,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Bellame Mostert",
+           "e": "RSA - Kings Beach  Surf Lifesaving Club",
+           "p": 15,
+           "t": 15.0,
+           "c": 3,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Kealah Plaatjies",
+           "e": "RSA - Summerstrand  Surf Lifesaving Club",
+           "p": 16,
+           "t": 16.0,
+           "c": 50,
+           "esp": false,
+           "eq": false
+          },
+          {
            "n": "Sofie Rundqvist",
            "e": "SWE - Jönköpings Simsällskap",
            "p": 17,
@@ -47545,15 +47581,6 @@
            "eq": false
           },
           {
-           "n": "Bellame Mostert",
-           "e": "RSA - Kings Beach  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 3,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Zara Hall",
            "e": "AUS - Moruya Surf Life Saving Club",
            "p": null,
@@ -47577,15 +47604,6 @@
            "p": null,
            "t": 0.0,
            "c": 9,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Sabrina Krige",
-           "e": "RSA - Big Bay Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 14,
            "esp": false,
            "eq": false
           },
@@ -47626,15 +47644,6 @@
            "eq": false
           },
           {
-           "n": "Isabella Greenfield",
-           "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 35,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Tahlia Goy",
            "e": "AUS - Shelly Beach Surf Life Saving Club",
            "p": null,
@@ -47658,15 +47667,6 @@
            "p": null,
            "t": 0.0,
            "c": 43,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Kealah Plaatjies",
-           "e": "RSA - Summerstrand  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 50,
            "esp": false,
            "eq": false
           },
@@ -47747,6 +47747,24 @@
           }
          ],
          "todos": [
+          {
+           "n": "Nadeem Fillies",
+           "e": "RSA - Marlin Surf Lifesaving Club",
+           "p": 15,
+           "t": 15.0,
+           "c": 1,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Benjamin Venter",
+           "e": "RSA - Llandudno Surf Lifesaving Club",
+           "p": 16,
+           "t": 16.0,
+           "c": 8,
+           "esp": false,
+           "eq": false
+          },
           {
            "n": "Eden Whitaker",
            "e": "RSA - Kings Beach  Surf Lifesaving Club",
@@ -48347,24 +48365,6 @@
            "p": 83,
            "t": 83.0,
            "c": 0,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Nadeem Fillies",
-           "e": "RSA - Marlin Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 1,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Benjamin Venter",
-           "e": "RSA - Llandudno Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 8,
            "esp": false,
            "eq": false
           },
@@ -66431,7 +66431,7 @@
          "orden_ronda": 0,
          "serie": 8,
          "hora": "2026-12-10T08:29:16Z",
-         "fin": "2026-12-10T08:30:36Z",
+         "fin": "2026-12-10T09:08:03Z",
          "formato": "timing",
          "calles": true,
          "equipos": null,
@@ -66450,15 +66450,15 @@
            "calle": 8,
            "dorsal": null,
            "puesto": 2,
-           "total": 66.62,
+           "total": 66.92,
            "parciales": {
             "2262550": [
              {
               "scores": {
-               "796962": 66.62
+               "796962": 66.92
               },
-              "total": 66.62,
-              "modified_total": 66.62,
+              "total": 66.92,
+              "modified_total": 66.92,
               "modifier": null,
               "scoring_ride": true
              }
@@ -66480,7 +66480,7 @@
            "n": "CARLOTA SECADAS MERINO",
            "e": "ESP - Alcarreno De Salvamento",
            "p": 2,
-           "t": 66.62,
+           "t": 66.92,
            "c": 8,
            "esp": true,
            "eq": false
@@ -66536,8 +66536,8 @@
          "ronda": "Quarterfinal",
          "orden_ronda": 0,
          "serie": 10,
-         "hora": "2026-12-10T08:35:56Z",
-         "fin": "2026-12-10T08:36:49Z",
+         "hora": "2026-12-10T09:08:11Z",
+         "fin": "2026-12-10T09:08:14Z",
          "formato": "timing",
          "calles": true,
          "equipos": null,
@@ -66642,6 +66642,107 @@
            "p": 8,
            "t": 66.59,
            "c": 7,
+           "esp": false,
+           "eq": false
+          }
+         ]
+        },
+        {
+         "ronda": "Final",
+         "orden_ronda": 2,
+         "serie": 0,
+         "hora": null,
+         "fin": null,
+         "formato": "timing",
+         "calles": true,
+         "equipos": null,
+         "participantes": 8,
+         "ganador": null,
+         "espanoles": [
+          {
+           "nombre": "Maria Rodriguez Rodriguez de la Sierra",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
+           "calle": 7,
+           "dorsal": null,
+           "puesto": null,
+           "total": 0.0,
+           "parciales": {
+            "1335560": []
+           }
+          }
+         ],
+         "todos": [
+          {
+           "n": "FRANCESCA SCARABOTTOLO",
+           "e": "ITA - Rane Rosse",
+           "p": null,
+           "t": 0.0,
+           "c": 1,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Simeon Knaebel Lilie",
+           "e": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
+           "p": null,
+           "t": 0.0,
+           "c": 2,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Lena Oppermann",
+           "e": "AUS - Currumbin Beach Vikings SLSC",
+           "p": null,
+           "t": 0.0,
+           "c": 3,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Zoe Crawford",
+           "e": "AUS - BMD Northcliffe Surf Life Saving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 4,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "MASHA GIORDANO",
+           "e": "ITA - Rane Rosse",
+           "p": null,
+           "t": 0.0,
+           "c": 5,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Lucrezia Fabretti",
+           "e": "ITA - Rane Rosse",
+           "p": null,
+           "t": 0.0,
+           "c": 6,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Maria Rodriguez Rodriguez de la Sierra",
+           "e": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
+           "p": null,
+           "t": 0.0,
+           "c": 7,
+           "esp": true,
+           "eq": false
+          },
+          {
+           "n": "CHIARA COSTAGLI",
+           "e": "ITA - Rane Rosse",
+           "p": null,
+           "t": 0.0,
+           "c": 8,
            "esp": false,
            "eq": false
           }
@@ -78115,5 +78216,5 @@
    ]
   }
  },
- "actualizado": "2026-12-10T08:46:38+00:00"
+ "actualizado": "2026-12-10T09:16:48+00:00"
 }
