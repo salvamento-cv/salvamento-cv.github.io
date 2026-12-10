@@ -47149,6 +47149,33 @@
          ],
          "todos": [
           {
+           "n": "Bailey Thomson",
+           "e": "RSA - Clifton  Surf Lifesaving Club",
+           "p": 9,
+           "t": 9.0,
+           "c": 27,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Morgan Sky Alexander",
+           "e": "RSA - Fish Hoek Surf Lifesaving Club",
+           "p": 10,
+           "t": 10.0,
+           "c": 7,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Eve Abrahams",
+           "e": "RSA - Fish Hoek Surf Lifesaving Club",
+           "p": 11,
+           "t": 11.0,
+           "c": 22,
+           "esp": false,
+           "eq": false
+          },
+          {
            "n": "Tessa Rückert",
            "e": "GER - Oder-Spree",
            "p": 12,
@@ -47599,38 +47626,11 @@
            "eq": false
           },
           {
-           "n": "Morgan Sky Alexander",
-           "e": "RSA - Fish Hoek Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 7,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Nina Watts",
            "e": "RSA - Clifton  Surf Lifesaving Club",
            "p": null,
            "t": 0.0,
            "c": 9,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Eve Abrahams",
-           "e": "RSA - Fish Hoek Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 22,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Bailey Thomson",
-           "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 27,
            "esp": false,
            "eq": false
           },
@@ -47739,14 +47739,51 @@
            "equipo": "ESP - Club Salvamento Arteixo",
            "calle": 52,
            "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
+           "puesto": 10,
+           "total": 10.0,
            "parciales": {
-            "2310495": []
+            "2310495": [
+             {
+              "scores": {
+               "1957325": 10.0
+              },
+              "total": 10.0,
+              "modified_total": 10.0,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
            }
           }
          ],
          "todos": [
+          {
+           "n": "Brais García Pampin",
+           "e": "ESP - Club Salvamento Arteixo",
+           "p": 10,
+           "t": 10.0,
+           "c": 52,
+           "esp": true,
+           "eq": false
+          },
+          {
+           "n": "Zane Briesies",
+           "e": "RSA - Marlin Surf Lifesaving Club",
+           "p": 11,
+           "t": 11.0,
+           "c": 68,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Caleb Jansen",
+           "e": "RSA - Big Bay Surf Lifesaving Club",
+           "p": 12,
+           "t": 12.0,
+           "c": 81,
+           "esp": false,
+           "eq": false
+          },
           {
            "n": "Ty Fourie",
            "e": "RSA - Big Bay Surf Lifesaving Club",
@@ -48450,15 +48487,6 @@
            "eq": false
           },
           {
-           "n": "Brais García Pampin",
-           "e": "ESP - Club Salvamento Arteixo",
-           "p": null,
-           "t": 0.0,
-           "c": 52,
-           "esp": true,
-           "eq": false
-          },
-          {
            "n": "Marcel November",
            "e": "RSA - Clifton  Surf Lifesaving Club",
            "p": null,
@@ -48473,24 +48501,6 @@
            "p": null,
            "t": 0.0,
            "c": 56,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Zane Briesies",
-           "e": "RSA - Marlin Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 68,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Caleb Jansen",
-           "e": "RSA - Big Bay Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 81,
            "esp": false,
            "eq": false
           }
@@ -66759,13 +66769,17 @@
          "ronda": "Quarterfinal",
          "orden_ronda": 0,
          "serie": 13,
-         "hora": null,
-         "fin": null,
+         "hora": "2026-12-10T09:32:02Z",
+         "fin": "2026-12-10T09:33:07Z",
          "formato": "timing",
          "calles": true,
          "equipos": null,
          "participantes": 8,
-         "ganador": null,
+         "ganador": {
+          "nombre": "FRANCESCO FERRARO",
+          "equipo": "ITA - Rane Rosse",
+          "total": 51.46
+         },
          "espanoles": [
           {
            "nombre": "MARIO PARADINAS GILABERTE",
@@ -66774,83 +66788,93 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 7,
            "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
+           "puesto": 2,
+           "total": 54.64,
            "parciales": {
-            "2262551": []
+            "2262551": [
+             {
+              "scores": {
+               "796962": 54.64
+              },
+              "total": 54.64,
+              "modified_total": 54.64,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
            }
           }
          ],
          "todos": [
           {
-           "n": "Len-Douglas Mac Kay",
-           "e": "RSA - Kings Beach  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 1,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Noel Langer",
-           "e": "GER - Langenberg",
-           "p": null,
-           "t": 0.0,
-           "c": 2,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Henrik Reiß",
-           "e": "GER - Rheda-Wiedenbrueck",
-           "p": null,
-           "t": 0.0,
-           "c": 3,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "FRANCESCO FERRARO",
            "e": "ITA - Rane Rosse",
-           "p": null,
-           "t": 0.0,
+           "p": 1,
+           "t": 51.46,
            "c": 4,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Deffin Elouan",
-           "e": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
-           "p": null,
-           "t": 0.0,
-           "c": 5,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Marco Serano",
-           "e": "ITA - GS VVF Torino G Salza-Ona",
-           "p": null,
-           "t": 0.0,
-           "c": 6,
            "esp": false,
            "eq": false
           },
           {
            "n": "MARIO PARADINAS GILABERTE",
            "e": "ESP - Alcarreno De Salvamento",
-           "p": null,
-           "t": 0.0,
+           "p": 2,
+           "t": 54.64,
            "c": 7,
            "esp": true,
            "eq": false
           },
           {
+           "n": "Henrik Reiß",
+           "e": "GER - Rheda-Wiedenbrueck",
+           "p": 3,
+           "t": 54.71,
+           "c": 3,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Deffin Elouan",
+           "e": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
+           "p": 4,
+           "t": 54.95,
+           "c": 5,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Noel Langer",
+           "e": "GER - Langenberg",
+           "p": 5,
+           "t": 55.46,
+           "c": 2,
+           "esp": false,
+           "eq": false
+          },
+          {
            "n": "Max Kubler",
            "e": "GER - Halle-Saalkreis",
-           "p": null,
-           "t": 0.0,
+           "p": 6,
+           "t": 56.6,
            "c": 8,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Len-Douglas Mac Kay",
+           "e": "RSA - Kings Beach  Surf Lifesaving Club",
+           "p": 7,
+           "t": 56.89,
+           "c": 1,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Marco Serano",
+           "e": "ITA - GS VVF Torino G Salza-Ona",
+           "p": 8,
+           "t": 59.86,
+           "c": 6,
            "esp": false,
            "eq": false
           }
@@ -78216,5 +78240,5 @@
    ]
   }
  },
- "actualizado": "2026-12-10T09:31:55+00:00"
+ "actualizado": "2026-12-10T09:46:35+00:00"
 }
