@@ -64350,6 +64350,96 @@
          ],
          "todos": [
           {
+           "n": "Jonah Busch",
+           "e": "RSA - Fish Hoek Surf Lifesaving Club",
+           "p": 25,
+           "t": 25.0,
+           "c": 15,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Conner Horak",
+           "e": "RSA - Summerstrand  Surf Lifesaving Club",
+           "p": 26,
+           "t": 26.0,
+           "c": 32,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Zack Briesies",
+           "e": "RSA - Marlin Surf Lifesaving Club",
+           "p": 27,
+           "t": 27.0,
+           "c": 38,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Greyson September",
+           "e": "RSA - Macassar  Surf Lifesaving Club",
+           "p": 28,
+           "t": 28.0,
+           "c": 59,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Luke Greeff",
+           "e": "RSA - Umhlanga Rocks  Surf Lifesaving Club",
+           "p": 29,
+           "t": 29.0,
+           "c": 4,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Oscar Munnery",
+           "e": "UAE - Viking Surf Sports",
+           "p": 30,
+           "t": 30.0,
+           "c": 37,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Benjamin Schwanke",
+           "e": "GER - DLRG Ortsgruppe Oberwartha",
+           "p": 31,
+           "t": 31.0,
+           "c": 22,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Mika Kuhlmann",
+           "e": "GER - Nieder-Olm/Woerrstadt",
+           "p": 32,
+           "t": 32.0,
+           "c": 76,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Joshua Huntingford",
+           "e": "RSA - Clifton  Surf Lifesaving Club",
+           "p": 33,
+           "t": 33.0,
+           "c": 26,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Rocco Colonnello",
+           "e": "RSA - Strandfontein Surf Life Saving Club",
+           "p": 34,
+           "t": 34.0,
+           "c": 69,
+           "esp": false,
+           "eq": false
+          },
+          {
            "n": "Samuel Jung",
            "e": "FRA - Biarritz Sauvetage Cotier",
            "p": 35,
@@ -64800,29 +64890,11 @@
            "eq": false
           },
           {
-           "n": "Luke Greeff",
-           "e": "RSA - Umhlanga Rocks  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 4,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Benjamin Venter",
            "e": "RSA - Llandudno Surf Lifesaving Club",
            "p": null,
            "t": 0.0,
            "c": 8,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Jonah Busch",
-           "e": "RSA - Fish Hoek Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 15,
            "esp": false,
            "eq": false
           },
@@ -64845,38 +64917,11 @@
            "eq": false
           },
           {
-           "n": "Benjamin Schwanke",
-           "e": "GER - DLRG Ortsgruppe Oberwartha",
-           "p": null,
-           "t": 0.0,
-           "c": 22,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Jonathan Kohl",
            "e": "GER - Kernen im Remstal",
            "p": null,
            "t": 0.0,
            "c": 25,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Joshua Huntingford",
-           "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 26,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Conner Horak",
-           "e": "RSA - Summerstrand  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 32,
            "esp": false,
            "eq": false
           },
@@ -64895,24 +64940,6 @@
            "p": null,
            "t": 0.0,
            "c": 36,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Oscar Munnery",
-           "e": "UAE - Viking Surf Sports",
-           "p": null,
-           "t": 0.0,
-           "c": 37,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Zack Briesies",
-           "e": "RSA - Marlin Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 38,
            "esp": false,
            "eq": false
           },
@@ -65007,15 +65034,6 @@
            "eq": false
           },
           {
-           "n": "Greyson September",
-           "e": "RSA - Macassar  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 59,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Quewin Pieterse",
            "e": "RSA - Fish Hoek Surf Lifesaving Club",
            "p": null,
@@ -65052,29 +65070,11 @@
            "eq": false
           },
           {
-           "n": "Rocco Colonnello",
-           "e": "RSA - Strandfontein Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 69,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Lion Röwer",
            "e": "GER - Halle-Saalkreis",
            "p": null,
            "t": 0.0,
            "c": 74,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Mika Kuhlmann",
-           "e": "GER - Nieder-Olm/Woerrstadt",
-           "p": null,
-           "t": 0.0,
-           "c": 76,
            "esp": false,
            "eq": false
           },
@@ -78091,5 +78091,5 @@
    ]
   }
  },
- "actualizado": "2026-12-10T08:02:10+00:00"
+ "actualizado": "2026-12-10T08:16:42+00:00"
 }
