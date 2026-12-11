@@ -5230,12 +5230,16 @@
          "orden_ronda": 1,
          "serie": 0,
          "hora": "2026-12-11T12:30:59Z",
-         "fin": null,
+         "fin": "2026-12-11T12:31:59Z",
          "formato": "timing",
          "calles": true,
          "equipos": true,
          "participantes": 8,
-         "ganador": null,
+         "ganador": {
+          "nombre": "ESP - Alcarreno De Salvamento Team A - Youth - Men Line Throw",
+          "equipo": "ESP - Alcarreno De Salvamento",
+          "total": 12.74
+         },
          "espanoles": [
           {
            "nombre": "ESP - Alcarreno De Salvamento Team A - Youth - Men Line Throw",
@@ -5247,38 +5251,84 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 7,
            "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
+           "puesto": 1,
+           "total": 12.74,
            "parciales": {
-            "2263389": []
+            "2263389": [
+             {
+              "scores": {
+               "796962": 12.74
+              },
+              "total": 12.74,
+              "modified_total": 12.74,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
            }
           }
          ],
          "todos": [
           {
+           "n": "ESP - Alcarreno De Salvamento Team A - Youth - Men Line Throw",
+           "e": "ESP - Alcarreno De Salvamento",
+           "p": 1,
+           "t": 12.74,
+           "c": 7,
+           "esp": true,
+           "eq": true
+          },
+          {
            "n": "GER - Kusel Team A - Youth - Men Line Throw",
            "e": "GER - Kusel",
-           "p": null,
-           "t": 0.0,
+           "p": 2,
+           "t": 14.32,
            "c": 1,
            "esp": false,
            "eq": true
           },
           {
-           "n": "RSA - Kings Beach  Surf Lifesaving Club Team A - Youth - Men Line Throw",
-           "e": "RSA - Kings Beach  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 2,
+           "n": "GER - Kernen im Remstal Team A - Youth - Men Line Throw",
+           "e": "GER - Kernen im Remstal",
+           "p": 3,
+           "t": 14.66,
+           "c": 8,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "GER - Bietigheim-Bissingen Team A - Youth - Men Line Throw",
+           "e": "GER - Bietigheim-Bissingen",
+           "p": 4,
+           "t": 14.95,
+           "c": 5,
            "esp": false,
            "eq": true
           },
           {
            "n": "GER - DLRG Ortsgruppe Oberwartha Team A - Youth - Men Line Throw",
            "e": "GER - DLRG Ortsgruppe Oberwartha",
-           "p": null,
-           "t": 0.0,
+           "p": 5,
+           "t": 16.75,
            "c": 3,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "RSA - Kings Beach  Surf Lifesaving Club Team A - Youth - Men Line Throw",
+           "e": "RSA - Kings Beach  Surf Lifesaving Club",
+           "p": 6,
+           "t": 17.13,
+           "c": 2,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "GER - Gelsenkirchen-Buer Team A - Youth - Men Line Throw",
+           "e": "GER - Gelsenkirchen-Buer",
+           "p": 7,
+           "t": 25.16,
+           "c": 6,
            "esp": false,
            "eq": true
           },
@@ -5288,42 +5338,6 @@
            "p": null,
            "t": 0.0,
            "c": 4,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "GER - Bietigheim-Bissingen Team A - Youth - Men Line Throw",
-           "e": "GER - Bietigheim-Bissingen",
-           "p": null,
-           "t": 0.0,
-           "c": 5,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "GER - Gelsenkirchen-Buer Team A - Youth - Men Line Throw",
-           "e": "GER - Gelsenkirchen-Buer",
-           "p": null,
-           "t": 0.0,
-           "c": 6,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "ESP - Alcarreno De Salvamento Team A - Youth - Men Line Throw",
-           "e": "ESP - Alcarreno De Salvamento",
-           "p": null,
-           "t": 0.0,
-           "c": 7,
-           "esp": true,
-           "eq": true
-          },
-          {
-           "n": "GER - Kernen im Remstal Team A - Youth - Men Line Throw",
-           "e": "GER - Kernen im Remstal",
-           "p": null,
-           "t": 0.0,
-           "c": 8,
            "esp": false,
            "eq": true
           }
@@ -80646,5 +80660,5 @@
    ]
   }
  },
- "actualizado": "2026-12-11T12:32:03+00:00"
+ "actualizado": "2026-12-11T12:46:41+00:00"
 }
