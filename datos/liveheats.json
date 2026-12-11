@@ -4967,13 +4967,17 @@
          "ronda": "Quarterfinal",
          "orden_ronda": 0,
          "serie": 1,
-         "hora": null,
+         "hora": "2026-12-11T08:34:09Z",
          "fin": null,
          "formato": "timing",
          "calles": true,
          "equipos": true,
          "participantes": 8,
-         "ganador": null,
+         "ganador": {
+          "nombre": "GER - Oder-Spree Team A - Youth - Men Line Throw",
+          "equipo": "GER - Oder-Spree",
+          "total": 10.97
+         },
          "espanoles": [
           {
            "nombre": "ESP - Alcarreno De Salvamento Team A - Youth - Men Line Throw",
@@ -4988,7 +4992,18 @@
            "puesto": null,
            "total": 0.0,
            "parciales": {
-            "2263389": []
+            "2263389": [
+             {
+              "scores": null,
+              "total": null,
+              "modified_total": null,
+              "modifier": {
+               "id": 759173,
+               "type": "Modifiers::DNF",
+               "notes": null
+              }
+             }
+            ]
            }
           }
          ],
@@ -4996,17 +5011,26 @@
           {
            "n": "GER - Oder-Spree Team A - Youth - Men Line Throw",
            "e": "GER - Oder-Spree",
-           "p": null,
-           "t": 0.0,
+           "p": 1,
+           "t": 10.97,
            "c": 1,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "GER - Gelsenkirchen-Buer Team A - Youth - Men Line Throw",
+           "e": "GER - Gelsenkirchen-Buer",
+           "p": 2,
+           "t": 23.24,
+           "c": 4,
            "esp": false,
            "eq": true
           },
           {
            "n": "GER - Bad Sobernheim Team A - Youth - Men Line Throw",
            "e": "GER - Bad Sobernheim",
-           "p": null,
-           "t": 0.0,
+           "p": 3,
+           "t": 25.08,
            "c": 2,
            "esp": false,
            "eq": true
@@ -5017,15 +5041,6 @@
            "p": null,
            "t": 0.0,
            "c": 3,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "GER - Gelsenkirchen-Buer Team A - Youth - Men Line Throw",
-           "e": "GER - Gelsenkirchen-Buer",
-           "p": null,
-           "t": 0.0,
-           "c": 4,
            "esp": false,
            "eq": true
           },
@@ -46955,7 +46970,7 @@
          "ronda": "Quarter Final",
          "orden_ronda": 1,
          "serie": 2,
-         "hora": null,
+         "hora": "2026-12-11T08:40:26Z",
          "fin": null,
          "formato": "placing",
          "calles": false,
@@ -80018,5 +80033,5 @@
    ]
   }
  },
- "actualizado": "2026-12-11T08:32:03+00:00"
+ "actualizado": "2026-12-11T08:46:39+00:00"
 }
