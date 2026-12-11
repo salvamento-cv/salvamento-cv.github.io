@@ -5098,7 +5098,7 @@
          "orden_ronda": 0,
          "serie": 1,
          "hora": "2026-12-11T08:34:09Z",
-         "fin": "2026-12-11T11:26:28Z",
+         "fin": "2026-12-11T11:32:06Z",
          "formato": "timing",
          "calles": true,
          "equipos": true,
@@ -5119,7 +5119,7 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 6,
            "dorsal": null,
-           "puesto": 5,
+           "puesto": 4,
            "total": 25.8,
            "parciales": {
             "2263389": [
@@ -5165,21 +5165,21 @@
            "eq": true
           },
           {
-           "n": "GER - Bad Sobernheim Team A - Youth - Men Line Throw",
-           "e": "GER - Bad Sobernheim",
-           "p": 4,
-           "t": 25.08,
-           "c": 2,
-           "esp": false,
-           "eq": true
-          },
-          {
            "n": "ESP - Alcarreno De Salvamento Team A - Youth - Men Line Throw",
            "e": "ESP - Alcarreno De Salvamento",
-           "p": 5,
+           "p": 4,
            "t": 25.8,
            "c": 6,
            "esp": true,
+           "eq": true
+          },
+          {
+           "n": "GER - Bad Sobernheim Team A - Youth - Men Line Throw",
+           "e": "GER - Bad Sobernheim",
+           "p": null,
+           "t": 0.0,
+           "c": 2,
+           "esp": false,
            "eq": true
           },
           {
@@ -5231,7 +5231,7 @@
             "PABLO TORRES MARTIN"
            ],
            "equipo": "ESP - Alcarreno De Salvamento",
-           "calle": 1,
+           "calle": 7,
            "dorsal": null,
            "puesto": null,
            "total": 0.0,
@@ -5242,17 +5242,17 @@
          ],
          "todos": [
           {
-           "n": "ESP - Alcarreno De Salvamento Team A - Youth - Men Line Throw",
-           "e": "ESP - Alcarreno De Salvamento",
+           "n": "GER - Kusel Team A - Youth - Men Line Throw",
+           "e": "GER - Kusel",
            "p": null,
            "t": 0.0,
            "c": 1,
-           "esp": true,
+           "esp": false,
            "eq": true
           },
           {
-           "n": "GER - Bad Sobernheim Team A - Youth - Men Line Throw",
-           "e": "GER - Bad Sobernheim",
+           "n": "RSA - Kings Beach  Surf Lifesaving Club Team A - Youth - Men Line Throw",
+           "e": "RSA - Kings Beach  Surf Lifesaving Club",
            "p": null,
            "t": 0.0,
            "c": 2,
@@ -5296,17 +5296,17 @@
            "eq": true
           },
           {
-           "n": "RSA - Kings Beach  Surf Lifesaving Club Team A - Youth - Men Line Throw",
-           "e": "RSA - Kings Beach  Surf Lifesaving Club",
+           "n": "ESP - Alcarreno De Salvamento Team A - Youth - Men Line Throw",
+           "e": "ESP - Alcarreno De Salvamento",
            "p": null,
            "t": 0.0,
            "c": 7,
-           "esp": false,
+           "esp": true,
            "eq": true
           },
           {
-           "n": "GER - Kusel Team A - Youth - Men Line Throw",
-           "e": "GER - Kusel",
+           "n": "GER - Kernen im Remstal Team A - Youth - Men Line Throw",
+           "e": "GER - Kernen im Remstal",
            "p": null,
            "t": 0.0,
            "c": 8,
@@ -80618,5 +80618,5 @@
    ]
   }
  },
- "actualizado": "2026-12-11T11:32:01+00:00"
+ "actualizado": "2026-12-11T11:46:45+00:00"
 }
