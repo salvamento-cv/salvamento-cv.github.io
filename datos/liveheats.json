@@ -3791,13 +3791,17 @@
          "ronda": "Final",
          "orden_ronda": 2,
          "serie": 0,
-         "hora": null,
-         "fin": null,
+         "hora": "2026-12-11T11:59:47Z",
+         "fin": "2026-12-11T12:00:46Z",
          "formato": "timing",
          "calles": true,
          "equipos": null,
          "participantes": 8,
-         "ganador": null,
+         "ganador": {
+          "nombre": "Leo Ilias Baumann",
+          "equipo": "GER - Luckenwalde",
+          "total": 119.58
+         },
          "espanoles": [
           {
            "nombre": "PABLO TORRES MARTIN",
@@ -3806,28 +3810,65 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 3,
            "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
+           "puesto": 6,
+           "total": 127.29,
            "parciales": {
-            "2262238": []
+            "2262238": [
+             {
+              "scores": {
+               "796962": 127.29
+              },
+              "total": 127.29,
+              "modified_total": 127.29,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
            }
           }
          ],
          "todos": [
           {
-           "n": "Narvik Deylitz",
-           "e": "GER - Nieder-Olm/Woerrstadt",
-           "p": null,
-           "t": 0.0,
-           "c": 1,
+           "n": "Leo Ilias Baumann",
+           "e": "GER - Luckenwalde",
+           "p": 1,
+           "t": 119.58,
+           "c": 4,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "FAISAL ALQAHTANI",
+           "e": "KSA - Saudi Arabia",
+           "p": 2,
+           "t": 125.08,
+           "c": 6,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Jack Allott",
+           "e": "RSA - Clifton  Surf Lifesaving Club",
+           "p": 3,
+           "t": 125.73,
+           "c": 5,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Jackson Brennan",
+           "e": "AUS - Currumbin Beach Vikings SLSC",
+           "p": 4,
+           "t": 126.98,
+           "c": 7,
            "esp": false,
            "eq": false
           },
           {
            "n": "Jack Rust",
            "e": "AUS - Currumbin Beach Vikings SLSC",
-           "p": null,
-           "t": 0.0,
+           "p": 5,
+           "t": 127.0,
            "c": 2,
            "esp": false,
            "eq": false
@@ -3835,54 +3876,27 @@
           {
            "n": "PABLO TORRES MARTIN",
            "e": "ESP - Alcarreno De Salvamento",
-           "p": null,
-           "t": 0.0,
+           "p": 6,
+           "t": 127.29,
            "c": 3,
            "esp": true,
            "eq": false
           },
           {
-           "n": "Leo Ilias Baumann",
-           "e": "GER - Luckenwalde",
-           "p": null,
-           "t": 0.0,
-           "c": 4,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Jack Allott",
-           "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 5,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "FAISAL ALQAHTANI",
-           "e": "KSA - Saudi Arabia",
-           "p": null,
-           "t": 0.0,
-           "c": 6,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Jackson Brennan",
-           "e": "AUS - Currumbin Beach Vikings SLSC",
-           "p": null,
-           "t": 0.0,
-           "c": 7,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Anton Kirsch",
            "e": "GER - Rheda-Wiedenbrueck",
-           "p": null,
-           "t": 0.0,
+           "p": 7,
+           "t": 131.13,
            "c": 8,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Narvik Deylitz",
+           "e": "GER - Nieder-Olm/Woerrstadt",
+           "p": 8,
+           "t": 133.72,
+           "c": 1,
            "esp": false,
            "eq": false
           }
@@ -80618,5 +80632,5 @@
    ]
   }
  },
- "actualizado": "2026-12-11T11:46:45+00:00"
+ "actualizado": "2026-12-11T12:02:17+00:00"
 }
