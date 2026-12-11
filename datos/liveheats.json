@@ -5748,13 +5748,17 @@
          "ronda": "Round 1",
          "orden_ronda": 0,
          "serie": 2,
-         "hora": null,
-         "fin": null,
+         "hora": "2026-12-11T06:19:29Z",
+         "fin": "2026-12-11T06:24:32Z",
          "formato": "placing",
          "calles": false,
          "equipos": null,
          "participantes": 16,
-         "ganador": null,
+         "ganador": {
+          "nombre": "Mael Tissier",
+          "equipo": "RSA - Umhlanga Rocks  Surf Lifesaving Club",
+          "total": 1.0
+         },
          "espanoles": [
           {
            "nombre": "MARIO PARADINAS GILABERTE",
@@ -5763,82 +5767,29 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 13,
            "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
+           "puesto": 8,
+           "total": 8.0,
            "parciales": {
-            "2262551": []
+            "2262551": [
+             {
+              "scores": {
+               "70437": 8.0
+              },
+              "total": 8.0,
+              "modified_total": 8.0,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
            }
           }
          ],
          "todos": [
           {
-           "n": "Luke Butler",
-           "e": "RSA - Kings Beach  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 0,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Maximilian Frick",
-           "e": "GER - Bad Sobernheim",
-           "p": null,
-           "t": 0.0,
-           "c": 1,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Paolo Serano",
-           "e": "ITA - GS VVF Torino G Salza-Ona",
-           "p": null,
-           "t": 0.0,
-           "c": 2,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Matheus de Oliveira Serra Costa",
-           "e": "BRA - Life Saving Brazil",
-           "p": null,
-           "t": 0.0,
-           "c": 3,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Per Lucas Odrich",
-           "e": "GER - DLRG Ortsgruppe Oberwartha",
-           "p": null,
-           "t": 0.0,
-           "c": 4,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Philip Trenkner",
-           "e": "GER - Kelkheim",
-           "p": null,
-           "t": 0.0,
-           "c": 5,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Deffin Elouan",
-           "e": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
-           "p": null,
-           "t": 0.0,
-           "c": 6,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Mael Tissier",
            "e": "RSA - Umhlanga Rocks  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
+           "p": 1,
+           "t": 1.0,
            "c": 7,
            "esp": false,
            "eq": false
@@ -5846,72 +5797,135 @@
           {
            "n": "Dane Sutton",
            "e": "AUS - Wanda Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
+           "p": 2,
+           "t": 2.0,
            "c": 8,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Bennet Zühlsdorff",
-           "e": "GER - DLRG Ortsgruppe Oberwartha",
-           "p": null,
-           "t": 0.0,
-           "c": 9,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Maximilian Vinz",
-           "e": "GER - Halle-Saalkreis",
-           "p": null,
-           "t": 0.0,
-           "c": 10,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Tom van den Akker",
-           "e": "NED - Heythuysen Reddingsbrigade",
-           "p": null,
-           "t": 0.0,
-           "c": 11,
            "esp": false,
            "eq": false
           },
           {
            "n": "Cody Gaddes",
            "e": "AUS - Cronulla Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
+           "p": 3,
+           "t": 3.0,
            "c": 12,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "SCHORSCH Niels",
+           "e": "FRA - Hossegor Sauvetage Cotier",
+           "p": 4,
+           "t": 4.0,
+           "c": 14,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Matheus de Oliveira Serra Costa",
+           "e": "BRA - Life Saving Brazil",
+           "p": 5,
+           "t": 5.0,
+           "c": 3,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Deffin Elouan",
+           "e": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
+           "p": 6,
+           "t": 6.0,
+           "c": 6,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Tom van den Akker",
+           "e": "NED - Heythuysen Reddingsbrigade",
+           "p": 7,
+           "t": 7.0,
+           "c": 11,
            "esp": false,
            "eq": false
           },
           {
            "n": "MARIO PARADINAS GILABERTE",
            "e": "ESP - Alcarreno De Salvamento",
-           "p": null,
-           "t": 0.0,
+           "p": 8,
+           "t": 8.0,
            "c": 13,
            "esp": true,
            "eq": false
           },
           {
-           "n": "SCHORSCH Niels",
-           "e": "FRA - Hossegor Sauvetage Cotier",
-           "p": null,
-           "t": 0.0,
-           "c": 14,
+           "n": "Maximilian Vinz",
+           "e": "GER - Halle-Saalkreis",
+           "p": 9,
+           "t": 9.0,
+           "c": 10,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Luke Butler",
+           "e": "RSA - Kings Beach  Surf Lifesaving Club",
+           "p": 10,
+           "t": 10.0,
+           "c": 0,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Per Lucas Odrich",
+           "e": "GER - DLRG Ortsgruppe Oberwartha",
+           "p": 11,
+           "t": 11.0,
+           "c": 4,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Bennet Zühlsdorff",
+           "e": "GER - DLRG Ortsgruppe Oberwartha",
+           "p": 12,
+           "t": 12.0,
+           "c": 9,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Philip Trenkner",
+           "e": "GER - Kelkheim",
+           "p": 13,
+           "t": 13.0,
+           "c": 5,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Paolo Serano",
+           "e": "ITA - GS VVF Torino G Salza-Ona",
+           "p": 14,
+           "t": 14.0,
+           "c": 2,
            "esp": false,
            "eq": false
           },
           {
            "n": "Daniel VALENZUELA",
            "e": "ARG - FASA",
-           "p": null,
-           "t": 0.0,
+           "p": 15,
+           "t": 15.0,
            "c": 15,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Maximilian Frick",
+           "e": "GER - Bad Sobernheim",
+           "p": 16,
+           "t": 16.0,
+           "c": 1,
            "esp": false,
            "eq": false
           }
@@ -5926,7 +5940,7 @@
          "formato": "placing",
          "calles": false,
          "equipos": null,
-         "participantes": 15,
+         "participantes": 16,
          "ganador": null,
          "espanoles": [
           {
@@ -6091,6 +6105,15 @@
            "c": 14,
            "esp": false,
            "eq": false
+          },
+          {
+           "n": "Jay Carter",
+           "e": "RSA - Kings Beach  Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 15,
+           "esp": false,
+           "eq": false
           }
          ]
         },
@@ -6253,6 +6276,98 @@
            "p": null,
            "t": 0.0,
            "c": 14,
+           "esp": false,
+           "eq": false
+          }
+         ]
+        },
+        {
+         "ronda": "Quarterfinal",
+         "orden_ronda": 1,
+         "serie": 3,
+         "hora": null,
+         "fin": null,
+         "formato": "placing",
+         "calles": false,
+         "equipos": null,
+         "participantes": 7,
+         "ganador": null,
+         "espanoles": [
+          {
+           "nombre": "MARIO PARADINAS GILABERTE",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Alcarreno De Salvamento",
+           "calle": 6,
+           "dorsal": null,
+           "puesto": null,
+           "total": 0.0,
+           "parciales": {
+            "2262551": []
+           }
+          }
+         ],
+         "todos": [
+          {
+           "n": "Matheus de Oliveira Serra Costa",
+           "e": "BRA - Life Saving Brazil",
+           "p": null,
+           "t": 0.0,
+           "c": 0,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "MARIO PARADINAS GILABERTE",
+           "e": "ESP - Alcarreno De Salvamento",
+           "p": null,
+           "t": 0.0,
+           "c": 6,
+           "esp": true,
+           "eq": false
+          },
+          {
+           "n": "Marco Serano",
+           "e": "ITA - GS VVF Torino G Salza-Ona",
+           "p": null,
+           "t": 0.0,
+           "c": 7,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Roman Colonnello",
+           "e": "RSA - Strandfontein Surf Life Saving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 8,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "SCHORSCH Niels",
+           "e": "FRA - Hossegor Sauvetage Cotier",
+           "p": null,
+           "t": 0.0,
+           "c": 9,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Dane Sutton",
+           "e": "AUS - Wanda Surf Life Saving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 10,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Nicholas Notten",
+           "e": "RSA - East London  Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 15,
            "esp": false,
            "eq": false
           }
@@ -78884,5 +78999,5 @@
    ]
   }
  },
- "actualizado": "2026-12-11T06:16:43+00:00"
+ "actualizado": "2026-12-11T06:32:02+00:00"
 }
