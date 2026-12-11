@@ -7662,12 +7662,130 @@
          "ronda": "Semi final",
          "orden_ronda": 1,
          "serie": 0,
+         "hora": "2026-12-11T10:09:09Z",
+         "fin": "2026-12-11T10:15:27Z",
+         "formato": "placing",
+         "calles": false,
+         "equipos": true,
+         "participantes": 8,
+         "ganador": {
+          "nombre": "RSA - Fish Hoek Surf Lifesaving Club Team A - Open - Women Board Rescue",
+          "equipo": "RSA - Fish Hoek Surf Lifesaving Club",
+          "total": 1.0
+         },
+         "espanoles": [
+          {
+           "nombre": "ESP - Alcarreno De Salvamento Team A - Open - Women Board Rescue",
+           "relevo": true,
+           "miembros": [
+            "CARLOTA SECADAS MERINO",
+            "VEGA DOMINGUEZ-BLANCO MARIN"
+           ],
+           "equipo": "ESP - Alcarreno De Salvamento",
+           "calle": 4,
+           "dorsal": null,
+           "puesto": 8,
+           "total": 8.0,
+           "parciales": {
+            "2264370": [
+             {
+              "scores": {
+               "1957325": 8.0
+              },
+              "total": 8.0,
+              "modified_total": 8.0,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
+           }
+          }
+         ],
+         "todos": [
+          {
+           "n": "RSA - Fish Hoek Surf Lifesaving Club Team A - Open - Women Board Rescue",
+           "e": "RSA - Fish Hoek Surf Lifesaving Club",
+           "p": 1,
+           "t": 1.0,
+           "c": 2,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "FRA - Hossegor Sauvetage Cotier Team A - Open - Women Board Rescue",
+           "e": "FRA - Hossegor Sauvetage Cotier",
+           "p": 2,
+           "t": 2.0,
+           "c": 3,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "AUS - Mermaid Beach AEME Surf Life Saving Club Inc Team A - Open - Women Board Rescue",
+           "e": "AUS - Mermaid Beach AEME Surf Life Saving Club Inc",
+           "p": 3,
+           "t": 3.0,
+           "c": 1,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "RSA - Summerstrand  Surf Lifesaving Club Team A - Open - Women Board Rescue",
+           "e": "RSA - Summerstrand  Surf Lifesaving Club",
+           "p": 4,
+           "t": 4.0,
+           "c": 7,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "RSA - Llandudno Surf Lifesaving Club Team A - Open - Women Board Rescue",
+           "e": "RSA - Llandudno Surf Lifesaving Club",
+           "p": 5,
+           "t": 5.0,
+           "c": 5,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS) Team A - Open - Women Board Rescue",
+           "e": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
+           "p": 6,
+           "t": 6.0,
+           "c": 6,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "NED - Heythuysen Reddingsbrigade Team A - Open - Women Board Rescue",
+           "e": "NED - Heythuysen Reddingsbrigade",
+           "p": 7,
+           "t": 7.0,
+           "c": 0,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "ESP - Alcarreno De Salvamento Team A - Open - Women Board Rescue",
+           "e": "ESP - Alcarreno De Salvamento",
+           "p": 8,
+           "t": 8.0,
+           "c": 4,
+           "esp": true,
+           "eq": true
+          }
+         ]
+        },
+        {
+         "ronda": "B Final",
+         "orden_ronda": 2,
+         "serie": 0,
          "hora": null,
          "fin": null,
          "formato": "placing",
          "calles": false,
          "equipos": true,
-         "participantes": 6,
+         "participantes": 4,
          "ganador": null,
          "espanoles": [
           {
@@ -7689,29 +7807,11 @@
          ],
          "todos": [
           {
-           "n": "NED - Heythuysen Reddingsbrigade Team A - Open - Women Board Rescue",
-           "e": "NED - Heythuysen Reddingsbrigade",
-           "p": null,
-           "t": 0.0,
-           "c": 0,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "RSA - Fish Hoek Surf Lifesaving Club Team A - Open - Women Board Rescue",
-           "e": "RSA - Fish Hoek Surf Lifesaving Club",
+           "n": "RSA - Llandudno Surf Lifesaving Club Team A - Open - Women Board Rescue",
+           "e": "RSA - Llandudno Surf Lifesaving Club",
            "p": null,
            "t": 0.0,
            "c": 2,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "FRA - Hossegor Sauvetage Cotier Team A - Open - Women Board Rescue",
-           "e": "FRA - Hossegor Sauvetage Cotier",
-           "p": null,
-           "t": 0.0,
-           "c": 3,
            "esp": false,
            "eq": true
           },
@@ -7725,8 +7825,8 @@
            "eq": true
           },
           {
-           "n": "RSA - Llandudno Surf Lifesaving Club Team A - Open - Women Board Rescue",
-           "e": "RSA - Llandudno Surf Lifesaving Club",
+           "n": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS) Team A - Open - Women Board Rescue",
+           "e": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
            "p": null,
            "t": 0.0,
            "c": 5,
@@ -7734,11 +7834,11 @@
            "eq": true
           },
           {
-           "n": "RSA - Summerstrand  Surf Lifesaving Club Team A - Open - Women Board Rescue",
-           "e": "RSA - Summerstrand  Surf Lifesaving Club",
+           "n": "NED - Heythuysen Reddingsbrigade Team A - Open - Women Board Rescue",
+           "e": "NED - Heythuysen Reddingsbrigade",
            "p": null,
            "t": 0.0,
-           "c": 7,
+           "c": 6,
            "esp": false,
            "eq": true
           }
@@ -80379,5 +80479,5 @@
    ]
   }
  },
- "actualizado": "2026-12-11T10:02:09+00:00"
+ "actualizado": "2026-12-11T10:16:35+00:00"
 }
