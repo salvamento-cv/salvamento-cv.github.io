@@ -1,5 +1,5 @@
 {
- "inicio": "2026-12-10T16:01:03+00:00",
+ "inicio": "2026-12-11T06:01:05+00:00",
  "nuevas": [],
  "procesadas": [],
  "pendientes": [],
@@ -7,11 +7,12 @@
  "sin_cambios": 3,
  "modo": "diario",
  "videos_vistos": {
-  "Lifesaving South Africa": "t3758cuMvcM",
-  "ILS": "jwA3-ltpbEc"
+  "Lifesaving South Africa": "s2O2BChIpTE",
+  "ILS": "zatQ0F9pHwE"
  },
+ "liveheats": "actualizado",
  "aviso_directo": "encendido desde las 6:00 (HTTP 200)",
  "repaso": "3 de 52 (nuevas, próximas y recientes)",
  "competiciones_revisadas": 3,
- "fin": "2026-12-10T16:02:59+00:00"
+ "fin": "2026-12-11T06:03:23+00:00"
 }
