@@ -5229,7 +5229,7 @@
          "ronda": "B Final",
          "orden_ronda": 1,
          "serie": 0,
-         "hora": null,
+         "hora": "2026-12-11T12:30:59Z",
          "fin": null,
          "formato": "timing",
          "calles": true,
@@ -5718,13 +5718,17 @@
          "ronda": "Final",
          "orden_ronda": 2,
          "serie": 0,
-         "hora": null,
-         "fin": null,
+         "hora": "2026-12-11T12:18:15Z",
+         "fin": "2026-12-11T12:19:17Z",
          "formato": "timing",
          "calles": true,
          "equipos": true,
          "participantes": 8,
-         "ganador": null,
+         "ganador": {
+          "nombre": "AUS - Currumbin Beach Vikings SLSC Team A - Youth - Men 4x50m Obstacle Relay",
+          "equipo": "AUS - Currumbin Beach Vikings SLSC",
+          "total": 105.32
+         },
          "espanoles": [
           {
            "nombre": "ESP - Alcarreno De Salvamento Team A - Youth - Men 4x50m Obstacle Relay",
@@ -5738,46 +5742,29 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 6,
            "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
+           "puesto": 4,
+           "total": 110.95,
            "parciales": {
-            "2263391": []
+            "2263391": [
+             {
+              "scores": {
+               "796962": 110.95
+              },
+              "total": 110.95,
+              "modified_total": 110.95,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
            }
           }
          ],
          "todos": [
           {
-           "n": "GER - Nieder-Olm/Woerrstadt Team A - Youth - Men 4x50m Obstacle Relay",
-           "e": "GER - Nieder-Olm/Woerrstadt",
-           "p": null,
-           "t": 0.0,
-           "c": 1,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "GER - Bietigheim-Bissingen Team A - Youth - Men 4x50m Obstacle Relay",
-           "e": "GER - Bietigheim-Bissingen",
-           "p": null,
-           "t": 0.0,
-           "c": 2,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "GER - Guetersloh Team A - Youth - Men 4x50m Obstacle Relay",
-           "e": "GER - Guetersloh",
-           "p": null,
-           "t": 0.0,
-           "c": 3,
-           "esp": false,
-           "eq": true
-          },
-          {
            "n": "AUS - Currumbin Beach Vikings SLSC Team A - Youth - Men 4x50m Obstacle Relay",
            "e": "AUS - Currumbin Beach Vikings SLSC",
-           "p": null,
-           "t": 0.0,
+           "p": 1,
+           "t": 105.32,
            "c": 4,
            "esp": false,
            "eq": true
@@ -5785,26 +5772,44 @@
           {
            "n": "GER - Luckenwalde Team A - Youth - Men 4x50m Obstacle Relay",
            "e": "GER - Luckenwalde",
-           "p": null,
-           "t": 0.0,
+           "p": 2,
+           "t": 107.3,
            "c": 5,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "GER - Guetersloh Team A - Youth - Men 4x50m Obstacle Relay",
+           "e": "GER - Guetersloh",
+           "p": 3,
+           "t": 107.6,
+           "c": 3,
            "esp": false,
            "eq": true
           },
           {
            "n": "ESP - Alcarreno De Salvamento Team A - Youth - Men 4x50m Obstacle Relay",
            "e": "ESP - Alcarreno De Salvamento",
-           "p": null,
-           "t": 0.0,
+           "p": 4,
+           "t": 110.95,
            "c": 6,
            "esp": true,
            "eq": true
           },
           {
+           "n": "GER - Bietigheim-Bissingen Team A - Youth - Men 4x50m Obstacle Relay",
+           "e": "GER - Bietigheim-Bissingen",
+           "p": 5,
+           "t": 112.87,
+           "c": 2,
+           "esp": false,
+           "eq": true
+          },
+          {
            "n": "GER - Harsewinkel Team A - Youth - Men 4x50m Obstacle Relay",
            "e": "GER - Harsewinkel",
-           "p": null,
-           "t": 0.0,
+           "p": 6,
+           "t": 114.28,
            "c": 7,
            "esp": false,
            "eq": true
@@ -5812,9 +5817,18 @@
           {
            "n": "RSA - Summerstrand  Surf Lifesaving Club Team A - Youth - Men 4x50m Obstacle Relay",
            "e": "RSA - Summerstrand  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
+           "p": 7,
+           "t": 117.18,
            "c": 8,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "GER - Nieder-Olm/Woerrstadt Team A - Youth - Men 4x50m Obstacle Relay",
+           "e": "GER - Nieder-Olm/Woerrstadt",
+           "p": 8,
+           "t": 117.4,
+           "c": 1,
            "esp": false,
            "eq": true
           }
@@ -80632,5 +80646,5 @@
    ]
   }
  },
- "actualizado": "2026-12-11T12:02:17+00:00"
+ "actualizado": "2026-12-11T12:32:03+00:00"
 }
