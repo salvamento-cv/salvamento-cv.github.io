@@ -38474,13 +38474,17 @@
          "ronda": "Quarterfinal",
          "orden_ronda": 1,
          "serie": 3,
-         "hora": null,
-         "fin": null,
+         "hora": "2026-12-11T07:06:08Z",
+         "fin": "2026-12-11T07:11:55Z",
          "formato": "placing",
          "calles": false,
          "equipos": null,
          "participantes": 16,
-         "ganador": null,
+         "ganador": {
+          "nombre": "Noah Maggs",
+          "equipo": "AUS - Mermaid Beach AEME Surf Life Saving Club Inc",
+          "total": 1.0
+         },
          "espanoles": [
           {
            "nombre": "Rodrigo Rodriguez lamas",
@@ -38489,10 +38493,20 @@
            "equipo": "ESP - Club Salvamento Arteixo",
            "calle": 1,
            "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
+           "puesto": 10,
+           "total": 10.0,
            "parciales": {
-            "1317881": []
+            "1317881": [
+             {
+              "scores": {
+               "70437": 10.0
+              },
+              "total": 10.0,
+              "modified_total": 10.0,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
            }
           },
           {
@@ -38502,37 +38516,74 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 6,
            "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
+           "puesto": 16,
+           "total": 16.0,
            "parciales": {
-            "2262551": []
+            "2262551": [
+             {
+              "scores": {
+               "70437": 16.0
+              },
+              "total": 16.0,
+              "modified_total": 16.0,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
            }
           }
          ],
          "todos": [
           {
-           "n": "Matheus de Oliveira Serra Costa",
-           "e": "BRA - Life Saving Brazil",
-           "p": null,
-           "t": 0.0,
-           "c": 0,
+           "n": "Noah Maggs",
+           "e": "AUS - Mermaid Beach AEME Surf Life Saving Club Inc",
+           "p": 1,
+           "t": 1.0,
+           "c": 5,
            "esp": false,
            "eq": false
           },
           {
-           "n": "Rodrigo Rodriguez lamas",
-           "e": "ESP - Club Salvamento Arteixo",
-           "p": null,
-           "t": 0.0,
-           "c": 1,
-           "esp": true,
+           "n": "Callum Brennan",
+           "e": "AUS - Currumbin Beach Vikings SLSC",
+           "p": 2,
+           "t": 2.0,
+           "c": 4,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Zach Morris",
+           "e": "AUS - BMD Northcliffe Surf Life Saving Club",
+           "p": 3,
+           "t": 3.0,
+           "c": 12,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Dane Sutton",
+           "e": "AUS - Wanda Surf Life Saving Club",
+           "p": 4,
+           "t": 4.0,
+           "c": 10,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Cory Taylor",
+           "e": "AUS - BMD Northcliffe Surf Life Saving Club",
+           "p": 5,
+           "t": 5.0,
+           "c": 13,
+           "esp": false,
            "eq": false
           },
           {
            "n": "Grant Nefdt",
            "e": "RSA - Strandfontein Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
+           "p": 6,
+           "t": 6.0,
            "c": 2,
            "esp": false,
            "eq": false
@@ -38540,53 +38591,44 @@
           {
            "n": "Matthew Coetzer (FH)",
            "e": "RSA - Fish Hoek Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
+           "p": 7,
+           "t": 7.0,
            "c": 3,
            "esp": false,
            "eq": false
           },
           {
-           "n": "Callum Brennan",
-           "e": "AUS - Currumbin Beach Vikings SLSC",
-           "p": null,
-           "t": 0.0,
-           "c": 4,
+           "n": "Nicholas Notten",
+           "e": "RSA - East London  Surf Lifesaving Club",
+           "p": 8,
+           "t": 8.0,
+           "c": 15,
            "esp": false,
            "eq": false
           },
           {
-           "n": "Noah Maggs",
-           "e": "AUS - Mermaid Beach AEME Surf Life Saving Club Inc",
-           "p": null,
-           "t": 0.0,
-           "c": 5,
+           "n": "Noah Maton",
+           "e": "FRA - Biarritz Sauvetage Cotier",
+           "p": 9,
+           "t": 9.0,
+           "c": 11,
            "esp": false,
            "eq": false
           },
           {
-           "n": "MARIO PARADINAS GILABERTE",
-           "e": "ESP - Alcarreno De Salvamento",
-           "p": null,
-           "t": 0.0,
-           "c": 6,
+           "n": "Rodrigo Rodriguez lamas",
+           "e": "ESP - Club Salvamento Arteixo",
+           "p": 10,
+           "t": 10.0,
+           "c": 1,
            "esp": true,
-           "eq": false
-          },
-          {
-           "n": "Marco Serano",
-           "e": "ITA - GS VVF Torino G Salza-Ona",
-           "p": null,
-           "t": 0.0,
-           "c": 7,
-           "esp": false,
            "eq": false
           },
           {
            "n": "Roman Colonnello",
            "e": "RSA - Strandfontein Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
+           "p": 11,
+           "t": 11.0,
            "c": 8,
            "esp": false,
            "eq": false
@@ -38594,64 +38636,46 @@
           {
            "n": "SCHORSCH Niels",
            "e": "FRA - Hossegor Sauvetage Cotier",
-           "p": null,
-           "t": 0.0,
+           "p": 12,
+           "t": 12.0,
            "c": 9,
            "esp": false,
            "eq": false
           },
           {
-           "n": "Dane Sutton",
-           "e": "AUS - Wanda Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 10,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Noah Maton",
-           "e": "FRA - Biarritz Sauvetage Cotier",
-           "p": null,
-           "t": 0.0,
-           "c": 11,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Zach Morris",
-           "e": "AUS - BMD Northcliffe Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 12,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Cory Taylor",
-           "e": "AUS - BMD Northcliffe Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 13,
+           "n": "Matheus de Oliveira Serra Costa",
+           "e": "BRA - Life Saving Brazil",
+           "p": 13,
+           "t": 13.0,
+           "c": 0,
            "esp": false,
            "eq": false
           },
           {
            "n": "Peter Copeland",
            "e": "RSA - Llandudno Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
+           "p": 14,
+           "t": 14.0,
            "c": 14,
            "esp": false,
            "eq": false
           },
           {
-           "n": "Nicholas Notten",
-           "e": "RSA - East London  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 15,
+           "n": "Marco Serano",
+           "e": "ITA - GS VVF Torino G Salza-Ona",
+           "p": 15,
+           "t": 15.0,
+           "c": 7,
            "esp": false,
+           "eq": false
+          },
+          {
+           "n": "MARIO PARADINAS GILABERTE",
+           "e": "ESP - Alcarreno De Salvamento",
+           "p": 16,
+           "t": 16.0,
+           "c": 6,
+           "esp": true,
            "eq": false
           }
          ]
@@ -38667,7 +38691,7 @@
          "ronda": "Quarterfinal",
          "orden_ronda": 0,
          "serie": 1,
-         "hora": null,
+         "hora": "2026-12-11T07:10:50Z",
          "fin": null,
          "formato": "placing",
          "calles": false,
@@ -79507,5 +79531,5 @@
    ]
   }
  },
- "actualizado": "2026-12-11T07:02:02+00:00"
+ "actualizado": "2026-12-11T07:16:42+00:00"
 }
