@@ -46960,7 +46960,7 @@
          "formato": "placing",
          "calles": false,
          "equipos": true,
-         "participantes": 6,
+         "participantes": 9,
          "ganador": null,
          "espanoles": [
           {
@@ -46982,6 +46982,15 @@
          ],
          "todos": [
           {
+           "n": "AUS - Cronulla Surf Life Saving Club Team A - Open - Men Board Rescue",
+           "e": "AUS - Cronulla Surf Life Saving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 0,
+           "esp": false,
+           "eq": true
+          },
+          {
            "n": "GER - Kelkheim Team A - Open - Men Board Rescue",
            "e": "GER - Kelkheim",
            "p": null,
@@ -46997,6 +47006,15 @@
            "t": 0.0,
            "c": 2,
            "esp": true,
+           "eq": true
+          },
+          {
+           "n": "RSA - Fish Hoek Surf Lifesaving Club Team A - Open - Men Board Rescue",
+           "e": "RSA - Fish Hoek Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 3,
+           "esp": false,
            "eq": true
           },
           {
@@ -47023,6 +47041,15 @@
            "p": null,
            "t": 0.0,
            "c": 6,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "RSA - Llandudno Surf Lifesaving Club Team A - Open - Men Board Rescue",
+           "e": "RSA - Llandudno Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 7,
            "esp": false,
            "eq": true
           },
@@ -79991,5 +80018,5 @@
    ]
   }
  },
- "actualizado": "2026-12-11T08:16:50+00:00"
+ "actualizado": "2026-12-11T08:32:03+00:00"
 }
