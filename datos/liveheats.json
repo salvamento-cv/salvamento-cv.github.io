@@ -4559,12 +4559,132 @@
          "ronda": "Quarterfinal",
          "orden_ronda": 0,
          "serie": 11,
+         "hora": "2026-12-11T09:51:39Z",
+         "fin": "2026-12-11T09:52:20Z",
+         "formato": "timing",
+         "calles": true,
+         "equipos": null,
+         "participantes": 6,
+         "ganador": {
+          "nombre": "ALEJANDRO DOÑORO GONZALEZ",
+          "equipo": "ESP - Alcarreno De Salvamento",
+          "total": 53.05
+         },
+         "espanoles": [
+          {
+           "nombre": "ALEJANDRO DOÑORO GONZALEZ",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Alcarreno De Salvamento",
+           "calle": 4,
+           "dorsal": null,
+           "puesto": 1,
+           "total": 53.05,
+           "parciales": {
+            "2262241": [
+             {
+              "scores": {
+               "796962": 53.05
+              },
+              "total": 53.05,
+              "modified_total": 53.05,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
+           }
+          },
+          {
+           "nombre": "ALEJANDRO POLO DEL PINO",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Alcarreno De Salvamento",
+           "calle": 6,
+           "dorsal": null,
+           "puesto": 6,
+           "total": 59.7,
+           "parciales": {
+            "2262239": [
+             {
+              "scores": {
+               "796962": 59.7
+              },
+              "total": 59.7,
+              "modified_total": 59.7,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
+           }
+          }
+         ],
+         "todos": [
+          {
+           "n": "ALEJANDRO DOÑORO GONZALEZ",
+           "e": "ESP - Alcarreno De Salvamento",
+           "p": 1,
+           "t": 53.05,
+           "c": 4,
+           "esp": true,
+           "eq": false
+          },
+          {
+           "n": "Jackson Brennan",
+           "e": "AUS - Currumbin Beach Vikings SLSC",
+           "p": 2,
+           "t": 54.92,
+           "c": 5,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Ole Koenigs",
+           "e": "GER - Langenberg",
+           "p": 3,
+           "t": 57.66,
+           "c": 7,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Valentino Mydla",
+           "e": "GER - Luckenwalde",
+           "p": 4,
+           "t": 58.44,
+           "c": 2,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Jack Allott",
+           "e": "RSA - Clifton  Surf Lifesaving Club",
+           "p": 5,
+           "t": 58.54,
+           "c": 1,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "ALEJANDRO POLO DEL PINO",
+           "e": "ESP - Alcarreno De Salvamento",
+           "p": 6,
+           "t": 59.7,
+           "c": 6,
+           "esp": true,
+           "eq": false
+          }
+         ]
+        },
+        {
+         "ronda": "Final",
+         "orden_ronda": 2,
+         "serie": 0,
          "hora": null,
          "fin": null,
          "formato": "timing",
          "calles": true,
          "equipos": null,
-         "participantes": 7,
+         "participantes": 8,
          "ganador": null,
          "espanoles": [
           {
@@ -4579,25 +4699,12 @@
            "parciales": {
             "2262241": []
            }
-          },
-          {
-           "nombre": "ALEJANDRO POLO DEL PINO",
-           "relevo": false,
-           "miembros": [],
-           "equipo": "ESP - Alcarreno De Salvamento",
-           "calle": 6,
-           "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
-           "parciales": {
-            "2262239": []
-           }
           }
          ],
          "todos": [
           {
-           "n": "Jack Allott",
-           "e": "RSA - Clifton  Surf Lifesaving Club",
+           "n": "Narvik Deylitz",
+           "e": "GER - Nieder-Olm/Woerrstadt",
            "p": null,
            "t": 0.0,
            "c": 1,
@@ -4605,11 +4712,20 @@
            "eq": false
           },
           {
-           "n": "Valentino Mydla",
-           "e": "GER - Luckenwalde",
+           "n": "Moritz Kreutzheide",
+           "e": "GER - Guetersloh",
            "p": null,
            "t": 0.0,
            "c": 2,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Cooper Hudson",
+           "e": "AUS - Currumbin Beach Vikings SLSC",
+           "p": null,
+           "t": 0.0,
+           "c": 3,
            "esp": false,
            "eq": false
           },
@@ -4623,7 +4739,7 @@
            "eq": false
           },
           {
-           "n": "Jackson Brennan",
+           "n": "Jack Rust",
            "e": "AUS - Currumbin Beach Vikings SLSC",
            "p": null,
            "t": 0.0,
@@ -4632,17 +4748,17 @@
            "eq": false
           },
           {
-           "n": "ALEJANDRO POLO DEL PINO",
-           "e": "ESP - Alcarreno De Salvamento",
+           "n": "Jackson Brennan",
+           "e": "AUS - Currumbin Beach Vikings SLSC",
            "p": null,
            "t": 0.0,
            "c": 6,
-           "esp": true,
+           "esp": false,
            "eq": false
           },
           {
-           "n": "Ole Koenigs",
-           "e": "GER - Langenberg",
+           "n": "Grée Eliott",
+           "e": "FRA - Biarritz Sauvetage Cotier",
            "p": null,
            "t": 0.0,
            "c": 7,
@@ -4650,8 +4766,8 @@
            "eq": false
           },
           {
-           "n": "Christopher Callebaut",
-           "e": "AUS - Mermaid Beach AEME Surf Life Saving Club Inc",
+           "n": "Florian Doll",
+           "e": "GER - Kusel",
            "p": null,
            "t": 0.0,
            "c": 8,
@@ -7551,7 +7667,7 @@
          "formato": "placing",
          "calles": false,
          "equipos": true,
-         "participantes": 5,
+         "participantes": 6,
          "ganador": null,
          "espanoles": [
           {
@@ -7578,6 +7694,15 @@
            "p": null,
            "t": 0.0,
            "c": 0,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "RSA - Fish Hoek Surf Lifesaving Club Team A - Open - Women Board Rescue",
+           "e": "RSA - Fish Hoek Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 2,
            "esp": false,
            "eq": true
           },
@@ -80254,5 +80379,5 @@
    ]
   }
  },
- "actualizado": "2026-12-11T09:46:41+00:00"
+ "actualizado": "2026-12-11T10:02:09+00:00"
 }
