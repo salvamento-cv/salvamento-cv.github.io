@@ -7413,6 +7413,108 @@
          ]
         }
        ]
+      },
+      {
+       "prueba": "Open - Women Board Rescue",
+       "id": "903466",
+       "estado": "drawn",
+       "series": [
+        {
+         "ronda": "Round 1",
+         "orden_ronda": 0,
+         "serie": 0,
+         "hora": "2026-12-11T09:30:35Z",
+         "fin": null,
+         "formato": "placing",
+         "calles": false,
+         "equipos": true,
+         "participantes": 7,
+         "ganador": null,
+         "espanoles": [
+          {
+           "nombre": "ESP - Alcarreno De Salvamento Team A - Open - Women Board Rescue",
+           "relevo": true,
+           "miembros": [
+            "CARLOTA SECADAS MERINO",
+            "VEGA DOMINGUEZ-BLANCO MARIN"
+           ],
+           "equipo": "ESP - Alcarreno De Salvamento",
+           "calle": 4,
+           "dorsal": null,
+           "puesto": null,
+           "total": 0.0,
+           "parciales": {
+            "2264370": []
+           }
+          }
+         ],
+         "todos": [
+          {
+           "n": "GER - Kelkheim Team A - Open - Women Board Rescue",
+           "e": "GER - Kelkheim",
+           "p": null,
+           "t": 0.0,
+           "c": 0,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "AUS - Currumbin Beach Vikings SLSC Team A - Open - Women Board Rescue",
+           "e": "AUS - Currumbin Beach Vikings SLSC",
+           "p": null,
+           "t": 0.0,
+           "c": 1,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "NED - Heythuysen Reddingsbrigade Team A - Open - Women Board Rescue",
+           "e": "NED - Heythuysen Reddingsbrigade",
+           "p": null,
+           "t": 0.0,
+           "c": 2,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "GER - Gelsenkirchen-Buer Team A - Open - Women Board Rescue",
+           "e": "GER - Gelsenkirchen-Buer",
+           "p": null,
+           "t": 0.0,
+           "c": 3,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "ESP - Alcarreno De Salvamento Team A - Open - Women Board Rescue",
+           "e": "ESP - Alcarreno De Salvamento",
+           "p": null,
+           "t": 0.0,
+           "c": 4,
+           "esp": true,
+           "eq": true
+          },
+          {
+           "n": "SUI - Schaffhausen Team A - Open - Women Board Rescue",
+           "e": "SUI - Schaffhausen",
+           "p": null,
+           "t": 0.0,
+           "c": 5,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "FRA - Hossegor Sauvetage Cotier Team A - Open - Women Board Rescue",
+           "e": "FRA - Hossegor Sauvetage Cotier",
+           "p": null,
+           "t": 0.0,
+           "c": 6,
+           "esp": false,
+           "eq": true
+          }
+         ]
+        }
+       ]
       }
      ],
      "paises": []
@@ -80047,5 +80149,5 @@
    ]
   }
  },
- "actualizado": "2026-12-11T09:16:45+00:00"
+ "actualizado": "2026-12-11T09:32:03+00:00"
 }
