@@ -7785,7 +7785,7 @@
          "formato": "placing",
          "calles": false,
          "equipos": true,
-         "participantes": 4,
+         "participantes": 8,
          "ganador": null,
          "espanoles": [
           {
@@ -7807,11 +7807,38 @@
          ],
          "todos": [
           {
+           "n": "NED - Dordrecht Reddingsbrigade Team A - Open - Women Board Rescue",
+           "e": "NED - Dordrecht Reddingsbrigade",
+           "p": null,
+           "t": 0.0,
+           "c": 0,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "RSA - Macassar  Surf Lifesaving Club Team A - Open - Women Board Rescue",
+           "e": "RSA - Macassar  Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 1,
+           "esp": false,
+           "eq": true
+          },
+          {
            "n": "RSA - Llandudno Surf Lifesaving Club Team A - Open - Women Board Rescue",
            "e": "RSA - Llandudno Surf Lifesaving Club",
            "p": null,
            "t": 0.0,
            "c": 2,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "GER - Langenberg Team A - Open - Women Board Rescue",
+           "e": "GER - Langenberg",
+           "p": null,
+           "t": 0.0,
+           "c": 3,
            "esp": false,
            "eq": true
           },
@@ -7839,6 +7866,15 @@
            "p": null,
            "t": 0.0,
            "c": 6,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "RSA - Marine Surf Lifesaving Club Team A - Open - Women Board Rescue",
+           "e": "RSA - Marine Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 7,
            "esp": false,
            "eq": true
           }
@@ -80479,5 +80515,5 @@
    ]
   }
  },
- "actualizado": "2026-12-11T10:16:35+00:00"
+ "actualizado": "2026-12-11T10:32:00+00:00"
 }
