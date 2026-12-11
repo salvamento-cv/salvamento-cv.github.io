@@ -78,10 +78,21 @@
    "ambito": "internacional",
    "web": "https://www.lifesaving2026.com",
    "resultados": "https://www.liveheats.com/ils",
-   "liveheats": ["ils"],
+   "liveheats": [
+    "ils"
+   ],
    "directo": "https://www.youtube.com/@LifesavingSouthAfrica/streams",
    "directo_etiqueta": "Canal Lifesaving South Africa",
-   "videos": [{"nombre": "Lifesaving South Africa", "canal": "UCyZLM2z-bPtnd8BF0SC0rCg"}, {"nombre": "ILS", "canal": "UCUWOqcGd_5FMZDZr38zDaDw"}],
+   "videos": [
+    {
+     "nombre": "Lifesaving South Africa",
+     "canal": "UCyZLM2z-bPtnd8BF0SC0rCg"
+    },
+    {
+     "nombre": "ILS",
+     "canal": "UCUWOqcGd_5FMZDZr38zDaDw"
+    }
+   ],
    "resultados_vivo": true,
    "directo2": {
     "etiqueta": "Canal ILS",
@@ -160,6 +171,20 @@
    "ambito": "autonomico"
   },
   {
+   "inicio": "2027-02-06",
+   "fin": "2027-02-07",
+   "titulo": "Nippers RFESS de Piscina",
+   "medio": "piscina",
+   "categorias": "Nippers",
+   "lugar": "Medina del Campo (Valladolid)",
+   "organiza": "RFESS",
+   "inscripcion": "",
+   "estado": "",
+   "ambito": "nacional",
+   "directo": "https://www.youtube.com/@rfess.oficial",
+   "resultados": "https://rfess.es/deporte/resultados/"
+  },
+  {
    "inicio": "2027-02-14",
    "fin": "2027-02-14",
    "titulo": "Campeonato Autonómico de Piscina Máster, II Jornada de Liga Española de Clubes",
@@ -201,7 +226,7 @@
    "titulo": "XIV Campeonato de España y Open Máster de Piscina",
    "medio": "piscina",
    "categorias": "Máster",
-   "lugar": "",
+   "lugar": "Región de Murcia",
    "organiza": "RFESS",
    "inscripcion": "2027-03-05",
    "estado": "",
@@ -224,10 +249,10 @@
   {
    "inicio": "2027-04-17",
    "fin": "2027-04-18",
-   "titulo": "VIII Campeonato de España de Primavera de Piscina",
+   "titulo": "VII Campeonato de España de Primavera de Piscina",
    "medio": "piscina",
    "categorias": "Infantil y cadete",
-   "lugar": "",
+   "lugar": "Piscina Cubierta de Bétera (Valencia)",
    "organiza": "RFESS",
    "inscripcion": "2027-04-02",
    "estado": "",
@@ -241,7 +266,7 @@
    "titulo": "XLI Campeonato de España y Open de Primavera",
    "medio": "piscina",
    "categorias": "Juvenil, júnior y absoluta",
-   "lugar": "",
+   "lugar": "Piscina Olímpica de Castellón",
    "organiza": "RFESS",
    "inscripcion": "2027-04-08",
    "estado": "",
@@ -255,7 +280,7 @@
    "titulo": "I Campeonato de España y Open de Primavera de Playa",
    "medio": "playa",
    "categorias": "Cadete, juvenil, júnior y absoluta",
-   "lugar": "",
+   "lugar": "Playa Torre Valentina (Girona)",
    "organiza": "RFESS",
    "inscripcion": "2027-04-23",
    "estado": "",
@@ -274,6 +299,20 @@
    "inscripcion": "2027-05-12",
    "estado": "",
    "ambito": "autonomico"
+  },
+  {
+   "inicio": "2027-05-29",
+   "fin": "2027-05-30",
+   "titulo": "Nippers RFESS de Playa",
+   "medio": "playa",
+   "categorias": "Nippers",
+   "lugar": "Playa del Campello (Alicante)",
+   "organiza": "RFESS",
+   "inscripcion": "",
+   "estado": "",
+   "ambito": "nacional",
+   "directo": "https://www.youtube.com/@rfess.oficial",
+   "resultados": "https://rfess.es/deporte/resultados/"
   },
   {
    "inicio": "2027-06-05",
@@ -329,7 +368,7 @@
    "titulo": "XIV Campeonato de España y Open Máster de Playa",
    "medio": "playa",
    "categorias": "Máster",
-   "lugar": "",
+   "lugar": "Playa de Loredo (Cantabria)",
    "organiza": "RFESS",
    "inscripcion": "2027-06-04",
    "estado": "",
@@ -343,7 +382,7 @@
    "titulo": "II Campeonato de España y Open Estival de Playa",
    "medio": "playa",
    "categorias": "Cadete, juvenil, júnior y absoluta",
-   "lugar": "",
+   "lugar": "Playa de Razo (La Coruña)",
    "organiza": "RFESS",
    "inscripcion": "2027-06-10",
    "estado": "",
@@ -357,7 +396,7 @@
    "titulo": "XXXIX Campeonato de España de Verano de Playa",
    "medio": "playa",
    "categorias": "Infantil y cadete",
-   "lugar": "",
+   "lugar": "Playa de Laxe (La Coruña)",
    "organiza": "RFESS",
    "inscripcion": "2027-06-17",
    "estado": "",
@@ -371,7 +410,7 @@
    "titulo": "I Campeonato de España y Open de Verano de Piscina",
    "medio": "piscina",
    "categorias": "Cadete, juvenil, júnior y absoluta",
-   "lugar": "",
+   "lugar": "Piscina Olímpica Rey Juan Carlos (Ciudad Real)",
    "organiza": "RFESS",
    "inscripcion": "2027-07-01",
    "estado": "",
@@ -385,7 +424,7 @@
    "titulo": "XXXIX Campeonato de España y Open de Verano de Playa",
    "medio": "playa",
    "categorias": "Juvenil y júnior",
-   "lugar": "",
+   "lugar": "Playa de Loredo (Cantabria)",
    "organiza": "RFESS",
    "inscripcion": null,
    "estado": "",
@@ -399,7 +438,7 @@
    "titulo": "XXXIX Campeonato de España y Open de Verano de Playa",
    "medio": "playa",
    "categorias": "Absoluta",
-   "lugar": "",
+   "lugar": "Playa de Loredo (Cantabria)",
    "organiza": "RFESS",
    "inscripcion": "2027-08-12",
    "estado": "",
@@ -422,10 +461,10 @@
   {
    "inicio": "2027-09-24",
    "fin": "2027-09-26",
-   "titulo": "XXXV Campeonato de España por Comunidades Autónomas",
+   "titulo": "VII Campeonato de España por Comunidades Autónomas",
    "medio": "",
-   "categorias": "Absoluta",
-   "lugar": "",
+   "categorias": "Cadete",
+   "lugar": "Playa de Orzán (La Coruña) y piscina por designar",
    "organiza": "RFESS",
    "inscripcion": "2027-09-09",
    "estado": "",
@@ -436,10 +475,10 @@
   {
    "inicio": "2027-09-24",
    "fin": "2027-09-26",
-   "titulo": "VII Campeonato de España por Comunidades Autónomas",
+   "titulo": "XXXV Campeonato de España por Comunidades Autónomas",
    "medio": "",
-   "categorias": "Cadete",
-   "lugar": "",
+   "categorias": "Absoluta",
+   "lugar": "Playa de Orzán (La Coruña) y piscina por designar",
    "organiza": "RFESS",
    "inscripcion": "2027-09-09",
    "estado": "",
@@ -447,5 +486,6 @@
    "directo": "https://www.youtube.com/@rfess.oficial",
    "resultados": "https://rfess.es/deporte/resultados/"
   }
- ]
+ ],
+ "fuente_sedes": "Circular RFESS ST 08/26-27 (11/12/2026): sedes de los Campeonatos de España de piscina y playa 2026-2027"
 }
