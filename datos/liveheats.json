@@ -5935,13 +5935,17 @@
          "ronda": "Round 1",
          "orden_ronda": 0,
          "serie": 5,
-         "hora": null,
-         "fin": null,
+         "hora": "2026-12-11T06:37:24Z",
+         "fin": "2026-12-11T06:41:10Z",
          "formato": "placing",
          "calles": false,
          "equipos": null,
          "participantes": 16,
-         "ganador": null,
+         "ganador": {
+          "nombre": "Cruz McKee",
+          "equipo": "AUS - Mermaid Beach AEME Surf Life Saving Club Inc",
+          "total": 1.0
+         },
          "espanoles": [
           {
            "nombre": "ENRIQUE PASTOR PAJARES",
@@ -5950,10 +5954,20 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 5,
            "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
+           "puesto": 11,
+           "total": 11.0,
            "parciales": {
-            "2262552": []
+            "2262552": [
+             {
+              "scores": {
+               "70437": 11.0
+              },
+              "total": 11.0,
+              "modified_total": 11.0,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
            }
           },
           {
@@ -5963,155 +5977,165 @@
            "equipo": "ESP - Club Salvamento Arteixo",
            "calle": 9,
            "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
+           "puesto": 6,
+           "total": 6.0,
            "parciales": {
-            "1317881": []
+            "1317881": [
+             {
+              "scores": {
+               "70437": 6.0
+              },
+              "total": 6.0,
+              "modified_total": 6.0,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
            }
           }
          ],
          "todos": [
           {
-           "n": "Lino Gautschi",
-           "e": "SUI - Schaffhausen",
-           "p": null,
-           "t": 0.0,
-           "c": 0,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Henrik Dicke",
-           "e": "GER - Harsewinkel",
-           "p": null,
-           "t": 0.0,
-           "c": 1,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "William Pearse",
-           "e": "RSA - Fish Hoek Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 2,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Thilo Brockmeyer",
-           "e": "GER - Harsewinkel",
-           "p": null,
-           "t": 0.0,
-           "c": 3,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Lars Grundheber",
-           "e": "GER - Ingolstadt",
-           "p": null,
-           "t": 0.0,
-           "c": 4,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "ENRIQUE PASTOR PAJARES",
-           "e": "ESP - Alcarreno De Salvamento",
-           "p": null,
-           "t": 0.0,
-           "c": 5,
-           "esp": true,
-           "eq": false
-          },
-          {
-           "n": "Ivan Cheptiakov",
-           "e": "SUI - Schaffhausen",
-           "p": null,
-           "t": 0.0,
-           "c": 6,
+           "n": "Cruz McKee",
+           "e": "AUS - Mermaid Beach AEME Surf Life Saving Club Inc",
+           "p": 1,
+           "t": 1.0,
+           "c": 11,
            "esp": false,
            "eq": false
           },
           {
            "n": "Nicolas Daudignon",
            "e": "RSA - Umhlanga Rocks  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
+           "p": 2,
+           "t": 2.0,
            "c": 7,
            "esp": false,
            "eq": false
           },
           {
-           "n": "Chua Hao En",
-           "e": "SGP - National University of Singapore Lifesaving Team (NUS)",
-           "p": null,
-           "t": 0.0,
-           "c": 8,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Rodrigo Rodriguez lamas",
-           "e": "ESP - Club Salvamento Arteixo",
-           "p": null,
-           "t": 0.0,
-           "c": 9,
-           "esp": true,
-           "eq": false
-          },
-          {
            "n": "Iwan Hobus",
            "e": "NED - Heythuysen Reddingsbrigade",
-           "p": null,
-           "t": 0.0,
+           "p": 3,
+           "t": 3.0,
            "c": 10,
            "esp": false,
            "eq": false
           },
           {
-           "n": "Cruz McKee",
-           "e": "AUS - Mermaid Beach AEME Surf Life Saving Club Inc",
-           "p": null,
-           "t": 0.0,
-           "c": 11,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Florian Hoff",
-           "e": "GER - Kelkheim",
-           "p": null,
-           "t": 0.0,
-           "c": 12,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Jeffrey König",
-           "e": "SUI - SLRG Bauma",
-           "p": null,
-           "t": 0.0,
-           "c": 13,
+           "n": "William Pearse",
+           "e": "RSA - Fish Hoek Surf Lifesaving Club",
+           "p": 4,
+           "t": 4.0,
+           "c": 2,
            "esp": false,
            "eq": false
           },
           {
            "n": "Zack Waters",
            "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
+           "p": 5,
+           "t": 5.0,
            "c": 14,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Rodrigo Rodriguez lamas",
+           "e": "ESP - Club Salvamento Arteixo",
+           "p": 6,
+           "t": 6.0,
+           "c": 9,
+           "esp": true,
+           "eq": false
+          },
+          {
+           "n": "Thilo Brockmeyer",
+           "e": "GER - Harsewinkel",
+           "p": 7,
+           "t": 7.0,
+           "c": 3,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Jeffrey König",
+           "e": "SUI - SLRG Bauma",
+           "p": 8,
+           "t": 8.0,
+           "c": 13,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Henrik Dicke",
+           "e": "GER - Harsewinkel",
+           "p": 9,
+           "t": 9.0,
+           "c": 1,
            "esp": false,
            "eq": false
           },
           {
            "n": "Jay Carter",
            "e": "RSA - Kings Beach  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
+           "p": 10,
+           "t": 10.0,
            "c": 15,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "ENRIQUE PASTOR PAJARES",
+           "e": "ESP - Alcarreno De Salvamento",
+           "p": 11,
+           "t": 11.0,
+           "c": 5,
+           "esp": true,
+           "eq": false
+          },
+          {
+           "n": "Florian Hoff",
+           "e": "GER - Kelkheim",
+           "p": 12,
+           "t": 12.0,
+           "c": 12,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Lars Grundheber",
+           "e": "GER - Ingolstadt",
+           "p": 13,
+           "t": 13.0,
+           "c": 4,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Ivan Cheptiakov",
+           "e": "SUI - Schaffhausen",
+           "p": 14,
+           "t": 14.0,
+           "c": 6,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Chua Hao En",
+           "e": "SGP - National University of Singapore Lifesaving Team (NUS)",
+           "p": 15,
+           "t": 15.0,
+           "c": 8,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Lino Gautschi",
+           "e": "SUI - Schaffhausen",
+           "p": 16,
+           "t": 16.0,
+           "c": 0,
            "esp": false,
            "eq": false
           }
@@ -6121,13 +6145,17 @@
          "ronda": "Round 1",
          "orden_ronda": 0,
          "serie": 6,
-         "hora": null,
+         "hora": "2026-12-11T06:41:24Z",
          "fin": null,
          "formato": "placing",
          "calles": false,
          "equipos": null,
          "participantes": 15,
-         "ganador": null,
+         "ganador": {
+          "nombre": "Cory Taylor",
+          "equipo": "AUS - BMD Northcliffe Surf Life Saving Club",
+          "total": 1.0
+         },
          "espanoles": [
           {
            "nombre": "Javier Hernández Souto",
@@ -6136,10 +6164,20 @@
            "equipo": "ESP - Club Salvamento Arteixo",
            "calle": 2,
            "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
+           "puesto": 4,
+           "total": 4.0,
            "parciales": {
-            "2311133": []
+            "2311133": [
+             {
+              "scores": {
+               "70437": 4.0
+              },
+              "total": 4.0,
+              "modified_total": 4.0,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
            }
           }
          ],
@@ -6147,53 +6185,89 @@
           {
            "n": "Cory Taylor",
            "e": "AUS - BMD Northcliffe Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
+           "p": 1,
+           "t": 1.0,
            "c": 0,
            "esp": false,
            "eq": false
           },
           {
-           "n": "Daniel van der Berg",
-           "e": "RSA - Macassar  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 1,
+           "n": "Riley Brennan",
+           "e": "AUS - Currumbin Beach Vikings SLSC",
+           "p": 2,
+           "t": 2.0,
+           "c": 13,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Noah Maton",
+           "e": "FRA - Biarritz Sauvetage Cotier",
+           "p": 3,
+           "t": 3.0,
+           "c": 9,
            "esp": false,
            "eq": false
           },
           {
            "n": "Javier Hernández Souto",
            "e": "ESP - Club Salvamento Arteixo",
-           "p": null,
-           "t": 0.0,
+           "p": 4,
+           "t": 4.0,
            "c": 2,
            "esp": true,
            "eq": false
           },
           {
-           "n": "Darren Webb-Linacre",
-           "e": "RSA - Llandudno Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 3,
+           "n": "Benjamin Sutton",
+           "e": "AUS - Wanda Surf Life Saving Club",
+           "p": 5,
+           "t": 5.0,
+           "c": 8,
            "esp": false,
            "eq": false
           },
           {
            "n": "Matthew Fenn",
            "e": "RSA - East London  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
+           "p": 6,
+           "t": 6.0,
            "c": 4,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Matthew Coetzer (SS)",
+           "e": "RSA - Summerstrand  Surf Lifesaving Club",
+           "p": 7,
+           "t": 7.0,
+           "c": 7,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Darren Webb-Linacre",
+           "e": "RSA - Llandudno Surf Lifesaving Club",
+           "p": 8,
+           "t": 8.0,
+           "c": 3,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Declan Burke",
+           "e": "USA - Sussex County",
+           "p": 9,
+           "t": 9.0,
+           "c": 11,
            "esp": false,
            "eq": false
           },
           {
            "n": "Gal Marks",
            "e": "RSA - Umhlanga Rocks  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
+           "p": 10,
+           "t": 10.0,
            "c": 5,
            "esp": false,
            "eq": false
@@ -6201,36 +6275,36 @@
           {
            "n": "Robert Shaff",
            "e": "RSA - Llandudno Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
+           "p": 11,
+           "t": 11.0,
            "c": 6,
            "esp": false,
            "eq": false
           },
           {
-           "n": "Matthew Coetzer (SS)",
-           "e": "RSA - Summerstrand  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 7,
+           "n": "Daniel van der Berg",
+           "e": "RSA - Macassar  Surf Lifesaving Club",
+           "p": 12,
+           "t": 12.0,
+           "c": 1,
            "esp": false,
            "eq": false
           },
           {
-           "n": "Benjamin Sutton",
-           "e": "AUS - Wanda Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 8,
+           "n": "Teagan Thompson",
+           "e": "RSA - Macassar  Surf Lifesaving Club",
+           "p": 13,
+           "t": 13.0,
+           "c": 12,
            "esp": false,
            "eq": false
           },
           {
-           "n": "Noah Maton",
-           "e": "FRA - Biarritz Sauvetage Cotier",
-           "p": null,
-           "t": 0.0,
-           "c": 9,
+           "n": "Daniel Butler",
+           "e": "RSA - Kings Beach  Surf Lifesaving Club",
+           "p": 14,
+           "t": 14.0,
+           "c": 14,
            "esp": false,
            "eq": false
           },
@@ -6240,42 +6314,6 @@
            "p": null,
            "t": 0.0,
            "c": 10,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Declan Burke",
-           "e": "USA - Sussex County",
-           "p": null,
-           "t": 0.0,
-           "c": 11,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Teagan Thompson",
-           "e": "RSA - Macassar  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 12,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Riley Brennan",
-           "e": "AUS - Currumbin Beach Vikings SLSC",
-           "p": null,
-           "t": 0.0,
-           "c": 13,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Daniel Butler",
-           "e": "RSA - Kings Beach  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 14,
            "esp": false,
            "eq": false
           }
@@ -6290,9 +6328,22 @@
          "formato": "placing",
          "calles": false,
          "equipos": null,
-         "participantes": 7,
+         "participantes": 10,
          "ganador": null,
          "espanoles": [
+          {
+           "nombre": "Rodrigo Rodriguez lamas",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Club Salvamento Arteixo",
+           "calle": 1,
+           "dorsal": null,
+           "puesto": null,
+           "total": 0.0,
+           "parciales": {
+            "1317881": []
+           }
+          },
           {
            "nombre": "MARIO PARADINAS GILABERTE",
            "relevo": false,
@@ -6314,6 +6365,24 @@
            "p": null,
            "t": 0.0,
            "c": 0,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Rodrigo Rodriguez lamas",
+           "e": "ESP - Club Salvamento Arteixo",
+           "p": null,
+           "t": 0.0,
+           "c": 1,
+           "esp": true,
+           "eq": false
+          },
+          {
+           "n": "Grant Nefdt",
+           "e": "RSA - Strandfontein Surf Life Saving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 2,
            "esp": false,
            "eq": false
           },
@@ -6359,6 +6428,15 @@
            "p": null,
            "t": 0.0,
            "c": 10,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Zach Morris",
+           "e": "AUS - BMD Northcliffe Surf Life Saving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 12,
            "esp": false,
            "eq": false
           },
@@ -78999,5 +79077,5 @@
    ]
   }
  },
- "actualizado": "2026-12-11T06:32:02+00:00"
+ "actualizado": "2026-12-11T06:46:52+00:00"
 }
