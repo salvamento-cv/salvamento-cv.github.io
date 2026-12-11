@@ -46971,12 +46971,16 @@
          "orden_ronda": 1,
          "serie": 2,
          "hora": "2026-12-11T08:40:26Z",
-         "fin": null,
+         "fin": "2026-12-11T08:47:09Z",
          "formato": "placing",
          "calles": false,
          "equipos": true,
          "participantes": 9,
-         "ganador": null,
+         "ganador": {
+          "nombre": "AUS - Mermaid Beach AEME Surf Life Saving Club Inc Team A - Open - Men Board Rescue",
+          "equipo": "AUS - Mermaid Beach AEME Surf Life Saving Club Inc",
+          "total": 1.0
+         },
          "espanoles": [
           {
            "nombre": "ESP - Alcarreno De Salvamento Team A - Open - Men Board Rescue",
@@ -46988,19 +46992,65 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 2,
            "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
+           "puesto": 9,
+           "total": 9.0,
            "parciales": {
-            "2264372": []
+            "2264372": [
+             {
+              "scores": {
+               "70437": 9.0
+              },
+              "total": 9.0,
+              "modified_total": 9.0,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
            }
           }
          ],
          "todos": [
           {
+           "n": "AUS - Mermaid Beach AEME Surf Life Saving Club Inc Team A - Open - Men Board Rescue",
+           "e": "AUS - Mermaid Beach AEME Surf Life Saving Club Inc",
+           "p": 1,
+           "t": 1.0,
+           "c": 6,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "RSA - Fish Hoek Surf Lifesaving Club Team A - Open - Men Board Rescue",
+           "e": "RSA - Fish Hoek Surf Lifesaving Club",
+           "p": 2,
+           "t": 2.0,
+           "c": 3,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "RSA - Summerstrand  Surf Lifesaving Club Team A - Open - Men Board Rescue",
+           "e": "RSA - Summerstrand  Surf Lifesaving Club",
+           "p": 3,
+           "t": 3.0,
+           "c": 8,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "RSA - Llandudno Surf Lifesaving Club Team A - Open - Men Board Rescue",
+           "e": "RSA - Llandudno Surf Lifesaving Club",
+           "p": 4,
+           "t": 4.0,
+           "c": 7,
+           "esp": false,
+           "eq": true
+          },
+          {
            "n": "AUS - Cronulla Surf Life Saving Club Team A - Open - Men Board Rescue",
            "e": "AUS - Cronulla Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
+           "p": 5,
+           "t": 5.0,
            "c": 0,
            "esp": false,
            "eq": true
@@ -47008,73 +47058,37 @@
           {
            "n": "GER - Kelkheim Team A - Open - Men Board Rescue",
            "e": "GER - Kelkheim",
-           "p": null,
-           "t": 0.0,
+           "p": 6,
+           "t": 6.0,
            "c": 1,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "ESP - Alcarreno De Salvamento Team A - Open - Men Board Rescue",
-           "e": "ESP - Alcarreno De Salvamento",
-           "p": null,
-           "t": 0.0,
-           "c": 2,
-           "esp": true,
-           "eq": true
-          },
-          {
-           "n": "RSA - Fish Hoek Surf Lifesaving Club Team A - Open - Men Board Rescue",
-           "e": "RSA - Fish Hoek Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 3,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "NED - Dordrecht Reddingsbrigade Team A - Open - Men Board Rescue",
-           "e": "NED - Dordrecht Reddingsbrigade",
-           "p": null,
-           "t": 0.0,
-           "c": 4,
            "esp": false,
            "eq": true
           },
           {
            "n": "SUI - SLRG Bauma Team A - Open - Men Board Rescue",
            "e": "SUI - SLRG Bauma",
-           "p": null,
-           "t": 0.0,
+           "p": 7,
+           "t": 7.0,
            "c": 5,
            "esp": false,
            "eq": true
           },
           {
-           "n": "AUS - Mermaid Beach AEME Surf Life Saving Club Inc Team A - Open - Men Board Rescue",
-           "e": "AUS - Mermaid Beach AEME Surf Life Saving Club Inc",
-           "p": null,
-           "t": 0.0,
-           "c": 6,
+           "n": "NED - Dordrecht Reddingsbrigade Team A - Open - Men Board Rescue",
+           "e": "NED - Dordrecht Reddingsbrigade",
+           "p": 8,
+           "t": 8.0,
+           "c": 4,
            "esp": false,
            "eq": true
           },
           {
-           "n": "RSA - Llandudno Surf Lifesaving Club Team A - Open - Men Board Rescue",
-           "e": "RSA - Llandudno Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 7,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "RSA - Summerstrand  Surf Lifesaving Club Team A - Open - Men Board Rescue",
-           "e": "RSA - Summerstrand  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 8,
-           "esp": false,
+           "n": "ESP - Alcarreno De Salvamento Team A - Open - Men Board Rescue",
+           "e": "ESP - Alcarreno De Salvamento",
+           "p": 9,
+           "t": 9.0,
+           "c": 2,
+           "esp": true,
            "eq": true
           }
          ]
@@ -80033,5 +80047,5 @@
    ]
   }
  },
- "actualizado": "2026-12-11T08:46:39+00:00"
+ "actualizado": "2026-12-11T09:02:10+00:00"
 }
