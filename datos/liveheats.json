@@ -46837,13 +46837,17 @@
          "ronda": "Round 1",
          "orden_ronda": 0,
          "serie": 2,
-         "hora": null,
-         "fin": null,
+         "hora": "2026-12-11T08:02:32Z",
+         "fin": "2026-12-11T08:08:43Z",
          "formato": "placing",
          "calles": false,
          "equipos": true,
          "participantes": 8,
-         "ganador": null,
+         "ganador": {
+          "nombre": "AUS - Mermaid Beach AEME Surf Life Saving Club Inc Team A - Open - Men Board Rescue",
+          "equipo": "AUS - Mermaid Beach AEME Surf Life Saving Club Inc",
+          "total": 1.0
+         },
          "espanoles": [
           {
            "nombre": "ESP - Alcarreno De Salvamento Team A - Open - Men Board Rescue",
@@ -46854,6 +46858,120 @@
            ],
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 1,
+           "dorsal": null,
+           "puesto": 4,
+           "total": 4.0,
+           "parciales": {
+            "2264372": [
+             {
+              "scores": {
+               "70437": 4.0
+              },
+              "total": 4.0,
+              "modified_total": 4.0,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
+           }
+          }
+         ],
+         "todos": [
+          {
+           "n": "AUS - Mermaid Beach AEME Surf Life Saving Club Inc Team A - Open - Men Board Rescue",
+           "e": "AUS - Mermaid Beach AEME Surf Life Saving Club Inc",
+           "p": 1,
+           "t": 1.0,
+           "c": 6,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "FRA - Hossegor Sauvetage Cotier Team A - Open - Men Board Rescue",
+           "e": "FRA - Hossegor Sauvetage Cotier",
+           "p": 2,
+           "t": 2.0,
+           "c": 3,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "NED - Heythuysen Reddingsbrigade Team A - Open - Men Board Rescue",
+           "e": "NED - Heythuysen Reddingsbrigade",
+           "p": 3,
+           "t": 3.0,
+           "c": 4,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "ESP - Alcarreno De Salvamento Team A - Open - Men Board Rescue",
+           "e": "ESP - Alcarreno De Salvamento",
+           "p": 4,
+           "t": 4.0,
+           "c": 1,
+           "esp": true,
+           "eq": true
+          },
+          {
+           "n": "GER - Kelkheim Team A - Open - Men Board Rescue",
+           "e": "GER - Kelkheim",
+           "p": 5,
+           "t": 5.0,
+           "c": 0,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "SWE - Jönköpings Simsällskap Team A - Open - Men Board Rescue",
+           "e": "SWE - Jönköpings Simsällskap",
+           "p": 6,
+           "t": 6.0,
+           "c": 5,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "GER - Gelsenkirchen-Buer Team A - Open - Men Board Rescue",
+           "e": "GER - Gelsenkirchen-Buer",
+           "p": 7,
+           "t": 7.0,
+           "c": 7,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS) Team A - Open - Men Board Rescue",
+           "e": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
+           "p": null,
+           "t": 0.0,
+           "c": 2,
+           "esp": false,
+           "eq": true
+          }
+         ]
+        },
+        {
+         "ronda": "Quarter Final",
+         "orden_ronda": 1,
+         "serie": 2,
+         "hora": null,
+         "fin": null,
+         "formato": "placing",
+         "calles": false,
+         "equipos": true,
+         "participantes": 6,
+         "ganador": null,
+         "espanoles": [
+          {
+           "nombre": "ESP - Alcarreno De Salvamento Team A - Open - Men Board Rescue",
+           "relevo": true,
+           "miembros": [
+            "MARIO PARADINAS GILABERTE",
+            "ENRIQUE PASTOR PAJARES"
+           ],
+           "equipo": "ESP - Alcarreno De Salvamento",
+           "calle": 2,
            "dorsal": null,
            "puesto": null,
            "total": 0.0,
@@ -46868,7 +46986,7 @@
            "e": "GER - Kelkheim",
            "p": null,
            "t": 0.0,
-           "c": 0,
+           "c": 1,
            "esp": false,
            "eq": true
           },
@@ -46877,31 +46995,13 @@
            "e": "ESP - Alcarreno De Salvamento",
            "p": null,
            "t": 0.0,
-           "c": 1,
+           "c": 2,
            "esp": true,
            "eq": true
           },
           {
-           "n": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS) Team A - Open - Men Board Rescue",
-           "e": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
-           "p": null,
-           "t": 0.0,
-           "c": 2,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "FRA - Hossegor Sauvetage Cotier Team A - Open - Men Board Rescue",
-           "e": "FRA - Hossegor Sauvetage Cotier",
-           "p": null,
-           "t": 0.0,
-           "c": 3,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "NED - Heythuysen Reddingsbrigade Team A - Open - Men Board Rescue",
-           "e": "NED - Heythuysen Reddingsbrigade",
+           "n": "NED - Dordrecht Reddingsbrigade Team A - Open - Men Board Rescue",
+           "e": "NED - Dordrecht Reddingsbrigade",
            "p": null,
            "t": 0.0,
            "c": 4,
@@ -46909,8 +47009,8 @@
            "eq": true
           },
           {
-           "n": "SWE - Jönköpings Simsällskap Team A - Open - Men Board Rescue",
-           "e": "SWE - Jönköpings Simsällskap",
+           "n": "SUI - SLRG Bauma Team A - Open - Men Board Rescue",
+           "e": "SUI - SLRG Bauma",
            "p": null,
            "t": 0.0,
            "c": 5,
@@ -46927,11 +47027,11 @@
            "eq": true
           },
           {
-           "n": "GER - Gelsenkirchen-Buer Team A - Open - Men Board Rescue",
-           "e": "GER - Gelsenkirchen-Buer",
+           "n": "RSA - Summerstrand  Surf Lifesaving Club Team A - Open - Men Board Rescue",
+           "e": "RSA - Summerstrand  Surf Lifesaving Club",
            "p": null,
            "t": 0.0,
-           "c": 7,
+           "c": 8,
            "esp": false,
            "eq": true
           }
@@ -79891,5 +79991,5 @@
    ]
   }
  },
- "actualizado": "2026-12-11T07:46:40+00:00"
+ "actualizado": "2026-12-11T08:16:50+00:00"
 }
