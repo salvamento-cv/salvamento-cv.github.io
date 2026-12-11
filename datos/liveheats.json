@@ -4444,13 +4444,17 @@
          "ronda": "Quarterfinal",
          "orden_ronda": 0,
          "serie": 8,
-         "hora": null,
-         "fin": null,
+         "hora": "2026-12-11T09:41:24Z",
+         "fin": "2026-12-11T09:42:26Z",
          "formato": "timing",
          "calles": true,
          "equipos": null,
          "participantes": 8,
-         "ganador": null,
+         "ganador": {
+          "nombre": "Piet Franke",
+          "equipo": "GER - Luckenwalde",
+          "total": 58.53
+         },
          "espanoles": [
           {
            "nombre": "HANNIBAL GARCIA PLAZA",
@@ -4459,83 +4463,93 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 2,
            "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
+           "puesto": 5,
+           "total": 63.34,
            "parciales": {
-            "2262240": []
+            "2262240": [
+             {
+              "scores": {
+               "796962": 63.34
+              },
+              "total": 63.34,
+              "modified_total": 63.34,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
            }
           }
          ],
          "todos": [
           {
-           "n": "Eric Germeshausen",
-           "e": "GER - Oder-Spree",
-           "p": null,
-           "t": 0.0,
-           "c": 1,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "HANNIBAL GARCIA PLAZA",
-           "e": "ESP - Alcarreno De Salvamento",
-           "p": null,
-           "t": 0.0,
-           "c": 2,
-           "esp": true,
-           "eq": false
-          },
-          {
-           "n": "Kellen Jones",
-           "e": "RSA - Summerstrand  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 3,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Piet Franke",
            "e": "GER - Luckenwalde",
-           "p": null,
-           "t": 0.0,
+           "p": 1,
+           "t": 58.53,
            "c": 4,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Johannes Titze",
-           "e": "GER - Nieder-Olm/Woerrstadt",
-           "p": null,
-           "t": 0.0,
-           "c": 5,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Lucca Basson",
-           "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 6,
            "esp": false,
            "eq": false
           },
           {
            "n": "Caleb Jansen",
            "e": "RSA - Big Bay Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
+           "p": 2,
+           "t": 61.16,
            "c": 7,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Eric Germeshausen",
+           "e": "GER - Oder-Spree",
+           "p": 3,
+           "t": 62.98,
+           "c": 1,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Johannes Titze",
+           "e": "GER - Nieder-Olm/Woerrstadt",
+           "p": 4,
+           "t": 63.29,
+           "c": 5,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "HANNIBAL GARCIA PLAZA",
+           "e": "ESP - Alcarreno De Salvamento",
+           "p": 5,
+           "t": 63.34,
+           "c": 2,
+           "esp": true,
+           "eq": false
+          },
+          {
+           "n": "Lucca Basson",
+           "e": "RSA - Clifton  Surf Lifesaving Club",
+           "p": 6,
+           "t": 64.19,
+           "c": 6,
            "esp": false,
            "eq": false
           },
           {
            "n": "Christian van Heerden",
            "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
+           "p": 7,
+           "t": 73.04,
            "c": 8,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Kellen Jones",
+           "e": "RSA - Summerstrand  Surf Lifesaving Club",
+           "p": 8,
+           "t": 78.11,
+           "c": 3,
            "esp": false,
            "eq": false
           }
@@ -7424,11 +7438,120 @@
          "orden_ronda": 0,
          "serie": 0,
          "hora": "2026-12-11T09:30:35Z",
-         "fin": null,
+         "fin": "2026-12-11T09:38:10Z",
          "formato": "placing",
          "calles": false,
          "equipos": true,
          "participantes": 7,
+         "ganador": {
+          "nombre": "AUS - Currumbin Beach Vikings SLSC Team A - Open - Women Board Rescue",
+          "equipo": "AUS - Currumbin Beach Vikings SLSC",
+          "total": 1.0
+         },
+         "espanoles": [
+          {
+           "nombre": "ESP - Alcarreno De Salvamento Team A - Open - Women Board Rescue",
+           "relevo": true,
+           "miembros": [
+            "CARLOTA SECADAS MERINO",
+            "VEGA DOMINGUEZ-BLANCO MARIN"
+           ],
+           "equipo": "ESP - Alcarreno De Salvamento",
+           "calle": 4,
+           "dorsal": null,
+           "puesto": 4,
+           "total": 4.0,
+           "parciales": {
+            "2264370": [
+             {
+              "scores": {
+               "1957325": 4.0
+              },
+              "total": 4.0,
+              "modified_total": 4.0,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
+           }
+          }
+         ],
+         "todos": [
+          {
+           "n": "AUS - Currumbin Beach Vikings SLSC Team A - Open - Women Board Rescue",
+           "e": "AUS - Currumbin Beach Vikings SLSC",
+           "p": 1,
+           "t": 1.0,
+           "c": 1,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "FRA - Hossegor Sauvetage Cotier Team A - Open - Women Board Rescue",
+           "e": "FRA - Hossegor Sauvetage Cotier",
+           "p": 2,
+           "t": 2.0,
+           "c": 6,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "NED - Heythuysen Reddingsbrigade Team A - Open - Women Board Rescue",
+           "e": "NED - Heythuysen Reddingsbrigade",
+           "p": 3,
+           "t": 3.0,
+           "c": 2,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "ESP - Alcarreno De Salvamento Team A - Open - Women Board Rescue",
+           "e": "ESP - Alcarreno De Salvamento",
+           "p": 4,
+           "t": 4.0,
+           "c": 4,
+           "esp": true,
+           "eq": true
+          },
+          {
+           "n": "GER - Gelsenkirchen-Buer Team A - Open - Women Board Rescue",
+           "e": "GER - Gelsenkirchen-Buer",
+           "p": 5,
+           "t": 5.0,
+           "c": 3,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "SUI - Schaffhausen Team A - Open - Women Board Rescue",
+           "e": "SUI - Schaffhausen",
+           "p": 6,
+           "t": 6.0,
+           "c": 5,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "GER - Kelkheim Team A - Open - Women Board Rescue",
+           "e": "GER - Kelkheim",
+           "p": 7,
+           "t": 7.0,
+           "c": 0,
+           "esp": false,
+           "eq": true
+          }
+         ]
+        },
+        {
+         "ronda": "Semi final",
+         "orden_ronda": 1,
+         "serie": 0,
+         "hora": null,
+         "fin": null,
+         "formato": "placing",
+         "calles": false,
+         "equipos": true,
+         "participantes": 5,
          "ganador": null,
          "espanoles": [
           {
@@ -7450,8 +7573,8 @@
          ],
          "todos": [
           {
-           "n": "GER - Kelkheim Team A - Open - Women Board Rescue",
-           "e": "GER - Kelkheim",
+           "n": "NED - Heythuysen Reddingsbrigade Team A - Open - Women Board Rescue",
+           "e": "NED - Heythuysen Reddingsbrigade",
            "p": null,
            "t": 0.0,
            "c": 0,
@@ -7459,26 +7582,8 @@
            "eq": true
           },
           {
-           "n": "AUS - Currumbin Beach Vikings SLSC Team A - Open - Women Board Rescue",
-           "e": "AUS - Currumbin Beach Vikings SLSC",
-           "p": null,
-           "t": 0.0,
-           "c": 1,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "NED - Heythuysen Reddingsbrigade Team A - Open - Women Board Rescue",
-           "e": "NED - Heythuysen Reddingsbrigade",
-           "p": null,
-           "t": 0.0,
-           "c": 2,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "GER - Gelsenkirchen-Buer Team A - Open - Women Board Rescue",
-           "e": "GER - Gelsenkirchen-Buer",
+           "n": "FRA - Hossegor Sauvetage Cotier Team A - Open - Women Board Rescue",
+           "e": "FRA - Hossegor Sauvetage Cotier",
            "p": null,
            "t": 0.0,
            "c": 3,
@@ -7495,8 +7600,8 @@
            "eq": true
           },
           {
-           "n": "SUI - Schaffhausen Team A - Open - Women Board Rescue",
-           "e": "SUI - Schaffhausen",
+           "n": "RSA - Llandudno Surf Lifesaving Club Team A - Open - Women Board Rescue",
+           "e": "RSA - Llandudno Surf Lifesaving Club",
            "p": null,
            "t": 0.0,
            "c": 5,
@@ -7504,11 +7609,11 @@
            "eq": true
           },
           {
-           "n": "FRA - Hossegor Sauvetage Cotier Team A - Open - Women Board Rescue",
-           "e": "FRA - Hossegor Sauvetage Cotier",
+           "n": "RSA - Summerstrand  Surf Lifesaving Club Team A - Open - Women Board Rescue",
+           "e": "RSA - Summerstrand  Surf Lifesaving Club",
            "p": null,
            "t": 0.0,
-           "c": 6,
+           "c": 7,
            "esp": false,
            "eq": true
           }
@@ -80149,5 +80254,5 @@
    ]
   }
  },
- "actualizado": "2026-12-11T09:32:03+00:00"
+ "actualizado": "2026-12-11T09:46:41+00:00"
 }
