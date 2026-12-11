@@ -3694,13 +3694,17 @@
          "ronda": "Quarterfinal",
          "orden_ronda": 0,
          "serie": 8,
-         "hora": null,
-         "fin": null,
+         "hora": "2026-12-11T07:27:25Z",
+         "fin": "2026-12-11T07:28:14Z",
          "formato": "timing",
          "calles": true,
          "equipos": null,
-         "participantes": 7,
-         "ganador": null,
+         "participantes": 6,
+         "ganador": {
+          "nombre": "Leo Ilias Baumann",
+          "equipo": "GER - Luckenwalde",
+          "total": 124.95
+         },
          "espanoles": [
           {
            "nombre": "PABLO TORRES MARTIN",
@@ -3708,6 +3712,99 @@
            "miembros": [],
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 5,
+           "dorsal": null,
+           "puesto": 2,
+           "total": 129.43,
+           "parciales": {
+            "2262238": [
+             {
+              "scores": {
+               "796962": 129.43
+              },
+              "total": 129.43,
+              "modified_total": 129.43,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
+           }
+          }
+         ],
+         "todos": [
+          {
+           "n": "Leo Ilias Baumann",
+           "e": "GER - Luckenwalde",
+           "p": 1,
+           "t": 124.95,
+           "c": 4,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "PABLO TORRES MARTIN",
+           "e": "ESP - Alcarreno De Salvamento",
+           "p": 2,
+           "t": 129.43,
+           "c": 5,
+           "esp": true,
+           "eq": false
+          },
+          {
+           "n": "Jackson Brennan",
+           "e": "AUS - Currumbin Beach Vikings SLSC",
+           "p": 3,
+           "t": 131.5,
+           "c": 3,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Anton Kirsch",
+           "e": "GER - Rheda-Wiedenbrueck",
+           "p": 4,
+           "t": 133.38,
+           "c": 1,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Samuel Nitschke",
+           "e": "GER - Nieder-Olm/Woerrstadt",
+           "p": 5,
+           "t": 137.37,
+           "c": 7,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Cooper Hudson",
+           "e": "AUS - Currumbin Beach Vikings SLSC",
+           "p": 6,
+           "t": 137.9,
+           "c": 2,
+           "esp": false,
+           "eq": false
+          }
+         ]
+        },
+        {
+         "ronda": "Final",
+         "orden_ronda": 2,
+         "serie": 0,
+         "hora": null,
+         "fin": null,
+         "formato": "timing",
+         "calles": true,
+         "equipos": null,
+         "participantes": 8,
+         "ganador": null,
+         "espanoles": [
+          {
+           "nombre": "PABLO TORRES MARTIN",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Alcarreno De Salvamento",
+           "calle": 3,
            "dorsal": null,
            "puesto": null,
            "total": 0.0,
@@ -3718,8 +3815,8 @@
          ],
          "todos": [
           {
-           "n": "Anton Kirsch",
-           "e": "GER - Rheda-Wiedenbrueck",
+           "n": "Narvik Deylitz",
+           "e": "GER - Nieder-Olm/Woerrstadt",
            "p": null,
            "t": 0.0,
            "c": 1,
@@ -3727,7 +3824,7 @@
            "eq": false
           },
           {
-           "n": "Cooper Hudson",
+           "n": "Jack Rust",
            "e": "AUS - Currumbin Beach Vikings SLSC",
            "p": null,
            "t": 0.0,
@@ -3736,12 +3833,12 @@
            "eq": false
           },
           {
-           "n": "Jackson Brennan",
-           "e": "AUS - Currumbin Beach Vikings SLSC",
+           "n": "PABLO TORRES MARTIN",
+           "e": "ESP - Alcarreno De Salvamento",
            "p": null,
            "t": 0.0,
            "c": 3,
-           "esp": false,
+           "esp": true,
            "eq": false
           },
           {
@@ -3754,17 +3851,17 @@
            "eq": false
           },
           {
-           "n": "PABLO TORRES MARTIN",
-           "e": "ESP - Alcarreno De Salvamento",
+           "n": "Jack Allott",
+           "e": "RSA - Clifton  Surf Lifesaving Club",
            "p": null,
            "t": 0.0,
            "c": 5,
-           "esp": true,
+           "esp": false,
            "eq": false
           },
           {
-           "n": "Christopher Callebaut",
-           "e": "AUS - Mermaid Beach AEME Surf Life Saving Club Inc",
+           "n": "FAISAL ALQAHTANI",
+           "e": "KSA - Saudi Arabia",
            "p": null,
            "t": 0.0,
            "c": 6,
@@ -3772,11 +3869,20 @@
            "eq": false
           },
           {
-           "n": "Samuel Nitschke",
-           "e": "GER - Nieder-Olm/Woerrstadt",
+           "n": "Jackson Brennan",
+           "e": "AUS - Currumbin Beach Vikings SLSC",
            "p": null,
            "t": 0.0,
            "c": 7,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Anton Kirsch",
+           "e": "GER - Rheda-Wiedenbrueck",
+           "p": null,
+           "t": 0.0,
+           "c": 8,
            "esp": false,
            "eq": false
           }
@@ -38692,12 +38798,16 @@
          "orden_ronda": 0,
          "serie": 1,
          "hora": "2026-12-11T07:10:50Z",
-         "fin": null,
+         "fin": "2026-12-11T07:21:24Z",
          "formato": "placing",
          "calles": false,
          "equipos": null,
-         "participantes": 17,
-         "ganador": null,
+         "participantes": 18,
+         "ganador": {
+          "nombre": "Lana Rogers",
+          "equipo": "AUS - BMD Northcliffe Surf Life Saving Club",
+          "total": 1.0
+         },
          "espanoles": [
           {
            "nombre": "CARLOTA SECADAS MERINO",
@@ -38706,100 +38816,83 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 6,
            "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
+           "puesto": 15,
+           "total": 15.0,
            "parciales": {
-            "2262550": []
+            "2262550": [
+             {
+              "scores": {
+               "1957325": 15.0
+              },
+              "total": 15.0,
+              "modified_total": 15.0,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
            }
           }
          ],
          "todos": [
           {
-           "n": "Finja Thoms",
-           "e": "GER - Langenberg",
-           "p": null,
-           "t": 0.0,
-           "c": 0,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Sarah Goerke",
-           "e": "GER - Kelkheim",
-           "p": null,
-           "t": 0.0,
-           "c": 1,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Ellen Hodgkinson",
-           "e": "RSA - Macassar  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 2,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Lana Rogers",
            "e": "AUS - BMD Northcliffe Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
+           "p": 1,
+           "t": 1.0,
            "c": 3,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Saskia Hockly",
+           "e": null,
+           "p": 2,
+           "t": 2.0,
+           "c": 17,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Anna-Fiona Volz",
+           "e": "AUS - Currumbin Beach Vikings SLSC",
+           "p": 3,
+           "t": 3.0,
+           "c": 12,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Nicole Birkett",
+           "e": "RSA - Summerstrand  Surf Lifesaving Club",
+           "p": 4,
+           "t": 4.0,
+           "c": 7,
            "esp": false,
            "eq": false
           },
           {
            "n": "Naomi Scott",
            "e": "AUS - BMD Northcliffe Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
+           "p": 5,
+           "t": 5.0,
            "c": 4,
            "esp": false,
            "eq": false
           },
           {
-           "n": "Fenne Mennen",
-           "e": "NED - Heythuysen Reddingsbrigade",
-           "p": null,
-           "t": 0.0,
-           "c": 5,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "CARLOTA SECADAS MERINO",
-           "e": "ESP - Alcarreno De Salvamento",
-           "p": null,
-           "t": 0.0,
-           "c": 6,
-           "esp": true,
-           "eq": false
-          },
-          {
-           "n": "Nicole Birkett",
-           "e": "RSA - Summerstrand  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 7,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Saskia Johanna Hockly",
+           "n": "Elise Daudignon",
            "e": "RSA - Umhlanga Rocks  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 8,
+           "p": 6,
+           "t": 6.0,
+           "c": 15,
            "esp": false,
            "eq": false
           },
           {
            "n": "Nikita Nijssen-Seran",
            "e": "FRA - Hossegor Sauvetage Cotier",
-           "p": null,
-           "t": 0.0,
+           "p": 7,
+           "t": 7.0,
            "c": 9,
            "esp": false,
            "eq": false
@@ -38807,27 +38900,81 @@
           {
            "n": "jessica harcus",
            "e": "AUS - Kurrawa Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
+           "p": 8,
+           "t": 8.0,
            "c": 10,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Finja Thoms",
+           "e": "GER - Langenberg",
+           "p": 9,
+           "t": 9.0,
+           "c": 0,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Ellen Hodgkinson",
+           "e": "RSA - Macassar  Surf Lifesaving Club",
+           "p": 10,
+           "t": 10.0,
+           "c": 2,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Fenne Mennen",
+           "e": "NED - Heythuysen Reddingsbrigade",
+           "p": 11,
+           "t": 11.0,
+           "c": 5,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Sarah Goerke",
+           "e": "GER - Kelkheim",
+           "p": 12,
+           "t": 12.0,
+           "c": 1,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Ann-Christin Kortshagen",
+           "e": "GER - Oder-Spree",
+           "p": 13,
+           "t": 13.0,
+           "c": 16,
            "esp": false,
            "eq": false
           },
           {
            "n": "Kerry Elliott",
            "e": "RSA - East London  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
+           "p": 14,
+           "t": 14.0,
            "c": 11,
            "esp": false,
            "eq": false
           },
           {
-           "n": "Anna-Fiona Volz",
-           "e": "AUS - Currumbin Beach Vikings SLSC",
-           "p": null,
-           "t": 0.0,
-           "c": 12,
+           "n": "CARLOTA SECADAS MERINO",
+           "e": "ESP - Alcarreno De Salvamento",
+           "p": 15,
+           "t": 15.0,
+           "c": 6,
+           "esp": true,
+           "eq": false
+          },
+          {
+           "n": "Saskia Johanna Hockly",
+           "e": "RSA - Umhlanga Rocks  Surf Lifesaving Club",
+           "p": 16,
+           "t": 16.0,
+           "c": 8,
            "esp": false,
            "eq": false
           },
@@ -38846,24 +38993,6 @@
            "p": null,
            "t": 0.0,
            "c": 14,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Elise Daudignon",
-           "e": "RSA - Umhlanga Rocks  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 15,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Ann-Christin Kortshagen",
-           "e": "GER - Oder-Spree",
-           "p": null,
-           "t": 0.0,
-           "c": 16,
            "esp": false,
            "eq": false
           }
@@ -79531,5 +79660,5 @@
    ]
   }
  },
- "actualizado": "2026-12-11T07:16:42+00:00"
+ "actualizado": "2026-12-11T07:31:59+00:00"
 }
