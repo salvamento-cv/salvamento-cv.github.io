@@ -3679,6 +3679,15 @@
      "paises": []
     },
     {
+     "id": "591066",
+     "nombre": "Open Interclub Ocean",
+     "fecha": "2026-12-10T06:00:00Z",
+     "estado": "on",
+     "url": "https://liveheats.com/events/591066",
+     "pruebas": [],
+     "paises": []
+    },
+    {
      "id": "591071",
      "nombre": "Youth Interclub Pool",
      "fecha": "2026-12-07T06:00:00Z",
@@ -3699,7 +3708,7 @@
          "formato": "timing",
          "calles": true,
          "equipos": null,
-         "participantes": 8,
+         "participantes": 7,
          "ganador": null,
          "espanoles": [
           {
@@ -3777,15 +3786,6 @@
            "p": null,
            "t": 0.0,
            "c": 7,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Ben Brinkmann",
-           "e": "GER - Harsewinkel",
-           "p": null,
-           "t": 0.0,
-           "c": 8,
            "esp": false,
            "eq": false
           }
@@ -4453,7 +4453,7 @@
          "formato": "timing",
          "calles": true,
          "equipos": null,
-         "participantes": 8,
+         "participantes": 7,
          "ganador": null,
          "espanoles": [
           {
@@ -4499,15 +4499,6 @@
            "p": null,
            "t": 0.0,
            "c": 2,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Devin Gordon Michael",
-           "e": "GER - Luckenwalde",
-           "p": null,
-           "t": 0.0,
-           "c": 3,
            "esp": false,
            "eq": false
           },
@@ -5552,15 +5543,6 @@
        ]
       }
      ],
-     "paises": []
-    },
-    {
-     "id": "591066",
-     "nombre": "Open Interclub Ocean",
-     "fecha": "2026-12-10T06:00:00Z",
-     "estado": "drawn",
-     "url": "https://liveheats.com/events/591066",
-     "pruebas": [],
      "paises": []
     },
     {
@@ -78193,5 +78175,5 @@
    ]
   }
  },
- "actualizado": "2026-12-11T05:02:11+00:00"
+ "actualizado": "2026-12-11T05:16:45+00:00"
 }
