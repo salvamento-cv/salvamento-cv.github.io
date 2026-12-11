@@ -5561,13 +5561,17 @@
          "ronda": "Round 1",
          "orden_ronda": 0,
          "serie": 0,
-         "hora": null,
-         "fin": null,
+         "hora": "2026-12-11T06:04:55Z",
+         "fin": "2026-12-11T06:09:46Z",
          "formato": "placing",
          "calles": false,
          "equipos": null,
          "participantes": 16,
-         "ganador": null,
+         "ganador": {
+          "nombre": "Conner Maggs",
+          "equipo": "AUS - Mermaid Beach AEME Surf Life Saving Club Inc",
+          "total": 1.0
+         },
          "espanoles": [
           {
            "nombre": "Mario Ginerés Garre",
@@ -5576,155 +5580,165 @@
            "equipo": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
            "calle": 2,
            "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
+           "puesto": 10,
+           "total": 10.0,
            "parciales": {
-            "2253062": []
+            "2253062": [
+             {
+              "scores": {
+               "70437": 10.0
+              },
+              "total": 10.0,
+              "modified_total": 10.0,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
            }
           }
          ],
          "todos": [
           {
-           "n": "Rodrigue Berthon de Vos",
-           "e": "FRA - Biarritz Sauvetage Cotier",
-           "p": null,
-           "t": 0.0,
-           "c": 0,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Sandrin Meyer",
-           "e": "SUI - SLRG Bauma",
-           "p": null,
-           "t": 0.0,
-           "c": 1,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Mario Ginerés Garre",
-           "e": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
-           "p": null,
-           "t": 0.0,
-           "c": 2,
-           "esp": true,
-           "eq": false
-          },
-          {
-           "n": "Marco Serano",
-           "e": "ITA - GS VVF Torino G Salza-Ona",
-           "p": null,
-           "t": 0.0,
-           "c": 3,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Tyne van Achterbergh",
-           "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 4,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Jendrik Krause",
-           "e": "GER - Hagen im Bremischen",
-           "p": null,
-           "t": 0.0,
-           "c": 5,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Seth van Hoften",
-           "e": "NED - Heythuysen Reddingsbrigade",
-           "p": null,
-           "t": 0.0,
-           "c": 6,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Conner Maggs",
            "e": "AUS - Mermaid Beach AEME Surf Life Saving Club Inc",
-           "p": null,
-           "t": 0.0,
+           "p": 1,
+           "t": 1.0,
            "c": 7,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Jonas Lanius",
-           "e": "GER - Lueneburg",
-           "p": null,
-           "t": 0.0,
-           "c": 8,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Xavier Ang Yu Ding",
-           "e": "SGP - National University of Singapore Lifesaving Team (NUS)",
-           "p": null,
-           "t": 0.0,
-           "c": 9,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Wade Beukes",
-           "e": "RSA - Fish Hoek Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 10,
            "esp": false,
            "eq": false
           },
           {
            "n": "Nicholas Notten",
            "e": "RSA - East London  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
+           "p": 2,
+           "t": 2.0,
            "c": 11,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Wade Beukes",
+           "e": "RSA - Fish Hoek Surf Lifesaving Club",
+           "p": 3,
+           "t": 3.0,
+           "c": 10,
            "esp": false,
            "eq": false
           },
           {
            "n": "Luke O'Connor",
            "e": "RSA - Summerstrand  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
+           "p": 4,
+           "t": 4.0,
            "c": 12,
            "esp": false,
            "eq": false
           },
           {
-           "n": "Benjamin Schmidt",
-           "e": "GER - Ettlingen",
-           "p": null,
-           "t": 0.0,
-           "c": 13,
+           "n": "Tyne van Achterbergh",
+           "e": "RSA - Clifton  Surf Lifesaving Club",
+           "p": 5,
+           "t": 5.0,
+           "c": 4,
            "esp": false,
            "eq": false
           },
           {
-           "n": "Joshua Devan Senthil Kumar",
-           "e": "SGP - National University of Singapore Lifesaving Team (NUS)",
-           "p": null,
-           "t": 0.0,
-           "c": 14,
+           "n": "Seth van Hoften",
+           "e": "NED - Heythuysen Reddingsbrigade",
+           "p": 6,
+           "t": 6.0,
+           "c": 6,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Rodrigue Berthon de Vos",
+           "e": "FRA - Biarritz Sauvetage Cotier",
+           "p": 7,
+           "t": 7.0,
+           "c": 0,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Marco Serano",
+           "e": "ITA - GS VVF Torino G Salza-Ona",
+           "p": 8,
+           "t": 8.0,
+           "c": 3,
            "esp": false,
            "eq": false
           },
           {
            "n": "Jarrod Todd",
            "e": "RSA - Marine Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
+           "p": 9,
+           "t": 9.0,
            "c": 15,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Mario Ginerés Garre",
+           "e": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
+           "p": 10,
+           "t": 10.0,
+           "c": 2,
+           "esp": true,
+           "eq": false
+          },
+          {
+           "n": "Jonas Lanius",
+           "e": "GER - Lueneburg",
+           "p": 11,
+           "t": 11.0,
+           "c": 8,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Benjamin Schmidt",
+           "e": "GER - Ettlingen",
+           "p": 12,
+           "t": 12.0,
+           "c": 13,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Xavier Ang Yu Ding",
+           "e": "SGP - National University of Singapore Lifesaving Team (NUS)",
+           "p": 13,
+           "t": 13.0,
+           "c": 9,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Sandrin Meyer",
+           "e": "SUI - SLRG Bauma",
+           "p": 14,
+           "t": 14.0,
+           "c": 1,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Jendrik Krause",
+           "e": "GER - Hagen im Bremischen",
+           "p": 15,
+           "t": 15.0,
+           "c": 5,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Joshua Devan Senthil Kumar",
+           "e": "SGP - National University of Singapore Lifesaving Team (NUS)",
+           "p": 16,
+           "t": 16.0,
+           "c": 14,
            "esp": false,
            "eq": false
           }
@@ -78870,5 +78884,5 @@
    ]
   }
  },
- "actualizado": "2026-12-11T06:04:49+00:00"
+ "actualizado": "2026-12-11T06:16:43+00:00"
 }
