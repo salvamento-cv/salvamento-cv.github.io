@@ -4693,13 +4693,17 @@
          "ronda": "Final",
          "orden_ronda": 2,
          "serie": 0,
-         "hora": null,
-         "fin": null,
+         "hora": "2026-12-11T13:11:11Z",
+         "fin": "2026-12-11T13:14:25Z",
          "formato": "timing",
          "calles": true,
          "equipos": null,
          "participantes": 8,
-         "ganador": null,
+         "ganador": {
+          "nombre": "Jackson Brennan",
+          "equipo": "AUS - Currumbin Beach Vikings SLSC",
+          "total": 53.3
+         },
          "espanoles": [
           {
            "nombre": "ALEJANDRO DOÑORO GONZALEZ",
@@ -4708,19 +4712,83 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 4,
            "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
+           "puesto": 2,
+           "total": 54.26,
            "parciales": {
-            "2262241": []
+            "2262241": [
+             {
+              "scores": {
+               "796962": 54.26
+              },
+              "total": 54.26,
+              "modified_total": 54.26,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
            }
           }
          ],
          "todos": [
           {
+           "n": "Jackson Brennan",
+           "e": "AUS - Currumbin Beach Vikings SLSC",
+           "p": 1,
+           "t": 53.3,
+           "c": 6,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "ALEJANDRO DOÑORO GONZALEZ",
+           "e": "ESP - Alcarreno De Salvamento",
+           "p": 2,
+           "t": 54.26,
+           "c": 4,
+           "esp": true,
+           "eq": false
+          },
+          {
+           "n": "Jack Rust",
+           "e": "AUS - Currumbin Beach Vikings SLSC",
+           "p": 3,
+           "t": 54.51,
+           "c": 5,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Cooper Hudson",
+           "e": "AUS - Currumbin Beach Vikings SLSC",
+           "p": 4,
+           "t": 54.96,
+           "c": 3,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Grée Eliott",
+           "e": "FRA - Biarritz Sauvetage Cotier",
+           "p": 5,
+           "t": 55.16,
+           "c": 7,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Florian Doll",
+           "e": "GER - Kusel",
+           "p": 6,
+           "t": 56.37,
+           "c": 8,
+           "esp": false,
+           "eq": false
+          },
+          {
            "n": "Narvik Deylitz",
            "e": "GER - Nieder-Olm/Woerrstadt",
-           "p": null,
-           "t": 0.0,
+           "p": 7,
+           "t": 56.64,
            "c": 1,
            "esp": false,
            "eq": false
@@ -4731,60 +4799,6 @@
            "p": null,
            "t": 0.0,
            "c": 2,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Cooper Hudson",
-           "e": "AUS - Currumbin Beach Vikings SLSC",
-           "p": null,
-           "t": 0.0,
-           "c": 3,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "ALEJANDRO DOÑORO GONZALEZ",
-           "e": "ESP - Alcarreno De Salvamento",
-           "p": null,
-           "t": 0.0,
-           "c": 4,
-           "esp": true,
-           "eq": false
-          },
-          {
-           "n": "Jack Rust",
-           "e": "AUS - Currumbin Beach Vikings SLSC",
-           "p": null,
-           "t": 0.0,
-           "c": 5,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Jackson Brennan",
-           "e": "AUS - Currumbin Beach Vikings SLSC",
-           "p": null,
-           "t": 0.0,
-           "c": 6,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Grée Eliott",
-           "e": "FRA - Biarritz Sauvetage Cotier",
-           "p": null,
-           "t": 0.0,
-           "c": 7,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Florian Doll",
-           "e": "GER - Kusel",
-           "p": null,
-           "t": 0.0,
-           "c": 8,
            "esp": false,
            "eq": false
           }
@@ -80660,5 +80674,5 @@
    ]
   }
  },
- "actualizado": "2026-12-11T12:46:41+00:00"
+ "actualizado": "2026-12-11T13:16:40+00:00"
 }
