@@ -6055,13 +6055,17 @@
          "ronda": "Final",
          "orden_ronda": 2,
          "serie": 0,
-         "hora": null,
-         "fin": null,
+         "hora": "2026-12-12T12:04:56Z",
+         "fin": "2026-12-12T12:05:44Z",
          "formato": "timing",
          "calles": true,
          "equipos": true,
          "participantes": 8,
-         "ganador": null,
+         "ganador": {
+          "nombre": "GER - Luckenwalde Team A - Youth - Men 4x25m Manikin Relay",
+          "equipo": "GER - Luckenwalde",
+          "total": 68.78
+         },
          "espanoles": [
           {
            "nombre": "ESP - Alcarreno De Salvamento Team A - Youth - Men 4x25m Manikin Relay",
@@ -6075,82 +6079,92 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 2,
            "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
+           "puesto": 5,
+           "total": 75.91,
            "parciales": {
-            "2263392": []
+            "2263392": [
+             {
+              "scores": {
+               "796962": 75.91
+              },
+              "total": 75.91,
+              "modified_total": 75.91,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
            }
           }
          ],
          "todos": [
           {
-           "n": "GER - Bietigheim-Bissingen Team A - Youth - Men 4x25m Manikin Relay",
-           "e": "GER - Bietigheim-Bissingen",
-           "p": null,
-           "t": 0.0,
-           "c": 1,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "ESP - Alcarreno De Salvamento Team A - Youth - Men 4x25m Manikin Relay",
-           "e": "ESP - Alcarreno De Salvamento",
-           "p": null,
-           "t": 0.0,
-           "c": 2,
-           "esp": true,
-           "eq": true
-          },
-          {
-           "n": "AUS - Currumbin Beach Vikings SLSC Team A - Youth - Men 4x25m Manikin Relay",
-           "e": "AUS - Currumbin Beach Vikings SLSC",
-           "p": null,
-           "t": 0.0,
-           "c": 3,
+           "n": "GER - Luckenwalde Team A - Youth - Men 4x25m Manikin Relay",
+           "e": "GER - Luckenwalde",
+           "p": 1,
+           "t": 68.78,
+           "c": 5,
            "esp": false,
            "eq": true
           },
           {
            "n": "GER - Guetersloh Team A - Youth - Men 4x25m Manikin Relay",
            "e": "GER - Guetersloh",
-           "p": null,
-           "t": 0.0,
+           "p": 2,
+           "t": 70.58,
            "c": 4,
            "esp": false,
            "eq": true
           },
           {
-           "n": "GER - Luckenwalde Team A - Youth - Men 4x25m Manikin Relay",
-           "e": "GER - Luckenwalde",
-           "p": null,
-           "t": 0.0,
-           "c": 5,
+           "n": "AUS - Currumbin Beach Vikings SLSC Team A - Youth - Men 4x25m Manikin Relay",
+           "e": "AUS - Currumbin Beach Vikings SLSC",
+           "p": 3,
+           "t": 72.5,
+           "c": 3,
            "esp": false,
            "eq": true
           },
           {
            "n": "GER - Rheda-Wiedenbrueck Team A - Youth - Men 4x25m Manikin Relay",
            "e": "GER - Rheda-Wiedenbrueck",
-           "p": null,
-           "t": 0.0,
+           "p": 4,
+           "t": 75.67,
            "c": 6,
            "esp": false,
            "eq": true
           },
           {
+           "n": "ESP - Alcarreno De Salvamento Team A - Youth - Men 4x25m Manikin Relay",
+           "e": "ESP - Alcarreno De Salvamento",
+           "p": 5,
+           "t": 75.91,
+           "c": 2,
+           "esp": true,
+           "eq": true
+          },
+          {
            "n": "GER - Harsewinkel Team A - Youth - Men 4x25m Manikin Relay",
            "e": "GER - Harsewinkel",
-           "p": null,
-           "t": 0.0,
+           "p": 6,
+           "t": 78.1,
            "c": 7,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "GER - Bietigheim-Bissingen Team A - Youth - Men 4x25m Manikin Relay",
+           "e": "GER - Bietigheim-Bissingen",
+           "p": 7,
+           "t": 80.52,
+           "c": 1,
            "esp": false,
            "eq": true
           },
           {
            "n": "GER - Nieder-Olm/Woerrstadt Team A - Youth - Men 4x25m Manikin Relay",
            "e": "GER - Nieder-Olm/Woerrstadt",
-           "p": null,
-           "t": 0.0,
+           "p": 8,
+           "t": 82.48,
            "c": 8,
            "esp": false,
            "eq": true
@@ -85685,5 +85699,5 @@
    ]
   }
  },
- "actualizado": "2026-12-12T11:46:41+00:00"
+ "actualizado": "2026-12-12T12:16:39+00:00"
 }
