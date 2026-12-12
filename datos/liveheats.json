@@ -6274,7 +6274,7 @@
             "PABLO TORRES MARTIN"
            ],
            "equipo": "ESP - Alcarreno De Salvamento",
-           "calle": 3,
+           "calle": 6,
            "dorsal": null,
            "puesto": null,
            "total": 0.0,
@@ -6285,8 +6285,8 @@
          ],
          "todos": [
           {
-           "n": "GER - Nieder-Olm/Woerrstadt Team A - Youth - Men 4x50m Medley Relay",
-           "e": "GER - Nieder-Olm/Woerrstadt",
+           "n": "GER - Langenberg Team A - Youth - Men 4x50m Medley Relay",
+           "e": "GER - Langenberg",
            "p": null,
            "t": 0.0,
            "c": 1,
@@ -6294,8 +6294,8 @@
            "eq": true
           },
           {
-           "n": "GER - Rheda-Wiedenbrueck Team A - Youth - Men 4x50m Medley Relay",
-           "e": "GER - Rheda-Wiedenbrueck",
+           "n": "GBR - Hayle Surf Life Saving Club Team A - Youth - Men 4x50m Medley Relay",
+           "e": "GBR - Hayle Surf Life Saving Club",
            "p": null,
            "t": 0.0,
            "c": 2,
@@ -6303,12 +6303,12 @@
            "eq": true
           },
           {
-           "n": "ESP - Alcarreno De Salvamento Team A - Youth - Men 4x50m Medley Relay",
-           "e": "ESP - Alcarreno De Salvamento",
+           "n": "AUS - Currumbin Beach Vikings SLSC Team A - Youth - Men 4x50m Medley Relay",
+           "e": "AUS - Currumbin Beach Vikings SLSC",
            "p": null,
            "t": 0.0,
            "c": 3,
-           "esp": true,
+           "esp": false,
            "eq": true
           },
           {
@@ -6330,17 +6330,17 @@
            "eq": true
           },
           {
-           "n": "GBR - Hayle Surf Life Saving Club Team A - Youth - Men 4x50m Medley Relay",
-           "e": "GBR - Hayle Surf Life Saving Club",
+           "n": "ESP - Alcarreno De Salvamento Team A - Youth - Men 4x50m Medley Relay",
+           "e": "ESP - Alcarreno De Salvamento",
            "p": null,
            "t": 0.0,
            "c": 6,
-           "esp": false,
+           "esp": true,
            "eq": true
           },
           {
-           "n": "GER - Langenberg Team A - Youth - Men 4x50m Medley Relay",
-           "e": "GER - Langenberg",
+           "n": "GER - Rheda-Wiedenbrueck Team A - Youth - Men 4x50m Medley Relay",
+           "e": "GER - Rheda-Wiedenbrueck",
            "p": null,
            "t": 0.0,
            "c": 7,
@@ -6348,8 +6348,8 @@
            "eq": true
           },
           {
-           "n": "GER - Harsewinkel Team A - Youth - Men 4x50m Medley Relay",
-           "e": "GER - Harsewinkel",
+           "n": "GER - Nieder-Olm/Woerrstadt Team A - Youth - Men 4x50m Medley Relay",
+           "e": "GER - Nieder-Olm/Woerrstadt",
            "p": null,
            "t": 0.0,
            "c": 8,
@@ -85671,5 +85671,5 @@
    ]
   }
  },
- "actualizado": "2026-12-12T10:31:57+00:00"
+ "actualizado": "2026-12-12T11:02:14+00:00"
 }
