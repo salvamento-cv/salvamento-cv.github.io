@@ -6298,13 +6298,17 @@
          "ronda": "Final",
          "orden_ronda": 2,
          "serie": 0,
-         "hora": null,
-         "fin": null,
+         "hora": "2026-12-12T13:25:20Z",
+         "fin": "2026-12-12T13:26:24Z",
          "formato": "timing",
          "calles": true,
          "equipos": true,
          "participantes": 8,
-         "ganador": null,
+         "ganador": {
+          "nombre": "GER - Luckenwalde Team A - Youth - Men 4x50m Medley Relay",
+          "equipo": "GER - Luckenwalde",
+          "total": 94.8
+         },
          "espanoles": [
           {
            "nombre": "ESP - Alcarreno De Salvamento Team A - Youth - Men 4x50m Medley Relay",
@@ -6318,55 +6322,47 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 6,
            "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
+           "puesto": 4,
+           "total": 97.97,
            "parciales": {
-            "2263397": []
+            "2263397": [
+             {
+              "scores": {
+               "796962": 97.97
+              },
+              "total": 97.97,
+              "modified_total": 97.97,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
            }
           }
          ],
          "todos": [
           {
-           "n": "GER - Nieder-Olm/Woerrstadt Team A - Youth - Men 4x50m Medley Relay",
-           "e": "GER - Nieder-Olm/Woerrstadt",
-           "p": null,
-           "t": 0.0,
-           "c": 1,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "GER - Rheda-Wiedenbrueck Team A - Youth - Men 4x50m Medley Relay",
-           "e": "GER - Rheda-Wiedenbrueck",
-           "p": null,
-           "t": 0.0,
-           "c": 2,
+           "n": "GER - Luckenwalde Team A - Youth - Men 4x50m Medley Relay",
+           "e": "GER - Luckenwalde",
+           "p": 1,
+           "t": 94.8,
+           "c": 4,
            "esp": false,
            "eq": true
           },
           {
            "n": "AUS - Currumbin Beach Vikings SLSC Team A - Youth - Men 4x50m Medley Relay",
            "e": "AUS - Currumbin Beach Vikings SLSC",
-           "p": null,
-           "t": 0.0,
+           "p": 2,
+           "t": 95.01,
            "c": 3,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "GER - Luckenwalde Team A - Youth - Men 4x50m Medley Relay",
-           "e": "GER - Luckenwalde",
-           "p": null,
-           "t": 0.0,
-           "c": 4,
            "esp": false,
            "eq": true
           },
           {
            "n": "GER - Guetersloh Team A - Youth - Men 4x50m Medley Relay",
            "e": "GER - Guetersloh",
-           "p": null,
-           "t": 0.0,
+           "p": 3,
+           "t": 96.03,
            "c": 5,
            "esp": false,
            "eq": true
@@ -6374,27 +6370,45 @@
           {
            "n": "ESP - Alcarreno De Salvamento Team A - Youth - Men 4x50m Medley Relay",
            "e": "ESP - Alcarreno De Salvamento",
-           "p": null,
-           "t": 0.0,
+           "p": 4,
+           "t": 97.97,
            "c": 6,
            "esp": true,
            "eq": true
           },
           {
-           "n": "GER - Langenberg Team A - Youth - Men 4x50m Medley Relay",
-           "e": "GER - Langenberg",
-           "p": null,
-           "t": 0.0,
-           "c": 7,
+           "n": "GER - Rheda-Wiedenbrueck Team A - Youth - Men 4x50m Medley Relay",
+           "e": "GER - Rheda-Wiedenbrueck",
+           "p": 5,
+           "t": 101.0,
+           "c": 2,
            "esp": false,
            "eq": true
           },
           {
            "n": "GER - Harsewinkel Team A - Youth - Men 4x50m Medley Relay",
            "e": "GER - Harsewinkel",
-           "p": null,
-           "t": 0.0,
+           "p": 6,
+           "t": 102.67,
            "c": 8,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "GER - Langenberg Team A - Youth - Men 4x50m Medley Relay",
+           "e": "GER - Langenberg",
+           "p": 7,
+           "t": 102.9,
+           "c": 7,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "GER - Nieder-Olm/Woerrstadt Team A - Youth - Men 4x50m Medley Relay",
+           "e": "GER - Nieder-Olm/Woerrstadt",
+           "p": 8,
+           "t": 102.99,
+           "c": 1,
            "esp": false,
            "eq": true
           }
@@ -85713,5 +85727,5 @@
    ]
   }
  },
- "actualizado": "2026-12-12T12:46:44+00:00"
+ "actualizado": "2026-12-12T13:31:55+00:00"
 }
