@@ -243,7 +243,13 @@ robot = {}
 log_p = src / "robot-log.json"
 if log_p.exists():
     lg = json.loads(log_p.read_text(encoding="utf-8"))
-    robot = {k: (len(v) if isinstance(v, list) else v) for k, v in lg.items() if k in ("fin", "modo", "competiciones_revisadas", "nuevas", "procesadas", "pendientes", "errores")}
+    robot = {k: (len(v) if isinstance(v, list) else v) for k, v in lg.items() if k in ("fin", "modo", "competiciones_revisadas", "nuevas", "procesadas", "pendientes")}
+    # Solo cuentan como error los fallos leyendo competiciones; los de YouTube y Liveheats son pasajeros y van aparte.
+    extras = ("youtube", "liveheats")
+    errs = lg.get("errores") or []
+    robot["errores"] = sum(1 for e in errs if not str(e.get("url", "")).startswith(extras))
+    robot["avisos"] = sorted({("vídeo de YouTube" if str(e.get("url", "")).startswith("youtube") else "Liveheats")
+                              for e in errs if str(e.get("url", "")).startswith(extras)})
 # Ranking Nacional de la RFESS, en su propio archivo (se carga aparte)
 rk_p = src / "ranking-rfess.json"
 rc_p, mn_p = src / "records-rfess.json", src / "minimas.json"

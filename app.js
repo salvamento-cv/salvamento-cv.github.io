@@ -344,7 +344,7 @@ function robotTxt(){
   const f = new Date(r.fin), dias = Math.round((new Date(ymd(HOY)) - new Date(ymd(f)))/864e5);
   const cuando = (dias===0?'hoy':dias===1?'ayer':`hace ${dias} días`) + ' a las ' + f.toLocaleTimeString('es-ES',{hour:'2-digit',minute:'2-digit'});
   return `<h2 class="gtitle">Robot</h2><div class="group"><div class="cell"><div class="main"><div class="t">Última revisión: ${cuando}</div>
-    <div class="s">${r.competiciones_revisadas||0} competiciones revisadas, ${r.nuevas||0} nuevas, ${r.procesadas||0} con resultados leídos${r.errores?`, ${r.errores} con error`:''}.</div></div></div></div>`;
+    <div class="s">${r.competiciones_revisadas||0} competiciones revisadas, ${r.nuevas||0} nuevas, ${r.procesadas||0} con resultados leídos${r.errores?`, ${r.errores} con error`:''}.${r.avisos?.length?` <span style="opacity:.75">${esc(r.avisos.join(' y '))} no disponible en ese momento; se reintenta en el siguiente repaso.</span>`:''}</div></div></div></div>`;
 }
 function hojaTexto(titulo, html){ $('#sheetBody').innerHTML = `<h2>${titulo}</h2>${html}`; document.body.classList.add('open'); }
 function list(es){
