@@ -9971,6 +9971,144 @@
          "ronda": "Semi Final",
          "orden_ronda": 2,
          "serie": 1,
+         "hora": "2026-12-12T09:06:06Z",
+         "fin": "2026-12-12T09:10:51Z",
+         "formato": "placing",
+         "calles": false,
+         "equipos": null,
+         "participantes": 8,
+         "ganador": {
+          "nombre": "Ibai Rodriguez Garcia",
+          "equipo": "ESP - Club Tabira Salvamento",
+          "total": 1.0
+         },
+         "espanoles": [
+          {
+           "nombre": "ALEJANDRO MONTES LALE",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Club Salvamento Arteixo",
+           "calle": 3,
+           "dorsal": null,
+           "puesto": 6,
+           "total": 6.0,
+           "parciales": {
+            "1295591": [
+             {
+              "scores": {
+               "1957325": 6.0
+              },
+              "total": 6.0,
+              "modified_total": 6.0,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
+           }
+          },
+          {
+           "nombre": "Ibai Rodriguez Garcia",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Club Tabira Salvamento",
+           "calle": 4,
+           "dorsal": null,
+           "puesto": 1,
+           "total": 1.0,
+           "parciales": {
+            "2128315": [
+             {
+              "scores": {
+               "1957325": 1.0
+              },
+              "total": 1.0,
+              "modified_total": 1.0,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
+           }
+          }
+         ],
+         "todos": [
+          {
+           "n": "Ibai Rodriguez Garcia",
+           "e": "ESP - Club Tabira Salvamento",
+           "p": 1,
+           "t": 1.0,
+           "c": 4,
+           "esp": true,
+           "eq": false
+          },
+          {
+           "n": "Lachlan Broomhall",
+           "e": "AUS - North Cottesloe Surf Life Saving Club",
+           "p": 2,
+           "t": 2.0,
+           "c": 7,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Matthew Lloyd",
+           "e": "AUS - North Cottesloe Surf Life Saving Club",
+           "p": 3,
+           "t": 3.0,
+           "c": 5,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Javin Presence",
+           "e": "RSA - Milnerton  Surf Lifesaving Club",
+           "p": 4,
+           "t": 4.0,
+           "c": 6,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "TURKI ALBESHI",
+           "e": "KSA - Saudi Arabia",
+           "p": 5,
+           "t": 5.0,
+           "c": 2,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "ALEJANDRO MONTES LALE",
+           "e": "ESP - Club Salvamento Arteixo",
+           "p": 6,
+           "t": 6.0,
+           "c": 3,
+           "esp": true,
+           "eq": false
+          },
+          {
+           "n": "HASSAN ALABSI",
+           "e": "KSA - Saudi Arabia",
+           "p": 7,
+           "t": 7.0,
+           "c": 0,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Dom Banks-Smith",
+           "e": "AUS - North Cottesloe Surf Life Saving Club",
+           "p": 8,
+           "t": 8.0,
+           "c": 1,
+           "esp": false,
+           "eq": false
+          }
+         ]
+        },
+        {
+         "ronda": "B Final",
+         "orden_ronda": 3,
+         "serie": 0,
          "hora": null,
          "fin": null,
          "formato": "placing",
@@ -9984,20 +10122,108 @@
            "relevo": false,
            "miembros": [],
            "equipo": "ESP - Club Salvamento Arteixo",
-           "calle": 3,
+           "calle": 1,
            "dorsal": null,
            "puesto": null,
            "total": 0.0,
            "parciales": {
             "1295591": []
            }
+          }
+         ],
+         "todos": [
+          {
+           "n": "TURKI ALBESHI",
+           "e": "KSA - Saudi Arabia",
+           "p": null,
+           "t": 0.0,
+           "c": 0,
+           "esp": false,
+           "eq": false
           },
+          {
+           "n": "ALEJANDRO MONTES LALE",
+           "e": "ESP - Club Salvamento Arteixo",
+           "p": null,
+           "t": 0.0,
+           "c": 1,
+           "esp": true,
+           "eq": false
+          },
+          {
+           "n": "Darryl Lindt",
+           "e": "RSA - Macassar  Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 2,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "HASSAN ALABSI",
+           "e": "KSA - Saudi Arabia",
+           "p": null,
+           "t": 0.0,
+           "c": 3,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Samuel Booysen",
+           "e": "RSA - Clifton  Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 4,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Dom Banks-Smith",
+           "e": "AUS - North Cottesloe Surf Life Saving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 5,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Asher Ward",
+           "e": "AUS - BMD Northcliffe Surf Life Saving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 6,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Marc Heisel",
+           "e": "GER - Gelsenkirchen-Buer",
+           "p": null,
+           "t": 0.0,
+           "c": 7,
+           "esp": false,
+           "eq": false
+          }
+         ]
+        },
+        {
+         "ronda": "Final",
+         "orden_ronda": 4,
+         "serie": 0,
+         "hora": null,
+         "fin": null,
+         "formato": "placing",
+         "calles": false,
+         "equipos": null,
+         "participantes": 8,
+         "ganador": null,
+         "espanoles": [
           {
            "nombre": "Ibai Rodriguez Garcia",
            "relevo": false,
            "miembros": [],
            "equipo": "ESP - Club Tabira Salvamento",
-           "calle": 4,
+           "calle": 6,
            "dorsal": null,
            "puesto": null,
            "total": 0.0,
@@ -10008,8 +10234,8 @@
          ],
          "todos": [
           {
-           "n": "HASSAN ALABSI",
-           "e": "KSA - Saudi Arabia",
+           "n": "Matthew Lloyd",
+           "e": "AUS - North Cottesloe Surf Life Saving Club",
            "p": null,
            "t": 0.0,
            "c": 0,
@@ -10017,8 +10243,8 @@
            "eq": false
           },
           {
-           "n": "Dom Banks-Smith",
-           "e": "AUS - North Cottesloe Surf Life Saving Club",
+           "n": "ABDULAZIZ ALSHAHRANI",
+           "e": "KSA - Saudi Arabia",
            "p": null,
            "t": 0.0,
            "c": 1,
@@ -10026,8 +10252,8 @@
            "eq": false
           },
           {
-           "n": "TURKI ALBESHI",
-           "e": "KSA - Saudi Arabia",
+           "n": "Ashton Neall",
+           "e": "AUS - Mollymook Surf Life Saving Club",
            "p": null,
            "t": 0.0,
            "c": 2,
@@ -10035,29 +10261,20 @@
            "eq": false
           },
           {
-           "n": "ALEJANDRO MONTES LALE",
-           "e": "ESP - Club Salvamento Arteixo",
-           "p": null,
-           "t": 0.0,
-           "c": 3,
-           "esp": true,
-           "eq": false
-          },
-          {
-           "n": "Ibai Rodriguez Garcia",
-           "e": "ESP - Club Tabira Salvamento",
-           "p": null,
-           "t": 0.0,
-           "c": 4,
-           "esp": true,
-           "eq": false
-          },
-          {
-           "n": "Matthew Lloyd",
+           "n": "Lachlan Broomhall",
            "e": "AUS - North Cottesloe Surf Life Saving Club",
            "p": null,
            "t": 0.0,
-           "c": 5,
+           "c": 3,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Tyler Ernstzen",
+           "e": "RSA - Clifton  Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 4,
            "esp": false,
            "eq": false
           },
@@ -10066,13 +10283,22 @@
            "e": "RSA - Milnerton  Surf Lifesaving Club",
            "p": null,
            "t": 0.0,
-           "c": 6,
+           "c": 5,
            "esp": false,
            "eq": false
           },
           {
-           "n": "Lachlan Broomhall",
-           "e": "AUS - North Cottesloe Surf Life Saving Club",
+           "n": "Ibai Rodriguez Garcia",
+           "e": "ESP - Club Tabira Salvamento",
+           "p": null,
+           "t": 0.0,
+           "c": 6,
+           "esp": true,
+           "eq": false
+          },
+          {
+           "n": "Jason Gough",
+           "e": "AUS - Alexandra Headland Surf Life Saving Club",
            "p": null,
            "t": 0.0,
            "c": 7,
@@ -83320,5 +83546,5 @@
    ]
   }
  },
- "actualizado": "2026-12-12T09:02:05+00:00"
+ "actualizado": "2026-12-12T09:16:36+00:00"
 }
