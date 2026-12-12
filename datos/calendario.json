@@ -1,5 +1,26 @@
 [
  {
+  "id": "2026-12-19-vii-campeonato-de-espana-y-open-de-dista",
+  "temporada": "2026/27",
+  "inicio": "2026-12-19",
+  "fin": "2026-12-20",
+  "horario": "",
+  "titulo": "VII Campeonato de España y Open de Distancias Cortas",
+  "categorias": "Juvenil, júnior y absoluta",
+  "lugar": "Piscina Municipal Cubierta Parquesol Laura López, Valladolid",
+  "url": "https://rfess.es/eventos/vii-campeonato-de-espana-de-distancias-cortas-open/",
+  "cartel": "https://rfess.es/wp-content/uploads/2026/11/DCOpen26_cartel_A3_v3.jpg",
+  "ambito": "nacional",
+  "organiza": "RFESS",
+  "inscripcion": "2026-12-04",
+  "directo": "https://www.youtube.com/@rfess.oficial",
+  "resultados": "https://rfess.es/deporte/resultados/",
+  "docs": {
+   "Series": "https://rfess.es/wp-content/uploads/2026/11/DCOPEN26_ListadesalidaV4.pdf",
+   "Dorsales": "https://rfess.es/wp-content/uploads/2026/11/DCOPEN26_Dorsales.pdf"
+  }
+ },
+ {
   "id": "2026-12-13-ii-jornada-de-liga-espanola-de-clubes-jo",
   "temporada": "2026/27",
   "inicio": "2026-12-13",

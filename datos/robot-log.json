@@ -1,17 +1,34 @@
 {
- "inicio": "2026-12-11T16:02:18+00:00",
- "nuevas": [],
- "procesadas": [],
+ "inicio": "2026-12-12T06:01:01+00:00",
+ "nuevas": [
+  {
+   "id": "2026-12-19-vii-campeonato-de-espana-y-open-de-dista",
+   "titulo": "VII Campeonato de España y Open de Distancias Cortas"
+  }
+ ],
+ "procesadas": [
+  {
+   "id": "2026-12-19-vii-campeonato-de-espana-y-open-de-dista",
+   "titulo": "VII Campeonato de España y Open de Distancias Cortas",
+   "resultados": 0
+  }
+ ],
  "pendientes": [],
- "errores": [],
+ "errores": [
+  {
+   "url": "youtube:UCyZLM2z-bPtnd8BF0SC0rCg",
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+  },
+  {
+   "url": "youtube:UCUWOqcGd_5FMZDZr38zDaDw",
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+  }
+ ],
  "sin_cambios": 3,
  "modo": "diario",
- "videos_vistos": {
-  "Lifesaving South Africa": "s2O2BChIpTE",
-  "ILS": "zatQ0F9pHwE"
- },
+ "liveheats": "actualizado",
  "aviso_directo": "encendido desde las 6:00 (HTTP 200)",
- "repaso": "3 de 52 (nuevas, próximas y recientes)",
- "competiciones_revisadas": 3,
- "fin": "2026-12-11T16:04:13+00:00"
+ "repaso": "4 de 52 (nuevas, próximas y recientes)",
+ "competiciones_revisadas": 4,
+ "fin": "2026-12-12T06:03:46+00:00"
 }

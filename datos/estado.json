@@ -2200,5 +2200,29 @@
    "etag": "\"6b07dc2a-121ddd\"",
    "lm": "Thu, 26 Nov 2026 07:13:46 GMT"
   }
+ },
+ "2026-12-19-vii-campeonato-de-espana-y-open-de-dista": {
+  "huellas": {
+   "Dorsales": "2162ee9ffa3c4779",
+   "Series": "eb7be0326d8ce398"
+  },
+  "http": {
+   "Dorsales": {
+    "etag": "\"6b1985e0-55f790\"",
+    "lm": "Wed, 09 Dec 2026 16:46:24 GMT"
+   },
+   "Series": {
+    "etag": "\"6b1bd75f-2c56d2\"",
+    "lm": "Fri, 11 Dec 2026 10:58:39 GMT"
+   }
+  },
+  "urls": {
+   "Series": "https://rfess.es/wp-content/uploads/2026/11/DCOPEN26_ListadesalidaV4.pdf",
+   "Dorsales": "https://rfess.es/wp-content/uploads/2026/11/DCOPEN26_Dorsales.pdf"
+  },
+  "lector": "8629661ef3ea",
+  "estado": "ok",
+  "resultados": 0,
+  "fecha_proceso": "2026-12-12T06:03:17+00:00"
  }
 }
