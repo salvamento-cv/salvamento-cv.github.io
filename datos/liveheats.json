@@ -3913,13 +3913,17 @@
          "ronda": "Quarterfinal",
          "orden_ronda": 0,
          "serie": 6,
-         "hora": null,
-         "fin": null,
+         "hora": "2026-12-12T07:01:22Z",
+         "fin": "2026-12-12T07:02:07Z",
          "formato": "timing",
          "calles": true,
          "equipos": null,
          "participantes": 7,
-         "ganador": null,
+         "ganador": {
+          "nombre": "Puneet Nagendrakumar",
+          "equipo": "RSA - Big Bay Surf Lifesaving Club",
+          "total": 35.68
+         },
          "espanoles": [
           {
            "nombre": "HANNIBAL GARCIA PLAZA",
@@ -3928,46 +3932,74 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 1,
            "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
+           "puesto": 5,
+           "total": 39.18,
            "parciales": {
-            "2262240": []
+            "2262240": [
+             {
+              "scores": {
+               "796962": 39.18
+              },
+              "total": 39.18,
+              "modified_total": 39.18,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
            }
           }
          ],
          "todos": [
           {
-           "n": "HANNIBAL GARCIA PLAZA",
-           "e": "ESP - Alcarreno De Salvamento",
-           "p": null,
-           "t": 0.0,
-           "c": 1,
-           "esp": true,
+           "n": "Puneet Nagendrakumar",
+           "e": "RSA - Big Bay Surf Lifesaving Club",
+           "p": 1,
+           "t": 35.68,
+           "c": 2,
+           "esp": false,
            "eq": false
           },
           {
-           "n": "Puneet Nagendrakumar",
+           "n": "Rourke Louw",
            "e": "RSA - Big Bay Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 2,
+           "p": 2,
+           "t": 36.44,
+           "c": 8,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Jakobus Reynolds",
+           "e": "RSA - Summerstrand  Surf Lifesaving Club",
+           "p": 3,
+           "t": 36.96,
+           "c": 6,
            "esp": false,
            "eq": false
           },
           {
            "n": "Callum Merrills",
            "e": "GBR - Retford & District Lifesaving Club",
-           "p": null,
-           "t": 0.0,
+           "p": 4,
+           "t": 38.7,
            "c": 3,
            "esp": false,
            "eq": false
           },
           {
+           "n": "HANNIBAL GARCIA PLAZA",
+           "e": "ESP - Alcarreno De Salvamento",
+           "p": 5,
+           "t": 39.18,
+           "c": 1,
+           "esp": true,
+           "eq": false
+          },
+          {
            "n": "Lennard Klaas",
            "e": "GER - Langenberg",
-           "p": null,
-           "t": 0.0,
+           "p": 6,
+           "t": 39.58,
            "c": 4,
            "esp": false,
            "eq": false
@@ -3975,27 +4007,9 @@
           {
            "n": "Leon Dupper",
            "e": "RSA - Summerstrand  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
+           "p": 7,
+           "t": 40.16,
            "c": 5,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Jakobus Reynolds",
-           "e": "RSA - Summerstrand  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 6,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Rourke Louw",
-           "e": "RSA - Big Bay Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 8,
            "esp": false,
            "eq": false
           }
@@ -4005,13 +4019,17 @@
          "ronda": "Quarterfinal",
          "orden_ronda": 0,
          "serie": 10,
-         "hora": null,
-         "fin": null,
+         "hora": "2026-12-12T07:08:37Z",
+         "fin": "2026-12-12T07:09:32Z",
          "formato": "timing",
          "calles": true,
          "equipos": null,
          "participantes": 8,
-         "ganador": null,
+         "ganador": {
+          "nombre": "Devin Gordon Michael",
+          "equipo": "GER - Luckenwalde",
+          "total": 31.86
+         },
          "espanoles": [
           {
            "nombre": "ALEJANDRO DOÑORO GONZALEZ",
@@ -4020,10 +4038,20 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 1,
            "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
+           "puesto": 7,
+           "total": 34.99,
            "parciales": {
-            "2262241": []
+            "2262241": [
+             {
+              "scores": {
+               "796962": 34.99
+              },
+              "total": 34.99,
+              "modified_total": 34.99,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
            }
           },
           {
@@ -4033,82 +4061,92 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 3,
            "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
+           "puesto": 4,
+           "total": 32.87,
            "parciales": {
-            "2262238": []
+            "2262238": [
+             {
+              "scores": {
+               "796962": 32.87
+              },
+              "total": 32.87,
+              "modified_total": 32.87,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
            }
           }
          ],
          "todos": [
           {
-           "n": "ALEJANDRO DOÑORO GONZALEZ",
-           "e": "ESP - Alcarreno De Salvamento",
-           "p": null,
-           "t": 0.0,
-           "c": 1,
-           "esp": true,
-           "eq": false
-          },
-          {
-           "n": "Johann Stuka",
-           "e": "GER - Bietigheim-Bissingen",
-           "p": null,
-           "t": 0.0,
-           "c": 2,
+           "n": "Devin Gordon Michael",
+           "e": "GER - Luckenwalde",
+           "p": 1,
+           "t": 31.86,
+           "c": 5,
            "esp": false,
-           "eq": false
-          },
-          {
-           "n": "PABLO TORRES MARTIN",
-           "e": "ESP - Alcarreno De Salvamento",
-           "p": null,
-           "t": 0.0,
-           "c": 3,
-           "esp": true,
            "eq": false
           },
           {
            "n": "Cooper Hudson",
            "e": "AUS - Currumbin Beach Vikings SLSC",
-           "p": null,
-           "t": 0.0,
+           "p": 2,
+           "t": 32.59,
            "c": 4,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Devin Gordon Michael",
-           "e": "GER - Luckenwalde",
-           "p": null,
-           "t": 0.0,
-           "c": 5,
            "esp": false,
            "eq": false
           },
           {
            "n": "Nicholas Pretorius",
            "e": "RSA - Kings Beach  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
+           "p": 3,
+           "t": 32.78,
            "c": 6,
            "esp": false,
            "eq": false
           },
           {
+           "n": "PABLO TORRES MARTIN",
+           "e": "ESP - Alcarreno De Salvamento",
+           "p": 4,
+           "t": 32.87,
+           "c": 3,
+           "esp": true,
+           "eq": false
+          },
+          {
            "n": "Jan-Lukas van der Westhuizen",
            "e": "RSA - Big Bay Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
+           "p": 5,
+           "t": 33.63,
            "c": 7,
            "esp": false,
            "eq": false
           },
           {
+           "n": "Johann Stuka",
+           "e": "GER - Bietigheim-Bissingen",
+           "p": 6,
+           "t": 34.04,
+           "c": 2,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "ALEJANDRO DOÑORO GONZALEZ",
+           "e": "ESP - Alcarreno De Salvamento",
+           "p": 7,
+           "t": 34.99,
+           "c": 1,
+           "esp": true,
+           "eq": false
+          },
+          {
            "n": "Max Young",
            "e": "GBR - Hayle Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
+           "p": 8,
+           "t": 35.61,
            "c": 8,
            "esp": false,
            "eq": false
@@ -4119,6 +4157,121 @@
          "ronda": "Quarterfinal",
          "orden_ronda": 0,
          "serie": 12,
+         "hora": "2026-12-12T07:11:37Z",
+         "fin": "2026-12-12T07:12:17Z",
+         "formato": "timing",
+         "calles": true,
+         "equipos": null,
+         "participantes": 8,
+         "ganador": {
+          "nombre": "Leo Ilias Baumann",
+          "equipo": "GER - Luckenwalde",
+          "total": 30.73
+         },
+         "espanoles": [
+          {
+           "nombre": "ALEJANDRO POLO DEL PINO",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Alcarreno De Salvamento",
+           "calle": 6,
+           "dorsal": null,
+           "puesto": 6,
+           "total": 33.15,
+           "parciales": {
+            "2262239": [
+             {
+              "scores": {
+               "796962": 33.15
+              },
+              "total": 33.15,
+              "modified_total": 33.15,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
+           }
+          }
+         ],
+         "todos": [
+          {
+           "n": "Leo Ilias Baumann",
+           "e": "GER - Luckenwalde",
+           "p": 1,
+           "t": 30.73,
+           "c": 4,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Moritz Kreutzheide",
+           "e": "GER - Guetersloh",
+           "p": 2,
+           "t": 31.25,
+           "c": 5,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Finian Fuhr",
+           "e": "GER - Guetersloh",
+           "p": 3,
+           "t": 31.63,
+           "c": 3,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Craig McClymont",
+           "e": "GER - Harsewinkel",
+           "p": 4,
+           "t": 33.02,
+           "c": 7,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Hannes Niestroj",
+           "e": "GER - Halle-Saalkreis",
+           "p": 5,
+           "t": 33.09,
+           "c": 1,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "ALEJANDRO POLO DEL PINO",
+           "e": "ESP - Alcarreno De Salvamento",
+           "p": 6,
+           "t": 33.15,
+           "c": 6,
+           "esp": true,
+           "eq": false
+          },
+          {
+           "n": "Florian Doll",
+           "e": "GER - Kusel",
+           "p": 7,
+           "t": 33.28,
+           "c": 2,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Lucca Basson",
+           "e": "RSA - Clifton  Surf Lifesaving Club",
+           "p": 7,
+           "t": 33.28,
+           "c": 8,
+           "esp": false,
+           "eq": false
+          }
+         ]
+        },
+        {
+         "ronda": "B Final",
+         "orden_ronda": 1,
+         "serie": 0,
          "hora": null,
          "fin": null,
          "formato": "timing",
@@ -4128,23 +4281,23 @@
          "ganador": null,
          "espanoles": [
           {
-           "nombre": "ALEJANDRO POLO DEL PINO",
+           "nombre": "PABLO TORRES MARTIN",
            "relevo": false,
            "miembros": [],
            "equipo": "ESP - Alcarreno De Salvamento",
-           "calle": 6,
+           "calle": 7,
            "dorsal": null,
            "puesto": null,
            "total": 0.0,
            "parciales": {
-            "2262239": []
+            "2262238": []
            }
           }
          ],
          "todos": [
           {
-           "n": "Hannes Niestroj",
-           "e": "GER - Halle-Saalkreis",
+           "n": "Craig McClymont",
+           "e": "GER - Harsewinkel",
            "p": null,
            "t": 0.0,
            "c": 1,
@@ -4152,8 +4305,8 @@
            "eq": false
           },
           {
-           "n": "Florian Doll",
-           "e": "GER - Kusel",
+           "n": "Jackson Brennan",
+           "e": "AUS - Currumbin Beach Vikings SLSC",
            "p": null,
            "t": 0.0,
            "c": 2,
@@ -4161,8 +4314,8 @@
            "eq": false
           },
           {
-           "n": "Finian Fuhr",
-           "e": "GER - Guetersloh",
+           "n": "Nicholas Pretorius",
+           "e": "RSA - Kings Beach  Surf Lifesaving Club",
            "p": null,
            "t": 0.0,
            "c": 3,
@@ -4170,7 +4323,7 @@
            "eq": false
           },
           {
-           "n": "Leo Ilias Baumann",
+           "n": "Luca Paul Gerlach",
            "e": "GER - Luckenwalde",
            "p": null,
            "t": 0.0,
@@ -4179,8 +4332,8 @@
            "eq": false
           },
           {
-           "n": "Moritz Kreutzheide",
-           "e": "GER - Guetersloh",
+           "n": "Cooper Hudson",
+           "e": "AUS - Currumbin Beach Vikings SLSC",
            "p": null,
            "t": 0.0,
            "c": 5,
@@ -4188,26 +4341,26 @@
            "eq": false
           },
           {
-           "n": "ALEJANDRO POLO DEL PINO",
-           "e": "ESP - Alcarreno De Salvamento",
+           "n": "Jack Allott",
+           "e": "RSA - Clifton  Surf Lifesaving Club",
            "p": null,
            "t": 0.0,
            "c": 6,
-           "esp": true,
-           "eq": false
-          },
-          {
-           "n": "Craig McClymont",
-           "e": "GER - Harsewinkel",
-           "p": null,
-           "t": 0.0,
-           "c": 7,
            "esp": false,
            "eq": false
           },
           {
-           "n": "Lucca Basson",
-           "e": "RSA - Clifton  Surf Lifesaving Club",
+           "n": "PABLO TORRES MARTIN",
+           "e": "ESP - Alcarreno De Salvamento",
+           "p": null,
+           "t": 0.0,
+           "c": 7,
+           "esp": true,
+           "eq": false
+          },
+          {
+           "n": "Hannes Niestroj",
+           "e": "GER - Halle-Saalkreis",
            "p": null,
            "t": 0.0,
            "c": 8,
@@ -7258,6 +7411,19 @@
          "ganador": null,
          "espanoles": [
           {
+           "nombre": "MARIO PARADINAS GILABERTE",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Alcarreno De Salvamento",
+           "calle": 5,
+           "dorsal": null,
+           "puesto": null,
+           "total": 0.0,
+           "parciales": {
+            "2262551": []
+           }
+          },
+          {
            "nombre": "Javier Hernández Souto",
            "relevo": false,
            "miembros": [],
@@ -7318,12 +7484,12 @@
            "eq": false
           },
           {
-           "n": "Luke Butler",
-           "e": "RSA - Kings Beach  Surf Lifesaving Club",
+           "n": "MARIO PARADINAS GILABERTE",
+           "e": "ESP - Alcarreno De Salvamento",
            "p": null,
            "t": 0.0,
            "c": 5,
-           "esp": false,
+           "esp": true,
            "eq": false
           },
           {
@@ -7421,13 +7587,186 @@
         {
          "ronda": "Round 1",
          "orden_ronda": 0,
+         "serie": 3,
+         "hora": null,
+         "fin": null,
+         "formato": "placing",
+         "calles": false,
+         "equipos": null,
+         "participantes": 16,
+         "ganador": null,
+         "espanoles": [
+          {
+           "nombre": "ENRIQUE PASTOR PAJARES",
+           "relevo": false,
+           "miembros": [],
+           "equipo": "ESP - Alcarreno De Salvamento",
+           "calle": 15,
+           "dorsal": null,
+           "puesto": null,
+           "total": 0.0,
+           "parciales": {
+            "2262552": []
+           }
+          }
+         ],
+         "todos": [
+          {
+           "n": "Piran Phillips",
+           "e": "AUS - North Burleigh Surf Life Saving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 0,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Felix Holm",
+           "e": "GER - Rheda-Wiedenbrueck",
+           "p": null,
+           "t": 0.0,
+           "c": 1,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Lucas Herbort",
+           "e": "GER - Langenberg",
+           "p": null,
+           "t": 0.0,
+           "c": 2,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Mattijs Vosloo",
+           "e": "RSA - Marine Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 3,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "PHILAIRE Brice",
+           "e": "FRA - Hossegor Sauvetage Cotier",
+           "p": null,
+           "t": 0.0,
+           "c": 4,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Jan Lordieck",
+           "e": "GER - Gelsenkirchen-Buer",
+           "p": null,
+           "t": 0.0,
+           "c": 5,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Robin Kuiphof",
+           "e": "NED - Dordrecht Reddingsbrigade",
+           "p": null,
+           "t": 0.0,
+           "c": 6,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Marley O'Rourke",
+           "e": "FRA - Hossegor Sauvetage Cotier",
+           "p": null,
+           "t": 0.0,
+           "c": 7,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Lino Gautschi",
+           "e": "SUI - Schaffhausen",
+           "p": null,
+           "t": 0.0,
+           "c": 8,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Heath Clarke",
+           "e": "RSA - Strandfontein Surf Life Saving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 9,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Lucas Vogler",
+           "e": "GER - Lueneburg",
+           "p": null,
+           "t": 0.0,
+           "c": 10,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Nicolas Daudignon",
+           "e": "RSA - Umhlanga Rocks  Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 11,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Matthew Coetzer (FH)",
+           "e": "RSA - Fish Hoek Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 12,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Daniel van der Berg",
+           "e": "RSA - Macassar  Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 13,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Freddie Broxis",
+           "e": "RSA - Llandudno Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 14,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "ENRIQUE PASTOR PAJARES",
+           "e": "ESP - Alcarreno De Salvamento",
+           "p": null,
+           "t": 0.0,
+           "c": 15,
+           "esp": true,
+           "eq": false
+          }
+         ]
+        },
+        {
+         "ronda": "Round 1",
+         "orden_ronda": 0,
          "serie": 4,
          "hora": null,
          "fin": null,
          "formato": "placing",
          "calles": false,
          "equipos": null,
-         "participantes": 15,
+         "participantes": 16,
          "ganador": null,
          "espanoles": [
           {
@@ -7577,6 +7916,15 @@
            "p": null,
            "t": 0.0,
            "c": 14,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Luke Butler",
+           "e": "RSA - Kings Beach  Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 15,
            "esp": false,
            "eq": false
           }
@@ -80929,5 +81277,5 @@
    ]
   }
  },
- "actualizado": "2026-12-12T07:02:15+00:00"
+ "actualizado": "2026-12-12T07:16:41+00:00"
 }
