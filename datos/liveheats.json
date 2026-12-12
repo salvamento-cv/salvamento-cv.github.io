@@ -5088,13 +5088,17 @@
          "ronda": "Final",
          "orden_ronda": 2,
          "serie": 0,
-         "hora": null,
-         "fin": null,
+         "hora": "2026-12-12T12:38:11Z",
+         "fin": "2026-12-12T12:39:14Z",
          "formato": "timing",
          "calles": true,
          "equipos": null,
          "participantes": 8,
-         "ganador": null,
+         "ganador": {
+          "nombre": "Leo Ilias Baumann",
+          "equipo": "GER - Luckenwalde",
+          "total": 130.7
+         },
          "espanoles": [
           {
            "nombre": "PABLO TORRES MARTIN",
@@ -5103,46 +5107,29 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 5,
            "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
+           "puesto": 2,
+           "total": 135.93,
            "parciales": {
-            "2262238": []
+            "2262238": [
+             {
+              "scores": {
+               "796962": 135.93
+              },
+              "total": 135.93,
+              "modified_total": 135.93,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
            }
           }
          ],
          "todos": [
           {
-           "n": "MATTIA MONTAGNANI",
-           "e": "ITA - Maranello Nuoto",
-           "p": null,
-           "t": 0.0,
-           "c": 1,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Bengt Zachert",
-           "e": "GER - Harsewinkel",
-           "p": null,
-           "t": 0.0,
-           "c": 2,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Moritz Kreutzheide",
-           "e": "GER - Guetersloh",
-           "p": null,
-           "t": 0.0,
-           "c": 3,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Leo Ilias Baumann",
            "e": "GER - Luckenwalde",
-           "p": null,
-           "t": 0.0,
+           "p": 1,
+           "t": 130.7,
            "c": 4,
            "esp": false,
            "eq": false
@@ -5150,35 +5137,62 @@
           {
            "n": "PABLO TORRES MARTIN",
            "e": "ESP - Alcarreno De Salvamento",
-           "p": null,
-           "t": 0.0,
+           "p": 2,
+           "t": 135.93,
            "c": 5,
            "esp": true,
            "eq": false
           },
           {
-           "n": "Jack Allott",
-           "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 6,
+           "n": "Bengt Zachert",
+           "e": "GER - Harsewinkel",
+           "p": 3,
+           "t": 138.14,
+           "c": 2,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Moritz Kreutzheide",
+           "e": "GER - Guetersloh",
+           "p": 4,
+           "t": 139.28,
+           "c": 3,
            "esp": false,
            "eq": false
           },
           {
            "n": "Jackson Brennan",
            "e": "AUS - Currumbin Beach Vikings SLSC",
-           "p": null,
-           "t": 0.0,
+           "p": 5,
+           "t": 139.66,
            "c": 7,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Jack Allott",
+           "e": "RSA - Clifton  Surf Lifesaving Club",
+           "p": 6,
+           "t": 141.31,
+           "c": 6,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "MATTIA MONTAGNANI",
+           "e": "ITA - Maranello Nuoto",
+           "p": 7,
+           "t": 141.44,
+           "c": 1,
            "esp": false,
            "eq": false
           },
           {
            "n": "Nils Tönnies",
            "e": "GER - Kernen im Remstal",
-           "p": null,
-           "t": 0.0,
+           "p": 8,
+           "t": 145.77,
            "c": 8,
            "esp": false,
            "eq": false
@@ -85699,5 +85713,5 @@
    ]
   }
  },
- "actualizado": "2026-12-12T12:16:39+00:00"
+ "actualizado": "2026-12-12T12:46:44+00:00"
 }
