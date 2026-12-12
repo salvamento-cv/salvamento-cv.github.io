@@ -6149,7 +6149,7 @@
          "formato": "placing",
          "calles": false,
          "equipos": null,
-         "participantes": 16,
+         "participantes": 17,
          "ganador": null,
          "espanoles": [
           {
@@ -6310,6 +6310,15 @@
            "c": 15,
            "esp": false,
            "eq": false
+          },
+          {
+           "n": "Tia Sofie Majvig Mogensen",
+           "e": "GER - DLRG Ortsgruppe Oberwartha",
+           "p": null,
+           "t": 0.0,
+           "c": 16,
+           "esp": false,
+           "eq": false
           }
          ]
         },
@@ -6322,7 +6331,7 @@
          "formato": "placing",
          "calles": false,
          "equipos": null,
-         "participantes": 16,
+         "participantes": 17,
          "ganador": null,
          "espanoles": [
           {
@@ -6481,6 +6490,15 @@
            "p": null,
            "t": 0.0,
            "c": 15,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Saskia Hockly",
+           "e": "RSA - Umhlanga Rocks  Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 16,
            "esp": false,
            "eq": false
           }
@@ -8459,12 +8477,12 @@
          "ronda": "Quarterfinal",
          "orden_ronda": 1,
          "serie": 1,
-         "hora": null,
+         "hora": "2026-12-12T08:00:53Z",
          "fin": null,
          "formato": "placing",
          "calles": false,
          "equipos": null,
-         "participantes": 14,
+         "participantes": 16,
          "ganador": null,
          "espanoles": [
           {
@@ -8573,6 +8591,15 @@
            "eq": false
           },
           {
+           "n": "Joe Collins",
+           "e": "AUS - BMD Northcliffe Surf Life Saving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 10,
+           "esp": false,
+           "eq": false
+          },
+          {
            "n": "Clemens Wulkopf",
            "e": "GER - Harsewinkel",
            "p": null,
@@ -8607,6 +8634,15 @@
            "c": 14,
            "esp": false,
            "eq": false
+          },
+          {
+           "n": "Daniel Callebaut",
+           "e": "AUS - Mermaid Beach AEME Surf Life Saving Club Inc",
+           "p": null,
+           "t": 0.0,
+           "c": 15,
+           "esp": false,
+           "eq": false
           }
          ]
         },
@@ -8619,7 +8655,7 @@
          "formato": "placing",
          "calles": false,
          "equipos": null,
-         "participantes": 12,
+         "participantes": 17,
          "ganador": null,
          "espanoles": [
           {
@@ -8638,11 +8674,38 @@
          ],
          "todos": [
           {
+           "n": "Daniel Miller",
+           "e": "RSA - Clifton  Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 0,
+           "esp": false,
+           "eq": false
+          },
+          {
            "n": "Kwanele Banda",
            "e": "RSA - Marine Surf Lifesaving Club",
            "p": null,
            "t": 0.0,
            "c": 1,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Grant Nefdt",
+           "e": "RSA - Strandfontein Surf Life Saving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 2,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Declan Burke",
+           "e": "USA - Sussex County",
+           "p": null,
+           "t": 0.0,
+           "c": 3,
            "esp": false,
            "eq": false
           },
@@ -8670,6 +8733,15 @@
            "p": null,
            "t": 0.0,
            "c": 6,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Leo Luke Stone",
+           "e": "RSA - Summerstrand  Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 7,
            "esp": false,
            "eq": false
           },
@@ -8742,6 +8814,15 @@
            "p": null,
            "t": 0.0,
            "c": 15,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Luke O'Connor",
+           "e": "RSA - Summerstrand  Surf Lifesaving Club",
+           "p": null,
+           "t": 0.0,
+           "c": 16,
            "esp": false,
            "eq": false
           }
@@ -82108,5 +82189,5 @@
    ]
   }
  },
- "actualizado": "2026-12-12T07:46:46+00:00"
+ "actualizado": "2026-12-12T08:02:06+00:00"
 }
