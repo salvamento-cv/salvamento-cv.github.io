@@ -6155,15 +6155,15 @@
          "orden_ronda": 0,
          "serie": 1,
          "hora": "2026-12-12T10:11:40Z",
-         "fin": "2026-12-12T10:13:08Z",
+         "fin": "2026-12-12T11:11:59Z",
          "formato": "timing",
          "calles": true,
          "equipos": true,
          "participantes": 6,
          "ganador": {
-          "nombre": "GER - Guetersloh Team A - Youth - Men 4x50m Medley Relay",
-          "equipo": "GER - Guetersloh",
-          "total": 97.43
+          "nombre": "ESP - Alcarreno De Salvamento Team A - Youth - Men 4x50m Medley Relay",
+          "equipo": "ESP - Alcarreno De Salvamento",
+          "total": 98.62
          },
          "espanoles": [
           {
@@ -6178,7 +6178,7 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 4,
            "dorsal": null,
-           "puesto": 2,
+           "puesto": 1,
            "total": 98.62,
            "parciales": {
             "2263397": [
@@ -6197,18 +6197,9 @@
          ],
          "todos": [
           {
-           "n": "GER - Guetersloh Team A - Youth - Men 4x50m Medley Relay",
-           "e": "GER - Guetersloh",
-           "p": 1,
-           "t": 97.43,
-           "c": 5,
-           "esp": false,
-           "eq": true
-          },
-          {
            "n": "ESP - Alcarreno De Salvamento Team A - Youth - Men 4x50m Medley Relay",
            "e": "ESP - Alcarreno De Salvamento",
-           "p": 2,
+           "p": 1,
            "t": 98.62,
            "c": 4,
            "esp": true,
@@ -6217,7 +6208,7 @@
           {
            "n": "GBR - Hayle Surf Life Saving Club Team A - Youth - Men 4x50m Medley Relay",
            "e": "GBR - Hayle Surf Life Saving Club",
-           "p": 3,
+           "p": 2,
            "t": 99.51,
            "c": 6,
            "esp": false,
@@ -6226,7 +6217,7 @@
           {
            "n": "GER - Harsewinkel Team A - Youth - Men 4x50m Medley Relay",
            "e": "GER - Harsewinkel",
-           "p": 4,
+           "p": 3,
            "t": 104.34,
            "c": 2,
            "esp": false,
@@ -6235,9 +6226,18 @@
           {
            "n": "GER - Bietigheim-Bissingen Team A - Youth - Men 4x50m Medley Relay",
            "e": "GER - Bietigheim-Bissingen",
-           "p": 5,
+           "p": 4,
            "t": 105.26,
            "c": 3,
+           "esp": false,
+           "eq": true
+          },
+          {
+           "n": "GER - Guetersloh Team A - Youth - Men 4x50m Medley Relay",
+           "e": "GER - Guetersloh",
+           "p": 5,
+           "t": 112.86,
+           "c": 5,
            "esp": false,
            "eq": true
           },
@@ -6247,112 +6247,6 @@
            "p": null,
            "t": 0.0,
            "c": 7,
-           "esp": false,
-           "eq": true
-          }
-         ]
-        },
-        {
-         "ronda": "Final",
-         "orden_ronda": 2,
-         "serie": 0,
-         "hora": null,
-         "fin": null,
-         "formato": "timing",
-         "calles": true,
-         "equipos": true,
-         "participantes": 8,
-         "ganador": null,
-         "espanoles": [
-          {
-           "nombre": "ESP - Alcarreno De Salvamento Team A - Youth - Men 4x50m Medley Relay",
-           "relevo": true,
-           "miembros": [
-            "ALEJANDRO DOÑORO GONZALEZ",
-            "ALEJANDRO POLO DEL PINO",
-            "HANNIBAL GARCIA PLAZA",
-            "PABLO TORRES MARTIN"
-           ],
-           "equipo": "ESP - Alcarreno De Salvamento",
-           "calle": 6,
-           "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
-           "parciales": {
-            "2263397": []
-           }
-          }
-         ],
-         "todos": [
-          {
-           "n": "GER - Langenberg Team A - Youth - Men 4x50m Medley Relay",
-           "e": "GER - Langenberg",
-           "p": null,
-           "t": 0.0,
-           "c": 1,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "GBR - Hayle Surf Life Saving Club Team A - Youth - Men 4x50m Medley Relay",
-           "e": "GBR - Hayle Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 2,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "AUS - Currumbin Beach Vikings SLSC Team A - Youth - Men 4x50m Medley Relay",
-           "e": "AUS - Currumbin Beach Vikings SLSC",
-           "p": null,
-           "t": 0.0,
-           "c": 3,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "GER - Luckenwalde Team A - Youth - Men 4x50m Medley Relay",
-           "e": "GER - Luckenwalde",
-           "p": null,
-           "t": 0.0,
-           "c": 4,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "GER - Guetersloh Team A - Youth - Men 4x50m Medley Relay",
-           "e": "GER - Guetersloh",
-           "p": null,
-           "t": 0.0,
-           "c": 5,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "ESP - Alcarreno De Salvamento Team A - Youth - Men 4x50m Medley Relay",
-           "e": "ESP - Alcarreno De Salvamento",
-           "p": null,
-           "t": 0.0,
-           "c": 6,
-           "esp": true,
-           "eq": true
-          },
-          {
-           "n": "GER - Rheda-Wiedenbrueck Team A - Youth - Men 4x50m Medley Relay",
-           "e": "GER - Rheda-Wiedenbrueck",
-           "p": null,
-           "t": 0.0,
-           "c": 7,
-           "esp": false,
-           "eq": true
-          },
-          {
-           "n": "GER - Nieder-Olm/Woerrstadt Team A - Youth - Men 4x50m Medley Relay",
-           "e": "GER - Nieder-Olm/Woerrstadt",
-           "p": null,
-           "t": 0.0,
-           "c": 8,
            "esp": false,
            "eq": true
           }
@@ -85671,5 +85565,5 @@
    ]
   }
  },
- "actualizado": "2026-12-12T11:02:14+00:00"
+ "actualizado": "2026-12-12T11:16:40+00:00"
 }
