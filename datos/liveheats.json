@@ -3918,7 +3918,7 @@
          "formato": "timing",
          "calles": true,
          "equipos": null,
-         "participantes": 8,
+         "participantes": 7,
          "ganador": null,
          "espanoles": [
           {
@@ -3987,15 +3987,6 @@
            "p": null,
            "t": 0.0,
            "c": 6,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Leo Hölscher",
-           "e": "GER - Rheda-Wiedenbrueck",
-           "p": null,
-           "t": 0.0,
-           "c": 7,
            "esp": false,
            "eq": false
           },
@@ -80688,5 +80679,5 @@
    ]
   }
  },
- "actualizado": "2026-12-11T13:31:53+00:00"
+ "actualizado": "2026-12-12T05:16:48+00:00"
 }
