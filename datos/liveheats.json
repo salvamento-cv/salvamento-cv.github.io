@@ -62103,6 +62103,96 @@
          ],
          "todos": [
           {
+           "n": "MATTIA CAVEDONI",
+           "e": "ITA - Maranello Nuoto",
+           "p": 60,
+           "t": 60.0,
+           "c": 71,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "John Meerten",
+           "e": "NED - Echt Reddingsbrigade",
+           "p": 61,
+           "t": 61.0,
+           "c": 66,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Thubelihle Banda",
+           "e": "RSA - Marine Surf Lifesaving Club",
+           "p": 62,
+           "t": 62.0,
+           "c": 51,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Kerwin Clarke",
+           "e": "RSA - Seagulls  Surf Lifesaving Club",
+           "p": 63,
+           "t": 63.0,
+           "c": 32,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Xavier Ang Yu Ding",
+           "e": "SGP - National University of Singapore Lifesaving Team (NUS)",
+           "p": 64,
+           "t": 64.0,
+           "c": 44,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Daniel VALENZUELA",
+           "e": "ARG - FASA",
+           "p": 65,
+           "t": 65.0,
+           "c": 53,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Franklin Yau Kok Weng",
+           "e": "SGP - National University of Singapore Lifesaving Team (NUS)",
+           "p": 66,
+           "t": 66.0,
+           "c": 31,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Manuel De Pizzol",
+           "e": "SUI - Schaffhausen",
+           "p": 67,
+           "t": 67.0,
+           "c": 42,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Luc Ceelen",
+           "e": "NED - Oss Reddingsbrigade",
+           "p": 68,
+           "t": 68.0,
+           "c": 46,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Lino Gautschi",
+           "e": "SUI - Schaffhausen",
+           "p": 69,
+           "t": 69.0,
+           "c": 45,
+           "esp": false,
+           "eq": false
+          },
+          {
            "n": "Benjamin Schmidt",
            "e": "GER - Ettlingen",
            "p": 70,
@@ -62427,24 +62517,6 @@
            "eq": false
           },
           {
-           "n": "Franklin Yau Kok Weng",
-           "e": "SGP - National University of Singapore Lifesaving Team (NUS)",
-           "p": null,
-           "t": 0.0,
-           "c": 31,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Kerwin Clarke",
-           "e": "RSA - Seagulls  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 32,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Matt McCraw",
            "e": "RSA - Milnerton  Surf Lifesaving Club",
            "p": null,
@@ -62508,42 +62580,6 @@
            "eq": false
           },
           {
-           "n": "Manuel De Pizzol",
-           "e": "SUI - Schaffhausen",
-           "p": null,
-           "t": 0.0,
-           "c": 42,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Xavier Ang Yu Ding",
-           "e": "SGP - National University of Singapore Lifesaving Team (NUS)",
-           "p": null,
-           "t": 0.0,
-           "c": 44,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Lino Gautschi",
-           "e": "SUI - Schaffhausen",
-           "p": null,
-           "t": 0.0,
-           "c": 45,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Luc Ceelen",
-           "e": "NED - Oss Reddingsbrigade",
-           "p": null,
-           "t": 0.0,
-           "c": 46,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Rodrigue Berthon de Vos",
            "e": "FRA - Biarritz Sauvetage Cotier",
            "p": null,
@@ -62562,29 +62598,11 @@
            "eq": false
           },
           {
-           "n": "Thubelihle Banda",
-           "e": "RSA - Marine Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 51,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Alexander Rippon",
            "e": "NZL - Mount Maunganui Surf Life Saving Club",
            "p": null,
            "t": 0.0,
            "c": 52,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Daniel VALENZUELA",
-           "e": "ARG - FASA",
-           "p": null,
-           "t": 0.0,
-           "c": 53,
            "esp": false,
            "eq": false
           },
@@ -62697,15 +62715,6 @@
            "eq": false
           },
           {
-           "n": "John Meerten",
-           "e": "NED - Echt Reddingsbrigade",
-           "p": null,
-           "t": 0.0,
-           "c": 66,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Cordoba Arnaud",
            "e": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
            "p": null,
@@ -62738,15 +62747,6 @@
            "p": null,
            "t": 0.0,
            "c": 70,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "MATTIA CAVEDONI",
-           "e": "ITA - Maranello Nuoto",
-           "p": null,
-           "t": 0.0,
-           "c": 71,
            "esp": false,
            "eq": false
           },
@@ -88431,5 +88431,5 @@
    ]
   }
  },
- "actualizado": "2026-12-13T07:32:07+00:00"
+ "actualizado": "2026-12-13T07:46:46+00:00"
 }
