@@ -60212,7 +60212,7 @@
          "ronda": "Round 1",
          "orden_ronda": 0,
          "serie": 0,
-         "hora": null,
+         "hora": "2026-12-13T06:12:30Z",
          "fin": null,
          "formato": "placing",
          "calles": false,
@@ -60403,7 +60403,7 @@
          "ronda": "Round 1",
          "orden_ronda": 0,
          "serie": 1,
-         "hora": null,
+         "hora": "2026-12-13T06:15:29Z",
          "fin": null,
          "formato": "placing",
          "calles": false,
@@ -60908,6 +60908,96 @@
          ],
          "todos": [
           {
+           "n": "Ornella LONDON",
+           "e": "ARG - MDQLSC",
+           "p": 41,
+           "t": 41.0,
+           "c": 56,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Jaedyn Smith",
+           "e": "RSA - Umhlanga Rocks  Surf Lifesaving Club",
+           "p": 42,
+           "t": 42.0,
+           "c": 57,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Sarah Goerke",
+           "e": "GER - Kelkheim",
+           "p": 43,
+           "t": 43.0,
+           "c": 44,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Claire Sze Wei Roberts",
+           "e": "SGP - National University of Singapore Lifesaving Team (NUS)",
+           "p": 44,
+           "t": 44.0,
+           "c": 51,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Katharina Rank",
+           "e": "GER - Bermatingen/Markdorf",
+           "p": 45,
+           "t": 45.0,
+           "c": 35,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Jette Kuhrmann",
+           "e": "GER - Luckenwalde",
+           "p": 46,
+           "t": 46.0,
+           "c": 37,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Emily Greenwood",
+           "e": "RSA - Llandudno Surf Lifesaving Club",
+           "p": 47,
+           "t": 47.0,
+           "c": 67,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Emily McKeown",
+           "e": "RSA - Llandudno Surf Lifesaving Club",
+           "p": 48,
+           "t": 48.0,
+           "c": 69,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Kayleigh Smith",
+           "e": "RSA - Umhlanga Rocks  Surf Lifesaving Club",
+           "p": 49,
+           "t": 49.0,
+           "c": 42,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Emelie Leicht",
+           "e": "GER - Bietigheim-Bissingen",
+           "p": 50,
+           "t": 50.0,
+           "c": 43,
+           "esp": false,
+           "eq": false
+          },
+          {
            "n": "Josefina Solari",
            "e": "ARG - MDQLSC",
            "p": 51,
@@ -61268,24 +61358,6 @@
            "eq": false
           },
           {
-           "n": "Katharina Rank",
-           "e": "GER - Bermatingen/Markdorf",
-           "p": null,
-           "t": 0.0,
-           "c": 35,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Jette Kuhrmann",
-           "e": "GER - Luckenwalde",
-           "p": null,
-           "t": 0.0,
-           "c": 37,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Sophia Gulotti",
            "e": "USA - Sussex County",
            "p": null,
@@ -61318,33 +61390,6 @@
            "p": null,
            "t": 0.0,
            "c": 41,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Kayleigh Smith",
-           "e": "RSA - Umhlanga Rocks  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 42,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Emelie Leicht",
-           "e": "GER - Bietigheim-Bissingen",
-           "p": null,
-           "t": 0.0,
-           "c": 43,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Sarah Goerke",
-           "e": "GER - Kelkheim",
-           "p": null,
-           "t": 0.0,
-           "c": 44,
            "esp": false,
            "eq": false
           },
@@ -61394,15 +61439,6 @@
            "eq": false
           },
           {
-           "n": "Claire Sze Wei Roberts",
-           "e": "SGP - National University of Singapore Lifesaving Team (NUS)",
-           "p": null,
-           "t": 0.0,
-           "c": 51,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Johanna Overmeyer",
            "e": "GER - Gelsenkirchen-Buer",
            "p": null,
@@ -61426,24 +61462,6 @@
            "p": null,
            "t": 0.0,
            "c": 54,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Ornella LONDON",
-           "e": "ARG - MDQLSC",
-           "p": null,
-           "t": 0.0,
-           "c": 56,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Jaedyn Smith",
-           "e": "RSA - Umhlanga Rocks  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 57,
            "esp": false,
            "eq": false
           },
@@ -61511,29 +61529,11 @@
            "eq": false
           },
           {
-           "n": "Emily Greenwood",
-           "e": "RSA - Llandudno Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 67,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Eve Abrahams",
            "e": "RSA - Fish Hoek Surf Lifesaving Club",
            "p": null,
            "t": 0.0,
            "c": 68,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Emily McKeown",
-           "e": "RSA - Llandudno Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 69,
            "esp": false,
            "eq": false
           }
@@ -87065,5 +87065,5 @@
    ]
   }
  },
- "actualizado": "2026-12-13T06:03:28+00:00"
+ "actualizado": "2026-12-13T06:16:41+00:00"
 }
