@@ -60418,7 +60418,7 @@
          "orden_ronda": 0,
          "serie": 1,
          "hora": "2026-12-13T06:15:29Z",
-         "fin": "2026-12-13T06:29:54Z",
+         "fin": "2026-12-13T06:42:58Z",
          "formato": "placing",
          "calles": false,
          "equipos": null,
@@ -60623,12 +60623,16 @@
          "orden_ronda": 0,
          "serie": 3,
          "hora": "2026-12-13T06:31:11Z",
-         "fin": null,
+         "fin": "2026-12-13T06:42:12Z",
          "formato": "placing",
          "calles": false,
          "equipos": null,
          "participantes": 18,
-         "ganador": null,
+         "ganador": {
+          "nombre": "Cory Taylor",
+          "equipo": "AUS - BMD Northcliffe Surf Life Saving Club",
+          "total": 1.0
+         },
          "espanoles": [
           {
            "nombre": "MARIO PARADINAS GILABERTE",
@@ -60637,64 +60641,74 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 17,
            "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
+           "puesto": 13,
+           "total": 13.0,
            "parciales": {
-            "2262551": []
+            "2262551": [
+             {
+              "scores": {
+               "1957325": 13.0
+              },
+              "total": 13.0,
+              "modified_total": 13.0,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
            }
           }
          ],
          "todos": [
           {
-           "n": "Wade Beukes",
-           "e": "RSA - Fish Hoek Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 0,
+           "n": "Cory Taylor",
+           "e": "AUS - BMD Northcliffe Surf Life Saving Club",
+           "p": 1,
+           "t": 1.0,
+           "c": 16,
            "esp": false,
            "eq": false
           },
           {
-           "n": "Emil Östberg",
-           "e": "SWE - Jönköpings Simsällskap",
-           "p": null,
-           "t": 0.0,
-           "c": 1,
+           "n": "Conner Maggs",
+           "e": "AUS - Mermaid Beach AEME Surf Life Saving Club Inc",
+           "p": 2,
+           "t": 2.0,
+           "c": 11,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Ethan Callaghan",
+           "e": "AUS - Burleigh Heads Mowbray Park Surf Life Saving Club",
+           "p": 3,
+           "t": 3.0,
+           "c": 14,
            "esp": false,
            "eq": false
           },
           {
            "n": "Lucas Berezwick",
            "e": "AUS - Currumbin Beach Vikings SLSC",
-           "p": null,
-           "t": 0.0,
+           "p": 4,
+           "t": 4.0,
            "c": 2,
            "esp": false,
            "eq": false
           },
           {
-           "n": "Declan Burke",
-           "e": "USA - Sussex County",
-           "p": null,
-           "t": 0.0,
-           "c": 3,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Grant Nefdt",
-           "e": "RSA - Strandfontein Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 4,
+           "n": "Wade Beukes",
+           "e": "RSA - Fish Hoek Surf Lifesaving Club",
+           "p": 5,
+           "t": 5.0,
+           "c": 0,
            "esp": false,
            "eq": false
           },
           {
            "n": "Iwan Hobus",
            "e": "NED - Heythuysen Reddingsbrigade",
-           "p": null,
-           "t": 0.0,
+           "p": 6,
+           "t": 6.0,
            "c": 5,
            "esp": false,
            "eq": false
@@ -60702,9 +60716,99 @@
           {
            "n": "Matthew Coetzer (FH)",
            "e": "RSA - Fish Hoek Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
+           "p": 7,
+           "t": 7.0,
            "c": 6,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Grant Nefdt",
+           "e": "RSA - Strandfontein Surf Life Saving Club",
+           "p": 8,
+           "t": 8.0,
+           "c": 4,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Cody Gaddes",
+           "e": "AUS - Cronulla Surf Life Saving Club",
+           "p": 9,
+           "t": 9.0,
+           "c": 10,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Declan Burke",
+           "e": "USA - Sussex County",
+           "p": 10,
+           "t": 10.0,
+           "c": 3,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Otto Reinicke",
+           "e": "GER - DLRG Ortsgruppe Oberwartha",
+           "p": 11,
+           "t": 11.0,
+           "c": 9,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Felix Hofmann",
+           "e": "GER - Kelkheim",
+           "p": 12,
+           "t": 12.0,
+           "c": 12,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "MARIO PARADINAS GILABERTE",
+           "e": "ESP - Alcarreno De Salvamento",
+           "p": 13,
+           "t": 13.0,
+           "c": 17,
+           "esp": true,
+           "eq": false
+          },
+          {
+           "n": "Emil Östberg",
+           "e": "SWE - Jönköpings Simsällskap",
+           "p": 14,
+           "t": 14.0,
+           "c": 1,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Jason van der Beek",
+           "e": "NED - Heythuysen Reddingsbrigade",
+           "p": 15,
+           "t": 15.0,
+           "c": 13,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Daniel Butler",
+           "e": "RSA - Kings Beach  Surf Lifesaving Club",
+           "p": 16,
+           "t": 16.0,
+           "c": 15,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Chua Hao En",
+           "e": "SGP - National University of Singapore Lifesaving Team (NUS)",
+           "p": 17,
+           "t": 17.0,
+           "c": 8,
            "esp": false,
            "eq": false
           },
@@ -60715,96 +60819,6 @@
            "t": 0.0,
            "c": 7,
            "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Chua Hao En",
-           "e": "SGP - National University of Singapore Lifesaving Team (NUS)",
-           "p": null,
-           "t": 0.0,
-           "c": 8,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Otto Reinicke",
-           "e": "GER - DLRG Ortsgruppe Oberwartha",
-           "p": null,
-           "t": 0.0,
-           "c": 9,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Cody Gaddes",
-           "e": "AUS - Cronulla Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 10,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Conner Maggs",
-           "e": "AUS - Mermaid Beach AEME Surf Life Saving Club Inc",
-           "p": null,
-           "t": 0.0,
-           "c": 11,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Felix Hofmann",
-           "e": "GER - Kelkheim",
-           "p": null,
-           "t": 0.0,
-           "c": 12,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Jason van der Beek",
-           "e": "NED - Heythuysen Reddingsbrigade",
-           "p": null,
-           "t": 0.0,
-           "c": 13,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Ethan Callaghan",
-           "e": "AUS - Burleigh Heads Mowbray Park Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 14,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Daniel Butler",
-           "e": "RSA - Kings Beach  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 15,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Cory Taylor",
-           "e": "AUS - BMD Northcliffe Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 16,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "MARIO PARADINAS GILABERTE",
-           "e": "ESP - Alcarreno De Salvamento",
-           "p": null,
-           "t": 0.0,
-           "c": 17,
-           "esp": true,
            "eq": false
           }
          ]
@@ -60945,6 +60959,132 @@
           }
          ],
          "todos": [
+          {
+           "n": "Daiana Ludmila Colli",
+           "e": "ARG - MDQLSC",
+           "p": 17,
+           "t": 17.0,
+           "c": 49,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Eliza Wood",
+           "e": "AUS - City of Perth Surf Life Saving Club",
+           "p": 18,
+           "t": 18.0,
+           "c": 48,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Celina Isaacs",
+           "e": "RSA - Milnerton  Surf Lifesaving Club",
+           "p": 19,
+           "t": 19.0,
+           "c": 50,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Jade Salter",
+           "e": "RSA - Marine Surf Lifesaving Club",
+           "p": 20,
+           "t": 20.0,
+           "c": 22,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Le Breton Agathe",
+           "e": "FRA - Hossegor Sauvetage Cotier",
+           "p": 21,
+           "t": 21.0,
+           "c": 4,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Katie Busch",
+           "e": "UAE - Viking Surf Sports",
+           "p": 22,
+           "t": 22.0,
+           "c": 46,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Sasha Pallis",
+           "e": "AUS - City of Perth Surf Life Saving Club",
+           "p": 23,
+           "t": 23.0,
+           "c": 58,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Nina Criniti",
+           "e": "USA - Sussex County",
+           "p": 24,
+           "t": 24.0,
+           "c": 60,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Sophia Pooley",
+           "e": "RSA - Macassar  Surf Lifesaving Club",
+           "p": 25,
+           "t": 25.0,
+           "c": 65,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Huey Min Tey",
+           "e": "SGP - Singapore Swim Teachers Association",
+           "p": 26,
+           "t": 26.0,
+           "c": 47,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Livia Thalmann",
+           "e": "SUI - Schaffhausen",
+           "p": 27,
+           "t": 27.0,
+           "c": 30,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Myrthe Bakker",
+           "e": "NED - Dordrecht Reddingsbrigade",
+           "p": 28,
+           "t": 28.0,
+           "c": 8,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Paige Neall",
+           "e": "AUS - Mollymook Surf Life Saving Club",
+           "p": 29,
+           "t": 29.0,
+           "c": 34,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Keira van Heerden",
+           "e": "RSA - Clifton  Surf Lifesaving Club",
+           "p": 30,
+           "t": 30.0,
+           "c": 13,
+           "esp": false,
+           "eq": false
+          },
           {
            "n": "Ariana RESSLER",
            "e": "ARG - FASA",
@@ -61306,15 +61446,6 @@
            "eq": false
           },
           {
-           "n": "Le Breton Agathe",
-           "e": "FRA - Hossegor Sauvetage Cotier",
-           "p": null,
-           "t": 0.0,
-           "c": 4,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Zoë Beresford",
            "e": "RSA - Clifton  Surf Lifesaving Club",
            "p": null,
@@ -61333,15 +61464,6 @@
            "eq": false
           },
           {
-           "n": "Myrthe Bakker",
-           "e": "NED - Dordrecht Reddingsbrigade",
-           "p": null,
-           "t": 0.0,
-           "c": 8,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Nicki Langner",
            "e": "GER - Langenberg",
            "p": null,
@@ -61351,29 +61473,11 @@
            "eq": false
           },
           {
-           "n": "Keira van Heerden",
-           "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 13,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Nina Watts",
            "e": "RSA - Clifton  Surf Lifesaving Club",
            "p": null,
            "t": 0.0,
            "c": 21,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Jade Salter",
-           "e": "RSA - Marine Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 22,
            "esp": false,
            "eq": false
           },
@@ -61405,29 +61509,11 @@
            "eq": false
           },
           {
-           "n": "Livia Thalmann",
-           "e": "SUI - Schaffhausen",
-           "p": null,
-           "t": 0.0,
-           "c": 30,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Caterina Luccoli",
            "e": "ITA - Sportiva Sturla",
            "p": null,
            "t": 0.0,
            "c": 32,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Paige Neall",
-           "e": "AUS - Mollymook Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 34,
            "esp": false,
            "eq": false
           },
@@ -61459,51 +61545,6 @@
            "eq": false
           },
           {
-           "n": "Katie Busch",
-           "e": "UAE - Viking Surf Sports",
-           "p": null,
-           "t": 0.0,
-           "c": 46,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Huey Min Tey",
-           "e": "SGP - Singapore Swim Teachers Association",
-           "p": null,
-           "t": 0.0,
-           "c": 47,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Eliza Wood",
-           "e": "AUS - City of Perth Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 48,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Daiana Ludmila Colli",
-           "e": "ARG - MDQLSC",
-           "p": null,
-           "t": 0.0,
-           "c": 49,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Celina Isaacs",
-           "e": "RSA - Milnerton  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 50,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Imogen Herrington",
            "e": "AUS - City of Perth Surf Life Saving Club",
            "p": null,
@@ -61513,29 +61554,11 @@
            "eq": false
           },
           {
-           "n": "Sasha Pallis",
-           "e": "AUS - City of Perth Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 58,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Jenna Tarr",
            "e": "RSA - East London  Surf Lifesaving Club",
            "p": null,
            "t": 0.0,
            "c": 59,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Nina Criniti",
-           "e": "USA - Sussex County",
-           "p": null,
-           "t": 0.0,
-           "c": 60,
            "esp": false,
            "eq": false
           },
@@ -61554,15 +61577,6 @@
            "p": null,
            "t": 0.0,
            "c": 64,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Sophia Pooley",
-           "e": "RSA - Macassar  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 65,
            "esp": false,
            "eq": false
           },
@@ -87103,5 +87117,5 @@
    ]
   }
  },
- "actualizado": "2026-12-13T06:32:01+00:00"
+ "actualizado": "2026-12-13T06:46:49+00:00"
 }
