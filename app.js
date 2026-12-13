@@ -595,7 +595,7 @@ function vComp(id){
   if(S.seg==='programa'){
     h += catChips(c);
     h += `<div class="group">` + filt(c).map(p=>`<button class="cell" style="width:100%;border:0;background:none;text-align:left" data-prueba="${c.id}|${p.num}">
-      <span class="hora">${p.hora||''}</span><div class="main"><div class="t wrap">${esc(pretty(p))}</div><div class="s">${esc(subPrueba(p))}</div></div>
+      <span class="hora">${p.hora||''}</span><div class="main"><div class="t wrap">${esc(pretty(p))}</div><div class="s">${esc(subPrueba(p))}</div>${clubLinea(p)}</div>
       <span class="s" style="color:var(--label2)">${p.resultados.length||p.series.length}</span>${I.chev}</button>`).join('') + `</div>
       <p class="hint" style="margin-top:10px">Horas estimadas según la circular de la federación.</p>`;
   } else {
@@ -957,11 +957,21 @@ const deltaTag = d => d==null ? '' : `<span class="delta ${d>0?'bad':''}" style=
 const estado = p => { const ns = new Set(p.series.map(s=>s.serie)).size, n = p.resultados.length || p.series.length;
   return `${ns?`${ns} ${ns===1?'serie':'series'}, `:''}${n} ${p.relevo?'equipos':'nadadores'}, ${p.resultados.length?'terminada':'pendiente'}`; };
 let SH = {};
+// Con club favorito: debajo de cada prueba, quién del club nada en ella (máx. 4 nombres)
+function clubLinea(p){
+  if(!CLUB_FAV) return '';
+  const filas = (p.resultados.length ? p.resultados : p.series).filter(r => r.club===CLUB_FAV);
+  if(!filas.length) return '';
+  const nombres = [...new Set(filas.map(r => p.relevo ? 'Equipo del club' : person(r.nombre).nombre))];
+  const txt = nombres.slice(0,4).join(', ') + (nombres.length>4 ? ` y ${nombres.length-4} más` : '');
+  return `<div class="clubline">♥ ${esc(txt)}</div>`;
+}
 function openPrueba(cid, num, club, mode){
+  club = club || CLUB_FAV || '';
   const c = compOf(cid), p = c.pruebas.find(x=>x.num==num), e = calOf(cid);
   mode = mode || (p.resultados.length ? 'res' : 'ser');
   SH = {cid, num, club, mode};
-  let h = `<h2>${esc(pretty(p))}</h2><p class="hint">${esc(subPrueba(p))}${p.hora?`, hacia las ${p.hora}`:''}. ${esc(estado(p))}.${club?`<br>${esc(club)} marcado en rojo.`:''}</p>
+  let h = `<h2>${esc(pretty(p))}</h2><p class="hint">${esc(subPrueba(p))}${p.hora?`, hacia las ${p.hora}`:''}. ${esc(estado(p))}.${club?`<br>${isClubFav(club)?'♥ ':''}${esc(club)} resaltado en azul.`:''}</p>
     <div class="seg" role="group" aria-label="Vista de la prueba"><button data-pmode="ser" aria-pressed="${mode==='ser'}">Series</button><button data-pmode="res" aria-pressed="${mode==='res'}">Resultados</button></div>`;
   const mark = (id, cl) => isFollow(id) ? 'hl' : (club && cl===club ? 'club' : '');
   if(mode==='res'){
