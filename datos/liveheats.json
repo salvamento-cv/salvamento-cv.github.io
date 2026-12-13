@@ -62042,10 +62042,20 @@
            "equipo": "ESP - Club Tabira Salvamento",
            "calle": 13,
            "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
+           "puesto": 37,
+           "total": 37.0,
            "parciales": {
-            "2128314": []
+            "2128314": [
+             {
+              "scores": {
+               "1957325": 37.0
+              },
+              "total": 37.0,
+              "modified_total": 37.0,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
            }
           },
           {
@@ -62102,6 +62112,87 @@
           }
          ],
          "todos": [
+          {
+           "n": "Trace McCament",
+           "e": "USA - Sussex County",
+           "p": 31,
+           "t": 31.0,
+           "c": 36,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Myles Giess",
+           "e": "UAE - Viking Surf Sports",
+           "p": 32,
+           "t": 32.0,
+           "c": 78,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Elzaine Rass",
+           "e": "RSA - Strandfontein Surf Life Saving Club",
+           "p": 33,
+           "t": 33.0,
+           "c": 65,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Alexander Rippon",
+           "e": "NZL - Mount Maunganui Surf Life Saving Club",
+           "p": 34,
+           "t": 34.0,
+           "c": 52,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Erik Odin Hübner",
+           "e": "GER - Oder-Spree",
+           "p": 35,
+           "t": 35.0,
+           "c": 37,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Ramon Landmann",
+           "e": "RSA - Harties Reflections Lifesaving Club",
+           "p": 36,
+           "t": 36.0,
+           "c": 4,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Gontzal Gago Amenabar",
+           "e": "ESP - Club Tabira Salvamento",
+           "p": 37,
+           "t": 37.0,
+           "c": 13,
+           "esp": true,
+           "eq": false
+          },
+          {
+           "n": "Douwe van Dijk",
+           "e": "NED - Oss Reddingsbrigade",
+           "p": 38,
+           "t": 38.0,
+           "c": 18,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Cristobal Ordenes",
+           "e": "AUS - Cronulla Surf Life Saving Club",
+           "p": 39,
+           "t": 39.0,
+           "c": 81,
+           "esp": false,
+           "eq": false
+          },
           {
            "n": "Bram van den Buijs",
            "e": "NED - Dordrecht Reddingsbrigade",
@@ -62571,38 +62662,11 @@
            "eq": false
           },
           {
-           "n": "Ramon Landmann",
-           "e": "RSA - Harties Reflections Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 4,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Zakariyyaa Abrahams",
            "e": "RSA - Fish Hoek Surf Lifesaving Club",
            "p": null,
            "t": 0.0,
            "c": 6,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Gontzal Gago Amenabar",
-           "e": "ESP - Club Tabira Salvamento",
-           "p": null,
-           "t": 0.0,
-           "c": 13,
-           "esp": true,
-           "eq": false
-          },
-          {
-           "n": "Douwe van Dijk",
-           "e": "NED - Oss Reddingsbrigade",
-           "p": null,
-           "t": 0.0,
-           "c": 18,
            "esp": false,
            "eq": false
           },
@@ -62670,24 +62734,6 @@
            "eq": false
           },
           {
-           "n": "Trace McCament",
-           "e": "USA - Sussex County",
-           "p": null,
-           "t": 0.0,
-           "c": 36,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Erik Odin Hübner",
-           "e": "GER - Oder-Spree",
-           "p": null,
-           "t": 0.0,
-           "c": 37,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Matthew Lloyd",
            "e": "AUS - North Cottesloe Surf Life Saving Club",
            "p": null,
@@ -62711,15 +62757,6 @@
            "p": null,
            "t": 0.0,
            "c": 49,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Alexander Rippon",
-           "e": "NZL - Mount Maunganui Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 52,
            "esp": false,
            "eq": false
           },
@@ -62787,15 +62824,6 @@
            "eq": false
           },
           {
-           "n": "Elzaine Rass",
-           "e": "RSA - Strandfontein Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 65,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Cordoba Arnaud",
            "e": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
            "p": null,
@@ -62850,29 +62878,11 @@
            "eq": false
           },
           {
-           "n": "Myles Giess",
-           "e": "UAE - Viking Surf Sports",
-           "p": null,
-           "t": 0.0,
-           "c": 78,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Daniel Rippon",
            "e": "AUS - South Maroubra Surf Life Saving Club",
            "p": null,
            "t": 0.0,
            "c": 80,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Cristobal Ordenes",
-           "e": "AUS - Cronulla Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 81,
            "esp": false,
            "eq": false
           },
@@ -88431,5 +88441,5 @@
    ]
   }
  },
- "actualizado": "2026-12-13T08:16:41+00:00"
+ "actualizado": "2026-12-13T08:32:04+00:00"
 }
