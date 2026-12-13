@@ -62133,6 +62133,24 @@
          ],
          "todos": [
           {
+           "n": "Javin Presence",
+           "e": "RSA - Milnerton  Surf Lifesaving Club",
+           "p": 17,
+           "t": 17.0,
+           "c": 77,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Henry Doll",
+           "e": "GER - Kelkheim",
+           "p": 18,
+           "t": 18.0,
+           "c": 29,
+           "esp": false,
+           "eq": false
+          },
+          {
            "n": "Oska Smith",
            "e": null,
            "p": 19,
@@ -62817,15 +62835,6 @@
            "eq": false
           },
           {
-           "n": "Henry Doll",
-           "e": "GER - Kelkheim",
-           "p": null,
-           "t": 0.0,
-           "c": 29,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Matthew Lloyd",
            "e": "AUS - North Cottesloe Surf Life Saving Club",
            "p": null,
@@ -62903,15 +62912,6 @@
            "p": null,
            "t": 0.0,
            "c": 76,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Javin Presence",
-           "e": "RSA - Milnerton  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 77,
            "esp": false,
            "eq": false
           },
@@ -88470,5 +88470,5 @@
    ]
   }
  },
- "actualizado": "2026-12-13T08:46:38+00:00"
+ "actualizado": "2026-12-13T09:02:11+00:00"
 }
