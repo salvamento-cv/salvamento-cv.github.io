@@ -4638,13 +4638,17 @@
          "ronda": "B Final",
          "orden_ronda": 1,
          "serie": 0,
-         "hora": null,
-         "fin": null,
+         "hora": "2026-12-13T10:16:28Z",
+         "fin": "2026-12-13T10:17:12Z",
          "formato": "timing",
          "calles": true,
          "equipos": null,
          "participantes": 8,
-         "ganador": null,
+         "ganador": {
+          "nombre": "ALEJANDRO POLO DEL PINO",
+          "equipo": "ESP - Alcarreno De Salvamento",
+          "total": 50.88
+         },
          "espanoles": [
           {
            "nombre": "ALEJANDRO POLO DEL PINO",
@@ -4653,46 +4657,29 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 4,
            "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
+           "puesto": 1,
+           "total": 50.88,
            "parciales": {
-            "2262239": []
+            "2262239": [
+             {
+              "scores": {
+               "796962": 50.88
+              },
+              "total": 50.88,
+              "modified_total": 50.88,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
            }
           }
          ],
          "todos": [
           {
-           "n": "Nils Tönnies",
-           "e": "GER - Kernen im Remstal",
-           "p": null,
-           "t": 0.0,
-           "c": 1,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "MATTIA MONTAGNANI",
-           "e": "ITA - Maranello Nuoto",
-           "p": null,
-           "t": 0.0,
-           "c": 2,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Florian Anstipp",
-           "e": "GER - Langenberg",
-           "p": null,
-           "t": 0.0,
-           "c": 3,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "ALEJANDRO POLO DEL PINO",
            "e": "ESP - Alcarreno De Salvamento",
-           "p": null,
-           "t": 0.0,
+           "p": 1,
+           "t": 50.88,
            "c": 4,
            "esp": true,
            "eq": false
@@ -4700,17 +4687,35 @@
           {
            "n": "Ole Brinkmann",
            "e": "GER - Guetersloh",
-           "p": null,
-           "t": 0.0,
+           "p": 2,
+           "t": 50.94,
            "c": 5,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Florian Anstipp",
+           "e": "GER - Langenberg",
+           "p": 3,
+           "t": 50.97,
+           "c": 3,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "MATTIA MONTAGNANI",
+           "e": "ITA - Maranello Nuoto",
+           "p": 4,
+           "t": 52.33,
+           "c": 2,
            "esp": false,
            "eq": false
           },
           {
            "n": "Jan-Lukas van der Westhuizen",
            "e": "RSA - Big Bay Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
+           "p": 4,
+           "t": 52.33,
            "c": 6,
            "esp": false,
            "eq": false
@@ -4718,17 +4723,26 @@
           {
            "n": "Florian Doll",
            "e": "GER - Kusel",
-           "p": null,
-           "t": 0.0,
+           "p": 6,
+           "t": 53.48,
            "c": 7,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Nils Tönnies",
+           "e": "GER - Kernen im Remstal",
+           "p": 7,
+           "t": 54.17,
+           "c": 1,
            "esp": false,
            "eq": false
           },
           {
            "n": "Jack Allott",
            "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
+           "p": 8,
+           "t": 54.44,
            "c": 8,
            "esp": false,
            "eq": false
@@ -4739,13 +4753,17 @@
          "ronda": "Final",
          "orden_ronda": 2,
          "serie": 0,
-         "hora": null,
-         "fin": null,
+         "hora": "2026-12-13T10:20:53Z",
+         "fin": "2026-12-13T10:21:41Z",
          "formato": "timing",
          "calles": true,
          "equipos": null,
          "participantes": 8,
-         "ganador": null,
+         "ganador": {
+          "nombre": "Moritz Kreutzheide",
+          "equipo": "GER - Guetersloh",
+          "total": 47.49
+         },
          "espanoles": [
           {
            "nombre": "ALEJANDRO DOÑORO GONZALEZ",
@@ -4754,19 +4772,65 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 5,
            "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
+           "puesto": 3,
+           "total": 48.11,
            "parciales": {
-            "2262241": []
+            "2262241": [
+             {
+              "scores": {
+               "796962": 48.11
+              },
+              "total": 48.11,
+              "modified_total": 48.11,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
            }
           }
          ],
          "todos": [
           {
+           "n": "Moritz Kreutzheide",
+           "e": "GER - Guetersloh",
+           "p": 1,
+           "t": 47.49,
+           "c": 4,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Jackson Brennan",
+           "e": "AUS - Currumbin Beach Vikings SLSC",
+           "p": 2,
+           "t": 48.07,
+           "c": 6,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "ALEJANDRO DOÑORO GONZALEZ",
+           "e": "ESP - Alcarreno De Salvamento",
+           "p": 3,
+           "t": 48.11,
+           "c": 5,
+           "esp": true,
+           "eq": false
+          },
+          {
+           "n": "Jack Rust",
+           "e": "AUS - Currumbin Beach Vikings SLSC",
+           "p": 4,
+           "t": 49.02,
+           "c": 8,
+           "esp": false,
+           "eq": false
+          },
+          {
            "n": "Nicholas Pretorius",
            "e": "RSA - Kings Beach  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
+           "p": 5,
+           "t": 49.03,
            "c": 1,
            "esp": false,
            "eq": false
@@ -4774,8 +4838,8 @@
           {
            "n": "Devin Gordon Michael",
            "e": "GER - Luckenwalde",
-           "p": null,
-           "t": 0.0,
+           "p": 6,
+           "t": 49.09,
            "c": 2,
            "esp": false,
            "eq": false
@@ -4783,54 +4847,18 @@
           {
            "n": "Paul Werneke",
            "e": "GER - Guetersloh",
-           "p": null,
-           "t": 0.0,
+           "p": 7,
+           "t": 49.24,
            "c": 3,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Moritz Kreutzheide",
-           "e": "GER - Guetersloh",
-           "p": null,
-           "t": 0.0,
-           "c": 4,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "ALEJANDRO DOÑORO GONZALEZ",
-           "e": "ESP - Alcarreno De Salvamento",
-           "p": null,
-           "t": 0.0,
-           "c": 5,
-           "esp": true,
-           "eq": false
-          },
-          {
-           "n": "Jackson Brennan",
-           "e": "AUS - Currumbin Beach Vikings SLSC",
-           "p": null,
-           "t": 0.0,
-           "c": 6,
            "esp": false,
            "eq": false
           },
           {
            "n": "Grée Eliott",
            "e": "FRA - Biarritz Sauvetage Cotier",
-           "p": null,
-           "t": 0.0,
+           "p": 8,
+           "t": 50.21,
            "c": 7,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Jack Rust",
-           "e": "AUS - Currumbin Beach Vikings SLSC",
-           "p": null,
-           "t": 0.0,
-           "c": 8,
            "esp": false,
            "eq": false
           }
@@ -88498,5 +88526,5 @@
    ]
   }
  },
- "actualizado": "2026-12-13T10:16:45+00:00"
+ "actualizado": "2026-12-13T10:32:02+00:00"
 }
