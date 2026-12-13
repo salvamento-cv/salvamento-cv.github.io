@@ -2050,7 +2050,7 @@
  },
  "2026-12-13-ii-jornada-de-liga-espanola-de-clubes-jo": {
   "huellas": {
-   "Resultados": "875a03f0b582e390",
+   "Resultados": "6b6f3fbca56438b3",
    "Circular": "54e759af675c32e3",
    "Dorsales": "493c39c7306b762e",
    "Series": "20888d30500d62d3"
@@ -2069,7 +2069,7 @@
     "lm": null
    },
    "Resultados": {
-    "etag": "\"2b82c5-66282cf1d71b7\"",
+    "etag": "\"2bca4a-66286820d56fb\"",
     "lm": null
    }
   },
@@ -2081,8 +2081,8 @@
   },
   "lector": "7fb032aad2e6",
   "estado": "ok",
-  "resultados": 402,
-  "fecha_proceso": "2026-12-13T12:17:15+00:00"
+  "resultados": 457,
+  "fecha_proceso": "2026-12-13T16:47:24+00:00"
  },
  "ranking_rfess": {
   "https://rfess.es/wp-content/uploads/2026/12/RankingJuvenil_031226.pdf": {

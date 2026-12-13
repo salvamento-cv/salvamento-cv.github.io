@@ -1,17 +1,21 @@
 {
- "inicio": "2026-12-13T16:00:55+00:00",
+ "inicio": "2026-12-13T16:45:40+00:00",
  "nuevas": [],
- "procesadas": [],
+ "procesadas": [
+  {
+   "id": "2026-12-13-ii-jornada-de-liga-espanola-de-clubes-jo",
+   "titulo": "II Jornada de Liga Española de Clubes, Jocs Esportius",
+   "resultados": 457
+  }
+ ],
  "pendientes": [],
  "errores": [],
- "sin_cambios": 4,
- "modo": "diario",
+ "sin_cambios": 0,
+ "modo": "directo",
  "videos_vistos": {
   "Lifesaving South Africa": "6iLSSS6cTOk",
   "ILS": "IvEpkveHd_Q"
  },
- "aviso_directo": "encendido desde las 6:00 (HTTP 200)",
- "repaso": "4 de 52 (nuevas, próximas y recientes)",
- "competiciones_revisadas": 4,
- "fin": "2026-12-13T16:03:06+00:00"
+ "competiciones_revisadas": 1,
+ "fin": "2026-12-13T16:47:24+00:00"
 }
