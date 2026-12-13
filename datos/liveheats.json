@@ -60908,6 +60908,15 @@
          ],
          "todos": [
           {
+           "n": "Josefina Solari",
+           "e": "ARG - MDQLSC",
+           "p": 51,
+           "t": 51.0,
+           "c": 33,
+           "esp": false,
+           "eq": false
+          },
+          {
            "n": "Laila Achnitz",
            "e": "GER - Luckenwalde",
            "p": 52,
@@ -61246,15 +61255,6 @@
            "p": null,
            "t": 0.0,
            "c": 32,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Josefina Solari",
-           "e": "ARG - MDQLSC",
-           "p": null,
-           "t": 0.0,
-           "c": 33,
            "esp": false,
            "eq": false
           },
@@ -87065,5 +87065,5 @@
    ]
   }
  },
- "actualizado": "2026-12-13T06:02:06+00:00"
+ "actualizado": "2026-12-13T06:03:28+00:00"
 }
