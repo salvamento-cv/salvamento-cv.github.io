@@ -62103,6 +62103,78 @@
          ],
          "todos": [
           {
+           "n": "Bram van den Buijs",
+           "e": "NED - Dordrecht Reddingsbrigade",
+           "p": 40,
+           "t": 40.0,
+           "c": 1,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Lucas Vogler",
+           "e": "GER - Lueneburg",
+           "p": 41,
+           "t": 41.0,
+           "c": 35,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Rodrigue Berthon de Vos",
+           "e": "FRA - Biarritz Sauvetage Cotier",
+           "p": 42,
+           "t": 42.0,
+           "c": 47,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Moritz Adams",
+           "e": "GER - Rheinboellen",
+           "p": 43,
+           "t": 43.0,
+           "c": 20,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Joris Seelen",
+           "e": "NED - Oss Reddingsbrigade",
+           "p": 44,
+           "t": 44.0,
+           "c": 9,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Menez Raphael",
+           "e": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
+           "p": 45,
+           "t": 45.0,
+           "c": 58,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Lennart Heimel",
+           "e": "GER - Rheinboellen",
+           "p": 46,
+           "t": 46.0,
+           "c": 17,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Matt McCraw",
+           "e": "RSA - Milnerton  Surf Lifesaving Club",
+           "p": 47,
+           "t": 47.0,
+           "c": 33,
+           "esp": false,
+           "eq": false
+          },
+          {
            "n": "Pascal Ernst",
            "e": "SUI - SLRG Bauma",
            "p": 48,
@@ -62481,15 +62553,6 @@
            "eq": false
           },
           {
-           "n": "Bram van den Buijs",
-           "e": "NED - Dordrecht Reddingsbrigade",
-           "p": null,
-           "t": 0.0,
-           "c": 1,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Jalaaludeen Samuels",
            "e": "RSA - Macassar  Surf Lifesaving Club",
            "p": null,
@@ -62526,15 +62589,6 @@
            "eq": false
           },
           {
-           "n": "Joris Seelen",
-           "e": "NED - Oss Reddingsbrigade",
-           "p": null,
-           "t": 0.0,
-           "c": 9,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Gontzal Gago Amenabar",
            "e": "ESP - Club Tabira Salvamento",
            "p": null,
@@ -62544,29 +62598,11 @@
            "eq": false
           },
           {
-           "n": "Lennart Heimel",
-           "e": "GER - Rheinboellen",
-           "p": null,
-           "t": 0.0,
-           "c": 17,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Douwe van Dijk",
            "e": "NED - Oss Reddingsbrigade",
            "p": null,
            "t": 0.0,
            "c": 18,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Moritz Adams",
-           "e": "GER - Rheinboellen",
-           "p": null,
-           "t": 0.0,
-           "c": 20,
            "esp": false,
            "eq": false
           },
@@ -62625,29 +62661,11 @@
            "eq": false
           },
           {
-           "n": "Matt McCraw",
-           "e": "RSA - Milnerton  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 33,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Alshane Edwards",
            "e": "RSA - Macassar  Surf Lifesaving Club",
            "p": null,
            "t": 0.0,
            "c": 34,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Lucas Vogler",
-           "e": "GER - Lueneburg",
-           "p": null,
-           "t": 0.0,
-           "c": 35,
            "esp": false,
            "eq": false
           },
@@ -62685,15 +62703,6 @@
            "t": 0.0,
            "c": 40,
            "esp": true,
-           "eq": false
-          },
-          {
-           "n": "Rodrigue Berthon de Vos",
-           "e": "FRA - Biarritz Sauvetage Cotier",
-           "p": null,
-           "t": 0.0,
-           "c": 47,
-           "esp": false,
            "eq": false
           },
           {
@@ -62747,15 +62756,6 @@
            "p": null,
            "t": 0.0,
            "c": 57,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Menez Raphael",
-           "e": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
-           "p": null,
-           "t": 0.0,
-           "c": 58,
            "esp": false,
            "eq": false
           },
@@ -88431,5 +88431,5 @@
    ]
   }
  },
- "actualizado": "2026-12-13T08:02:17+00:00"
+ "actualizado": "2026-12-13T08:16:41+00:00"
 }
