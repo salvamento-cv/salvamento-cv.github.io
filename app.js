@@ -573,7 +573,7 @@ function vComp(id){
     ${d8(e.fin)>=HOY?`<button class="chip" data-ics="${e.id}">${I.cal.replace('width="24" height="24"','width="16" height="16"')}Añadir al calendario</button>`:''}</div>`;
   if(c){ const L = enDirecto(c);
     if(L?.antes) h += `<div class="livebar"><div class="dot"></div><div><b>Hoy se compite aquí</b><span>Primera prueba hacia las ${L.primera.hora}, ${faltan(L.primera.hora)}</span></div></div>`;
-    else if(L) h += `<div class="livebar"><div class="dot"></div><div><b>Ahora, aproximadamente: ${L.cur?esc(pretty(L.cur)):'calentamiento'}</b><span>${L.cur?esc(subPrueba(L.cur))+'. ':''}${L.next?`Después: ${esc(pretty(L.next))}, ${L.next.hora}`:'Última prueba de la jornada'}. Estimado con el horario de la circular.</span></div></div>`;
+    else if(L) h += `<div class="livebar"><div class="dot"></div><div><b>Ahora, aproximadamente: ${L.cur?esc(pretty(L.cur)):'calentamiento'}</b><span>${L.cur?esc(subPrueba(L.cur))+'. ':''}${L.next?`Después: ${esc(pretty(L.next))}, ${L.next.hora}`:'Última prueba de la jornada'}. ${c.pruebas.some(p=>p.hueco)?'Estimado con la circular y los resultados.':'Estimado con el horario de la circular.'}</span></div></div>`;
     const mias = misPruebas(c);
     if(mias.length) h += `<h2 class="sec">Tus pruebas</h2><div class="group">${mias.map(x=>filaMia(c,x,S.follows.length>1)).join('')}</div>`;
   }
@@ -1021,7 +1021,7 @@ function openResult(cid, num, id){
       ${s?`<div class="cell"><div class="main">Serie y calle</div><span class="r">Serie ${s.serie}, calle ${s.calle}</span></div>`:''}
       ${enSerie?`<div class="cell"><div class="main">Puesto en su serie</div><span class="r">${enSerie.pos}º de ${enSerie.de}</span></div>`:''}
       <div class="cell"><div class="main">Puntos para su club</div><span class="r">${r.puntos||0}</span></div>
-      ${p.hora?`<div class="cell"><div class="main">Hora estimada</div><span class="r">${p.hora}</span></div>`:''}
+      ${p.hora?`<div class="cell"><div class="main">Hora estimada</div><span class="r">${p.hora}${p.horaC&&p.horaC!==p.hora?` (circular: ${p.horaC})`:''}</span></div>`:''}
       <div class="cell"><div class="main">Competición</div><span class="r" style="max-width:60%;text-align:right">${esc(e.lugar)}, ${fecha(e)}</span></div>
     </div>
     <div class="btnrow" style="margin-top:20px"><button class="chip" data-share="${c.id}|${p.num}|${esc(id)}">Compartir</button><a class="chip" href="#/d/${encodeURIComponent(id)}">Ver su ficha y su evolución</a></div>`;
@@ -1059,9 +1059,27 @@ const ymd = d => `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-$
 const minOf = h => { const [a,b] = h.split(':').map(Number); return a*60+b; };
 const nowMin = () => { const d = ahora(); return d.getHours()*60 + d.getMinutes(); };
 const esHoy = c => { const e = calOf(c.id), t = ymd(ahora()); return e && e.inicio<=t && e.fin>=t; };
+// Pruebas de una sesión posterior nadadas antes (p. ej. relevos de la tarde nadados por la mañana) dejan su hueco:
+// las pruebas pendientes de detrás adelantan su hora, sin cruzar el inicio de la sesión. Nunca se retrasa nada.
+function ajustarHoras(c){
+  const ps = c.pruebas.filter(p=>p.hora||p.horaC);
+  ps.forEach(p => { if(p.horaC===undefined) p.horaC = p.hora; p.hora = p.horaC; p.hueco = false; });
+  if(!esHoy(c)) return;
+  const fmt = m => `${Math.floor(m/60)}:${String(m%60).padStart(2,'0')}`, m = nowMin(), ses = [];
+  ps.forEach((p,i) => { if(!i || minOf(p.horaC) - minOf(ps[i-1].horaC) > 60) ses.push([]); ses[ses.length-1].push(p); });
+  ses.forEach(S => {
+    const ini = minOf(S[0].horaC), hecha = p => p.resultados.length > 0;
+    const dur = i => i+1 < S.length ? minOf(S[i+1].horaC) - minOf(S[i].horaC) : 2;
+    let quita = 0;
+    S.forEach((p,i) => {
+      if(hecha(p)){ if(m < ini || S.slice(0,i).some(r=>!hecha(r))){ p.hueco = true; quita += dur(i); } }
+      else if(quita) p.hora = fmt(Math.max(ini, minOf(p.horaC) - quita));
+    });
+  });
+}
 function enDirecto(c){
   if(!esHoy(c)) return null;
-  const m = nowMin(), ps = c.pruebas.filter(p=>p.hora);
+  const m = nowMin(), ps = c.pruebas.filter(p=>p.hora && !p.hueco);
   if(!ps.length || m < minOf(ps[0].hora)-30) return {antes:true, primera:ps[0]};
   let cur = null; ps.forEach(p => { if(minOf(p.hora)<=m) cur = p; });
   const next = ps.find(p => minOf(p.hora) > m);
@@ -1397,6 +1415,7 @@ function contarVisita(){
 }
 function route(){
   closeSheet();
+  D.competiciones.forEach(c => { if(c.pruebas && (esHoy(c) || c.pruebas.some(p=>p.horaC!==undefined))) ajustarHoras(c); });
   const [r,x,y,z] = location.hash.replace(/^#\/?/,'').split('/').map(decodeURIComponent);
   let html, tab, back = null;
   if(r==='c' && y==='club'){ html = vClub(x,z); back = `#/c/${x}`; tab='home'; }
