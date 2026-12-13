@@ -1,19 +1,22 @@
 {
- "inicio": "2026-12-13T06:02:19+00:00",
+ "inicio": "2026-12-13T10:01:05+00:00",
  "nuevas": [],
  "procesadas": [],
  "pendientes": [],
- "errores": [],
- "sin_cambios": 4,
- "modo": "diario",
+ "errores": [
+  {
+   "url": "https://fsscv.es/competiciones/ii-jornada-de-liga-espanola-de-clubes-jocs-esportius/",
+   "error": "URLError: <urlopen error timed out>"
+  }
+ ],
+ "sin_cambios": 0,
+ "modo": "directo",
  "videos_vistos": {
-  "Lifesaving South Africa": "6iLSSS6cTOk",
-  "ILS": "IvEpkveHd_Q"
+  "Lifesaving South Africa": "_-E6pgIZ_ko",
+  "ILS": "HzUdTbq3Sp8"
  },
  "videos": "actualizado",
  "liveheats": "actualizado",
- "aviso_directo": "encendido desde las 6:00 (HTTP 200)",
- "repaso": "4 de 52 (nuevas, próximas y recientes)",
- "competiciones_revisadas": 4,
- "fin": "2026-12-13T06:04:51+00:00"
+ "competiciones_revisadas": 1,
+ "fin": "2026-12-13T10:03:16+00:00"
 }

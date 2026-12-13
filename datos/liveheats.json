@@ -61385,6 +61385,42 @@
          ],
          "todos": [
           {
+           "n": "Zoë Beresford",
+           "e": "RSA - Clifton  Surf Lifesaving Club",
+           "p": 4,
+           "t": 4.0,
+           "c": 6,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Mandi Augustyn",
+           "e": "RSA - Summerstrand  Surf Lifesaving Club",
+           "p": 5,
+           "t": 5.0,
+           "c": 7,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Imogen Herrington",
+           "e": "AUS - City of Perth Surf Life Saving Club",
+           "p": 6,
+           "t": 6.0,
+           "c": 54,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Zoe Williams",
+           "e": "USA - Sussex County",
+           "p": 7,
+           "t": 7.0,
+           "c": 64,
+           "esp": false,
+           "eq": false
+          },
+          {
            "n": "Jenna Tarr",
            "e": "RSA - East London  Surf Lifesaving Club",
            "p": 8,
@@ -61952,24 +61988,6 @@
            "eq": false
           },
           {
-           "n": "Zoë Beresford",
-           "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 6,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Mandi Augustyn",
-           "e": "RSA - Summerstrand  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 7,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Lainey Shockro",
            "e": "AUS - Surfers Paradise Surf Life Saving Club",
            "p": null,
@@ -61984,24 +62002,6 @@
            "p": null,
            "t": 0.0,
            "c": 27,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Imogen Herrington",
-           "e": "AUS - City of Perth Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 54,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Zoe Williams",
-           "e": "USA - Sussex County",
-           "p": null,
-           "t": 0.0,
-           "c": 64,
            "esp": false,
            "eq": false
           },
@@ -62142,6 +62142,42 @@
           }
          ],
          "todos": [
+          {
+           "n": "Harrison Scurrah",
+           "e": "AUS - Mordialloc Surf Life Saving Club",
+           "p": 5,
+           "t": 5.0,
+           "c": 61,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Daniel Rippon",
+           "e": "AUS - South Maroubra Surf Life Saving Club",
+           "p": 6,
+           "t": 6.0,
+           "c": 80,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Ian Pedro Mendes Pereira",
+           "e": "BRA - Life Saving Brazil",
+           "p": 7,
+           "t": 7.0,
+           "c": 87,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Samuel Booysen",
+           "e": "RSA - Clifton  Surf Lifesaving Club",
+           "p": 8,
+           "t": 8.0,
+           "c": 56,
+           "esp": false,
+           "eq": false
+          },
           {
            "n": "Matthew Lloyd",
            "e": "AUS - North Cottesloe Surf Life Saving Club",
@@ -62899,47 +62935,11 @@
            "eq": false
           },
           {
-           "n": "Samuel Booysen",
-           "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 56,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Harrison Scurrah",
-           "e": "AUS - Mordialloc Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 61,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Kenichi Wada",
            "e": "JPN - Awajishima Lifesaving Club",
            "p": null,
            "t": 0.0,
            "c": 76,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Daniel Rippon",
-           "e": "AUS - South Maroubra Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 80,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Ian Pedro Mendes Pereira",
-           "e": "BRA - Life Saving Brazil",
-           "p": null,
-           "t": 0.0,
-           "c": 87,
            "esp": false,
            "eq": false
           },
@@ -88480,5 +88480,5 @@
    ]
   }
  },
- "actualizado": "2026-12-13T09:46:50+00:00"
+ "actualizado": "2026-12-13T10:02:13+00:00"
 }
