@@ -211,6 +211,9 @@ def build(folder):
     names = list(dict.fromkeys(e["nombre"] for e in results)) or list(series)
     if len(res_pdfs) > 1 and series:   # pruebas sueltas en pleno campeonato: también las que aún no tienen resultados
         names = list(series) + [x for x in names if x not in series]
+    elif series and results and set(names) < set(series):
+        # resultados a medias en plena jornada: se mantienen todas las pruebas de las series, en su orden
+        names = list(series)
     pruebas = []
     for i, name in enumerate(names, 1):
         ev = next((e for e in results if e["nombre"] == name), {"nombre": name, **event_meta(name), "resultados": []})

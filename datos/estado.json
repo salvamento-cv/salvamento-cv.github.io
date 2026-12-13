@@ -2049,12 +2049,7 @@
   "fecha_proceso": "2026-12-02T15:36:55+00:00"
  },
  "2026-12-13-ii-jornada-de-liga-espanola-de-clubes-jo": {
-  "huellas": {
-   "Resultados": "fa5f90ed7ae93387",
-   "Circular": "54e759af675c32e3",
-   "Dorsales": "493c39c7306b762e",
-   "Series": "20888d30500d62d3"
-  },
+  "huellas": {},
   "http": {
    "Circular": {
     "etag": "\"79a28-6621cd48efeb7\"",
