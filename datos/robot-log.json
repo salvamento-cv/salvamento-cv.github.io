@@ -1,11 +1,11 @@
 {
- "inicio": "2026-12-13T16:45:40+00:00",
+ "inicio": "2026-12-13T17:45:34+00:00",
  "nuevas": [],
  "procesadas": [
   {
    "id": "2026-12-13-ii-jornada-de-liga-espanola-de-clubes-jo",
    "titulo": "II Jornada de Liga Española de Clubes, Jocs Esportius",
-   "resultados": 457
+   "resultados": 644
   }
  ],
  "pendientes": [],
@@ -17,5 +17,5 @@
   "ILS": "IvEpkveHd_Q"
  },
  "competiciones_revisadas": 1,
- "fin": "2026-12-13T16:47:24+00:00"
+ "fin": "2026-12-13T17:47:21+00:00"
 }
