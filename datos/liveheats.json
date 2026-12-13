@@ -61385,6 +61385,15 @@
          ],
          "todos": [
           {
+           "n": "Lily Alford",
+           "e": "AUS - Surfers Paradise Surf Life Saving Club",
+           "p": 16,
+           "t": 16.0,
+           "c": 24,
+           "esp": false,
+           "eq": false
+          },
+          {
            "n": "Daiana Ludmila Colli",
            "e": "ARG - MDQLSC",
            "p": 17,
@@ -61916,15 +61925,6 @@
            "eq": false
           },
           {
-           "n": "Lily Alford",
-           "e": "AUS - Surfers Paradise Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 24,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Ashlyn Roselle",
            "e": "USA - Sussex County",
            "p": null,
@@ -62133,6 +62133,15 @@
          ],
          "todos": [
           {
+           "n": "Lorenzo Giaccone",
+           "e": "ITA - CSN Marina Militare",
+           "p": 16,
+           "t": 16.0,
+           "c": 63,
+           "esp": false,
+           "eq": false
+          },
+          {
            "n": "Javin Presence",
            "e": "RSA - Milnerton  Surf Lifesaving Club",
            "p": 17,
@@ -62152,10 +62161,10 @@
           },
           {
            "n": "Oska Smith",
-           "e": null,
+           "e": "AUS - BMD Northcliffe Surf Life Saving Club",
            "p": 19,
            "t": 19.0,
-           "c": 89,
+           "c": 28,
            "esp": false,
            "eq": false
           },
@@ -62826,15 +62835,6 @@
            "eq": false
           },
           {
-           "n": "Oska Smith",
-           "e": "AUS - BMD Northcliffe Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 28,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Matthew Lloyd",
            "e": "AUS - North Cottesloe Surf Life Saving Club",
            "p": null,
@@ -62876,15 +62876,6 @@
            "p": null,
            "t": 0.0,
            "c": 61,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Lorenzo Giaccone",
-           "e": "ITA - CSN Marina Militare",
-           "p": null,
-           "t": 0.0,
-           "c": 63,
            "esp": false,
            "eq": false
           },
@@ -62939,6 +62930,15 @@
            "p": null,
            "t": 0.0,
            "c": 87,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Oska Smith",
+           "e": null,
+           "p": null,
+           "t": 0.0,
+           "c": 89,
            "esp": false,
            "eq": false
           }
@@ -88470,5 +88470,5 @@
    ]
   }
  },
- "actualizado": "2026-12-13T09:02:11+00:00"
+ "actualizado": "2026-12-13T09:16:40+00:00"
 }
