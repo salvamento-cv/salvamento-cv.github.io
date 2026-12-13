@@ -964,14 +964,14 @@ function clubLinea(p){
   if(!filas.length) return '';
   const nombres = [...new Set(filas.map(r => p.relevo ? 'Equipo del club' : person(r.nombre).nombre))];
   const txt = nombres.slice(0,4).join(', ') + (nombres.length>4 ? ` y ${nombres.length-4} más` : '');
-  return `<div class="clubline">♥ ${esc(txt)}</div>`;
+  return `<div class="clubline">${esc(txt)}</div>`;
 }
 function openPrueba(cid, num, club, mode){
   club = club || CLUB_FAV || '';
   const c = compOf(cid), p = c.pruebas.find(x=>x.num==num), e = calOf(cid);
   mode = mode || (p.resultados.length ? 'res' : 'ser');
   SH = {cid, num, club, mode};
-  let h = `<h2>${esc(pretty(p))}</h2><p class="hint">${esc(subPrueba(p))}${p.hora?`, hacia las ${p.hora}`:''}. ${esc(estado(p))}.${club?`<br>${isClubFav(club)?'♥ ':''}${esc(club)} resaltado en azul.`:''}</p>
+  let h = `<h2>${esc(pretty(p))}</h2><p class="hint">${esc(subPrueba(p))}${p.hora?`, hacia las ${p.hora}`:''}. ${esc(estado(p))}.${club?`<br>${esc(club)} resaltado.`:''}</p>
     <div class="seg" role="group" aria-label="Vista de la prueba"><button data-pmode="ser" aria-pressed="${mode==='ser'}">Series</button><button data-pmode="res" aria-pressed="${mode==='res'}">Resultados</button></div>`;
   const mark = (id, cl) => isFollow(id) ? 'hl' : (club && cl===club ? 'club' : '');
   if(mode==='res'){
