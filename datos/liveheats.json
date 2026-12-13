@@ -60444,12 +60444,16 @@
          "orden_ronda": 0,
          "serie": 0,
          "hora": "2026-12-13T07:07:02Z",
-         "fin": null,
+         "fin": "2026-12-13T07:19:17Z",
          "formato": "placing",
          "calles": false,
          "equipos": null,
          "participantes": 16,
-         "ganador": null,
+         "ganador": {
+          "nombre": "Claudia Kelly",
+          "equipo": "AUS - BMD Northcliffe Surf Life Saving Club",
+          "total": 1.0
+         },
          "espanoles": [
           {
            "nombre": "CARLOTA SECADAS MERINO",
@@ -60458,109 +60462,47 @@
            "equipo": "ESP - Alcarreno De Salvamento",
            "calle": 14,
            "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
+           "puesto": 16,
+           "total": 16.0,
            "parciales": {
-            "2262550": []
+            "2262550": [
+             {
+              "scores": {
+               "1957325": 16.0
+              },
+              "total": 16.0,
+              "modified_total": 16.0,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
            }
           }
          ],
          "todos": [
           {
+           "n": "Claudia Kelly",
+           "e": "AUS - BMD Northcliffe Surf Life Saving Club",
+           "p": 1,
+           "t": 1.0,
+           "c": 15,
+           "esp": false,
+           "eq": false
+          },
+          {
            "n": "Lana Rogers",
            "e": "AUS - BMD Northcliffe Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
+           "p": 2,
+           "t": 2.0,
            "c": 0,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "jessica harcus",
-           "e": "AUS - Kurrawa Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 1,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Sadie Maggs",
-           "e": "AUS - Mermaid Beach AEME Surf Life Saving Club Inc",
-           "p": null,
-           "t": 0.0,
-           "c": 2,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Nina Callebaut",
-           "e": "NED - Heythuysen Reddingsbrigade",
-           "p": null,
-           "t": 0.0,
-           "c": 3,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Kaitlin Rees",
-           "e": "AUS - Swansea Belmont Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 4,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Sarah Haude",
-           "e": "GER - Kelkheim",
-           "p": null,
-           "t": 0.0,
-           "c": 5,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Alex Leferve",
-           "e": "RSA - Macassar  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 6,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Imogen Stewart",
-           "e": "AUS - Mermaid Beach AEME Surf Life Saving Club Inc",
-           "p": null,
-           "t": 0.0,
-           "c": 7,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Emma Durand",
-           "e": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
-           "p": null,
-           "t": 0.0,
-           "c": 8,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Lieke Geraats",
-           "e": "NED - Heythuysen Reddingsbrigade",
-           "p": null,
-           "t": 0.0,
-           "c": 9,
            "esp": false,
            "eq": false
           },
           {
            "n": "Anya Hocking",
            "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
+           "p": 3,
+           "t": 3.0,
            "c": 10,
            "esp": false,
            "eq": false
@@ -60568,46 +60510,118 @@
           {
            "n": "Addison O'Connor",
            "e": "AUS - Mermaid Beach AEME Surf Life Saving Club Inc",
-           "p": null,
-           "t": 0.0,
+           "p": 4,
+           "t": 4.0,
            "c": 11,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Jessica Booth",
-           "e": "RSA - Kings Beach  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 12,
            "esp": false,
            "eq": false
           },
           {
            "n": "Nikita Nijssen-Seran",
            "e": "FRA - Hossegor Sauvetage Cotier",
-           "p": null,
-           "t": 0.0,
+           "p": 5,
+           "t": 5.0,
            "c": 13,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Kaitlin Rees",
+           "e": "AUS - Swansea Belmont Surf Life Saving Club",
+           "p": 6,
+           "t": 6.0,
+           "c": 4,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Alex Leferve",
+           "e": "RSA - Macassar  Surf Lifesaving Club",
+           "p": 7,
+           "t": 7.0,
+           "c": 6,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "jessica harcus",
+           "e": "AUS - Kurrawa Surf Life Saving Club",
+           "p": 8,
+           "t": 8.0,
+           "c": 1,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Sadie Maggs",
+           "e": "AUS - Mermaid Beach AEME Surf Life Saving Club Inc",
+           "p": 9,
+           "t": 9.0,
+           "c": 2,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Emma Durand",
+           "e": "FRA - Association de Sauveteurs Secouristes de la Seine (ASSS)",
+           "p": 10,
+           "t": 10.0,
+           "c": 8,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Imogen Stewart",
+           "e": "AUS - Mermaid Beach AEME Surf Life Saving Club Inc",
+           "p": 11,
+           "t": 11.0,
+           "c": 7,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Nina Callebaut",
+           "e": "NED - Heythuysen Reddingsbrigade",
+           "p": 12,
+           "t": 12.0,
+           "c": 3,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Jessica Booth",
+           "e": "RSA - Kings Beach  Surf Lifesaving Club",
+           "p": 13,
+           "t": 13.0,
+           "c": 12,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Lieke Geraats",
+           "e": "NED - Heythuysen Reddingsbrigade",
+           "p": 14,
+           "t": 14.0,
+           "c": 9,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Sarah Haude",
+           "e": "GER - Kelkheim",
+           "p": 15,
+           "t": 15.0,
+           "c": 5,
            "esp": false,
            "eq": false
           },
           {
            "n": "CARLOTA SECADAS MERINO",
            "e": "ESP - Alcarreno De Salvamento",
-           "p": null,
-           "t": 0.0,
+           "p": 16,
+           "t": 16.0,
            "c": 14,
            "esp": true,
-           "eq": false
-          },
-          {
-           "n": "Claudia Kelly",
-           "e": "AUS - BMD Northcliffe Surf Life Saving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 15,
-           "esp": false,
            "eq": false
           }
          ]
@@ -62089,6 +62103,96 @@
          ],
          "todos": [
           {
+           "n": "Benjamin Schmidt",
+           "e": "GER - Ettlingen",
+           "p": 70,
+           "t": 70.0,
+           "c": 41,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Tok Wei Xian, Eugene",
+           "e": "SGP - National University of Singapore Lifesaving Team (NUS)",
+           "p": 71,
+           "t": 71.0,
+           "c": 30,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Luca Kaiser",
+           "e": "GER - Bad Sobernheim",
+           "p": 72,
+           "t": 72.0,
+           "c": 50,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Mikkel Rasmussen",
+           "e": "GER - DLRG Ortsgruppe Oberwartha",
+           "p": 73,
+           "t": 73.0,
+           "c": 48,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Florian Hoff",
+           "e": "GER - Kelkheim",
+           "p": 74,
+           "t": 74.0,
+           "c": 39,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Jan Schmidt",
+           "e": "GER - Ettlingen",
+           "p": 75,
+           "t": 75.0,
+           "c": 43,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Mathew Pincente",
+           "e": "RSA - Clifton  Surf Lifesaving Club",
+           "p": 76,
+           "t": 76.0,
+           "c": 21,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Dorian Alexander Opitz",
+           "e": "GER - Pankow",
+           "p": 77,
+           "t": 77.0,
+           "c": 10,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Dominik Scherer",
+           "e": "GER - Rheinboellen",
+           "p": 78,
+           "t": 78.0,
+           "c": 15,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Gal Marks",
+           "e": "RSA - Umhlanga Rocks  Surf Lifesaving Club",
+           "p": 79,
+           "t": 79.0,
+           "c": 19,
+           "esp": false,
+           "eq": false
+          },
+          {
            "n": "Darryl Lindt",
            "e": "RSA - Macassar  Surf Lifesaving Club",
            "p": 80,
@@ -62233,30 +62337,12 @@
            "eq": false
           },
           {
-           "n": "Dorian Alexander Opitz",
-           "e": "GER - Pankow",
-           "p": null,
-           "t": 0.0,
-           "c": 10,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Gontzal Gago Amenabar",
            "e": "ESP - Club Tabira Salvamento",
            "p": null,
            "t": 0.0,
            "c": 13,
            "esp": true,
-           "eq": false
-          },
-          {
-           "n": "Dominik Scherer",
-           "e": "GER - Rheinboellen",
-           "p": null,
-           "t": 0.0,
-           "c": 15,
-           "esp": false,
            "eq": false
           },
           {
@@ -62278,29 +62364,11 @@
            "eq": false
           },
           {
-           "n": "Gal Marks",
-           "e": "RSA - Umhlanga Rocks  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 19,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Moritz Adams",
            "e": "GER - Rheinboellen",
            "p": null,
            "t": 0.0,
            "c": 20,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Mathew Pincente",
-           "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 21,
            "esp": false,
            "eq": false
           },
@@ -62355,15 +62423,6 @@
            "p": null,
            "t": 0.0,
            "c": 29,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Tok Wei Xian, Eugene",
-           "e": "SGP - National University of Singapore Lifesaving Team (NUS)",
-           "p": null,
-           "t": 0.0,
-           "c": 30,
            "esp": false,
            "eq": false
           },
@@ -62440,15 +62499,6 @@
            "eq": false
           },
           {
-           "n": "Florian Hoff",
-           "e": "GER - Kelkheim",
-           "p": null,
-           "t": 0.0,
-           "c": 39,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Ibai Rodriguez Garcia",
            "e": "ESP - Club Tabira Salvamento",
            "p": null,
@@ -62458,29 +62508,11 @@
            "eq": false
           },
           {
-           "n": "Benjamin Schmidt",
-           "e": "GER - Ettlingen",
-           "p": null,
-           "t": 0.0,
-           "c": 41,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Manuel De Pizzol",
            "e": "SUI - Schaffhausen",
            "p": null,
            "t": 0.0,
            "c": 42,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Jan Schmidt",
-           "e": "GER - Ettlingen",
-           "p": null,
-           "t": 0.0,
-           "c": 43,
            "esp": false,
            "eq": false
           },
@@ -62521,29 +62553,11 @@
            "eq": false
           },
           {
-           "n": "Mikkel Rasmussen",
-           "e": "GER - DLRG Ortsgruppe Oberwartha",
-           "p": null,
-           "t": 0.0,
-           "c": 48,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Jason Gough",
            "e": "AUS - Alexandra Headland Surf Life Saving Club",
            "p": null,
            "t": 0.0,
            "c": 49,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Luca Kaiser",
-           "e": "GER - Bad Sobernheim",
-           "p": null,
-           "t": 0.0,
-           "c": 50,
            "esp": false,
            "eq": false
           },
@@ -88417,5 +88431,5 @@
    ]
   }
  },
- "actualizado": "2026-12-13T07:16:46+00:00"
+ "actualizado": "2026-12-13T07:32:07+00:00"
 }
