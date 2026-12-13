@@ -1,22 +1,20 @@
 {
- "inicio": "2026-12-13T11:30:53+00:00",
+ "inicio": "2026-12-13T11:45:38+00:00",
  "nuevas": [],
- "procesadas": [
+ "procesadas": [],
+ "pendientes": [],
+ "errores": [
   {
-   "id": "2026-12-13-ii-jornada-de-liga-espanola-de-clubes-jo",
-   "titulo": "II Jornada de Liga Española de Clubes, Jocs Esportius",
-   "resultados": 346
+   "url": "https://fsscv.es/competiciones/ii-jornada-de-liga-espanola-de-clubes-jocs-esportius/",
+   "error": "URLError: <urlopen error timed out>"
   }
  ],
- "pendientes": [],
- "errores": [],
  "sin_cambios": 0,
  "modo": "directo",
  "videos_vistos": {
   "Lifesaving South Africa": "_-E6pgIZ_ko",
   "ILS": "HzUdTbq3Sp8"
  },
- "videos": "actualizado",
  "competiciones_revisadas": 1,
- "fin": "2026-12-13T11:32:32+00:00"
+ "fin": "2026-12-13T11:47:58+00:00"
 }
