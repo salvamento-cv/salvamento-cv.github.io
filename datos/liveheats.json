@@ -61385,6 +61385,42 @@
          ],
          "todos": [
           {
+           "n": "Nicki Langner",
+           "e": "GER - Langenberg",
+           "p": 12,
+           "t": 12.0,
+           "c": 11,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Tahlia Sunderland",
+           "e": "AUS - Currumbin Beach Vikings SLSC",
+           "p": 13,
+           "t": 13.0,
+           "c": 40,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Rachelle Soine",
+           "e": "RSA - Summerstrand  Surf Lifesaving Club",
+           "p": 14,
+           "t": 14.0,
+           "c": 63,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Nina Watts",
+           "e": "RSA - Clifton  Surf Lifesaving Club",
+           "p": 15,
+           "t": 15.0,
+           "c": 21,
+           "esp": false,
+           "eq": false
+          },
+          {
            "n": "Lily Alford",
            "e": "AUS - Surfers Paradise Surf Life Saving Club",
            "p": 16,
@@ -61898,24 +61934,6 @@
            "eq": false
           },
           {
-           "n": "Nicki Langner",
-           "e": "GER - Langenberg",
-           "p": null,
-           "t": 0.0,
-           "c": 11,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Nina Watts",
-           "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 21,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Lainey Shockro",
            "e": "AUS - Surfers Paradise Surf Life Saving Club",
            "p": null,
@@ -61961,15 +61979,6 @@
            "eq": false
           },
           {
-           "n": "Tahlia Sunderland",
-           "e": "AUS - Currumbin Beach Vikings SLSC",
-           "p": null,
-           "t": 0.0,
-           "c": 40,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Imogen Herrington",
            "e": "AUS - City of Perth Surf Life Saving Club",
            "p": null,
@@ -61984,15 +61993,6 @@
            "p": null,
            "t": 0.0,
            "c": 59,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Rachelle Soine",
-           "e": "RSA - Summerstrand  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 63,
            "esp": false,
            "eq": false
           },
@@ -62124,14 +62124,51 @@
            "equipo": "ESP - Club Salvamento Arteixo",
            "calle": 82,
            "dorsal": null,
-           "puesto": null,
-           "total": 0.0,
+           "puesto": 13,
+           "total": 13.0,
            "parciales": {
-            "1295591": []
+            "1295591": [
+             {
+              "scores": {
+               "1957325": 13.0
+              },
+              "total": 13.0,
+              "modified_total": 13.0,
+              "modifier": null,
+              "scoring_ride": true
+             }
+            ]
            }
           }
          ],
          "todos": [
+          {
+           "n": "ALEJANDRO MONTES LALE",
+           "e": "ESP - Club Salvamento Arteixo",
+           "p": 13,
+           "t": 13.0,
+           "c": 82,
+           "esp": true,
+           "eq": false
+          },
+          {
+           "n": "Jake Hutton",
+           "e": "RSA - Clifton  Surf Lifesaving Club",
+           "p": 14,
+           "t": 14.0,
+           "c": 73,
+           "esp": false,
+           "eq": false
+          },
+          {
+           "n": "Marijn in 't Veld",
+           "e": "NED - Dordrecht Reddingsbrigade",
+           "p": 15,
+           "t": 15.0,
+           "c": 72,
+           "esp": false,
+           "eq": false
+          },
           {
            "n": "Lorenzo Giaccone",
            "e": "ITA - CSN Marina Militare",
@@ -62880,24 +62917,6 @@
            "eq": false
           },
           {
-           "n": "Marijn in 't Veld",
-           "e": "NED - Dordrecht Reddingsbrigade",
-           "p": null,
-           "t": 0.0,
-           "c": 72,
-           "esp": false,
-           "eq": false
-          },
-          {
-           "n": "Jake Hutton",
-           "e": "RSA - Clifton  Surf Lifesaving Club",
-           "p": null,
-           "t": 0.0,
-           "c": 73,
-           "esp": false,
-           "eq": false
-          },
-          {
            "n": "Kenichi Wada",
            "e": "JPN - Awajishima Lifesaving Club",
            "p": null,
@@ -62913,15 +62932,6 @@
            "t": 0.0,
            "c": 80,
            "esp": false,
-           "eq": false
-          },
-          {
-           "n": "ALEJANDRO MONTES LALE",
-           "e": "ESP - Club Salvamento Arteixo",
-           "p": null,
-           "t": 0.0,
-           "c": 82,
-           "esp": true,
            "eq": false
           },
           {
@@ -88470,5 +88480,5 @@
    ]
   }
  },
- "actualizado": "2026-12-13T09:16:40+00:00"
+ "actualizado": "2026-12-13T09:32:09+00:00"
 }
