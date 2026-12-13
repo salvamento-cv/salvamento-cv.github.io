@@ -7989,7 +7989,68 @@
    "categoria": "infantil",
    "sexo": "F",
    "relevo": true,
-   "resultados": [],
+   "resultados": [
+    {
+     "puesto": 1,
+     "club": "Club Natación SOS Bétera",
+     "equipo": "infantil",
+     "integrantes": [
+      "ORTEGA GUAJARDO, MARIA",
+      "BALLESTER BOVÍ, VANESSA",
+      "CAMPOS VERGARA, ADRIANA",
+      "PENA MICO, AMELIA"
+     ],
+     "tiempo": "01:59:26",
+     "segundos": 119.26,
+     "estado": "OK",
+     "puntos": 20
+    },
+    {
+     "puesto": 2,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "equipo": "infantil",
+     "integrantes": [
+      "REQUENA ROMEU, TELMA",
+      "URBANO ROBLEDO, GADEA",
+      "ALMONACID MATA, ALMA",
+      "BRAVO RODRIGUEZ, GALA"
+     ],
+     "tiempo": "02:07:19",
+     "segundos": 127.19,
+     "estado": "OK",
+     "puntos": 18
+    },
+    {
+     "puesto": 3,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "equipo": "infantil",
+     "integrantes": [
+      "ERMACHKOVA, VIKTORIA",
+      "GIRONA GARCIA, AITANA",
+      "IBÁÑEZ NARANJO, JULIA",
+      "ZAGORODNIUK, MILA"
+     ],
+     "tiempo": null,
+     "segundos": null,
+     "estado": "Baja",
+     "puntos": 0
+    },
+    {
+     "puesto": 4,
+     "club": "Club Natación Top Ten Alicante",
+     "equipo": "infantil",
+     "integrantes": [
+      "BOX OLMEDO, MARTINA",
+      "DIEZ IBAÑEZ, ADRIANA",
+      "ENCARNACION NAVARRO, ALBA",
+      "CARTAGENA BUSQUIEL, LUCIA"
+     ],
+     "tiempo": null,
+     "segundos": null,
+     "estado": "Baja",
+     "puntos": 0
+    }
+   ],
    "hora": "12:09",
    "series": [
     {
@@ -8036,7 +8097,85 @@
    "categoria": "infantil",
    "sexo": "M",
    "relevo": true,
-   "resultados": [],
+   "resultados": [
+    {
+     "puesto": 1,
+     "club": "Club Deportivo Natación Aldaia",
+     "equipo": "infantil",
+     "integrantes": [
+      "GARCIA ENCARNACION, EDUARDO",
+      "MESA LUCAS, RAUL",
+      "AMBROSIO VALERA, KILIAN",
+      "CERVERA MANCHA, MARC"
+     ],
+     "tiempo": "01:44:68",
+     "segundos": 104.68,
+     "estado": "OK",
+     "puntos": 20
+    },
+    {
+     "puesto": 2,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "equipo": "infantil",
+     "integrantes": [
+      "CHIRIVELLA SOLER, ALEXANDRE",
+      "CARRASQUER RÓDENAS, JULIO",
+      "GIL GONZÁLEZ, ARTURO",
+      "MOLINA VILA, MARC"
+     ],
+     "tiempo": "01:59:11",
+     "segundos": 119.11,
+     "estado": "OK",
+     "puntos": 18
+    },
+    {
+     "puesto": 3,
+     "club": "Club Natación Top Ten Alicante",
+     "equipo": "infantil",
+     "integrantes": [
+      "AKCHICHE, MOHAMED ALI",
+      "FEIJÓO MAIZ, DIEGO",
+      "SANCHEZ SANTOS, OLIVER",
+      "LEIVA GALLARDO, PABLO"
+     ],
+     "tiempo": null,
+     "segundos": null,
+     "estado": "Baja",
+     "puntos": 0
+    },
+    {
+     "puesto": 4,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "equipo": "infantil",
+     "integrantes": [
+      "FERNÁNDEZ SANCHEZ, ARON",
+      "HERNÁNDEZ COLOMER, LUCAS",
+      "PASTRANA AGULLO, NOEL",
+      "SOLER MARTÍNEZ, JORDI"
+     ],
+     "tiempo": null,
+     "segundos": null,
+     "estado": "Descalificado",
+     "puntos": 0,
+     "codigo": "37"
+    },
+    {
+     "puesto": 5,
+     "club": "Club Salvamento y Natación Silla",
+     "equipo": "infantil",
+     "integrantes": [
+      "LUNA GOMEZ, JUANFRAN",
+      "MORENO DE LA OSSA, MARTIN",
+      "MORILLA ALAPONT, XAVI",
+      "JOVER ACEBES, JUAN CARLOS"
+     ],
+     "tiempo": null,
+     "segundos": null,
+     "estado": "Descalificado",
+     "puntos": 0,
+     "codigo": "37"
+    }
+   ],
    "hora": "12:10",
    "series": [
     {
@@ -8092,7 +8231,98 @@
    "categoria": "cadete",
    "sexo": "F",
    "relevo": true,
-   "resultados": [],
+   "resultados": [
+    {
+     "puesto": 1,
+     "club": "Club Natación SOS Bétera",
+     "equipo": "cadete",
+     "integrantes": [
+      "CHINCHILLA MUELAS, JULIA",
+      "LUCAS FERNANDEZ-CAVADA, MAR",
+      "MOYA GIL, PAULA",
+      "GUILLOT MARTINEZ, DANIELA"
+     ],
+     "tiempo": "01:42:22",
+     "segundos": 102.22,
+     "estado": "OK",
+     "puntos": 20
+    },
+    {
+     "puesto": 2,
+     "club": "Club Deportivo Natación Aldaia",
+     "equipo": "cadete",
+     "integrantes": [
+      "CHARRO MADRID, JULIA",
+      "DEL VAL VIZUETE, UXUE",
+      "HADDACHE BOUKHENIFER, LINA",
+      "PALOP TORROME, CLOE"
+     ],
+     "tiempo": "01:51:50",
+     "segundos": 111.5,
+     "estado": "OK",
+     "puntos": 18
+    },
+    {
+     "puesto": 3,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "equipo": "cadete",
+     "integrantes": [
+      "BENEDICTO BONET, PAULA",
+      "DIAZ MARTIN, MARINA",
+      "RODRIGUEZ CANO, CELIA",
+      "VALERO TRENINA, PAULA"
+     ],
+     "tiempo": "01:54:04",
+     "segundos": 114.04,
+     "estado": "OK",
+     "puntos": 16
+    },
+    {
+     "puesto": 4,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "equipo": "cadete",
+     "integrantes": [
+      "PORRO SÁNCHEZ, BLANCA",
+      "TAIBO BOIX, ALEJANDRA",
+      "MARTIN FORTEA, INES",
+      "JUAN GÓMEZ, VERA"
+     ],
+     "tiempo": "02:07:14",
+     "segundos": 127.14,
+     "estado": "OK",
+     "puntos": 14
+    },
+    {
+     "puesto": 5,
+     "club": "Club Natación Top Ten Alicante",
+     "equipo": "cadete",
+     "integrantes": [
+      "DIEZ IBÁÑEZ, ROCIO",
+      "FERNANDEZ JUAN, CARMEN",
+      "MORCILLO BENÍTEZ, NOEMÍ",
+      "STANCIU COZAC, AINHOA"
+     ],
+     "tiempo": "02:07:88",
+     "segundos": 127.88,
+     "estado": "OK",
+     "puntos": 13
+    },
+    {
+     "puesto": 6,
+     "club": "Club Leucante",
+     "equipo": "cadete",
+     "integrantes": [
+      "BLANCO GRAU, INÉS",
+      "GONZÁLEZ BUSTAMANTE, LAURA",
+      "SÁNCHEZ GILCHRIST, CYNTHIA",
+      "VERA VAILLANT, CANDELA"
+     ],
+     "tiempo": "02:14:81",
+     "segundos": 134.81,
+     "estado": "OK",
+     "puntos": 12
+    }
+   ],
    "hora": "12:12",
    "series": [
     {
@@ -8157,7 +8387,83 @@
    "categoria": "cadete",
    "sexo": "M",
    "relevo": true,
-   "resultados": [],
+   "resultados": [
+    {
+     "puesto": 1,
+     "club": "Club Natación SOS Bétera",
+     "equipo": "cadete",
+     "integrantes": [
+      "ZHANG, SHUHAN",
+      "HERNANDEZ ASENSI, LEO",
+      "MELITON CAÑADAS, ERIC",
+      "HOYOS PEREZ, ANDREU"
+     ],
+     "tiempo": "01:34:17",
+     "segundos": 94.17,
+     "estado": "OK",
+     "puntos": 20
+    },
+    {
+     "puesto": 2,
+     "club": "Club Natación Top Ten Alicante",
+     "equipo": "cadete",
+     "integrantes": [
+      "AKCHICHE, ABDELGHANI RACIM",
+      "BARCO BAIDEZ, TEO",
+      "MAS PAÑOS, CARLOS",
+      "STANCIU COZAC, ANTONIO VLAD"
+     ],
+     "tiempo": "01:42:37",
+     "segundos": 102.37,
+     "estado": "OK",
+     "puntos": 18
+    },
+    {
+     "puesto": 3,
+     "club": "Club Leucante",
+     "equipo": "cadete",
+     "integrantes": [
+      "ARENAS JIMÉNEZ-ORTIZ, IGNACIO",
+      "HEREDIA MARTINEZ, MARCOS",
+      "OLAVE SÁNCHEZ, UNAI",
+      "OLCINA SELLES, GUILLEM"
+     ],
+     "tiempo": "01:48:49",
+     "segundos": 108.49,
+     "estado": "OK",
+     "puntos": 16
+    },
+    {
+     "puesto": 4,
+     "club": "Club Salvamento y Natación Silla",
+     "equipo": "cadete",
+     "integrantes": [
+      "DEL REY MEDINA, MARCOS",
+      "ROMERO ALBERO, XAVI",
+      "SANTAMANS FUENTES, ALFONSO",
+      "SANCHEZ CORREOSO, NOEL"
+     ],
+     "tiempo": "01:54:25",
+     "segundos": 114.25,
+     "estado": "OK",
+     "puntos": 14
+    },
+    {
+     "puesto": 5,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "equipo": "cadete",
+     "integrantes": [
+      "FERNÁNDEZ SÁNCHEZ, RAFA",
+      "LLORET GARCÍA, LEO",
+      "SENCHENKO, ANDREY",
+      "SHAMSHYN, HLIB"
+     ],
+     "tiempo": "01:58:12",
+     "segundos": 118.12,
+     "estado": "OK",
+     "puntos": 13
+    }
+   ],
    "hora": "12:13",
    "series": [
     {
@@ -11007,7 +11313,98 @@
    "categoria": "cadete",
    "sexo": "F",
    "relevo": true,
-   "resultados": [],
+   "resultados": [
+    {
+     "puesto": 1,
+     "club": "Club Natación Top Ten Alicante",
+     "equipo": "cadete",
+     "integrantes": [
+      "DIEZ IBÁÑEZ, ROCIO",
+      "FERNANDEZ JUAN, CARMEN",
+      "MORCILLO BENÍTEZ, NOEMÍ",
+      "STANCIU COZAC, AINHOA"
+     ],
+     "tiempo": "01:48:95",
+     "segundos": 108.95,
+     "estado": "OK",
+     "puntos": 20
+    },
+    {
+     "puesto": 2,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "equipo": "cadete",
+     "integrantes": [
+      "AUSÓ QUESADA, VICTORIA",
+      "BENEDICTO BONET, PAULA",
+      "DIAZ MARTIN, MARINA",
+      "RODRIGUEZ CANO, CELIA"
+     ],
+     "tiempo": "01:50:38",
+     "segundos": 110.38,
+     "estado": "OK",
+     "puntos": 18
+    },
+    {
+     "puesto": 3,
+     "club": "Club Natación SOS Bétera",
+     "equipo": "cadete",
+     "integrantes": [
+      "FEMENIA PÉREZ, LEYRE",
+      "BARTOLOME MARTINEZ, NOA",
+      "CALVO SELIVA, VALERIA",
+      "BENEYTO PONS, AITANA"
+     ],
+     "tiempo": "01:54:55",
+     "segundos": 114.55,
+     "estado": "OK",
+     "puntos": 16
+    },
+    {
+     "puesto": 4,
+     "club": "Club Deportivo Natación Aldaia",
+     "equipo": "cadete",
+     "integrantes": [
+      "PALOP TORROME, CLOE",
+      "ROMERO DELGADO, LEYRE",
+      "DEL VAL VIZUETE, UXUE",
+      "HADDACHE BOUKHENIFER, LINA"
+     ],
+     "tiempo": "01:54:56",
+     "segundos": 114.56,
+     "estado": "OK",
+     "puntos": 14
+    },
+    {
+     "puesto": 5,
+     "club": "Club Leucante",
+     "equipo": "cadete",
+     "integrantes": [
+      "BLANCO GRAU, INÉS",
+      "SÁNCHEZ GILCHRIST, CYNTHIA",
+      "VERA VAILLANT, CANDELA",
+      "GONZÁLEZ BUSTAMANTE, LAURA"
+     ],
+     "tiempo": "01:59:73",
+     "segundos": 119.73,
+     "estado": "OK",
+     "puntos": 13
+    },
+    {
+     "puesto": 6,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "equipo": "cadete",
+     "integrantes": [
+      "MARTIN FORTEA, INES",
+      "JUAN GÓMEZ, VERA",
+      "TAIBO BOIX, ALEJANDRA",
+      "PORRO SÁNCHEZ, BLANCA"
+     ],
+     "tiempo": "02:06:57",
+     "segundos": 126.57,
+     "estado": "OK",
+     "puntos": 12
+    }
+   ],
    "hora": "18:14",
    "series": [
     {
@@ -11072,7 +11469,98 @@
    "categoria": "cadete",
    "sexo": "M",
    "relevo": true,
-   "resultados": [],
+   "resultados": [
+    {
+     "puesto": 1,
+     "club": "Club Natación Top Ten Alicante",
+     "equipo": "cadete",
+     "integrantes": [
+      "AKCHICHE, ABDELGHANI RACIM",
+      "BARCO BAIDEZ, TEO",
+      "MONTES MAÑOGIL, JORGE",
+      "STANCIU COZAC, ANTONIO VLAD"
+     ],
+     "tiempo": "01:43:99",
+     "segundos": 103.99,
+     "estado": "OK",
+     "puntos": 20
+    },
+    {
+     "puesto": 2,
+     "club": "Club Salvamento y Natación Silla",
+     "equipo": "cadete",
+     "integrantes": [
+      "DEL REY MEDINA, MARCOS",
+      "ROMERO ALBERO, XAVI",
+      "SANCHEZ CORREOSO, NOEL",
+      "SANTAMANS FUENTES, ALFONSO"
+     ],
+     "tiempo": "01:44:46",
+     "segundos": 104.46,
+     "estado": "OK",
+     "puntos": 18
+    },
+    {
+     "puesto": 3,
+     "club": "Club Natación SOS Bétera",
+     "equipo": "cadete",
+     "integrantes": [
+      "MELITON CAÑADAS, ERIC",
+      "ROMERO PONS, ALEJANDRO",
+      "HOYOS PEREZ, ANDREU",
+      "ZHANG, SHUHAN"
+     ],
+     "tiempo": "01:46:20",
+     "segundos": 106.2,
+     "estado": "OK",
+     "puntos": 16
+    },
+    {
+     "puesto": 4,
+     "club": "Club Leucante",
+     "equipo": "cadete",
+     "integrantes": [
+      "OLAVE SÁNCHEZ, UNAI",
+      "OLCINA SELLES, GUILLEM",
+      "HEREDIA MARTINEZ, MARCOS",
+      "ARENAS JIMÉNEZ-ORTIZ, IGNACIO"
+     ],
+     "tiempo": "01:48:97",
+     "segundos": 108.97,
+     "estado": "OK",
+     "puntos": 14
+    },
+    {
+     "puesto": 5,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "equipo": "cadete",
+     "integrantes": [
+      "FERNÁNDEZ SÁNCHEZ, RAFA",
+      "LLORET GARCÍA, LEO",
+      "SENCHENKO, ANDREY",
+      "SHAMSHYN, HLIB"
+     ],
+     "tiempo": "01:58:94",
+     "segundos": 118.94,
+     "estado": "OK",
+     "puntos": 13
+    },
+    {
+     "puesto": 6,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "equipo": "cadete",
+     "integrantes": [
+      "AGUILERA GUTIÉRREZ, BLAI",
+      "CAURIN MOCHOLÍ, ANTONIO",
+      "PASTOR HERRADOR, ANHEL",
+      "GARCIA MARTINEZ, MARC"
+     ],
+     "tiempo": "02:05:93",
+     "segundos": 125.93,
+     "estado": "OK",
+     "puntos": 12
+    }
+   ],
    "hora": "18:15",
    "series": [
     {
@@ -11137,7 +11625,68 @@
    "categoria": "infantil",
    "sexo": "F",
    "relevo": true,
-   "resultados": [],
+   "resultados": [
+    {
+     "puesto": 1,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "equipo": "infantil",
+     "integrantes": [
+      "REQUENA ROMEU, TELMA",
+      "ALMONACID MATA, ALMA",
+      "URBANO ROBLEDO, GADEA",
+      "CASAS YÁÑEZ, MARTINA"
+     ],
+     "tiempo": "02:15:62",
+     "segundos": 135.62,
+     "estado": "OK",
+     "puntos": 20
+    },
+    {
+     "puesto": 2,
+     "club": "Club Natación SOS Bétera",
+     "equipo": "infantil",
+     "integrantes": [
+      "SARABIA ARIZA, MIRIAM",
+      "CERVERA ROMERO, ALICIA",
+      "BALLESTER BOVÍ, VANESSA",
+      "ELIETT ESTRADA, FLAVIA NICOLE"
+     ],
+     "tiempo": "02:17:55",
+     "segundos": 137.55,
+     "estado": "OK",
+     "puntos": 18
+    },
+    {
+     "puesto": 3,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "equipo": "infantil",
+     "integrantes": [
+      "ERMACHKOVA, VIKTORIA",
+      "GIRONA GARCIA, AITANA",
+      "IBÁÑEZ NARANJO, JULIA",
+      "ZAGORODNIUK, MILA"
+     ],
+     "tiempo": null,
+     "segundos": null,
+     "estado": "Baja",
+     "puntos": 0
+    },
+    {
+     "puesto": 4,
+     "club": "Club Natación Top Ten Alicante",
+     "equipo": "infantil",
+     "integrantes": [
+      "BOX OLMEDO, MARTINA",
+      "DIEZ IBAÑEZ, ADRIANA",
+      "ENCARNACION NAVARRO, ALBA",
+      "RAMIREZ VASCO, MARIA CAMILA"
+     ],
+     "tiempo": null,
+     "segundos": null,
+     "estado": "Baja",
+     "puntos": 0
+    }
+   ],
    "hora": "18:17",
    "series": [
     {
@@ -11184,7 +11733,98 @@
    "categoria": "infantil",
    "sexo": "M",
    "relevo": true,
-   "resultados": [],
+   "resultados": [
+    {
+     "puesto": 1,
+     "club": "Club Deportivo Natación Aldaia",
+     "equipo": "infantil",
+     "integrantes": [
+      "GARCIA ENCARNACION, EDUARDO",
+      "AMBROSIO VALERA, KILIAN",
+      "ALBORS GIL, MARC",
+      "AMBROSIO VALERA, PABLO"
+     ],
+     "tiempo": "01:56:80",
+     "segundos": 116.8,
+     "estado": "OK",
+     "puntos": 20
+    },
+    {
+     "puesto": 2,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "equipo": "infantil",
+     "integrantes": [
+      "CHIRIVELLA SOLER, ALEXANDRE",
+      "CARRASQUER RÓDENAS, JULIO",
+      "GIL GONZÁLEZ, ARTURO",
+      "MOLINA VILA, MARC"
+     ],
+     "tiempo": "02:08:77",
+     "segundos": 128.77,
+     "estado": "OK",
+     "puntos": 18
+    },
+    {
+     "puesto": 3,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "equipo": "infantil",
+     "integrantes": [
+      "HERNÁNDEZ COLOMER, LUCAS",
+      "BADICA, ALEXEI",
+      "SOLER MARTÍNEZ, JORDI",
+      "VARÓN URUEÑA, SANTIAGO"
+     ],
+     "tiempo": "02:13:43",
+     "segundos": 133.43,
+     "estado": "OK",
+     "puntos": 16
+    },
+    {
+     "puesto": 4,
+     "club": "Club Salvamento y Natación Silla",
+     "equipo": "infantil",
+     "integrantes": [
+      "MORENO DE LA OSSA, MARTIN",
+      "VASILEV CASANOVA, VICTOR",
+      "LUNA GOMEZ, JUANFRAN",
+      "MORILLA ALAPONT, XAVI"
+     ],
+     "tiempo": "02:14:07",
+     "segundos": 134.07,
+     "estado": "OK",
+     "puntos": 14
+    },
+    {
+     "puesto": 5,
+     "club": "Club Natación SOS Bétera",
+     "equipo": "infantil",
+     "integrantes": [
+      "BARQUIN ESPI, PABLO",
+      "RAMOS SANCHEZ, HECTOR",
+      "VAZQUEZ CARRILLO, RODRIGO",
+      "GAFTON, ERICK GABRIEL"
+     ],
+     "tiempo": "02:29:14",
+     "segundos": 149.14,
+     "estado": "OK",
+     "puntos": 13
+    },
+    {
+     "puesto": 6,
+     "club": "Club Natación Top Ten Alicante",
+     "equipo": "infantil",
+     "integrantes": [
+      "AKCHICHE, MOHAMED ALI",
+      "FEIJÓO MAIZ, DIEGO",
+      "LEIVA GALLARDO, PABLO",
+      "SANCHEZ SANTOS, OLIVER"
+     ],
+     "tiempo": null,
+     "segundos": null,
+     "estado": "Baja",
+     "puntos": 0
+    }
+   ],
    "hora": "18:18",
    "series": [
     {
