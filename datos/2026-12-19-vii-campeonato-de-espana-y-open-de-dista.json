@@ -1078,18 +1078,73 @@
    "series": [
     {
      "serie": 1,
+     "calle": 1,
+     "nombre": "GONZALO FERNÁNDEZ, HECTOR",
+     "anio": 2012,
+     "club": "C.D.E Pacífico Salvamento",
+     "id": "GONZALO FERNANDEZ, HECTOR|2012",
+     "marca": "00:30:93",
+     "marca_seg": 30.93,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 1,
+     "calle": 2,
+     "nombre": "GIL CARAVACA, DANIEL",
+     "anio": 2012,
+     "club": "Alcarreño de Salvamento y Socorrismo",
+     "id": "GIL CARAVACA, DANIEL|2012",
+     "marca": "00:30:46",
+     "marca_seg": 30.46,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 1,
      "calle": 3,
-     "nombre": "CARAMES MERINO, MARCO",
-     "anio": 2011,
+     "nombre": "SANCHEZ GOMEZ, ANTONIO",
+     "anio": 2012,
      "club": "Club Natación y Salvamento Albasit",
-     "id": "CARAMES MERINO, MARCO|2011",
-     "marca": "00:30:95",
-     "marca_seg": 30.95,
+     "id": "SANCHEZ GOMEZ, ANTONIO|2012",
+     "marca": "00:30:23",
+     "marca_seg": 30.23,
      "marca_piscina": "25M"
     },
     {
      "serie": 1,
      "calle": 4,
+     "nombre": "SANCHEZ-ABARCA CASTAÑO, GONZALO",
+     "anio": 2012,
+     "club": "Alcarreño de Salvamento y Socorrismo",
+     "id": "SANCHEZ-ABARCA CASTANO, GONZALO|2012",
+     "marca": "00:29:86",
+     "marca_seg": 29.86,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 1,
+     "calle": 5,
+     "nombre": "VARELA GONZALEZ, RAUL",
+     "anio": 2012,
+     "club": "Club Acuático Umia",
+     "id": "VARELA GONZALEZ, RAUL|2012",
+     "marca": "00:30:20",
+     "marca_seg": 30.2,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 1,
+     "calle": 6,
+     "nombre": "CENDON CARRERA, MIGUEL",
+     "anio": 2011,
+     "club": "Club Deportivo Unión Esgueva SOSVA",
+     "id": "CENDON CARRERA, MIGUEL|2011",
+     "marca": "00:30:61",
+     "marca_seg": 30.61,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 1,
+     "calle": 7,
      "nombre": "LOZANO CASTILLA, AURELIO",
      "anio": 2011,
      "club": "Club Natación y Salvamento Albasit",
@@ -1100,51 +1155,18 @@
     },
     {
      "serie": 1,
-     "calle": 5,
-     "nombre": "GONZALO FERNÁNDEZ, HECTOR",
-     "anio": 2012,
-     "club": "C.D.E Pacífico Salvamento",
-     "id": "GONZALO FERNANDEZ, HECTOR|2012",
-     "marca": "00:30:93",
-     "marca_seg": 30.93,
+     "calle": 8,
+     "nombre": "CARAMES MERINO, MARCO",
+     "anio": 2011,
+     "club": "Club Natación y Salvamento Albasit",
+     "id": "CARAMES MERINO, MARCO|2011",
+     "marca": "00:30:95",
+     "marca_seg": 30.95,
      "marca_piscina": "25M"
     },
     {
      "serie": 2,
      "calle": 1,
-     "nombre": "GIL CARAVACA, DANIEL",
-     "anio": 2012,
-     "club": "Alcarreño de Salvamento y Socorrismo",
-     "id": "GIL CARAVACA, DANIEL|2012",
-     "marca": "00:30:46",
-     "marca_seg": 30.46,
-     "marca_piscina": "25M"
-    },
-    {
-     "serie": 2,
-     "calle": 2,
-     "nombre": "SANCHEZ GOMEZ, ANTONIO",
-     "anio": 2012,
-     "club": "Club Natación y Salvamento Albasit",
-     "id": "SANCHEZ GOMEZ, ANTONIO|2012",
-     "marca": "00:30:23",
-     "marca_seg": 30.23,
-     "marca_piscina": "25M"
-    },
-    {
-     "serie": 2,
-     "calle": 3,
-     "nombre": "SANCHEZ-ABARCA CASTAÑO, GONZALO",
-     "anio": 2012,
-     "club": "Alcarreño de Salvamento y Socorrismo",
-     "id": "SANCHEZ-ABARCA CASTANO, GONZALO|2012",
-     "marca": "00:29:86",
-     "marca_seg": 29.86,
-     "marca_piscina": "25M"
-    },
-    {
-     "serie": 2,
-     "calle": 4,
      "nombre": "RADA RESPUELA, SEBASTIAN",
      "anio": 2012,
      "club": "Club A.C.N. Marisma",
@@ -1155,106 +1177,7 @@
     },
     {
      "serie": 2,
-     "calle": 5,
-     "nombre": "DARQUISTADE MOLLEDO, JULEN",
-     "anio": 2012,
-     "club": "Club Playas de Castro Urdiales",
-     "id": "DARQUISTADE MOLLEDO, JULEN|2012",
-     "marca": "00:29:75",
-     "marca_seg": 29.75,
-     "marca_piscina": "25M"
-    },
-    {
-     "serie": 2,
-     "calle": 6,
-     "nombre": "VARELA GONZALEZ, RAUL",
-     "anio": 2012,
-     "club": "Club Acuático Umia",
-     "id": "VARELA GONZALEZ, RAUL|2012",
-     "marca": "00:30:20",
-     "marca_seg": 30.2,
-     "marca_piscina": "25E"
-    },
-    {
-     "serie": 2,
-     "calle": 7,
-     "nombre": "CENDON CARRERA, MIGUEL",
-     "anio": 2011,
-     "club": "Club Deportivo Unión Esgueva SOSVA",
-     "id": "CENDON CARRERA, MIGUEL|2011",
-     "marca": "00:30:61",
-     "marca_seg": 30.61,
-     "marca_piscina": "25E"
-    },
-    {
-     "serie": 3,
-     "calle": 1,
-     "nombre": "FERNANDEZ GONZALEZ, FERNANDO",
-     "anio": 2011,
-     "club": "Club Multideporte Valladolid",
-     "id": "FERNANDEZ GONZALEZ, FERNANDO|2011",
-     "marca": "00:29:67",
-     "marca_seg": 29.67,
-     "marca_piscina": "25E"
-    },
-    {
-     "serie": 3,
      "calle": 2,
-     "nombre": "MORENO SALAZAR, DANIEL",
-     "anio": 2011,
-     "club": "Club Natación Top Ten Alicante",
-     "id": "MORENO SALAZAR, DANIEL|2011",
-     "marca": "00:29:47",
-     "marca_seg": 29.47,
-     "marca_piscina": "25E"
-    },
-    {
-     "serie": 3,
-     "calle": 3,
-     "nombre": "BERNAL IRUELA, DAVID",
-     "anio": 2011,
-     "club": "Alcarreño de Salvamento y Socorrismo",
-     "id": "BERNAL IRUELA, DAVID|2011",
-     "marca": "00:28:99",
-     "marca_seg": 28.99,
-     "marca_piscina": "25M"
-    },
-    {
-     "serie": 3,
-     "calle": 4,
-     "nombre": "FUENTES GARCIA, MARCOS",
-     "anio": 2009,
-     "club": "Club Deportivo Natación Aldaia",
-     "id": "FUENTES GARCIA, MARCOS|2009",
-     "marca": "00:28:99",
-     "marca_seg": 28.99,
-     "marca_piscina": "25E"
-    },
-    {
-     "serie": 3,
-     "calle": 5,
-     "nombre": "QUINTANA FERNANDEZ, VICTOR",
-     "anio": 2011,
-     "club": "Club Deportivo Oca S.O.S",
-     "id": "QUINTANA FERNANDEZ, VICTOR|2011",
-     "marca": "00:29:14",
-     "marca_seg": 29.14,
-     "marca_piscina": "25E"
-    },
-    {
-     "serie": 3,
-     "calle": 6,
-     "nombre": "ZARZOSO DE ISIDRO, JAVIER",
-     "anio": 2011,
-     "club": "Club Arriacense de Natación",
-     "id": "ZARZOSO DE ISIDRO, JAVIER|2011",
-     "marca": "00:29:13",
-     "marca_seg": 29.13,
-     "marca_piscina": "25M"
-    },
-    {
-     "serie": 3,
-     "calle": 7,
      "nombre": "JIMENEZ MARTIN DE LA SIERRA, HUGO",
      "anio": 2011,
      "club": "Club Leucante",
@@ -1264,85 +1187,74 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 4,
-     "calle": 1,
-     "nombre": "ABELLA BOUZAS, CARLOS",
+     "serie": 2,
+     "calle": 3,
+     "nombre": "ZARZOSO DE ISIDRO, JAVIER",
      "anio": 2011,
-     "club": "Club Acuático Umia",
-     "id": "ABELLA BOUZAS, CARLOS|2011",
-     "marca": "00:28:78",
-     "marca_seg": 28.78,
+     "club": "Club Arriacense de Natación",
+     "id": "ZARZOSO DE ISIDRO, JAVIER|2011",
+     "marca": "00:29:13",
+     "marca_seg": 29.13,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 2,
+     "calle": 4,
+     "nombre": "QUINTANA FERNANDEZ, VICTOR",
+     "anio": 2011,
+     "club": "Club Deportivo Oca S.O.S",
+     "id": "QUINTANA FERNANDEZ, VICTOR|2011",
+     "marca": "00:29:14",
+     "marca_seg": 29.14,
      "marca_piscina": "25E"
     },
     {
-     "serie": 4,
-     "calle": 2,
-     "nombre": "PRATS MARTÍNEZ, ANDRES",
+     "serie": 2,
+     "calle": 5,
+     "nombre": "BERNAL IRUELA, DAVID",
+     "anio": 2011,
+     "club": "Alcarreño de Salvamento y Socorrismo",
+     "id": "BERNAL IRUELA, DAVID|2011",
+     "marca": "00:28:99",
+     "marca_seg": 28.99,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 2,
+     "calle": 6,
+     "nombre": "MORENO SALAZAR, DANIEL",
      "anio": 2011,
      "club": "Club Natación Top Ten Alicante",
-     "id": "PRATS MARTINEZ, ANDRES|2011",
-     "marca": "00:28:74",
-     "marca_seg": 28.74,
+     "id": "MORENO SALAZAR, DANIEL|2011",
+     "marca": "00:29:47",
+     "marca_seg": 29.47,
      "marca_piscina": "25E"
     },
     {
-     "serie": 4,
-     "calle": 3,
-     "nombre": "BARRANCO GARCIA, ANGEL",
-     "anio": 2010,
-     "club": "Club Deportivo Natación Aldaia",
-     "id": "BARRANCO GARCIA, ANGEL|2010",
-     "marca": "00:28:68",
-     "marca_seg": 28.68,
-     "marca_piscina": "25E"
-    },
-    {
-     "serie": 4,
-     "calle": 4,
-     "nombre": "FERRÍN RUIBAL, LOIS",
-     "anio": 2011,
-     "club": "Club Acuático Umia",
-     "id": "FERRIN RUIBAL, LOIS|2011",
-     "marca": "00:28:62",
-     "marca_seg": 28.62,
-     "marca_piscina": "25E"
-    },
-    {
-     "serie": 4,
-     "calle": 5,
-     "nombre": "SANCHEZ MONGE, RUBEN",
-     "anio": 2010,
-     "club": "Alcarreño de Salvamento y Socorrismo",
-     "id": "SANCHEZ MONGE, RUBEN|2010",
-     "marca": "00:28:48",
-     "marca_seg": 28.48,
-     "marca_piscina": "25M"
-    },
-    {
-     "serie": 4,
-     "calle": 6,
-     "nombre": "FERREÑO VARELA, HUGO",
-     "anio": 2012,
-     "club": "Club Salvamento Acuático Laracha - SAL",
-     "id": "FERRENO VARELA, HUGO|2012",
-     "marca": "00:28:72",
-     "marca_seg": 28.72,
-     "marca_piscina": "25E"
-    },
-    {
-     "serie": 4,
+     "serie": 2,
      "calle": 7,
-     "nombre": "ESCOBAR RODRIGUEZ, HUGO",
-     "anio": 2009,
-     "club": "Club Salvamento Rhinos Ciudad Real",
-     "id": "ESCOBAR RODRIGUEZ, HUGO|2009",
-     "marca": "00:28:57",
-     "marca_seg": 28.57,
+     "nombre": "FERNANDEZ GONZALEZ, FERNANDO",
+     "anio": 2011,
+     "club": "Club Multideporte Valladolid",
+     "id": "FERNANDEZ GONZALEZ, FERNANDO|2011",
+     "marca": "00:29:67",
+     "marca_seg": 29.67,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 2,
+     "calle": 8,
+     "nombre": "DARQUISTADE MOLLEDO, JULEN",
+     "anio": 2012,
+     "club": "Club Playas de Castro Urdiales",
+     "id": "DARQUISTADE MOLLEDO, JULEN|2012",
+     "marca": "00:29:75",
+     "marca_seg": 29.75,
      "marca_piscina": "25M"
     },
     {
-     "serie": 4,
-     "calle": 8,
+     "serie": 3,
+     "calle": 1,
      "nombre": "MONTEMAYOR LOPEZ, MARCOS",
      "anio": 2010,
      "club": "Club Natación SOS Bétera",
@@ -1352,18 +1264,95 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 5,
-     "calle": 1,
-     "nombre": "AGUDO MATEO, ADRIÁN",
-     "anio": 2010,
-     "club": "Club Amics de Riudoms",
-     "id": "AGUDO MATEO, ADRIAN|2010",
-     "marca": "00:28:49",
-     "marca_seg": 28.49,
+     "serie": 3,
+     "calle": 2,
+     "nombre": "ESCOBAR RODRIGUEZ, HUGO",
+     "anio": 2009,
+     "club": "Club Salvamento Rhinos Ciudad Real",
+     "id": "ESCOBAR RODRIGUEZ, HUGO|2009",
+     "marca": "00:28:57",
+     "marca_seg": 28.57,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 3,
+     "calle": 3,
+     "nombre": "FERREÑO VARELA, HUGO",
+     "anio": 2012,
+     "club": "Club Salvamento Acuático Laracha - SAL",
+     "id": "FERRENO VARELA, HUGO|2012",
+     "marca": "00:28:72",
+     "marca_seg": 28.72,
      "marca_piscina": "25E"
     },
     {
-     "serie": 5,
+     "serie": 3,
+     "calle": 4,
+     "nombre": "SANCHEZ MONGE, RUBEN",
+     "anio": 2010,
+     "club": "Alcarreño de Salvamento y Socorrismo",
+     "id": "SANCHEZ MONGE, RUBEN|2010",
+     "marca": "00:28:48",
+     "marca_seg": 28.48,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 3,
+     "calle": 5,
+     "nombre": "BARRANCO GARCIA, ANGEL",
+     "anio": 2010,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "BARRANCO GARCIA, ANGEL|2010",
+     "marca": "00:28:68",
+     "marca_seg": 28.68,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 3,
+     "calle": 6,
+     "nombre": "PRATS MARTÍNEZ, ANDRES",
+     "anio": 2011,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "PRATS MARTINEZ, ANDRES|2011",
+     "marca": "00:28:74",
+     "marca_seg": 28.74,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 3,
+     "calle": 7,
+     "nombre": "ABELLA BOUZAS, CARLOS",
+     "anio": 2011,
+     "club": "Club Acuático Umia",
+     "id": "ABELLA BOUZAS, CARLOS|2011",
+     "marca": "00:28:78",
+     "marca_seg": 28.78,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 3,
+     "calle": 8,
+     "nombre": "FUENTES GARCIA, MARCOS",
+     "anio": 2009,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "FUENTES GARCIA, MARCOS|2009",
+     "marca": "00:28:99",
+     "marca_seg": 28.99,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 4,
+     "calle": 1,
+     "nombre": "ESPARCIA DYACHENKO, DANIEL",
+     "anio": 2011,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "ESPARCIA DYACHENKO, DANIEL|2011",
+     "marca": "00:28:60",
+     "marca_seg": 28.6,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 4,
      "calle": 2,
      "nombre": "HERNÁNDEZ SERENA, MARCOS",
      "anio": 2009,
@@ -1374,7 +1363,7 @@
      "marca_piscina": "25M"
     },
     {
-     "serie": 5,
+     "serie": 4,
      "calle": 3,
      "nombre": "INIESTA CARREÑO, LUCAS",
      "anio": 2011,
@@ -1385,7 +1374,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 5,
+     "serie": 4,
      "calle": 4,
      "nombre": "PAZ BUGALLO, ROI",
      "anio": 2009,
@@ -1396,7 +1385,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 5,
+     "serie": 4,
      "calle": 5,
      "nombre": "SOLANO MARTINEZ DE BANOS, ALVARO",
      "anio": 2011,
@@ -1407,7 +1396,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 5,
+     "serie": 4,
      "calle": 6,
      "nombre": "MARTÍNEZ CASADO, MIGUEL",
      "anio": 2009,
@@ -1418,7 +1407,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 5,
+     "serie": 4,
      "calle": 7,
      "nombre": "ROJO PAZ, ÁLVARO",
      "anio": 2010,
@@ -1429,18 +1418,18 @@
      "marca_piscina": "25M"
     },
     {
-     "serie": 5,
+     "serie": 4,
      "calle": 8,
-     "nombre": "ESPARCIA DYACHENKO, DANIEL",
+     "nombre": "FERRÍN RUIBAL, LOIS",
      "anio": 2011,
-     "club": "Club Natación Top Ten Alicante",
-     "id": "ESPARCIA DYACHENKO, DANIEL|2011",
-     "marca": "00:28:60",
-     "marca_seg": 28.6,
+     "club": "Club Acuático Umia",
+     "id": "FERRIN RUIBAL, LOIS|2011",
+     "marca": "00:28:62",
+     "marca_seg": 28.62,
      "marca_piscina": "25E"
     },
     {
-     "serie": 6,
+     "serie": 5,
      "calle": 1,
      "nombre": "MIRANDA TOMEY, AARON",
      "anio": 2012,
@@ -1451,7 +1440,7 @@
      "marca_piscina": "25M"
     },
     {
-     "serie": 6,
+     "serie": 5,
      "calle": 2,
      "nombre": "ELISEEV, IGOR",
      "anio": 2009,
@@ -1462,7 +1451,7 @@
      "marca_piscina": "25M"
     },
     {
-     "serie": 6,
+     "serie": 5,
      "calle": 3,
      "nombre": "TALLO PEREZ, BRUNO",
      "anio": 2010,
@@ -1473,7 +1462,7 @@
      "marca_piscina": "25M"
     },
     {
-     "serie": 6,
+     "serie": 5,
      "calle": 4,
      "nombre": "QUEIJAS IGLESIAS, UNAI",
      "anio": 2011,
@@ -1484,7 +1473,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 6,
+     "serie": 5,
      "calle": 5,
      "nombre": "CUAIRÁN GARAY, IÑAKI",
      "anio": 2009,
@@ -1495,7 +1484,7 @@
      "marca_piscina": "25M"
     },
     {
-     "serie": 6,
+     "serie": 5,
      "calle": 6,
      "nombre": "ROMERO MENDOZA, MARIO",
      "anio": 2010,
@@ -1506,7 +1495,7 @@
      "marca_piscina": "25M"
     },
     {
-     "serie": 6,
+     "serie": 5,
      "calle": 7,
      "nombre": "ALIS BANDRES, ROBERTO",
      "anio": 2009,
@@ -1517,7 +1506,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 6,
+     "serie": 5,
      "calle": 8,
      "nombre": "SÁNCHEZ-ABARCA CASTAÑO, JOSÉ LUIS",
      "anio": 2009,
@@ -1528,7 +1517,7 @@
      "marca_piscina": "25M"
     },
     {
-     "serie": 7,
+     "serie": 6,
      "calle": 1,
      "nombre": "LIMONGE GARCIA, AARON",
      "anio": 2012,
@@ -1539,7 +1528,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 7,
+     "serie": 6,
      "calle": 2,
      "nombre": "ALBU, DAVID NORBERT",
      "anio": 2009,
@@ -1550,7 +1539,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 7,
+     "serie": 6,
      "calle": 3,
      "nombre": "PÁRRAGA RASPEÑO, ÁNGEL",
      "anio": 2005,
@@ -1561,7 +1550,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 7,
+     "serie": 6,
      "calle": 4,
      "nombre": "BARRENETXEA PARRA, ERENOITZ",
      "anio": 2003,
@@ -1572,7 +1561,7 @@
      "marca_piscina": "25M"
     },
     {
-     "serie": 7,
+     "serie": 6,
      "calle": 5,
      "nombre": "PADRINO SANCHEZ, AARON",
      "anio": 2006,
@@ -1583,7 +1572,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 7,
+     "serie": 6,
      "calle": 6,
      "nombre": "AGRELO CANEDO, JAVIER",
      "anio": 2003,
@@ -1594,7 +1583,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 7,
+     "serie": 6,
      "calle": 7,
      "nombre": "CASTILLO CUETOS, NICOLAS",
      "anio": 2012,
@@ -1605,7 +1594,7 @@
      "marca_piscina": "25M"
     },
     {
-     "serie": 7,
+     "serie": 6,
      "calle": 8,
      "nombre": "UTRERO LÓPEZ, VICTOR",
      "anio": 2010,
@@ -1616,7 +1605,7 @@
      "marca_piscina": "25M"
     },
     {
-     "serie": 8,
+     "serie": 7,
      "calle": 1,
      "nombre": "ALMONACID MATA, ARTEMIO",
      "anio": 2011,
@@ -1627,7 +1616,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 8,
+     "serie": 7,
      "calle": 2,
      "nombre": "SOLANO RODRIGUEZ, PABLO",
      "anio": 2006,
@@ -1638,7 +1627,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 8,
+     "serie": 7,
      "calle": 3,
      "nombre": "AGUADO MENDEZ, ALEJANDRO",
      "anio": 2011,
@@ -1649,7 +1638,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 8,
+     "serie": 7,
      "calle": 4,
      "nombre": "CANALES GARCÍA, MARCOS",
      "anio": 2004,
@@ -1660,7 +1649,7 @@
      "marca_piscina": "25M"
     },
     {
-     "serie": 8,
+     "serie": 7,
      "calle": 5,
      "nombre": "MIÑAMBRES MELGOSA, ALEX",
      "anio": 2011,
@@ -1671,7 +1660,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 8,
+     "serie": 7,
      "calle": 6,
      "nombre": "PASTOR PAJARES, ENRIQUE",
      "anio": 2005,
@@ -1682,7 +1671,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 8,
+     "serie": 7,
      "calle": 7,
      "nombre": "ALMENDROS DIAZ, JORGE",
      "anio": 2010,
@@ -1693,7 +1682,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 8,
+     "serie": 7,
      "calle": 8,
      "nombre": "FERNÁNDEZ MORALEDA, ERIK",
      "anio": 2009,
@@ -1704,18 +1693,29 @@
      "marca_piscina": "25M"
     },
     {
-     "serie": 9,
+     "serie": 8,
      "calle": 1,
      "nombre": "GONZALEZ RUIZ ROSO, ANTONIO",
      "anio": 2010,
-     "club": "CLUB DEPORTIVO SALVAMENTO Y SOCORRISMO",
+     "club": "C.D. SALVAMENTO Y SOCORRISMO SYRENIA",
      "id": "GONZALEZ RUIZ ROSO, ANTONIO|2010",
      "marca": "00:27:05",
      "marca_seg": 27.05,
      "marca_piscina": "25M"
     },
     {
-     "serie": 9,
+     "serie": 8,
+     "calle": 2,
+     "nombre": "SALINAS GIMÉNEZ, NEO",
+     "anio": 2010,
+     "club": "Club Natació Reus Ploms",
+     "id": "SALINAS GIMENEZ, NEO|2010",
+     "marca": "00:27:21",
+     "marca_seg": 27.21,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 8,
      "calle": 3,
      "nombre": "GONZALEZ CAÑO, ALVARO",
      "anio": 2010,
@@ -1726,7 +1726,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 9,
+     "serie": 8,
      "calle": 4,
      "nombre": "PALMA PEREZ, PEDRO",
      "anio": 2007,
@@ -1737,7 +1737,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 9,
+     "serie": 8,
      "calle": 5,
      "nombre": "MARTINEZ PEREZ, PABLO",
      "anio": 2009,
@@ -1748,7 +1748,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 9,
+     "serie": 8,
      "calle": 6,
      "nombre": "FERNANDEZ CASTELLANOS, ERIK",
      "anio": 2007,
@@ -1759,7 +1759,7 @@
      "marca_piscina": "25M"
     },
     {
-     "serie": 9,
+     "serie": 8,
      "calle": 7,
      "nombre": "GONZALEZ GALLEGO, ADRIAN",
      "anio": 2008,
@@ -1770,7 +1770,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 9,
+     "serie": 8,
      "calle": 8,
      "nombre": "RUIZ ALONSO, HUGO",
      "anio": 2011,
@@ -1781,7 +1781,7 @@
      "marca_piscina": "25M"
     },
     {
-     "serie": 10,
+     "serie": 9,
      "calle": 1,
      "nombre": "PALAZUELO TOLA, DIEGO",
      "anio": 2010,
@@ -1792,7 +1792,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 10,
+     "serie": 9,
      "calle": 2,
      "nombre": "GARCÍA LEMA, JOEL",
      "anio": 2008,
@@ -1803,7 +1803,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 10,
+     "serie": 9,
      "calle": 3,
      "nombre": "JUAN ROIG, JAUME",
      "anio": 2008,
@@ -1814,7 +1814,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 10,
+     "serie": 9,
      "calle": 4,
      "nombre": "TORRES MARTÍN, PABLO",
      "anio": 2008,
@@ -1825,7 +1825,7 @@
      "marca_piscina": "25M"
     },
     {
-     "serie": 10,
+     "serie": 9,
      "calle": 5,
      "nombre": "ARTAL MATEO, FRANCHO",
      "anio": 1999,
@@ -1836,7 +1836,7 @@
      "marca_piscina": "25M"
     },
     {
-     "serie": 10,
+     "serie": 9,
      "calle": 6,
      "nombre": "PARADINAS GILABERTE, MARIO",
      "anio": 2007,
@@ -1847,7 +1847,7 @@
      "marca_piscina": "25M"
     },
     {
-     "serie": 10,
+     "serie": 9,
      "calle": 7,
      "nombre": "LAVANDEIRA AMADO, ÁLVARO",
      "anio": 2009,
@@ -1858,7 +1858,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 10,
+     "serie": 9,
      "calle": 8,
      "nombre": "PRIETO GARCIA, EDUARDO",
      "anio": 2006,
@@ -1869,7 +1869,7 @@
      "marca_piscina": "25M"
     },
     {
-     "serie": 11,
+     "serie": 10,
      "calle": 1,
      "nombre": "NAVALON HOYA, GONZALO",
      "anio": 2009,
@@ -1880,7 +1880,7 @@
      "marca_piscina": "25M"
     },
     {
-     "serie": 11,
+     "serie": 10,
      "calle": 2,
      "nombre": "ARETXABALETA LARRABIDE, ENAITZ",
      "anio": 2007,
@@ -1891,7 +1891,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 11,
+     "serie": 10,
      "calle": 3,
      "nombre": "CALVO SANTOS, IAN",
      "anio": 2006,
@@ -1902,7 +1902,7 @@
      "marca_piscina": "25M"
     },
     {
-     "serie": 11,
+     "serie": 10,
      "calle": 4,
      "nombre": "BARBILLO RODRÍGUEZ, DIEGO",
      "anio": 2007,
@@ -1913,7 +1913,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 11,
+     "serie": 10,
      "calle": 5,
      "nombre": "GARCÍA LÓPEZ, CHRISTIAN",
      "anio": 2006,
@@ -1924,7 +1924,7 @@
      "marca_piscina": "25M"
     },
     {
-     "serie": 11,
+     "serie": 10,
      "calle": 6,
      "nombre": "BRAVO CONDE, CRISTIAN",
      "anio": 2000,
@@ -1935,7 +1935,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 11,
+     "serie": 10,
      "calle": 7,
      "nombre": "SANZ VILLELGA, IÑIGO",
      "anio": 2000,
@@ -1946,7 +1946,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 11,
+     "serie": 10,
      "calle": 8,
      "nombre": "YUNTA CANTARERO, ISAAC",
      "anio": 2004,
@@ -1957,7 +1957,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 12,
+     "serie": 11,
      "calle": 1,
      "nombre": "CASTELLANOS RODRIGUEZ, ADRIÁN",
      "anio": 2006,
@@ -1968,7 +1968,7 @@
      "marca_piscina": "25M"
     },
     {
-     "serie": 12,
+     "serie": 11,
      "calle": 2,
      "nombre": "CARBALLEDA ABEIJÓN, ANDRÉS",
      "anio": 2009,
@@ -1979,7 +1979,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 12,
+     "serie": 11,
      "calle": 3,
      "nombre": "LOPEZ PIQUERAS, PEDRO",
      "anio": 2009,
@@ -1990,7 +1990,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 12,
+     "serie": 11,
      "calle": 4,
      "nombre": "SAN JOSE GONZALEZ, MARCOS",
      "anio": 2008,
@@ -2001,7 +2001,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 12,
+     "serie": 11,
      "calle": 5,
      "nombre": "PIÑAN GALLEGUILLOS, DAVID",
      "anio": 2008,
@@ -2012,7 +2012,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 12,
+     "serie": 11,
      "calle": 6,
      "nombre": "CARRASCO HERRAIZ, CARLOS",
      "anio": 2004,
@@ -2023,7 +2023,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 12,
+     "serie": 11,
      "calle": 7,
      "nombre": "FERNANDEZ DE ARROYABE ZABALA, IÑIGO",
      "anio": 2002,
@@ -2034,7 +2034,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 12,
+     "serie": 11,
      "calle": 8,
      "nombre": "ALONSO DE LA CRUZ, IVAN",
      "anio": 2004,
@@ -2045,7 +2045,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 13,
+     "serie": 12,
      "calle": 1,
      "nombre": "FERNANDEZ MONTES, ADRIAN",
      "anio": 2002,
@@ -2056,7 +2056,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 13,
+     "serie": 12,
      "calle": 2,
      "nombre": "GONZALEZ GALLEGO, BORJA",
      "anio": 2011,
@@ -2067,7 +2067,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 13,
+     "serie": 12,
      "calle": 3,
      "nombre": "ALVAREZ ACERON, LEO",
      "anio": 2009,
@@ -2078,7 +2078,7 @@
      "marca_piscina": "25M"
     },
     {
-     "serie": 13,
+     "serie": 12,
      "calle": 4,
      "nombre": "CAMPOS VARELA, SERGIO",
      "anio": 1996,
@@ -2089,7 +2089,7 @@
      "marca_piscina": "25M"
     },
     {
-     "serie": 13,
+     "serie": 12,
      "calle": 5,
      "nombre": "LOPEZ VICENTE, IKER",
      "anio": 2004,
@@ -2100,7 +2100,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 13,
+     "serie": 12,
      "calle": 6,
      "nombre": "CALZADA GIL DE PAREJA, JUAN JOSE",
      "anio": 2009,
@@ -2111,7 +2111,7 @@
      "marca_piscina": "25M"
     },
     {
-     "serie": 13,
+     "serie": 12,
      "calle": 7,
      "nombre": "REVILLA LLAMAS, GUILLERMO",
      "anio": 2009,
@@ -2122,7 +2122,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 13,
+     "serie": 12,
      "calle": 8,
      "nombre": "CASTELO VARELA, MATEO",
      "anio": 2011,
@@ -10083,18 +10083,73 @@
    "series": [
     {
      "serie": 1,
-     "calle": 3,
-     "nombre": "SOLANO GUILLÉN, JAVIER",
-     "anio": 2011,
-     "club": "Club Inia Salvamento y Socorrismo",
-     "id": "SOLANO GUILLEN, JAVIER|2011",
+     "calle": 1,
+     "nombre": "GONZALO FERNÁNDEZ, HECTOR",
+     "anio": 2012,
+     "club": "C.D.E Pacífico Salvamento",
+     "id": "GONZALO FERNANDEZ, HECTOR|2012",
      "marca": "00:18:28",
      "marca_seg": 18.28,
      "marca_piscina": "25M"
     },
     {
      "serie": 1,
+     "calle": 2,
+     "nombre": "LOZANO CASTILLA, AURELIO",
+     "anio": 2011,
+     "club": "Club Natación y Salvamento Albasit",
+     "id": "LOZANO CASTILLA, AURELIO|2011",
+     "marca": "00:17:96",
+     "marca_seg": 17.96,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 1,
+     "calle": 3,
+     "nombre": "RADA RESPUELA, SEBASTIAN",
+     "anio": 2012,
+     "club": "Club A.C.N. Marisma",
+     "id": "RADA RESPUELA, SEBASTIAN|2012",
+     "marca": "00:17:78",
+     "marca_seg": 17.78,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 1,
      "calle": 4,
+     "nombre": "GARCIA CONTRERAS, YOEL",
+     "anio": 2011,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "GARCIA CONTRERAS, YOEL|2011",
+     "marca": "00:17:70",
+     "marca_seg": 17.7,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 1,
+     "calle": 5,
+     "nombre": "ZARZOSO DE ISIDRO, JAVIER",
+     "anio": 2011,
+     "club": "Club Arriacense de Natación",
+     "id": "ZARZOSO DE ISIDRO, JAVIER|2011",
+     "marca": "00:17:72",
+     "marca_seg": 17.72,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 1,
+     "calle": 6,
+     "nombre": "REBOLLAR CALDAS, MARCO",
+     "anio": 2011,
+     "club": "Club Acuático Umia",
+     "id": "REBOLLAR CALDAS, MARCO|2011",
+     "marca": "00:18:13",
+     "marca_seg": 18.13,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 1,
+     "calle": 7,
      "nombre": "SEVILLA CASTRILLO, ASER",
      "anio": 2012,
      "club": "C. D. SOS La Bañeza",
@@ -10105,11 +10160,11 @@
     },
     {
      "serie": 1,
-     "calle": 5,
-     "nombre": "GONZALO FERNÁNDEZ, HECTOR",
-     "anio": 2012,
-     "club": "C.D.E Pacífico Salvamento",
-     "id": "GONZALO FERNANDEZ, HECTOR|2012",
+     "calle": 8,
+     "nombre": "SOLANO GUILLÉN, JAVIER",
+     "anio": 2011,
+     "club": "Club Inia Salvamento y Socorrismo",
+     "id": "SOLANO GUILLEN, JAVIER|2011",
      "marca": "00:18:28",
      "marca_seg": 18.28,
      "marca_piscina": "25M"
@@ -10117,39 +10172,6 @@
     {
      "serie": 2,
      "calle": 1,
-     "nombre": "LOZANO CASTILLA, AURELIO",
-     "anio": 2011,
-     "club": "Club Natación y Salvamento Albasit",
-     "id": "LOZANO CASTILLA, AURELIO|2011",
-     "marca": "00:17:96",
-     "marca_seg": 17.96,
-     "marca_piscina": "25M"
-    },
-    {
-     "serie": 2,
-     "calle": 2,
-     "nombre": "RADA RESPUELA, SEBASTIAN",
-     "anio": 2012,
-     "club": "Club A.C.N. Marisma",
-     "id": "RADA RESPUELA, SEBASTIAN|2012",
-     "marca": "00:17:78",
-     "marca_seg": 17.78,
-     "marca_piscina": "25M"
-    },
-    {
-     "serie": 2,
-     "calle": 3,
-     "nombre": "GARCIA CONTRERAS, YOEL",
-     "anio": 2011,
-     "club": "Club Deportivo Neptuno Benidorm",
-     "id": "GARCIA CONTRERAS, YOEL|2011",
-     "marca": "00:17:70",
-     "marca_seg": 17.7,
-     "marca_piscina": "25M"
-    },
-    {
-     "serie": 2,
-     "calle": 4,
      "nombre": "GIL CARAVACA, DANIEL",
      "anio": 2012,
      "club": "Alcarreño de Salvamento y Socorrismo",
@@ -10160,106 +10182,7 @@
     },
     {
      "serie": 2,
-     "calle": 5,
-     "nombre": "DURAN IVARS, SERGI",
-     "anio": 2012,
-     "club": "Club Deportivo Neptuno Benidorm",
-     "id": "DURAN IVARS, SERGI|2012",
-     "marca": "00:17:58",
-     "marca_seg": 17.58,
-     "marca_piscina": "25M"
-    },
-    {
-     "serie": 2,
-     "calle": 6,
-     "nombre": "ZARZOSO DE ISIDRO, JAVIER",
-     "anio": 2011,
-     "club": "Club Arriacense de Natación",
-     "id": "ZARZOSO DE ISIDRO, JAVIER|2011",
-     "marca": "00:17:72",
-     "marca_seg": 17.72,
-     "marca_piscina": "25M"
-    },
-    {
-     "serie": 2,
-     "calle": 7,
-     "nombre": "REBOLLAR CALDAS, MARCO",
-     "anio": 2011,
-     "club": "Club Acuático Umia",
-     "id": "REBOLLAR CALDAS, MARCO|2011",
-     "marca": "00:18:13",
-     "marca_seg": 18.13,
-     "marca_piscina": "25E"
-    },
-    {
-     "serie": 3,
-     "calle": 1,
-     "nombre": "SÁNCHEZ GUTIÉRREZ, MARIO",
-     "anio": 2011,
-     "club": "Club Deportivo Unión Esgueva SOSVA",
-     "id": "SANCHEZ GUTIERREZ, MARIO|2011",
-     "marca": "00:17:69",
-     "marca_seg": 17.69,
-     "marca_piscina": "25E"
-    },
-    {
-     "serie": 3,
      "calle": 2,
-     "nombre": "SANCHEZ-ABARCA CASTAÑO, GONZALO",
-     "anio": 2012,
-     "club": "Alcarreño de Salvamento y Socorrismo",
-     "id": "SANCHEZ-ABARCA CASTANO, GONZALO|2012",
-     "marca": "00:17:38",
-     "marca_seg": 17.38,
-     "marca_piscina": "25M"
-    },
-    {
-     "serie": 3,
-     "calle": 3,
-     "nombre": "PINTOS FERNANDEZ, BOSCO",
-     "anio": 2011,
-     "club": "Club Deportivo Unión Esgueva SOSVA",
-     "id": "PINTOS FERNANDEZ, BOSCO|2011",
-     "marca": "00:17:50",
-     "marca_seg": 17.5,
-     "marca_piscina": "25E"
-    },
-    {
-     "serie": 3,
-     "calle": 4,
-     "nombre": "BERNAL IRUELA, DAVID",
-     "anio": 2011,
-     "club": "Alcarreño de Salvamento y Socorrismo",
-     "id": "BERNAL IRUELA, DAVID|2011",
-     "marca": "00:17:20",
-     "marca_seg": 17.2,
-     "marca_piscina": "25M"
-    },
-    {
-     "serie": 3,
-     "calle": 5,
-     "nombre": "JIMENEZ MARTIN DE LA SIERRA, HUGO",
-     "anio": 2011,
-     "club": "Club Leucante",
-     "id": "JIMENEZ MARTIN DE LA SIERRA, HUGO|2011",
-     "marca": "00:17:26",
-     "marca_seg": 17.26,
-     "marca_piscina": "25M"
-    },
-    {
-     "serie": 3,
-     "calle": 6,
-     "nombre": "GOMEZ HERNANDO, ALEJANDRO",
-     "anio": 2012,
-     "club": "Club Deportivo Unión Esgueva SOSVA",
-     "id": "GOMEZ HERNANDO, ALEJANDRO|2012",
-     "marca": "00:17:54",
-     "marca_seg": 17.54,
-     "marca_piscina": "25E"
-    },
-    {
-     "serie": 3,
-     "calle": 7,
      "nombre": "LANZA MARTINEZ, JONAS",
      "anio": 2012,
      "club": "Club A.C.N. Marisma",
@@ -10269,85 +10192,74 @@
      "marca_piscina": "25M"
     },
     {
-     "serie": 4,
-     "calle": 1,
-     "nombre": "ABELLA BOUZAS, CARLOS",
-     "anio": 2011,
-     "club": "Club Acuático Umia",
-     "id": "ABELLA BOUZAS, CARLOS|2011",
-     "marca": "00:17:27",
-     "marca_seg": 17.27,
-     "marca_piscina": "25E"
-    },
-    {
-     "serie": 4,
-     "calle": 2,
-     "nombre": "AGUADO MENDEZ, ALEJANDRO",
-     "anio": 2011,
-     "club": "Alcarreño de Salvamento y Socorrismo",
-     "id": "AGUADO MENDEZ, ALEJANDRO|2011",
-     "marca": "00:16:88",
-     "marca_seg": 16.88,
-     "marca_piscina": "25E"
-    },
-    {
-     "serie": 4,
+     "serie": 2,
      "calle": 3,
-     "nombre": "CASTELO VARELA, MATEO",
-     "anio": 2011,
-     "club": "Club Salvamento y Socorrismo Carballo - SYSCA",
-     "id": "CASTELO VARELA, MATEO|2011",
-     "marca": "00:16:85",
-     "marca_seg": 16.85,
+     "nombre": "GOMEZ HERNANDO, ALEJANDRO",
+     "anio": 2012,
+     "club": "Club Deportivo Unión Esgueva SOSVA",
+     "id": "GOMEZ HERNANDO, ALEJANDRO|2012",
+     "marca": "00:17:54",
+     "marca_seg": 17.54,
      "marca_piscina": "25E"
     },
     {
-     "serie": 4,
+     "serie": 2,
      "calle": 4,
-     "nombre": "CARAMES MERINO, MARCO",
+     "nombre": "JIMENEZ MARTIN DE LA SIERRA, HUGO",
      "anio": 2011,
-     "club": "Club Natación y Salvamento Albasit",
-     "id": "CARAMES MERINO, MARCO|2011",
-     "marca": "00:16:61",
-     "marca_seg": 16.61,
+     "club": "Club Leucante",
+     "id": "JIMENEZ MARTIN DE LA SIERRA, HUGO|2011",
+     "marca": "00:17:26",
+     "marca_seg": 17.26,
      "marca_piscina": "25M"
     },
     {
-     "serie": 4,
+     "serie": 2,
      "calle": 5,
-     "nombre": "HRISTOV DIMITROV, ANTONIO",
+     "nombre": "PINTOS FERNANDEZ, BOSCO",
      "anio": 2011,
-     "club": "Club Inia Salvamento y Socorrismo",
-     "id": "HRISTOV DIMITROV, ANTONIO|2011",
-     "marca": "00:16:61",
-     "marca_seg": 16.61,
+     "club": "Club Deportivo Unión Esgueva SOSVA",
+     "id": "PINTOS FERNANDEZ, BOSCO|2011",
+     "marca": "00:17:50",
+     "marca_seg": 17.5,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 2,
+     "calle": 6,
+     "nombre": "SANCHEZ-ABARCA CASTAÑO, GONZALO",
+     "anio": 2012,
+     "club": "Alcarreño de Salvamento y Socorrismo",
+     "id": "SANCHEZ-ABARCA CASTANO, GONZALO|2012",
+     "marca": "00:17:38",
+     "marca_seg": 17.38,
      "marca_piscina": "25M"
     },
     {
-     "serie": 4,
-     "calle": 6,
-     "nombre": "DIAZ MARTIN, SAMUEL",
-     "anio": 2011,
-     "club": "Club Deportivo Neptuno Benidorm",
-     "id": "DIAZ MARTIN, SAMUEL|2011",
-     "marca": "00:16:86",
-     "marca_seg": 16.86,
-     "marca_piscina": "25E"
-    },
-    {
-     "serie": 4,
+     "serie": 2,
      "calle": 7,
-     "nombre": "FERRÍN RUIBAL, LOIS",
+     "nombre": "SÁNCHEZ GUTIÉRREZ, MARIO",
      "anio": 2011,
-     "club": "Club Acuático Umia",
-     "id": "FERRIN RUIBAL, LOIS|2011",
-     "marca": "00:17:16",
-     "marca_seg": 17.16,
+     "club": "Club Deportivo Unión Esgueva SOSVA",
+     "id": "SANCHEZ GUTIERREZ, MARIO|2011",
+     "marca": "00:17:69",
+     "marca_seg": 17.69,
      "marca_piscina": "25E"
     },
     {
-     "serie": 4,
+     "serie": 2,
      "calle": 8,
+     "nombre": "DURAN IVARS, SERGI",
+     "anio": 2012,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "DURAN IVARS, SERGI|2012",
+     "marca": "00:17:58",
+     "marca_seg": 17.58,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 3,
+     "calle": 1,
      "nombre": "DARQUISTADE MOLLEDO, JULEN",
      "anio": 2012,
      "club": "Club Playas de Castro Urdiales",
@@ -10357,85 +10269,85 @@
      "marca_piscina": "25M"
     },
     {
-     "serie": 5,
-     "calle": 1,
-     "nombre": "ROJO PAZ, ÁLVARO",
-     "anio": 2010,
-     "club": "C.D.E Pacífico Salvamento",
-     "id": "ROJO PAZ, ALVARO|2010",
-     "marca": "00:16:32",
-     "marca_seg": 16.32,
-     "marca_piscina": "25M"
-    },
-    {
-     "serie": 5,
+     "serie": 3,
      "calle": 2,
-     "nombre": "LIMONGE GARCIA, AARON",
-     "anio": 2012,
-     "club": "Club Deportivo Sirenas de Catarroja",
-     "id": "LIMONGE GARCIA, AARON|2012",
-     "marca": "00:16:31",
-     "marca_seg": 16.31,
-     "marca_piscina": "25M"
+     "nombre": "FERRÍN RUIBAL, LOIS",
+     "anio": 2011,
+     "club": "Club Acuático Umia",
+     "id": "FERRIN RUIBAL, LOIS|2011",
+     "marca": "00:17:16",
+     "marca_seg": 17.16,
+     "marca_piscina": "25E"
     },
     {
-     "serie": 5,
+     "serie": 3,
      "calle": 3,
-     "nombre": "PEREZ MENDEZ, RODRIGO",
-     "anio": 2009,
-     "club": "Club A.C.N. Marisma",
-     "id": "PEREZ MENDEZ, RODRIGO|2009",
-     "marca": "00:16:21",
-     "marca_seg": 16.21,
-     "marca_piscina": "25M"
+     "nombre": "DIAZ MARTIN, SAMUEL",
+     "anio": 2011,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "DIAZ MARTIN, SAMUEL|2011",
+     "marca": "00:16:86",
+     "marca_seg": 16.86,
+     "marca_piscina": "25E"
     },
     {
-     "serie": 5,
+     "serie": 3,
      "calle": 4,
-     "nombre": "CAAMAÑO VERDÍA, PEDRO",
+     "nombre": "HRISTOV DIMITROV, ANTONIO",
      "anio": 2011,
-     "club": "Club Salvamento Acuático Laracha - SAL",
-     "id": "CAAMANO VERDIA, PEDRO|2011",
-     "marca": "00:16:33",
-     "marca_seg": 16.33,
-     "marca_piscina": "25E"
+     "club": "Club Inia Salvamento y Socorrismo",
+     "id": "HRISTOV DIMITROV, ANTONIO|2011",
+     "marca": "00:16:61",
+     "marca_seg": 16.61,
+     "marca_piscina": "25M"
     },
     {
-     "serie": 5,
+     "serie": 3,
      "calle": 5,
-     "nombre": "RODRÍGUEZ LAFUENTE, JUAN MARTÍN",
-     "anio": 2009,
-     "club": "Club Salvamento Acuático Laracha - SAL",
-     "id": "RODRIGUEZ LAFUENTE, JUAN MARTIN|2009",
-     "marca": "00:16:38",
-     "marca_seg": 16.38,
+     "nombre": "CASTELO VARELA, MATEO",
+     "anio": 2011,
+     "club": "Club Salvamento y Socorrismo Carballo - SYSCA",
+     "id": "CASTELO VARELA, MATEO|2011",
+     "marca": "00:16:85",
+     "marca_seg": 16.85,
      "marca_piscina": "25E"
     },
     {
-     "serie": 5,
+     "serie": 3,
      "calle": 6,
-     "nombre": "ESCOBAR RODRIGUEZ, HUGO",
-     "anio": 2009,
-     "club": "Club Salvamento Rhinos Ciudad Real",
-     "id": "ESCOBAR RODRIGUEZ, HUGO|2009",
-     "marca": "00:16:29",
-     "marca_seg": 16.29,
-     "marca_piscina": "25M"
-    },
-    {
-     "serie": 5,
-     "calle": 7,
-     "nombre": "ALMONACID MATA, ARTEMIO",
+     "nombre": "AGUADO MENDEZ, ALEJANDRO",
      "anio": 2011,
-     "club": "Club Deportivo Sirenas de Catarroja",
-     "id": "ALMONACID MATA, ARTEMIO|2011",
-     "marca": "00:16:32",
-     "marca_seg": 16.32,
+     "club": "Alcarreño de Salvamento y Socorrismo",
+     "id": "AGUADO MENDEZ, ALEJANDRO|2011",
+     "marca": "00:16:88",
+     "marca_seg": 16.88,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 3,
+     "calle": 7,
+     "nombre": "ABELLA BOUZAS, CARLOS",
+     "anio": 2011,
+     "club": "Club Acuático Umia",
+     "id": "ABELLA BOUZAS, CARLOS|2011",
+     "marca": "00:17:27",
+     "marca_seg": 17.27,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 3,
+     "calle": 8,
+     "nombre": "BERNAL IRUELA, DAVID",
+     "anio": 2011,
+     "club": "Alcarreño de Salvamento y Socorrismo",
+     "id": "BERNAL IRUELA, DAVID|2011",
+     "marca": "00:17:20",
+     "marca_seg": 17.2,
      "marca_piscina": "25M"
     },
     {
-     "serie": 5,
-     "calle": 8,
+     "serie": 4,
+     "calle": 1,
      "nombre": "MIRANDA TOMEY, AARON",
      "anio": 2012,
      "club": "Club Noja Playa Dorada NetCan",
@@ -10445,85 +10357,85 @@
      "marca_piscina": "25M"
     },
     {
-     "serie": 6,
-     "calle": 1,
-     "nombre": "MESA ROCA, PAU",
-     "anio": 2010,
-     "club": "Club Deportivo Natación Aldaia",
-     "id": "MESA ROCA, PAU|2010",
-     "marca": "00:16:03",
-     "marca_seg": 16.03,
-     "marca_piscina": "25M"
-    },
-    {
-     "serie": 6,
+     "serie": 4,
      "calle": 2,
-     "nombre": "MARTINEZ JACA, JORGE",
-     "anio": 2009,
-     "club": "Club Stadium Venecia",
-     "id": "MARTINEZ JACA, JORGE|2009",
-     "marca": "00:15:97",
-     "marca_seg": 15.97,
-     "marca_piscina": "25M"
-    },
-    {
-     "serie": 6,
-     "calle": 3,
-     "nombre": "MURCIA CONDE, JORGE",
-     "anio": 2009,
-     "club": "C.D.E Pacífico Salvamento",
-     "id": "MURCIA CONDE, JORGE|2009",
-     "marca": "00:15:91",
-     "marca_seg": 15.91,
-     "marca_piscina": "25M"
-    },
-    {
-     "serie": 6,
-     "calle": 4,
-     "nombre": "MARTÍNEZ CASADO, MIGUEL",
-     "anio": 2009,
-     "club": "Club Natación SOS Bétera",
-     "id": "MARTINEZ CASADO, MIGUEL|2009",
-     "marca": "00:16:04",
-     "marca_seg": 16.04,
-     "marca_piscina": "25E"
-    },
-    {
-     "serie": 6,
-     "calle": 5,
-     "nombre": "SEOANE DURO, MARTIN",
-     "anio": 2010,
-     "club": "Club Natación y Salvamento A Estrada",
-     "id": "SEOANE DURO, MARTIN|2010",
-     "marca": "00:16:06",
-     "marca_seg": 16.06,
-     "marca_piscina": "25E"
-    },
-    {
-     "serie": 6,
-     "calle": 6,
-     "nombre": "FERNÁNDEZ MORALEDA, ERIK",
-     "anio": 2009,
-     "club": "Club Natación y Salvamento Oriol Imperial",
-     "id": "FERNANDEZ MORALEDA, ERIK|2009",
-     "marca": "00:15:91",
-     "marca_seg": 15.91,
-     "marca_piscina": "25M"
-    },
-    {
-     "serie": 6,
-     "calle": 7,
-     "nombre": "SOLANO MARTINEZ DE BANOS, ALVARO",
+     "nombre": "ALMONACID MATA, ARTEMIO",
      "anio": 2011,
-     "club": "C.D 27 Grados",
-     "id": "SOLANO MARTINEZ DE BANOS, ALVARO|2011",
-     "marca": "00:16:17",
-     "marca_seg": 16.17,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "ALMONACID MATA, ARTEMIO|2011",
+     "marca": "00:16:32",
+     "marca_seg": 16.32,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 4,
+     "calle": 3,
+     "nombre": "ESCOBAR RODRIGUEZ, HUGO",
+     "anio": 2009,
+     "club": "Club Salvamento Rhinos Ciudad Real",
+     "id": "ESCOBAR RODRIGUEZ, HUGO|2009",
+     "marca": "00:16:29",
+     "marca_seg": 16.29,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 4,
+     "calle": 4,
+     "nombre": "RODRÍGUEZ LAFUENTE, JUAN MARTÍN",
+     "anio": 2009,
+     "club": "Club Salvamento Acuático Laracha - SAL",
+     "id": "RODRIGUEZ LAFUENTE, JUAN MARTIN|2009",
+     "marca": "00:16:38",
+     "marca_seg": 16.38,
      "marca_piscina": "25E"
     },
     {
-     "serie": 6,
+     "serie": 4,
+     "calle": 5,
+     "nombre": "PEREZ MENDEZ, RODRIGO",
+     "anio": 2009,
+     "club": "Club A.C.N. Marisma",
+     "id": "PEREZ MENDEZ, RODRIGO|2009",
+     "marca": "00:16:21",
+     "marca_seg": 16.21,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 4,
+     "calle": 6,
+     "nombre": "LIMONGE GARCIA, AARON",
+     "anio": 2012,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "LIMONGE GARCIA, AARON|2012",
+     "marca": "00:16:31",
+     "marca_seg": 16.31,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 4,
+     "calle": 7,
+     "nombre": "ROJO PAZ, ÁLVARO",
+     "anio": 2010,
+     "club": "C.D.E Pacífico Salvamento",
+     "id": "ROJO PAZ, ALVARO|2010",
+     "marca": "00:16:32",
+     "marca_seg": 16.32,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 4,
      "calle": 8,
+     "nombre": "CARAMES MERINO, MARCO",
+     "anio": 2011,
+     "club": "Club Natación y Salvamento Albasit",
+     "id": "CARAMES MERINO, MARCO|2011",
+     "marca": "00:16:61",
+     "marca_seg": 16.61,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 5,
+     "calle": 1,
      "nombre": "CUAIRÁN GARAY, IÑAKI",
      "anio": 2009,
      "club": "C.D.E Pacífico Salvamento",
@@ -10533,85 +10445,85 @@
      "marca_piscina": "25M"
     },
     {
-     "serie": 7,
-     "calle": 1,
-     "nombre": "RUIZ ALONSO, HUGO",
-     "anio": 2011,
-     "club": "Club Noja Playa Dorada NetCan",
-     "id": "RUIZ ALONSO, HUGO|2011",
-     "marca": "00:15:78",
-     "marca_seg": 15.78,
-     "marca_piscina": "25M"
-    },
-    {
-     "serie": 7,
+     "serie": 5,
      "calle": 2,
-     "nombre": "LAVANDEIRA AMADO, ÁLVARO",
-     "anio": 2009,
-     "club": "Club Salvamento y Socorrismo Carballo - SYSCA",
-     "id": "LAVANDEIRA AMADO, ALVARO|2009",
-     "marca": "00:15:84",
-     "marca_seg": 15.84,
+     "nombre": "SOLANO MARTINEZ DE BANOS, ALVARO",
+     "anio": 2011,
+     "club": "C.D 27 Grados",
+     "id": "SOLANO MARTINEZ DE BANOS, ALVARO|2011",
+     "marca": "00:16:17",
+     "marca_seg": 16.17,
      "marca_piscina": "25E"
     },
     {
-     "serie": 7,
+     "serie": 5,
      "calle": 3,
-     "nombre": "BARRANCO GARCIA, ANGEL",
+     "nombre": "FERNÁNDEZ MORALEDA, ERIK",
+     "anio": 2009,
+     "club": "Club Natación y Salvamento Oriol Imperial",
+     "id": "FERNANDEZ MORALEDA, ERIK|2009",
+     "marca": "00:15:91",
+     "marca_seg": 15.91,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 5,
+     "calle": 4,
+     "nombre": "SEOANE DURO, MARTIN",
+     "anio": 2010,
+     "club": "Club Natación y Salvamento A Estrada",
+     "id": "SEOANE DURO, MARTIN|2010",
+     "marca": "00:16:06",
+     "marca_seg": 16.06,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 5,
+     "calle": 5,
+     "nombre": "MURCIA CONDE, JORGE",
+     "anio": 2009,
+     "club": "C.D.E Pacífico Salvamento",
+     "id": "MURCIA CONDE, JORGE|2009",
+     "marca": "00:15:91",
+     "marca_seg": 15.91,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 5,
+     "calle": 6,
+     "nombre": "MARTINEZ JACA, JORGE",
+     "anio": 2009,
+     "club": "Club Stadium Venecia",
+     "id": "MARTINEZ JACA, JORGE|2009",
+     "marca": "00:15:97",
+     "marca_seg": 15.97,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 5,
+     "calle": 7,
+     "nombre": "MESA ROCA, PAU",
      "anio": 2010,
      "club": "Club Deportivo Natación Aldaia",
-     "id": "BARRANCO GARCIA, ANGEL|2010",
-     "marca": "00:15:80",
-     "marca_seg": 15.8,
-     "marca_piscina": "25E"
-    },
-    {
-     "serie": 7,
-     "calle": 4,
-     "nombre": "OTERO HERRERO, DIEGO",
-     "anio": 2008,
-     "club": "Club Deportivo Unión Esgueva SOSVA",
-     "id": "OTERO HERRERO, DIEGO|2008",
-     "marca": "00:15:78",
-     "marca_seg": 15.78,
-     "marca_piscina": "25E"
-    },
-    {
-     "serie": 7,
-     "calle": 5,
-     "nombre": "LÓPEZ PÉREZ, MARTÍN",
-     "anio": 2008,
-     "club": "Club Laguna SOS",
-     "id": "LOPEZ PEREZ, MARTIN|2008",
-     "marca": "00:15:80",
-     "marca_seg": 15.8,
-     "marca_piscina": "25E"
-    },
-    {
-     "serie": 7,
-     "calle": 6,
-     "nombre": "CASTILLA YEBENES, IKER",
-     "anio": 2004,
-     "club": "C.D.E Pacífico Salvamento",
-     "id": "CASTILLA YEBENES, IKER|2004",
-     "marca": "00:15:63",
-     "marca_seg": 15.63,
+     "id": "MESA ROCA, PAU|2010",
+     "marca": "00:16:03",
+     "marca_seg": 16.03,
      "marca_piscina": "25M"
     },
     {
-     "serie": 7,
-     "calle": 7,
-     "nombre": "ELISEEV, IGOR",
-     "anio": 2009,
-     "club": "Club A.C.N. Marisma",
-     "id": "ELISEEV, IGOR|2009",
-     "marca": "00:15:76",
-     "marca_seg": 15.76,
-     "marca_piscina": "25M"
-    },
-    {
-     "serie": 7,
+     "serie": 5,
      "calle": 8,
+     "nombre": "CAAMAÑO VERDÍA, PEDRO",
+     "anio": 2011,
+     "club": "Club Salvamento Acuático Laracha - SAL",
+     "id": "CAAMANO VERDIA, PEDRO|2011",
+     "marca": "00:16:33",
+     "marca_seg": 16.33,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 6,
+     "calle": 1,
      "nombre": "ROMERO MENDOZA, MARIO",
      "anio": 2010,
      "club": "Escuela Salvamento Almendralejo",
@@ -10621,29 +10533,106 @@
      "marca_piscina": "25M"
     },
     {
-     "serie": 8,
-     "calle": 1,
-     "nombre": "SALINAS GIMÉNEZ, NEO",
-     "anio": 2010,
-     "club": "Club Natació Reus Ploms",
-     "id": "SALINAS GIMENEZ, NEO|2010",
-     "marca": "00:15:59",
-     "marca_seg": 15.59,
-     "marca_piscina": "25M"
-    },
-    {
-     "serie": 8,
+     "serie": 6,
      "calle": 2,
-     "nombre": "VILLALBA MALDONADO, ALEJANDRO",
-     "anio": 2004,
-     "club": "Club Amics de Riudoms",
-     "id": "VILLALBA MALDONADO, ALEJANDRO|2004",
-     "marca": "00:15:56",
-     "marca_seg": 15.56,
+     "nombre": "ELISEEV, IGOR",
+     "anio": 2009,
+     "club": "Club A.C.N. Marisma",
+     "id": "ELISEEV, IGOR|2009",
+     "marca": "00:15:76",
+     "marca_seg": 15.76,
      "marca_piscina": "25M"
     },
     {
-     "serie": 8,
+     "serie": 6,
+     "calle": 3,
+     "nombre": "CASTILLA YEBENES, IKER",
+     "anio": 2004,
+     "club": "C.D.E Pacífico Salvamento",
+     "id": "CASTILLA YEBENES, IKER|2004",
+     "marca": "00:15:63",
+     "marca_seg": 15.63,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 6,
+     "calle": 4,
+     "nombre": "LÓPEZ PÉREZ, MARTÍN",
+     "anio": 2008,
+     "club": "Club Laguna SOS",
+     "id": "LOPEZ PEREZ, MARTIN|2008",
+     "marca": "00:15:80",
+     "marca_seg": 15.8,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 6,
+     "calle": 5,
+     "nombre": "BARRANCO GARCIA, ANGEL",
+     "anio": 2010,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "BARRANCO GARCIA, ANGEL|2010",
+     "marca": "00:15:80",
+     "marca_seg": 15.8,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 6,
+     "calle": 6,
+     "nombre": "LAVANDEIRA AMADO, ÁLVARO",
+     "anio": 2009,
+     "club": "Club Salvamento y Socorrismo Carballo - SYSCA",
+     "id": "LAVANDEIRA AMADO, ALVARO|2009",
+     "marca": "00:15:84",
+     "marca_seg": 15.84,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 6,
+     "calle": 7,
+     "nombre": "RUIZ ALONSO, HUGO",
+     "anio": 2011,
+     "club": "Club Noja Playa Dorada NetCan",
+     "id": "RUIZ ALONSO, HUGO|2011",
+     "marca": "00:15:78",
+     "marca_seg": 15.78,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 6,
+     "calle": 8,
+     "nombre": "MARTÍNEZ CASADO, MIGUEL",
+     "anio": 2009,
+     "club": "Club Natación SOS Bétera",
+     "id": "MARTINEZ CASADO, MIGUEL|2009",
+     "marca": "00:16:04",
+     "marca_seg": 16.04,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 7,
+     "calle": 1,
+     "nombre": "CABO SANTOS, RAFAEL",
+     "anio": 2009,
+     "club": "C. D. SOS La Bañeza",
+     "id": "CABO SANTOS, RAFAEL|2009",
+     "marca": "00:15:78",
+     "marca_seg": 15.78,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 7,
+     "calle": 2,
+     "nombre": "FUENTES GARCIA, MARCOS",
+     "anio": 2009,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "FUENTES GARCIA, MARCOS|2009",
+     "marca": "00:15:77",
+     "marca_seg": 15.77,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 7,
      "calle": 3,
      "nombre": "PASTOR PAJARES, ENRIQUE",
      "anio": 2005,
@@ -10654,7 +10643,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 8,
+     "serie": 7,
      "calle": 4,
      "nombre": "TORRES MARTÍN, PABLO",
      "anio": 2008,
@@ -10665,7 +10654,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 8,
+     "serie": 7,
      "calle": 5,
      "nombre": "CARBALLEDA ABEIJÓN, ANDRÉS",
      "anio": 2009,
@@ -10676,7 +10665,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 8,
+     "serie": 7,
      "calle": 6,
      "nombre": "SOLANO RODRIGUEZ, PABLO",
      "anio": 2006,
@@ -10687,29 +10676,29 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 8,
+     "serie": 7,
      "calle": 7,
-     "nombre": "FUENTES GARCIA, MARCOS",
-     "anio": 2009,
-     "club": "Club Deportivo Natación Aldaia",
-     "id": "FUENTES GARCIA, MARCOS|2009",
-     "marca": "00:15:77",
-     "marca_seg": 15.77,
-     "marca_piscina": "25E"
+     "nombre": "SALINAS GIMÉNEZ, NEO",
+     "anio": 2010,
+     "club": "Club Natació Reus Ploms",
+     "id": "SALINAS GIMENEZ, NEO|2010",
+     "marca": "00:15:59",
+     "marca_seg": 15.59,
+     "marca_piscina": "25M"
     },
     {
-     "serie": 8,
+     "serie": 7,
      "calle": 8,
-     "nombre": "CABO SANTOS, RAFAEL",
-     "anio": 2009,
-     "club": "C. D. SOS La Bañeza",
-     "id": "CABO SANTOS, RAFAEL|2009",
+     "nombre": "OTERO HERRERO, DIEGO",
+     "anio": 2008,
+     "club": "Club Deportivo Unión Esgueva SOSVA",
+     "id": "OTERO HERRERO, DIEGO|2008",
      "marca": "00:15:78",
      "marca_seg": 15.78,
      "marca_piscina": "25E"
     },
     {
-     "serie": 9,
+     "serie": 8,
      "calle": 1,
      "nombre": "MURGUI ALCOY, HECTOR",
      "anio": 2008,
@@ -10720,7 +10709,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 9,
+     "serie": 8,
      "calle": 2,
      "nombre": "RODRÍGUEZ COLFERAI, GABRIEL",
      "anio": 2005,
@@ -10731,7 +10720,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 9,
+     "serie": 8,
      "calle": 3,
      "nombre": "LOPEZ PIQUERAS, PEDRO",
      "anio": 2009,
@@ -10742,7 +10731,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 9,
+     "serie": 8,
      "calle": 4,
      "nombre": "SAN JOSE GONZALEZ, MARCOS",
      "anio": 2008,
@@ -10753,7 +10742,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 9,
+     "serie": 8,
      "calle": 5,
      "nombre": "SÁNCHEZ-ABARCA CASTAÑO, JOSÉ LUIS",
      "anio": 2009,
@@ -10764,7 +10753,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 9,
+     "serie": 8,
      "calle": 6,
      "nombre": "PÁRRAGA RASPEÑO, ÁNGEL",
      "anio": 2005,
@@ -10775,7 +10764,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 9,
+     "serie": 8,
      "calle": 7,
      "nombre": "FERNANDEZ CASTELLANOS, ERIK",
      "anio": 2007,
@@ -10786,7 +10775,7 @@
      "marca_piscina": "25M"
     },
     {
-     "serie": 9,
+     "serie": 8,
      "calle": 8,
      "nombre": "GARCIA CASTILLO, JOSE VICTOR",
      "anio": 1988,
@@ -10797,7 +10786,7 @@
      "marca_piscina": "25M"
     },
     {
-     "serie": 10,
+     "serie": 9,
      "calle": 1,
      "nombre": "NAVARRETE VIGO, GUILLERMO",
      "anio": 2009,
@@ -10808,7 +10797,7 @@
      "marca_piscina": "25M"
     },
     {
-     "serie": 10,
+     "serie": 9,
      "calle": 2,
      "nombre": "CASTELLANOS RODRIGUEZ, ADRIÁN",
      "anio": 2006,
@@ -10819,7 +10808,7 @@
      "marca_piscina": "25M"
     },
     {
-     "serie": 10,
+     "serie": 9,
      "calle": 3,
      "nombre": "PALMA PEREZ, PEDRO",
      "anio": 2007,
@@ -10830,7 +10819,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 10,
+     "serie": 9,
      "calle": 4,
      "nombre": "MORIN TORRALBO, RAUL",
      "anio": 2009,
@@ -10841,7 +10830,7 @@
      "marca_piscina": "25M"
     },
     {
-     "serie": 10,
+     "serie": 9,
      "calle": 5,
      "nombre": "GONZALEZ CAÑO, ALVARO",
      "anio": 2010,
@@ -10852,7 +10841,7 @@
      "marca_piscina": "25M"
     },
     {
-     "serie": 10,
+     "serie": 9,
      "calle": 6,
      "nombre": "SÁNCHEZ MOLINA, LUIS ÁNGEL",
      "anio": 2009,
@@ -10863,7 +10852,7 @@
      "marca_piscina": "25M"
     },
     {
-     "serie": 10,
+     "serie": 9,
      "calle": 7,
      "nombre": "GONZALEZ RODRIGUEZ, ALEX",
      "anio": 2007,
@@ -10874,7 +10863,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 10,
+     "serie": 9,
      "calle": 8,
      "nombre": "PRIETO GARCIA, EDUARDO",
      "anio": 2006,
@@ -10885,7 +10874,7 @@
      "marca_piscina": "25M"
     },
     {
-     "serie": 11,
+     "serie": 10,
      "calle": 1,
      "nombre": "RETUERTO LIAÑO, DIEGO",
      "anio": 2010,
@@ -10896,7 +10885,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 11,
+     "serie": 10,
      "calle": 2,
      "nombre": "MARTÍNEZ CABALLERO, DAVID",
      "anio": 2002,
@@ -10907,7 +10896,7 @@
      "marca_piscina": "25M"
     },
     {
-     "serie": 11,
+     "serie": 10,
      "calle": 3,
      "nombre": "GARCÍA LÓPEZ, CHRISTIAN",
      "anio": 2006,
@@ -10918,7 +10907,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 11,
+     "serie": 10,
      "calle": 4,
      "nombre": "PIÑAN GALLEGUILLOS, DAVID",
      "anio": 2008,
@@ -10929,7 +10918,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 11,
+     "serie": 10,
      "calle": 5,
      "nombre": "SANZ VILLELGA, IÑIGO",
      "anio": 2000,
@@ -10940,7 +10929,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 11,
+     "serie": 10,
      "calle": 6,
      "nombre": "ARETXABALETA LARRABIDE, ENAITZ",
      "anio": 2007,
@@ -10951,7 +10940,7 @@
      "marca_piscina": "25M"
     },
     {
-     "serie": 11,
+     "serie": 10,
      "calle": 7,
      "nombre": "NAVALON HOYA, GONZALO",
      "anio": 2009,
@@ -10962,7 +10951,7 @@
      "marca_piscina": "25M"
     },
     {
-     "serie": 11,
+     "serie": 10,
      "calle": 8,
      "nombre": "DOÑORO GONZALEZ, ALEJANDRO",
      "anio": 2008,
@@ -10973,7 +10962,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 12,
+     "serie": 11,
      "calle": 1,
      "nombre": "ARTAL MATEO, FRANCHO",
      "anio": 1999,
@@ -10984,7 +10973,7 @@
      "marca_piscina": "25M"
     },
     {
-     "serie": 12,
+     "serie": 11,
      "calle": 2,
      "nombre": "CANALES GARCÍA, MARCOS",
      "anio": 2004,
@@ -10995,7 +10984,7 @@
      "marca_piscina": "25M"
     },
     {
-     "serie": 12,
+     "serie": 11,
      "calle": 3,
      "nombre": "CALVO SANTOS, IAN",
      "anio": 2006,
@@ -11006,7 +10995,7 @@
      "marca_piscina": "25M"
     },
     {
-     "serie": 12,
+     "serie": 11,
      "calle": 4,
      "nombre": "ALVAREZ ACERON, LEO",
      "anio": 2009,
@@ -11017,7 +11006,7 @@
      "marca_piscina": "25M"
     },
     {
-     "serie": 12,
+     "serie": 11,
      "calle": 5,
      "nombre": "GONZALEZ GALLEGO, BORJA",
      "anio": 2011,
@@ -11028,18 +11017,18 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 12,
+     "serie": 11,
      "calle": 6,
      "nombre": "GONZALEZ RUIZ ROSO, ANTONIO",
      "anio": 2010,
-     "club": "CLUB DEPORTIVO SALVAMENTO Y SOCORRISMO",
+     "club": "C.D. SALVAMENTO Y SOCORRISMO SYRENIA",
      "id": "GONZALEZ RUIZ ROSO, ANTONIO|2010",
      "marca": "00:14:85",
      "marca_seg": 14.85,
      "marca_piscina": "25M"
     },
     {
-     "serie": 12,
+     "serie": 11,
      "calle": 7,
      "nombre": "PALAZUELO TOLA, DIEGO",
      "anio": 2010,
@@ -11050,7 +11039,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 12,
+     "serie": 11,
      "calle": 8,
      "nombre": "RAMOS GONZALEZ, ASIER",
      "anio": 2006,
@@ -11061,7 +11050,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 13,
+     "serie": 12,
      "calle": 1,
      "nombre": "MARTINEZ LAU, FRANCISCO",
      "anio": 2004,
@@ -11072,7 +11061,7 @@
      "marca_piscina": "25M"
     },
     {
-     "serie": 13,
+     "serie": 12,
      "calle": 2,
      "nombre": "CORCOBA GIL, DIEGO",
      "anio": 2007,
@@ -11083,7 +11072,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 13,
+     "serie": 12,
      "calle": 3,
      "nombre": "REVILLA LLAMAS, GUILLERMO",
      "anio": 2009,
@@ -11094,7 +11083,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 13,
+     "serie": 12,
      "calle": 4,
      "nombre": "CARRASCO HERRAIZ, CARLOS",
      "anio": 2004,
@@ -11105,7 +11094,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 13,
+     "serie": 12,
      "calle": 5,
      "nombre": "MONGE MACHO, DIEGO",
      "anio": 2009,
@@ -11116,7 +11105,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 13,
+     "serie": 12,
      "calle": 6,
      "nombre": "YUNTA CANTARERO, ISAAC",
      "anio": 2004,
@@ -11127,7 +11116,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 13,
+     "serie": 12,
      "calle": 7,
      "nombre": "AMADO VILLAR, PABLO",
      "anio": 2004,
@@ -11138,7 +11127,7 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 13,
+     "serie": 12,
      "calle": 8,
      "nombre": "UTRERO LÓPEZ, VICTOR",
      "anio": 2010,
@@ -12543,18 +12532,73 @@
    "series": [
     {
      "serie": 1,
-     "calle": 3,
-     "nombre": "CENDON CARRERA, MIGUEL",
+     "calle": 1,
+     "nombre": "GARCIA CONTRERAS, YOEL",
      "anio": 2011,
-     "club": "Club Deportivo Unión Esgueva SOSVA",
-     "id": "CENDON CARRERA, MIGUEL|2011",
-     "marca": "00:28:00",
-     "marca_seg": 28.0,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "GARCIA CONTRERAS, YOEL|2011",
+     "marca": "00:27:67",
+     "marca_seg": 27.67,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 1,
+     "calle": 2,
+     "nombre": "VICENTE RICO, JOSÉ MANUEL",
+     "anio": 2011,
+     "club": "Club Natación y Salvamento A Estrada",
+     "id": "VICENTE RICO, JOSE MANUEL|2011",
+     "marca": "00:27:51",
+     "marca_seg": 27.51,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 1,
+     "calle": 3,
+     "nombre": "PRATS MARTÍNEZ, ANDRES",
+     "anio": 2011,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "PRATS MARTINEZ, ANDRES|2011",
+     "marca": "00:27:12",
+     "marca_seg": 27.12,
      "marca_piscina": "25E"
     },
     {
      "serie": 1,
      "calle": 4,
+     "nombre": "SANCHEZ-ABARCA CASTAÑO, GONZALO",
+     "anio": 2012,
+     "club": "Alcarreño de Salvamento y Socorrismo",
+     "id": "SANCHEZ-ABARCA CASTANO, GONZALO|2012",
+     "marca": "00:26:71",
+     "marca_seg": 26.71,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 1,
+     "calle": 5,
+     "nombre": "GOMEZ HERNANDO, ALEJANDRO",
+     "anio": 2012,
+     "club": "Club Deportivo Unión Esgueva SOSVA",
+     "id": "GOMEZ HERNANDO, ALEJANDRO|2012",
+     "marca": "00:26:91",
+     "marca_seg": 26.91,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 1,
+     "calle": 6,
+     "nombre": "SEVILLA CASTRILLO, ASER",
+     "anio": 2012,
+     "club": "C. D. SOS La Bañeza",
+     "id": "SEVILLA CASTRILLO, ASER|2012",
+     "marca": "00:27:45",
+     "marca_seg": 27.45,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 1,
+     "calle": 7,
      "nombre": "ALGABA HERMOSILLA, JORGE",
      "anio": 2011,
      "club": "Alcarreño de Salvamento y Socorrismo",
@@ -12565,51 +12609,18 @@
     },
     {
      "serie": 1,
-     "calle": 5,
-     "nombre": "GARCIA CONTRERAS, YOEL",
+     "calle": 8,
+     "nombre": "CENDON CARRERA, MIGUEL",
      "anio": 2011,
-     "club": "Club Deportivo Neptuno Benidorm",
-     "id": "GARCIA CONTRERAS, YOEL|2011",
-     "marca": "00:27:67",
-     "marca_seg": 27.67,
-     "marca_piscina": "25M"
+     "club": "Club Deportivo Unión Esgueva SOSVA",
+     "id": "CENDON CARRERA, MIGUEL|2011",
+     "marca": "00:28:00",
+     "marca_seg": 28.0,
+     "marca_piscina": "25E"
     },
     {
      "serie": 2,
      "calle": 1,
-     "nombre": "VICENTE RICO, JOSÉ MANUEL",
-     "anio": 2011,
-     "club": "Club Natación y Salvamento A Estrada",
-     "id": "VICENTE RICO, JOSE MANUEL|2011",
-     "marca": "00:27:51",
-     "marca_seg": 27.51,
-     "marca_piscina": "25E"
-    },
-    {
-     "serie": 2,
-     "calle": 2,
-     "nombre": "PRATS MARTÍNEZ, ANDRES",
-     "anio": 2011,
-     "club": "Club Natación Top Ten Alicante",
-     "id": "PRATS MARTINEZ, ANDRES|2011",
-     "marca": "00:27:12",
-     "marca_seg": 27.12,
-     "marca_piscina": "25E"
-    },
-    {
-     "serie": 2,
-     "calle": 3,
-     "nombre": "SANCHEZ-ABARCA CASTAÑO, GONZALO",
-     "anio": 2012,
-     "club": "Alcarreño de Salvamento y Socorrismo",
-     "id": "SANCHEZ-ABARCA CASTANO, GONZALO|2012",
-     "marca": "00:26:71",
-     "marca_seg": 26.71,
-     "marca_piscina": "25M"
-    },
-    {
-     "serie": 2,
-     "calle": 4,
      "nombre": "MORENO SALAZAR, DANIEL",
      "anio": 2011,
      "club": "Club Natación Top Ten Alicante",
@@ -12620,106 +12631,7 @@
     },
     {
      "serie": 2,
-     "calle": 5,
-     "nombre": "BERNAL IRUELA, DAVID",
-     "anio": 2011,
-     "club": "Alcarreño de Salvamento y Socorrismo",
-     "id": "BERNAL IRUELA, DAVID|2011",
-     "marca": "00:26:63",
-     "marca_seg": 26.63,
-     "marca_piscina": "25M"
-    },
-    {
-     "serie": 2,
-     "calle": 6,
-     "nombre": "GOMEZ HERNANDO, ALEJANDRO",
-     "anio": 2012,
-     "club": "Club Deportivo Unión Esgueva SOSVA",
-     "id": "GOMEZ HERNANDO, ALEJANDRO|2012",
-     "marca": "00:26:91",
-     "marca_seg": 26.91,
-     "marca_piscina": "25E"
-    },
-    {
-     "serie": 2,
-     "calle": 7,
-     "nombre": "SEVILLA CASTRILLO, ASER",
-     "anio": 2012,
-     "club": "C. D. SOS La Bañeza",
-     "id": "SEVILLA CASTRILLO, ASER|2012",
-     "marca": "00:27:45",
-     "marca_seg": 27.45,
-     "marca_piscina": "25E"
-    },
-    {
-     "serie": 3,
-     "calle": 1,
-     "nombre": "FERREÑO VARELA, HUGO",
-     "anio": 2012,
-     "club": "Club Salvamento Acuático Laracha - SAL",
-     "id": "FERRENO VARELA, HUGO|2012",
-     "marca": "00:26:58",
-     "marca_seg": 26.58,
-     "marca_piscina": "25E"
-    },
-    {
-     "serie": 3,
      "calle": 2,
-     "nombre": "SÁNCHEZ GUTIÉRREZ, MARIO",
-     "anio": 2011,
-     "club": "Club Deportivo Unión Esgueva SOSVA",
-     "id": "SANCHEZ GUTIERREZ, MARIO|2011",
-     "marca": "00:26:41",
-     "marca_seg": 26.41,
-     "marca_piscina": "25E"
-    },
-    {
-     "serie": 3,
-     "calle": 3,
-     "nombre": "INIESTA CARREÑO, LUCAS",
-     "anio": 2011,
-     "club": "Club Natación Top Ten Alicante",
-     "id": "INIESTA CARRENO, LUCAS|2011",
-     "marca": "00:26:35",
-     "marca_seg": 26.35,
-     "marca_piscina": "25E"
-    },
-    {
-     "serie": 3,
-     "calle": 4,
-     "nombre": "VIEJO PALAFOX, RODRIGO",
-     "anio": 2012,
-     "club": "Alcarreño de Salvamento y Socorrismo",
-     "id": "VIEJO PALAFOX, RODRIGO|2012",
-     "marca": "00:25:84",
-     "marca_seg": 25.84,
-     "marca_piscina": "25M"
-    },
-    {
-     "serie": 3,
-     "calle": 5,
-     "nombre": "EIRAS ALONSO, IGNACIO",
-     "anio": 2012,
-     "club": "Club Natación y Salvamento A Estrada",
-     "id": "EIRAS ALONSO, IGNACIO|2012",
-     "marca": "00:26:34",
-     "marca_seg": 26.34,
-     "marca_piscina": "25E"
-    },
-    {
-     "serie": 3,
-     "calle": 6,
-     "nombre": "VARELA GONZALEZ, RAUL",
-     "anio": 2012,
-     "club": "Club Acuático Umia",
-     "id": "VARELA GONZALEZ, RAUL|2012",
-     "marca": "00:26:40",
-     "marca_seg": 26.4,
-     "marca_piscina": "25E"
-    },
-    {
-     "serie": 3,
-     "calle": 7,
      "nombre": "PARADA GARCÍA, HUGO",
      "anio": 2011,
      "club": "Club Acuático Umia",
@@ -12729,85 +12641,74 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 4,
-     "calle": 1,
-     "nombre": "CASTILLO CUETOS, NICOLAS",
-     "anio": 2012,
-     "club": "Club A.C.N. Marisma",
-     "id": "CASTILLO CUETOS, NICOLAS|2012",
-     "marca": "00:25:79",
-     "marca_seg": 25.79,
-     "marca_piscina": "25M"
-    },
-    {
-     "serie": 4,
-     "calle": 2,
-     "nombre": "PINTOS FERNANDEZ, BOSCO",
-     "anio": 2011,
-     "club": "Club Deportivo Unión Esgueva SOSVA",
-     "id": "PINTOS FERNANDEZ, BOSCO|2011",
-     "marca": "00:25:77",
-     "marca_seg": 25.77,
-     "marca_piscina": "25E"
-    },
-    {
-     "serie": 4,
+     "serie": 2,
      "calle": 3,
-     "nombre": "PALACIOS LOZANO, UNAI",
-     "anio": 2010,
-     "club": "Club Deportivo Natación Aldaia",
-     "id": "PALACIOS LOZANO, UNAI|2010",
-     "marca": "00:25:21",
-     "marca_seg": 25.21,
-     "marca_piscina": "25M"
-    },
-    {
-     "serie": 4,
-     "calle": 4,
-     "nombre": "QUINTANA FERNANDEZ, VICTOR",
-     "anio": 2011,
-     "club": "Club Deportivo Oca S.O.S",
-     "id": "QUINTANA FERNANDEZ, VICTOR|2011",
-     "marca": "00:25:30",
-     "marca_seg": 25.3,
+     "nombre": "VARELA GONZALEZ, RAUL",
+     "anio": 2012,
+     "club": "Club Acuático Umia",
+     "id": "VARELA GONZALEZ, RAUL|2012",
+     "marca": "00:26:40",
+     "marca_seg": 26.4,
      "marca_piscina": "25E"
     },
     {
-     "serie": 4,
+     "serie": 2,
+     "calle": 4,
+     "nombre": "EIRAS ALONSO, IGNACIO",
+     "anio": 2012,
+     "club": "Club Natación y Salvamento A Estrada",
+     "id": "EIRAS ALONSO, IGNACIO|2012",
+     "marca": "00:26:34",
+     "marca_seg": 26.34,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 2,
      "calle": 5,
-     "nombre": "MONTES MAÑOGIL, RUBÉN",
+     "nombre": "INIESTA CARREÑO, LUCAS",
      "anio": 2011,
      "club": "Club Natación Top Ten Alicante",
-     "id": "MONTES MANOGIL, RUBEN|2011",
-     "marca": "00:25:19",
-     "marca_seg": 25.19,
-     "marca_piscina": "25M"
-    },
-    {
-     "serie": 4,
-     "calle": 6,
-     "nombre": "BARCA PERISCAL, RODRIGO",
-     "anio": 2012,
-     "club": "Club Salvamento y Socorrismo Carballo - SYSCA",
-     "id": "BARCA PERISCAL, RODRIGO|2012",
-     "marca": "00:25:54",
-     "marca_seg": 25.54,
+     "id": "INIESTA CARRENO, LUCAS|2011",
+     "marca": "00:26:35",
+     "marca_seg": 26.35,
      "marca_piscina": "25E"
     },
     {
-     "serie": 4,
+     "serie": 2,
+     "calle": 6,
+     "nombre": "SÁNCHEZ GUTIÉRREZ, MARIO",
+     "anio": 2011,
+     "club": "Club Deportivo Unión Esgueva SOSVA",
+     "id": "SANCHEZ GUTIERREZ, MARIO|2011",
+     "marca": "00:26:41",
+     "marca_seg": 26.41,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 2,
      "calle": 7,
-     "nombre": "DURAN IVARS, SERGI",
+     "nombre": "FERREÑO VARELA, HUGO",
      "anio": 2012,
-     "club": "Club Deportivo Neptuno Benidorm",
-     "id": "DURAN IVARS, SERGI|2012",
-     "marca": "00:25:74",
-     "marca_seg": 25.74,
+     "club": "Club Salvamento Acuático Laracha - SAL",
+     "id": "FERRENO VARELA, HUGO|2012",
+     "marca": "00:26:58",
+     "marca_seg": 26.58,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 2,
+     "calle": 8,
+     "nombre": "BERNAL IRUELA, DAVID",
+     "anio": 2011,
+     "club": "Alcarreño de Salvamento y Socorrismo",
+     "id": "BERNAL IRUELA, DAVID|2011",
+     "marca": "00:26:63",
+     "marca_seg": 26.63,
      "marca_piscina": "25M"
     },
     {
-     "serie": 4,
-     "calle": 8,
+     "serie": 3,
+     "calle": 1,
      "nombre": "GUIU NUÑEZ, SERGIO",
      "anio": 2011,
      "club": "Club Polideportivo Andorra",
@@ -12817,74 +12718,85 @@
      "marca_piscina": "25M"
     },
     {
-     "serie": 5,
-     "calle": 1,
-     "nombre": "LUO, JAVIER",
-     "anio": 2010,
-     "club": "CLUB DEPORTIVO SALVAMENTO Y SOCORRISMO",
-     "id": "LUO, JAVIER|2010",
-     "marca": "00:25:00",
-     "marca_seg": 25.0,
+     "serie": 3,
+     "calle": 2,
+     "nombre": "DURAN IVARS, SERGI",
+     "anio": 2012,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "DURAN IVARS, SERGI|2012",
+     "marca": "00:25:74",
+     "marca_seg": 25.74,
      "marca_piscina": "25M"
     },
     {
-     "serie": 5,
+     "serie": 3,
      "calle": 3,
-     "nombre": "ROBLEDO TEBA, HECTOR",
+     "nombre": "BARCA PERISCAL, RODRIGO",
+     "anio": 2012,
+     "club": "Club Salvamento y Socorrismo Carballo - SYSCA",
+     "id": "BARCA PERISCAL, RODRIGO|2012",
+     "marca": "00:25:54",
+     "marca_seg": 25.54,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 3,
+     "calle": 4,
+     "nombre": "MONTES MAÑOGIL, RUBÉN",
+     "anio": 2011,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "MONTES MANOGIL, RUBEN|2011",
+     "marca": "00:25:19",
+     "marca_seg": 25.19,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 3,
+     "calle": 5,
+     "nombre": "PALACIOS LOZANO, UNAI",
      "anio": 2010,
      "club": "Club Deportivo Natación Aldaia",
-     "id": "ROBLEDO TEBA, HECTOR|2010",
-     "marca": "00:25:07",
-     "marca_seg": 25.07,
-     "marca_piscina": "25E"
-    },
-    {
-     "serie": 5,
-     "calle": 4,
-     "nombre": "HRISTOV DIMITROV, ANTONIO",
-     "anio": 2011,
-     "club": "Club Inia Salvamento y Socorrismo",
-     "id": "HRISTOV DIMITROV, ANTONIO|2011",
-     "marca": "00:24:79",
-     "marca_seg": 24.79,
+     "id": "PALACIOS LOZANO, UNAI|2010",
+     "marca": "00:25:21",
+     "marca_seg": 25.21,
      "marca_piscina": "25M"
     },
     {
-     "serie": 5,
-     "calle": 5,
-     "nombre": "RUIZ ALONSO, HUGO",
-     "anio": 2011,
-     "club": "Club Noja Playa Dorada NetCan",
-     "id": "RUIZ ALONSO, HUGO|2011",
-     "marca": "00:24:80",
-     "marca_seg": 24.8,
-     "marca_piscina": "25M"
-    },
-    {
-     "serie": 5,
+     "serie": 3,
      "calle": 6,
-     "nombre": "CERVIÑO GARCÍA, MATEO",
-     "anio": 2010,
-     "club": "Club Salvamento y Socorrismo Carballo - SYSCA",
-     "id": "CERVINO GARCIA, MATEO|2010",
-     "marca": "00:25:14",
-     "marca_seg": 25.14,
+     "nombre": "PINTOS FERNANDEZ, BOSCO",
+     "anio": 2011,
+     "club": "Club Deportivo Unión Esgueva SOSVA",
+     "id": "PINTOS FERNANDEZ, BOSCO|2011",
+     "marca": "00:25:77",
+     "marca_seg": 25.77,
      "marca_piscina": "25E"
     },
     {
-     "serie": 5,
+     "serie": 3,
      "calle": 7,
-     "nombre": "SERRANO RODRIGUEZ, LUCAS",
-     "anio": 2010,
-     "club": "C.D.B. Vallecas S.O.S",
-     "id": "SERRANO RODRIGUEZ, LUCAS|2010",
-     "marca": "00:24:98",
-     "marca_seg": 24.98,
+     "nombre": "CASTILLO CUETOS, NICOLAS",
+     "anio": 2012,
+     "club": "Club A.C.N. Marisma",
+     "id": "CASTILLO CUETOS, NICOLAS|2012",
+     "marca": "00:25:79",
+     "marca_seg": 25.79,
      "marca_piscina": "25M"
     },
     {
-     "serie": 5,
+     "serie": 3,
      "calle": 8,
+     "nombre": "VIEJO PALAFOX, RODRIGO",
+     "anio": 2012,
+     "club": "Alcarreño de Salvamento y Socorrismo",
+     "id": "VIEJO PALAFOX, RODRIGO|2012",
+     "marca": "00:25:84",
+     "marca_seg": 25.84,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 4,
+     "calle": 1,
      "nombre": "SALINAS GIMÉNEZ, NEO",
      "anio": 2010,
      "club": "Club Natació Reus Ploms",
@@ -12894,74 +12806,85 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 6,
-     "calle": 1,
-     "nombre": "CASADO MARTIN, IKER",
-     "anio": 2009,
-     "club": "CLUB DEPORTIVO SALVAMENTO Y SOCORRISMO",
-     "id": "CASADO MARTIN, IKER|2009",
-     "marca": "00:24:75",
-     "marca_seg": 24.75,
-     "marca_piscina": "25M"
-    },
-    {
-     "serie": 6,
-     "calle": 3,
-     "nombre": "DIAZ MARTIN, SAMUEL",
-     "anio": 2011,
-     "club": "Club Deportivo Neptuno Benidorm",
-     "id": "DIAZ MARTIN, SAMUEL|2011",
-     "marca": "00:24:54",
-     "marca_seg": 24.54,
-     "marca_piscina": "25M"
-    },
-    {
-     "serie": 6,
-     "calle": 4,
-     "nombre": "MIRANDA TOMEY, AARON",
-     "anio": 2012,
-     "club": "Club Noja Playa Dorada NetCan",
-     "id": "MIRANDA TOMEY, AARON|2012",
-     "marca": "00:24:43",
-     "marca_seg": 24.43,
-     "marca_piscina": "25M"
-    },
-    {
-     "serie": 6,
-     "calle": 5,
-     "nombre": "CUAIRÁN GARAY, IÑAKI",
-     "anio": 2009,
-     "club": "C.D.E Pacífico Salvamento",
-     "id": "CUAIRAN GARAY, INAKI|2009",
-     "marca": "00:24:46",
-     "marca_seg": 24.46,
-     "marca_piscina": "25M"
-    },
-    {
-     "serie": 6,
-     "calle": 6,
-     "nombre": "ALMENDROS DIAZ, JORGE",
+     "serie": 4,
+     "calle": 2,
+     "nombre": "SERRANO RODRIGUEZ, LUCAS",
      "anio": 2010,
-     "club": "Club Natación SOS Bétera",
-     "id": "ALMENDROS DIAZ, JORGE|2010",
-     "marca": "00:24:77",
-     "marca_seg": 24.77,
+     "club": "C.D.B. Vallecas S.O.S",
+     "id": "SERRANO RODRIGUEZ, LUCAS|2010",
+     "marca": "00:24:98",
+     "marca_seg": 24.98,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 4,
+     "calle": 3,
+     "nombre": "CERVIÑO GARCÍA, MATEO",
+     "anio": 2010,
+     "club": "Club Salvamento y Socorrismo Carballo - SYSCA",
+     "id": "CERVINO GARCIA, MATEO|2010",
+     "marca": "00:25:14",
+     "marca_seg": 25.14,
      "marca_piscina": "25E"
     },
     {
-     "serie": 6,
-     "calle": 7,
-     "nombre": "PEREZ MENDEZ, RODRIGO",
-     "anio": 2009,
-     "club": "Club A.C.N. Marisma",
-     "id": "PEREZ MENDEZ, RODRIGO|2009",
-     "marca": "00:24:66",
-     "marca_seg": 24.66,
+     "serie": 4,
+     "calle": 4,
+     "nombre": "RUIZ ALONSO, HUGO",
+     "anio": 2011,
+     "club": "Club Noja Playa Dorada NetCan",
+     "id": "RUIZ ALONSO, HUGO|2011",
+     "marca": "00:24:80",
+     "marca_seg": 24.8,
      "marca_piscina": "25M"
     },
     {
-     "serie": 6,
+     "serie": 4,
+     "calle": 5,
+     "nombre": "ROBLEDO TEBA, HECTOR",
+     "anio": 2010,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "ROBLEDO TEBA, HECTOR|2010",
+     "marca": "00:25:07",
+     "marca_seg": 25.07,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 4,
+     "calle": 6,
+     "nombre": "SAIZ GOMEZ, DANIEL",
+     "anio": 2009,
+     "club": "Club A.C.N. Marisma",
+     "id": "SAIZ GOMEZ, DANIEL|2009",
+     "marca": "00:24:97",
+     "marca_seg": 24.97,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 4,
+     "calle": 7,
+     "nombre": "LUO, JAVIER",
+     "anio": 2010,
+     "club": "C.D. SALVAMENTO Y SOCORRISMO SYRENIA",
+     "id": "LUO, JAVIER|2010",
+     "marca": "00:25:00",
+     "marca_seg": 25.0,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 4,
      "calle": 8,
+     "nombre": "QUINTANA FERNANDEZ, VICTOR",
+     "anio": 2011,
+     "club": "Club Deportivo Oca S.O.S",
+     "id": "QUINTANA FERNANDEZ, VICTOR|2011",
+     "marca": "00:25:30",
+     "marca_seg": 25.3,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 5,
+     "calle": 1,
      "nombre": "UTRERO LÓPEZ, VICTOR",
      "anio": 2010,
      "club": "Club Deportivo Natación Aldaia",
@@ -12971,85 +12894,85 @@
      "marca_piscina": "25M"
     },
     {
-     "serie": 7,
-     "calle": 1,
-     "nombre": "MARTÍNEZ CASADO, MIGUEL",
-     "anio": 2009,
-     "club": "Club Natación SOS Bétera",
-     "id": "MARTINEZ CASADO, MIGUEL|2009",
-     "marca": "00:24:38",
-     "marca_seg": 24.38,
-     "marca_piscina": "25M"
-    },
-    {
-     "serie": 7,
+     "serie": 5,
      "calle": 2,
-     "nombre": "NIETO GARCIA, MANUEL",
+     "nombre": "PEREZ MENDEZ, RODRIGO",
      "anio": 2009,
-     "club": "Club Natación y Salvamento Albasit",
-     "id": "NIETO GARCIA, MANUEL|2009",
-     "marca": "00:24:10",
-     "marca_seg": 24.1,
+     "club": "Club A.C.N. Marisma",
+     "id": "PEREZ MENDEZ, RODRIGO|2009",
+     "marca": "00:24:66",
+     "marca_seg": 24.66,
      "marca_piscina": "25M"
     },
     {
-     "serie": 7,
+     "serie": 5,
      "calle": 3,
-     "nombre": "ESPARCIA DYACHENKO, DANIEL",
-     "anio": 2011,
-     "club": "Club Natación Top Ten Alicante",
-     "id": "ESPARCIA DYACHENKO, DANIEL|2011",
-     "marca": "00:24:25",
-     "marca_seg": 24.25,
+     "nombre": "ALMENDROS DIAZ, JORGE",
+     "anio": 2010,
+     "club": "Club Natación SOS Bétera",
+     "id": "ALMENDROS DIAZ, JORGE|2010",
+     "marca": "00:24:77",
+     "marca_seg": 24.77,
      "marca_piscina": "25E"
     },
     {
-     "serie": 7,
+     "serie": 5,
      "calle": 4,
-     "nombre": "REBOLLAR CALDAS, MARCO",
-     "anio": 2011,
-     "club": "Club Acuático Umia",
-     "id": "REBOLLAR CALDAS, MARCO|2011",
-     "marca": "00:24:20",
-     "marca_seg": 24.2,
-     "marca_piscina": "25E"
-    },
-    {
-     "serie": 7,
-     "calle": 5,
-     "nombre": "DIEZ FERNÁNDEZ, JORGE",
-     "anio": 2008,
-     "club": "C. D. SOS La Bañeza",
-     "id": "DIEZ FERNANDEZ, JORGE|2008",
-     "marca": "00:24:21",
-     "marca_seg": 24.21,
-     "marca_piscina": "25E"
-    },
-    {
-     "serie": 7,
-     "calle": 6,
-     "nombre": "IZQUIERDO MINGUILLÁN, ÁLVARO",
-     "anio": 2008,
-     "club": "C.D.B. Vallecas S.O.S",
-     "id": "IZQUIERDO MINGUILLAN, ALVARO|2008",
-     "marca": "00:24:09",
-     "marca_seg": 24.09,
-     "marca_piscina": "25M"
-    },
-    {
-     "serie": 7,
-     "calle": 7,
-     "nombre": "ALBU, DAVID NORBERT",
+     "nombre": "CUAIRÁN GARAY, IÑAKI",
      "anio": 2009,
-     "club": "Club Actividades Acuáticas Calatayud",
-     "id": "ALBU, DAVID NORBERT|2009",
-     "marca": "00:24:38",
-     "marca_seg": 24.38,
+     "club": "C.D.E Pacífico Salvamento",
+     "id": "CUAIRAN GARAY, INAKI|2009",
+     "marca": "00:24:46",
+     "marca_seg": 24.46,
      "marca_piscina": "25M"
     },
     {
-     "serie": 7,
+     "serie": 5,
+     "calle": 5,
+     "nombre": "DIAZ MARTIN, SAMUEL",
+     "anio": 2011,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "id": "DIAZ MARTIN, SAMUEL|2011",
+     "marca": "00:24:54",
+     "marca_seg": 24.54,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 5,
+     "calle": 6,
+     "nombre": "NAVARRETE VIGO, GUILLERMO",
+     "anio": 2009,
+     "club": "Club Laguna SOS",
+     "id": "NAVARRETE VIGO, GUILLERMO|2009",
+     "marca": "00:24:65",
+     "marca_seg": 24.65,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 5,
+     "calle": 7,
+     "nombre": "CASADO MARTIN, IKER",
+     "anio": 2009,
+     "club": "C.D. SALVAMENTO Y SOCORRISMO SYRENIA",
+     "id": "CASADO MARTIN, IKER|2009",
+     "marca": "00:24:75",
+     "marca_seg": 24.75,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 5,
      "calle": 8,
+     "nombre": "HRISTOV DIMITROV, ANTONIO",
+     "anio": 2011,
+     "club": "Club Inia Salvamento y Socorrismo",
+     "id": "HRISTOV DIMITROV, ANTONIO|2011",
+     "marca": "00:24:79",
+     "marca_seg": 24.79,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 6,
+     "calle": 1,
      "nombre": "MARTINEZ JACA, JORGE",
      "anio": 2009,
      "club": "Club Stadium Venecia",
@@ -13059,85 +12982,85 @@
      "marca_piscina": "25M"
     },
     {
-     "serie": 8,
-     "calle": 1,
-     "nombre": "MONTAÑA ANTOLIN, RUBEN",
-     "anio": 2008,
-     "club": "Club Deportivo Unión Esgueva SOSVA",
-     "id": "MONTANA ANTOLIN, RUBEN|2008",
-     "marca": "00:24:17",
-     "marca_seg": 24.17,
-     "marca_piscina": "25E"
-    },
-    {
-     "serie": 8,
+     "serie": 6,
      "calle": 2,
-     "nombre": "MESA ROCA, PAU",
-     "anio": 2010,
-     "club": "Club Deportivo Natación Aldaia",
-     "id": "MESA ROCA, PAU|2010",
-     "marca": "00:23:94",
-     "marca_seg": 23.94,
-     "marca_piscina": "25M"
-    },
-    {
-     "serie": 8,
-     "calle": 3,
-     "nombre": "OTERO HERRERO, DIEGO",
-     "anio": 2008,
-     "club": "Club Deportivo Unión Esgueva SOSVA",
-     "id": "OTERO HERRERO, DIEGO|2008",
-     "marca": "00:24:02",
-     "marca_seg": 24.02,
-     "marca_piscina": "25E"
-    },
-    {
-     "serie": 8,
-     "calle": 4,
-     "nombre": "GONZALEZ CARBALLO, ABEL",
-     "anio": 2007,
-     "club": "Club Acuático Umia",
-     "id": "GONZALEZ CARBALLO, ABEL|2007",
-     "marca": "00:23:94",
-     "marca_seg": 23.94,
-     "marca_piscina": "25E"
-    },
-    {
-     "serie": 8,
-     "calle": 5,
-     "nombre": "GOMEZ LOPEZ, RODRIGO",
-     "anio": 2008,
-     "club": "Club Natación y Salvamento Oriol Imperial",
-     "id": "GOMEZ LOPEZ, RODRIGO|2008",
-     "marca": "00:23:80",
-     "marca_seg": 23.8,
-     "marca_piscina": "25M"
-    },
-    {
-     "serie": 8,
-     "calle": 6,
-     "nombre": "DEL AMO GARCIA, RODRIGO",
+     "nombre": "ALBU, DAVID NORBERT",
      "anio": 2009,
-     "club": "Club A.C.N. Marisma",
-     "id": "DEL AMO GARCIA, RODRIGO|2009",
-     "marca": "00:23:87",
-     "marca_seg": 23.87,
+     "club": "Club Actividades Acuáticas Calatayud",
+     "id": "ALBU, DAVID NORBERT|2009",
+     "marca": "00:24:38",
+     "marca_seg": 24.38,
      "marca_piscina": "25M"
     },
     {
-     "serie": 8,
-     "calle": 7,
-     "nombre": "MEIRELES DE DIEGO, BERTÍN",
-     "anio": 2002,
+     "serie": 6,
+     "calle": 3,
+     "nombre": "IZQUIERDO MINGUILLÁN, ÁLVARO",
+     "anio": 2008,
      "club": "C.D.B. Vallecas S.O.S",
-     "id": "MEIRELES DE DIEGO, BERTIN|2002",
-     "marca": "00:23:97",
-     "marca_seg": 23.97,
+     "id": "IZQUIERDO MINGUILLAN, ALVARO|2008",
+     "marca": "00:24:09",
+     "marca_seg": 24.09,
      "marca_piscina": "25M"
     },
     {
-     "serie": 8,
+     "serie": 6,
+     "calle": 4,
+     "nombre": "DIEZ FERNÁNDEZ, JORGE",
+     "anio": 2008,
+     "club": "C. D. SOS La Bañeza",
+     "id": "DIEZ FERNANDEZ, JORGE|2008",
+     "marca": "00:24:21",
+     "marca_seg": 24.21,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 6,
+     "calle": 5,
+     "nombre": "ESPARCIA DYACHENKO, DANIEL",
+     "anio": 2011,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "ESPARCIA DYACHENKO, DANIEL|2011",
+     "marca": "00:24:25",
+     "marca_seg": 24.25,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 6,
+     "calle": 6,
+     "nombre": "NIETO GARCIA, MANUEL",
+     "anio": 2009,
+     "club": "Club Natación y Salvamento Albasit",
+     "id": "NIETO GARCIA, MANUEL|2009",
+     "marca": "00:24:10",
+     "marca_seg": 24.1,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 6,
+     "calle": 7,
+     "nombre": "MARTÍNEZ CASADO, MIGUEL",
+     "anio": 2009,
+     "club": "Club Natación SOS Bétera",
+     "id": "MARTINEZ CASADO, MIGUEL|2009",
+     "marca": "00:24:38",
+     "marca_seg": 24.38,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 6,
      "calle": 8,
+     "nombre": "MIRANDA TOMEY, AARON",
+     "anio": 2012,
+     "club": "Club Noja Playa Dorada NetCan",
+     "id": "MIRANDA TOMEY, AARON|2012",
+     "marca": "00:24:43",
+     "marca_seg": 24.43,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 7,
+     "calle": 1,
      "nombre": "PALMA PEREZ, PEDRO",
      "anio": 2007,
      "club": "Club Leucante",
@@ -13147,74 +13070,85 @@
      "marca_piscina": "25E"
     },
     {
-     "serie": 9,
-     "calle": 1,
-     "nombre": "TARANCON MORENO, HECTOR",
-     "anio": 2006,
-     "club": "Club Deportivo Natación Aldaia",
-     "id": "TARANCON MORENO, HECTOR|2006",
-     "marca": "00:23:93",
-     "marca_seg": 23.93,
-     "marca_piscina": "25E"
+     "serie": 7,
+     "calle": 2,
+     "nombre": "MEIRELES DE DIEGO, BERTÍN",
+     "anio": 2002,
+     "club": "C.D.B. Vallecas S.O.S",
+     "id": "MEIRELES DE DIEGO, BERTIN|2002",
+     "marca": "00:23:97",
+     "marca_seg": 23.97,
+     "marca_piscina": "25M"
     },
     {
-     "serie": 9,
-     "calle": 2,
-     "nombre": "MORIN TORRALBO, RAUL",
+     "serie": 7,
+     "calle": 3,
+     "nombre": "DEL AMO GARCIA, RODRIGO",
      "anio": 2009,
      "club": "Club A.C.N. Marisma",
-     "id": "MORIN TORRALBO, RAUL|2009",
-     "marca": "00:23:65",
-     "marca_seg": 23.65,
+     "id": "DEL AMO GARCIA, RODRIGO|2009",
+     "marca": "00:23:87",
+     "marca_seg": 23.87,
      "marca_piscina": "25M"
     },
     {
-     "serie": 9,
-     "calle": 3,
-     "nombre": "ROMERO GÓMEZ-ORGAZ, DANIEL",
-     "anio": 2004,
-     "club": "C.D.E Pacífico Salvamento",
-     "id": "ROMERO GOMEZ-ORGAZ, DANIEL|2004",
-     "marca": "00:23:60",
-     "marca_seg": 23.6,
-     "marca_piscina": "25M"
-    },
-    {
-     "serie": 9,
+     "serie": 7,
      "calle": 4,
-     "nombre": "LOPEZ PIQUERAS, PEDRO",
-     "anio": 2009,
-     "club": "Club Leucante",
-     "id": "LOPEZ PIQUERAS, PEDRO|2009",
-     "marca": "00:23:74",
-     "marca_seg": 23.74,
-     "marca_piscina": "25E"
+     "nombre": "GOMEZ LOPEZ, RODRIGO",
+     "anio": 2008,
+     "club": "Club Natación y Salvamento Oriol Imperial",
+     "id": "GOMEZ LOPEZ, RODRIGO|2008",
+     "marca": "00:23:80",
+     "marca_seg": 23.8,
+     "marca_piscina": "25M"
     },
     {
-     "serie": 9,
+     "serie": 7,
      "calle": 5,
-     "nombre": "CASADO MARTIN, JOEL",
-     "anio": 2005,
-     "club": "CLUB DEPORTIVO SALVAMENTO Y SOCORRISMO",
-     "id": "CASADO MARTIN, JOEL|2005",
-     "marca": "00:23:76",
-     "marca_seg": 23.76,
+     "nombre": "OTERO HERRERO, DIEGO",
+     "anio": 2008,
+     "club": "Club Deportivo Unión Esgueva SOSVA",
+     "id": "OTERO HERRERO, DIEGO|2008",
+     "marca": "00:24:02",
+     "marca_seg": 24.02,
      "marca_piscina": "25E"
     },
     {
-     "serie": 9,
+     "serie": 7,
+     "calle": 6,
+     "nombre": "MESA ROCA, PAU",
+     "anio": 2010,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "MESA ROCA, PAU|2010",
+     "marca": "00:23:94",
+     "marca_seg": 23.94,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 7,
      "calle": 7,
-     "nombre": "GARCÍA SAMPRON, MARIO",
-     "anio": 2009,
-     "club": "C. D. SOS La Bañeza",
-     "id": "GARCIA SAMPRON, MARIO|2009",
-     "marca": "00:23:91",
-     "marca_seg": 23.91,
+     "nombre": "MONTAÑA ANTOLIN, RUBEN",
+     "anio": 2008,
+     "club": "Club Deportivo Unión Esgueva SOSVA",
+     "id": "MONTANA ANTOLIN, RUBEN|2008",
+     "marca": "00:24:17",
+     "marca_seg": 24.17,
      "marca_piscina": "25E"
     },
     {
-     "serie": 9,
+     "serie": 7,
      "calle": 8,
+     "nombre": "REBOLLAR CALDAS, MARCO",
+     "anio": 2011,
+     "club": "Club Acuático Umia",
+     "id": "REBOLLAR CALDAS, MARCO|2011",
+     "marca": "00:24:20",
+     "marca_seg": 24.2,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 8,
+     "calle": 1,
      "nombre": "DESCARREGA ROVIRA, ARNAU",
      "anio": 2007,
      "club": "Club Natació Reus Ploms",
@@ -13224,74 +13158,96 @@
      "marca_piscina": "25M"
     },
     {
-     "serie": 10,
-     "calle": 1,
-     "nombre": "AMADO VILLAR, PABLO",
+     "serie": 8,
+     "calle": 2,
+     "nombre": "GARCÍA SAMPRON, MARIO",
+     "anio": 2009,
+     "club": "C. D. SOS La Bañeza",
+     "id": "GARCIA SAMPRON, MARIO|2009",
+     "marca": "00:23:91",
+     "marca_seg": 23.91,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 8,
+     "calle": 3,
+     "nombre": "LOUREIRO NUÑEZ, ANTON",
+     "anio": 2010,
+     "club": "Club Acuático Umia",
+     "id": "LOUREIRO NUNEZ, ANTON|2010",
+     "marca": "00:23:80",
+     "marca_seg": 23.8,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 8,
+     "calle": 4,
+     "nombre": "CASADO MARTIN, JOEL",
+     "anio": 2005,
+     "club": "C.D. SALVAMENTO Y SOCORRISMO SYRENIA",
+     "id": "CASADO MARTIN, JOEL|2005",
+     "marca": "00:23:76",
+     "marca_seg": 23.76,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 8,
+     "calle": 5,
+     "nombre": "ROMERO GÓMEZ-ORGAZ, DANIEL",
      "anio": 2004,
-     "club": "Club Salvamento Acuático Laracha - SAL",
-     "id": "AMADO VILLAR, PABLO|2004",
+     "club": "C.D.E Pacífico Salvamento",
+     "id": "ROMERO GOMEZ-ORGAZ, DANIEL|2004",
+     "marca": "00:23:60",
+     "marca_seg": 23.6,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 8,
+     "calle": 6,
+     "nombre": "MORIN TORRALBO, RAUL",
+     "anio": 2009,
+     "club": "Club A.C.N. Marisma",
+     "id": "MORIN TORRALBO, RAUL|2009",
+     "marca": "00:23:65",
+     "marca_seg": 23.65,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 8,
+     "calle": 7,
+     "nombre": "TARANCON MORENO, HECTOR",
+     "anio": 2006,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "TARANCON MORENO, HECTOR|2006",
+     "marca": "00:23:93",
+     "marca_seg": 23.93,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 8,
+     "calle": 8,
+     "nombre": "GONZALEZ CARBALLO, ABEL",
+     "anio": 2007,
+     "club": "Club Acuático Umia",
+     "id": "GONZALEZ CARBALLO, ABEL|2007",
+     "marca": "00:23:94",
+     "marca_seg": 23.94,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 9,
+     "calle": 1,
+     "nombre": "RAMOS GONZALEZ, ASIER",
+     "anio": 2006,
+     "club": "Club Acuático Umia",
+     "id": "RAMOS GONZALEZ, ASIER|2006",
      "marca": "00:23:57",
      "marca_seg": 23.57,
      "marca_piscina": "25E"
     },
     {
-     "serie": 10,
+     "serie": 9,
      "calle": 2,
-     "nombre": "FERRANDIZ POLO, ALEJANDRO",
-     "anio": 2003,
-     "club": "Club Leucante",
-     "id": "FERRANDIZ POLO, ALEJANDRO|2003",
-     "marca": "00:23:29",
-     "marca_seg": 23.29,
-     "marca_piscina": "25M"
-    },
-    {
-     "serie": 10,
-     "calle": 3,
-     "nombre": "CAAMAÑO VERDÍA, PEDRO",
-     "anio": 2011,
-     "club": "Club Salvamento Acuático Laracha - SAL",
-     "id": "CAAMANO VERDIA, PEDRO|2011",
-     "marca": "00:23:36",
-     "marca_seg": 23.36,
-     "marca_piscina": "25E"
-    },
-    {
-     "serie": 10,
-     "calle": 4,
-     "nombre": "SEOANE DURO, MARTIN",
-     "anio": 2010,
-     "club": "Club Natación y Salvamento A Estrada",
-     "id": "SEOANE DURO, MARTIN|2010",
-     "marca": "00:23:23",
-     "marca_seg": 23.23,
-     "marca_piscina": "25E"
-    },
-    {
-     "serie": 10,
-     "calle": 5,
-     "nombre": "GONZALEZ GALLEGO, ADRIAN",
-     "anio": 2008,
-     "club": "Club Deportivo Unión Esgueva SOSVA",
-     "id": "GONZALEZ GALLEGO, ADRIAN|2008",
-     "marca": "00:23:30",
-     "marca_seg": 23.3,
-     "marca_piscina": "25E"
-    },
-    {
-     "serie": 10,
-     "calle": 6,
-     "nombre": "SOLANO MARTINEZ DE BANOS, ALVARO",
-     "anio": 2011,
-     "club": "C.D 27 Grados",
-     "id": "SOLANO MARTINEZ DE BANOS, ALVARO|2011",
-     "marca": "00:23:44",
-     "marca_seg": 23.44,
-     "marca_piscina": "25E"
-    },
-    {
-     "serie": 10,
-     "calle": 7,
      "nombre": "PÁRRAGA RASPEÑO, ÁNGEL",
      "anio": 2005,
      "club": "Club Deportivo Guardavidas Cuenca",
@@ -13301,14 +13257,157 @@
      "marca_piscina": "25M"
     },
     {
-     "serie": 10,
-     "calle": 8,
-     "nombre": "RAMOS GONZALEZ, ASIER",
-     "anio": 2006,
-     "club": "Club Acuático Umia",
-     "id": "RAMOS GONZALEZ, ASIER|2006",
+     "serie": 9,
+     "calle": 3,
+     "nombre": "SOLANO MARTINEZ DE BANOS, ALVARO",
+     "anio": 2011,
+     "club": "C.D 27 Grados",
+     "id": "SOLANO MARTINEZ DE BANOS, ALVARO|2011",
+     "marca": "00:23:44",
+     "marca_seg": 23.44,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 9,
+     "calle": 4,
+     "nombre": "GONZALEZ GALLEGO, ADRIAN",
+     "anio": 2008,
+     "club": "Club Deportivo Unión Esgueva SOSVA",
+     "id": "GONZALEZ GALLEGO, ADRIAN|2008",
+     "marca": "00:23:30",
+     "marca_seg": 23.3,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 9,
+     "calle": 5,
+     "nombre": "CAAMAÑO VERDÍA, PEDRO",
+     "anio": 2011,
+     "club": "Club Salvamento Acuático Laracha - SAL",
+     "id": "CAAMANO VERDIA, PEDRO|2011",
+     "marca": "00:23:36",
+     "marca_seg": 23.36,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 9,
+     "calle": 6,
+     "nombre": "FERRANDIZ POLO, ALEJANDRO",
+     "anio": 2003,
+     "club": "Club Leucante",
+     "id": "FERRANDIZ POLO, ALEJANDRO|2003",
+     "marca": "00:23:29",
+     "marca_seg": 23.29,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 9,
+     "calle": 7,
+     "nombre": "AMADO VILLAR, PABLO",
+     "anio": 2004,
+     "club": "Club Salvamento Acuático Laracha - SAL",
+     "id": "AMADO VILLAR, PABLO|2004",
      "marca": "00:23:57",
      "marca_seg": 23.57,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 9,
+     "calle": 8,
+     "nombre": "LOPEZ PIQUERAS, PEDRO",
+     "anio": 2009,
+     "club": "Club Leucante",
+     "id": "LOPEZ PIQUERAS, PEDRO|2009",
+     "marca": "00:23:74",
+     "marca_seg": 23.74,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 10,
+     "calle": 1,
+     "nombre": "MARTINEZ LAU, FRANCISCO",
+     "anio": 2004,
+     "club": "Club Natación SOS Bétera",
+     "id": "MARTINEZ LAU, FRANCISCO|2004",
+     "marca": "00:22:75",
+     "marca_seg": 22.75,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 10,
+     "calle": 2,
+     "nombre": "MONGE MACHO, DIEGO",
+     "anio": 2009,
+     "club": "Alcarreño de Salvamento y Socorrismo",
+     "id": "MONGE MACHO, DIEGO|2009",
+     "marca": "00:22:72",
+     "marca_seg": 22.72,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 10,
+     "calle": 3,
+     "nombre": "PARADINAS GILABERTE, MARIO",
+     "anio": 2007,
+     "club": "Alcarreño de Salvamento y Socorrismo",
+     "id": "PARADINAS GILABERTE, MARIO|2007",
+     "marca": "00:22:11",
+     "marca_seg": 22.11,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 10,
+     "calle": 4,
+     "nombre": "RETUERTO LIAÑO, DIEGO",
+     "anio": 2010,
+     "club": "Club Deportivo Unión Esgueva SOSVA",
+     "id": "RETUERTO LIANO, DIEGO|2010",
+     "marca": "00:21:91",
+     "marca_seg": 21.91,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 10,
+     "calle": 5,
+     "nombre": "BARBILLO RODRÍGUEZ, DIEGO",
+     "anio": 2007,
+     "club": "Club Multideporte Valladolid",
+     "id": "BARBILLO RODRIGUEZ, DIEGO|2007",
+     "marca": "00:22:18",
+     "marca_seg": 22.18,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 10,
+     "calle": 6,
+     "nombre": "GUERRERO FERNANDEZ, JOSE VICENTE",
+     "anio": 1998,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "GUERRERO FERNANDEZ, JOSE VICENTE|1998",
+     "marca": "00:22:28",
+     "marca_seg": 22.28,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 10,
+     "calle": 7,
+     "nombre": "ALIS BANDRES, ROBERTO",
+     "anio": 2009,
+     "club": "Alcarreño de Salvamento y Socorrismo",
+     "id": "ALIS BANDRES, ROBERTO|2009",
+     "marca": "00:22:65",
+     "marca_seg": 22.65,
+     "marca_piscina": "25M"
+    },
+    {
+     "serie": 10,
+     "calle": 8,
+     "nombre": "SEOANE DURO, MARTIN",
+     "anio": 2010,
+     "club": "Club Natación y Salvamento A Estrada",
+     "id": "SEOANE DURO, MARTIN|2010",
+     "marca": "00:23:23",
+     "marca_seg": 23.23,
      "marca_piscina": "25E"
     },
     {
@@ -13325,57 +13424,57 @@
     {
      "serie": 11,
      "calle": 2,
-     "nombre": "MONGE MACHO, DIEGO",
+     "nombre": "NAVALON HOYA, GONZALO",
      "anio": 2009,
-     "club": "Alcarreño de Salvamento y Socorrismo",
-     "id": "MONGE MACHO, DIEGO|2009",
-     "marca": "00:22:72",
-     "marca_seg": 22.72,
-     "marca_piscina": "25E"
-    },
-    {
-     "serie": 11,
-     "calle": 3,
-     "nombre": "PARADINAS GILABERTE, MARIO",
-     "anio": 2007,
-     "club": "Alcarreño de Salvamento y Socorrismo",
-     "id": "PARADINAS GILABERTE, MARIO|2007",
-     "marca": "00:22:11",
-     "marca_seg": 22.11,
+     "club": "Club A.C.N. Marisma",
+     "id": "NAVALON HOYA, GONZALO|2009",
+     "marca": "00:22:44",
+     "marca_seg": 22.44,
      "marca_piscina": "25M"
     },
     {
      "serie": 11,
+     "calle": 3,
+     "nombre": "SANTANO PEREZ, JOSE MANUEL",
+     "anio": 2000,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "SANTANO PEREZ, JOSE MANUEL|2000",
+     "marca": "00:22:26",
+     "marca_seg": 22.26,
+     "marca_piscina": "25E"
+    },
+    {
+     "serie": 11,
      "calle": 4,
-     "nombre": "RETUERTO LIAÑO, DIEGO",
-     "anio": 2010,
-     "club": "Club Deportivo Unión Esgueva SOSVA",
-     "id": "RETUERTO LIANO, DIEGO|2010",
-     "marca": "00:21:91",
-     "marca_seg": 21.91,
+     "nombre": "RODRÍGUEZ COLFERAI, GABRIEL",
+     "anio": 2005,
+     "club": "Club Salvamento y Socorrismo Carballo - SYSCA",
+     "id": "RODRIGUEZ COLFERAI, GABRIEL|2005",
+     "marca": "00:21:38",
+     "marca_seg": 21.38,
      "marca_piscina": "25E"
     },
     {
      "serie": 11,
      "calle": 5,
-     "nombre": "BARBILLO RODRÍGUEZ, DIEGO",
-     "anio": 2007,
-     "club": "Club Multideporte Valladolid",
-     "id": "BARBILLO RODRIGUEZ, DIEGO|2007",
-     "marca": "00:22:18",
-     "marca_seg": 22.18,
+     "nombre": "NEGREIRA MARIÑO, LUIS",
+     "anio": 2008,
+     "club": "Club Salvamento Acuático Laracha - SAL",
+     "id": "NEGREIRA MARINO, LUIS|2008",
+     "marca": "00:22:09",
+     "marca_seg": 22.09,
      "marca_piscina": "25E"
     },
     {
      "serie": 11,
      "calle": 6,
-     "nombre": "GUERRERO FERNANDEZ, JOSE VICENTE",
-     "anio": 1998,
-     "club": "Club Deportivo Natación Aldaia",
-     "id": "GUERRERO FERNANDEZ, JOSE VICENTE|1998",
-     "marca": "00:22:28",
-     "marca_seg": 22.28,
-     "marca_piscina": "25M"
+     "nombre": "MIÑAMBRES MELGOSA, ALEX",
+     "anio": 2011,
+     "club": "Club Deportivo Unión Esgueva SOSVA",
+     "id": "MINAMBRES MELGOSA, ALEX|2011",
+     "marca": "00:22:42",
+     "marca_seg": 22.42,
+     "marca_piscina": "25E"
     },
     {
      "serie": 11,
@@ -13413,57 +13512,57 @@
     {
      "serie": 12,
      "calle": 2,
-     "nombre": "NAVALON HOYA, GONZALO",
-     "anio": 2009,
-     "club": "Club A.C.N. Marisma",
-     "id": "NAVALON HOYA, GONZALO|2009",
-     "marca": "00:22:44",
-     "marca_seg": 22.44,
-     "marca_piscina": "25M"
+     "nombre": "GARCÍA LEMA, JOEL",
+     "anio": 2008,
+     "club": "Club Salvamento y Socorrismo Carballo - SYSCA",
+     "id": "GARCIA LEMA, JOEL|2008",
+     "marca": "00:22:63",
+     "marca_seg": 22.63,
+     "marca_piscina": "25E"
     },
     {
      "serie": 12,
      "calle": 3,
-     "nombre": "SANTANO PEREZ, JOSE MANUEL",
-     "anio": 2000,
-     "club": "Club Deportivo Natación Aldaia",
-     "id": "SANTANO PEREZ, JOSE MANUEL|2000",
-     "marca": "00:22:26",
-     "marca_seg": 22.26,
+     "nombre": "FERNÁNDEZ MORELLÓ, ALVARO",
+     "anio": 2008,
+     "club": "Club Salvamento y Natación Silla",
+     "id": "FERNANDEZ MORELLO, ALVARO|2008",
+     "marca": "00:22:20",
+     "marca_seg": 22.2,
      "marca_piscina": "25E"
     },
     {
      "serie": 12,
      "calle": 4,
-     "nombre": "RODRÍGUEZ COLFERAI, GABRIEL",
-     "anio": 2005,
-     "club": "Club Salvamento y Socorrismo Carballo - SYSCA",
-     "id": "RODRIGUEZ COLFERAI, GABRIEL|2005",
-     "marca": "00:21:38",
-     "marca_seg": 21.38,
+     "nombre": "CORCOBA GIL, DIEGO",
+     "anio": 2007,
+     "club": "C. D. SOS La Bañeza",
+     "id": "CORCOBA GIL, DIEGO|2007",
+     "marca": "00:21:37",
+     "marca_seg": 21.37,
      "marca_piscina": "25E"
     },
     {
      "serie": 12,
      "calle": 5,
-     "nombre": "NEGREIRA MARIÑO, LUIS",
+     "nombre": "DOÑORO GONZALEZ, ALEJANDRO",
      "anio": 2008,
-     "club": "Club Salvamento Acuático Laracha - SAL",
-     "id": "NEGREIRA MARINO, LUIS|2008",
-     "marca": "00:22:09",
-     "marca_seg": 22.09,
-     "marca_piscina": "25E"
+     "club": "Alcarreño de Salvamento y Socorrismo",
+     "id": "DONORO GONZALEZ, ALEJANDRO|2008",
+     "marca": "00:21:86",
+     "marca_seg": 21.86,
+     "marca_piscina": "25M"
     },
     {
      "serie": 12,
      "calle": 6,
-     "nombre": "MIÑAMBRES MELGOSA, ALEX",
-     "anio": 2011,
-     "club": "Club Deportivo Unión Esgueva SOSVA",
-     "id": "MINAMBRES MELGOSA, ALEX|2011",
-     "marca": "00:22:42",
-     "marca_seg": 22.42,
-     "marca_piscina": "25E"
+     "nombre": "PLAZUELO JIMENEZ, PABLO",
+     "anio": 2002,
+     "club": "Club Laguna SOS",
+     "id": "PLAZUELO JIMENEZ, PABLO|2002",
+     "marca": "00:22:17",
+     "marca_seg": 22.17,
+     "marca_piscina": "25M"
     },
     {
      "serie": 12,
@@ -13486,94 +13585,6 @@
      "marca": "00:22:95",
      "marca_seg": 22.95,
      "marca_piscina": "25E"
-    },
-    {
-     "serie": 13,
-     "calle": 1,
-     "nombre": "ALIS BANDRES, ROBERTO",
-     "anio": 2009,
-     "club": "Alcarreño de Salvamento y Socorrismo",
-     "id": "ALIS BANDRES, ROBERTO|2009",
-     "marca": "00:22:65",
-     "marca_seg": 22.65,
-     "marca_piscina": "25M"
-    },
-    {
-     "serie": 13,
-     "calle": 2,
-     "nombre": "GARCÍA LEMA, JOEL",
-     "anio": 2008,
-     "club": "Club Salvamento y Socorrismo Carballo - SYSCA",
-     "id": "GARCIA LEMA, JOEL|2008",
-     "marca": "00:22:63",
-     "marca_seg": 22.63,
-     "marca_piscina": "25E"
-    },
-    {
-     "serie": 13,
-     "calle": 3,
-     "nombre": "FERNÁNDEZ MORELLÓ, ALVARO",
-     "anio": 2008,
-     "club": "Club Salvamento y Natación Silla",
-     "id": "FERNANDEZ MORELLO, ALVARO|2008",
-     "marca": "00:22:20",
-     "marca_seg": 22.2,
-     "marca_piscina": "25E"
-    },
-    {
-     "serie": 13,
-     "calle": 4,
-     "nombre": "CORCOBA GIL, DIEGO",
-     "anio": 2007,
-     "club": "C. D. SOS La Bañeza",
-     "id": "CORCOBA GIL, DIEGO|2007",
-     "marca": "00:21:37",
-     "marca_seg": 21.37,
-     "marca_piscina": "25E"
-    },
-    {
-     "serie": 13,
-     "calle": 5,
-     "nombre": "DOÑORO GONZALEZ, ALEJANDRO",
-     "anio": 2008,
-     "club": "Alcarreño de Salvamento y Socorrismo",
-     "id": "DONORO GONZALEZ, ALEJANDRO|2008",
-     "marca": "00:21:86",
-     "marca_seg": 21.86,
-     "marca_piscina": "25M"
-    },
-    {
-     "serie": 13,
-     "calle": 6,
-     "nombre": "PLAZUELO JIMENEZ, PABLO",
-     "anio": 2002,
-     "club": "Club Laguna SOS",
-     "id": "PLAZUELO JIMENEZ, PABLO|2002",
-     "marca": "00:22:17",
-     "marca_seg": 22.17,
-     "marca_piscina": "25M"
-    },
-    {
-     "serie": 13,
-     "calle": 7,
-     "nombre": "VILLALBA MALDONADO, ALEJANDRO",
-     "anio": 2004,
-     "club": "Club Amics de Riudoms",
-     "id": "VILLALBA MALDONADO, ALEJANDRO|2004",
-     "marca": "00:22:57",
-     "marca_seg": 22.57,
-     "marca_piscina": "25M"
-    },
-    {
-     "serie": 13,
-     "calle": 8,
-     "nombre": "MARTINEZ LAU, FRANCISCO",
-     "anio": 2004,
-     "club": "Club Natación SOS Bétera",
-     "id": "MARTINEZ LAU, FRANCISCO|2004",
-     "marca": "00:22:75",
-     "marca_seg": 22.75,
-     "marca_piscina": "25M"
     }
    ]
   },
