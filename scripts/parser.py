@@ -171,6 +171,36 @@ def parse_dorsales(pdf):
     return out
 
 
+RFESS_DORSAL = re.compile(r"^(\d+)\s+(.+?)\s+((?:19|20)\d{2})\s+(.+)$")
+
+
+def parse_dorsales_rfess(pdf, conocidos):
+    """Dorsales de la RFESS: 'dorsal NOMBRE APELLIDOS año club', con el nombre delante.
+    Se casa cada persona con su ficha de las series (mismas palabras y año) para tener
+    el mismo nombre e id; si no aparece, se toman las dos últimas palabras como apellidos."""
+    clave = lambda nombre, anio: (tuple(sorted(norm(clean_name(nombre)).replace(",", " ").split())), int(anio))
+    idx = {clave(n, a): (n, i) for n, a, i in conocidos}
+    out = []
+    for l in text_lines(pdf):
+        m = RFESS_DORSAL.match(re.sub(r"\s+", " ", re.sub(r"\(cid:\d+\)", " ", l)).strip())
+        if not m or "Piscina" in m.group(4) or "diciembre" in m.group(2).lower():
+            continue
+        d, name, year, club = m.groups()
+        name = clean_name(name)
+        if (k := clave(name, year)) in idx:
+            nombre, aid = idx[k]
+        else:
+            w, ape, n = name.split(), [], 0
+            while w and n < 2:   # dos apellidos, con sus partículas (DE, DEL, LA...)
+                ape.insert(0, w.pop()); n += 1
+                while len(w) > 1 and w[-1].upper() in ("DE", "DEL", "LA", "LAS", "LOS", "Y"):
+                    ape.insert(0, w.pop())
+            nombre = f"{' '.join(ape)}, {' '.join(w)}" if w else name
+            aid = athlete_id(nombre, year)
+        out.append({"dorsal": int(d), "nombre": nombre, "anio": int(year), "club": club.strip(), "id": aid})
+    return out
+
+
 def parse_timing(pdf):
     """Horario estimado de cada prueba, en orden. Ignora filas que no son pruebas
     (calentamiento, desmontar obstáculos) y duplica las filas 'femenino y masculino'."""
@@ -220,6 +250,9 @@ def build(folder):
         pruebas.append({"num": i, **ev, "hora": timing.get(i), "series": series.get(name, [])})
     comp["pruebas"] = pruebas
     comp["dorsales"] = parse_dorsales(dor_pdf) if dor_pdf else []
+    if dor_pdf and not comp["dorsales"]:   # formato RFESS (nombre antes que apellidos)
+        conocidos = {(r["nombre"], r["anio"], r["id"]) for p in pruebas for r in p["series"] + p["resultados"] if r.get("nombre") and r.get("anio")}
+        comp["dorsales"] = parse_dorsales_rfess(dor_pdf, conocidos)
     return comp
 
 

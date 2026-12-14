@@ -20,7 +20,7 @@ const fmt = s => { if(s==null) return '—'; const m=Math.floor(s/60), r=(s-m*60
 const tH = s => fmt(s).replace(/,(\d\d)$/,'<small class="dec">,$1</small>');
 const dif = d => (d<0?'−':'+') + Math.abs(d).toFixed(2).replace('.',',');
 const cap = s => String(s??"").toLowerCase().replace(/(^|[\s\-'])(\p{L})/gu,(m,a,b)=>a+b.toUpperCase());
-const person = n => { const [ap,no=''] = n.split(','); return {nombre:cap(no.trim()), apellidos:cap(ap.trim()), full:`${cap(no.trim())} ${cap(ap.trim())}`.trim()}; };
+const person = n => { const [ap,no=''] = String(n??'').split(','); return {nombre:cap(no.trim()), apellidos:cap(ap.trim()), full:`${cap(no.trim())} ${cap(ap.trim())}`.trim()}; };
 const initials = n => { const p = person(n); return (p.nombre[0]||'') + (p.apellidos[0]||''); };
 const MES = ['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
 const MESL = ['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
@@ -602,10 +602,12 @@ function vComp(id){
     const pts = {}, n = {};
     c.pruebas.forEach(p=>p.resultados.forEach(r=>{ pts[r.club]=(pts[r.club]||0)+(r.puntos||0); }));
     c.dorsales.forEach(d=>{ n[d.club]=(n[d.club]||0)+1; });
-    const rank = Object.keys({...pts,...n}).sort((a,b)=>(pts[b]||0)-(pts[a]||0));
-    h += `<div class="group">` + rank.map((k,i)=>`<a class="cell" href="#/c/${c.id}/club/${encodeURIComponent(k)}">${posCell({estado:'OK',puesto:i+1})}
-      <div class="main"><div class="t">${esc(k)}</div><div class="s">${n[k]||0} deportistas</div></div><span class="time" style="font-size:17px">${pts[k]||0}</span><span class="s">pts</span>${I.chev}</a>`).join('') + `</div>
-      <p class="hint" style="margin-top:10px">Puntos sumados a partir de los resultados oficiales.</p>`;
+    const hayPts = Object.values(pts).some(v=>v>0);
+    if(!c.dorsales.length){ const vistos={}; c.pruebas.forEach(p=>p.series.forEach(r=>{ if(r.id && !vistos[r.id]){ vistos[r.id]=1; n[r.club]=(n[r.club]||0)+1; } })); }
+    const rank = Object.keys({...pts,...n}).sort((a,b)=> hayPts ? (pts[b]||0)-(pts[a]||0) : (n[b]||0)-(n[a]||0) || a.localeCompare(b));
+    h += `<div class="group">` + rank.map((k,i)=>`<a class="cell" href="#/c/${c.id}/club/${encodeURIComponent(k)}">${hayPts?posCell({estado:'OK',puesto:i+1}):''}
+      <div class="main"><div class="t">${esc(k)}</div><div class="s">${n[k]||0} deportistas</div></div>${hayPts?`<span class="time" style="font-size:17px">${pts[k]||0}</span><span class="s">pts</span>`:''}${I.chev}</a>`).join('') + `</div>
+      <p class="hint" style="margin-top:10px">${hayPts?'Puntos sumados a partir de los resultados oficiales.':'Clubes inscritos, de más a menos deportistas. Los puntos aparecerán con los resultados.'}</p>`;
   }
   return h;
 }
@@ -686,9 +688,9 @@ function vClub(cid, club){
   let n = 0;
   c.pruebas.forEach(p => {
     let rows = [];
-    if(p.relevo){
+    if(p.relevo || [...p.series,...p.resultados].some(r=>r.club===club && !r.nombre)){
       const eq = p.resultados.filter(r=>r.club===club);
-      rows = eq.map(r=>`<button class="cell bt" data-prueba="${c.id}|${p.num}|${esc(club)}">${posCell(r)}<div class="main"><div class="t wrap">${esc(r.integrantes.map(x=>person(x).nombre).join(', '))}</div><div class="s">Equipo ${esc(r.equipo)}</div></div>${timeCell(r)}</button>`);
+      rows = eq.map(r=>`<button class="cell bt" data-prueba="${c.id}|${p.num}|${esc(club)}">${posCell(r)}<div class="main"><div class="t wrap">${esc((r.integrantes||[]).map(x=>person(x).nombre).join(', ')||'Equipo del club')}</div><div class="s">Equipo ${esc(r.equipo||'')}</div></div>${timeCell(r)}</button>`);
       if(!eq.length) rows = p.series.filter(s=>s.club===club).map(s=>`<button class="cell bt" data-prueba="${c.id}|${p.num}|${esc(club)}"><div class="main"><div class="t">Equipo inscrito</div></div><span class="s">Serie ${s.serie}, calle ${s.calle}</span></button>`);
     } else {
       const ids = [...new Set([...p.series.filter(s=>s.club===club).map(s=>s.id), ...p.resultados.filter(r=>r.club===club).map(r=>r.id)])];

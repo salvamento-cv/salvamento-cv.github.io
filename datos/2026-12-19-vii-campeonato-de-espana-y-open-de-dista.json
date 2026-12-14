@@ -13935,6 +13935,2793 @@
    ]
   }
  ],
- "dorsales": [],
+ "dorsales": [
+  {
+   "dorsal": 143,
+   "nombre": "ABELLA BOUZAS, CARLOS",
+   "anio": 2011,
+   "club": "Club Acuático Umia",
+   "id": "ABELLA BOUZAS, CARLOS|2011"
+  },
+  {
+   "dorsal": 110,
+   "nombre": "AGRELO CANEDO, JAVIER",
+   "anio": 2003,
+   "club": "Club Salvamento y Socorrismo Carballo - SYSCA",
+   "id": "AGRELO CANEDO, JAVIER|2003"
+  },
+  {
+   "dorsal": 26,
+   "nombre": "AGUADO MENDEZ, ALEJANDRO",
+   "anio": 2011,
+   "club": "Alcarreño de Salvamento y Socorrismo",
+   "id": "AGUADO MENDEZ, ALEJANDRO|2011"
+  },
+  {
+   "dorsal": 158,
+   "nombre": "AGUDO MATEO, ADRIÁN",
+   "anio": 2010,
+   "club": "Club Amics de Riudoms",
+   "id": "AGUDO MATEO, ADRIAN|2010"
+  },
+  {
+   "dorsal": 128,
+   "nombre": "ALAGARDA CHIRIVELLA, MAR",
+   "anio": 2009,
+   "club": "Club Deportivo Sirenas de Catarroja",
+   "id": "ALAGARDA CHIRIVELLA, MAR|2009"
+  },
+  {
+   "dorsal": 212,
+   "nombre": "ALBU, DAVID NORBERT",
+   "anio": 2009,
+   "club": "Club Actividades Acuáticas Calatayud",
+   "id": "ALBU, DAVID NORBERT|2009"
+  },
+  {
+   "dorsal": 425,
+   "nombre": "ALEGRE PELLICENA, DANIEL",
+   "anio": 2011,
+   "club": "Club Deportivo Sacualud",
+   "id": "ALEGRE PELLICENA, DANIEL|2011"
+  },
+  {
+   "dorsal": 29,
+   "nombre": "ALGABA HERMOSILLA, JORGE",
+   "anio": 2011,
+   "club": "Alcarreño de Salvamento y Socorrismo",
+   "id": "ALGABA HERMOSILLA, JORGE|2011"
+  },
+  {
+   "dorsal": 10,
+   "nombre": "ALIS BANDRES, ROBERTO",
+   "anio": 2009,
+   "club": "Alcarreño de Salvamento y Socorrismo",
+   "id": "ALIS BANDRES, ROBERTO|2009"
+  },
+  {
+   "dorsal": 165,
+   "nombre": "ALMENDROS DIAZ, JORGE",
+   "anio": 2010,
+   "club": "Club Natación SOS Bétera",
+   "id": "ALMENDROS DIAZ, JORGE|2010"
+  },
+  {
+   "dorsal": 132,
+   "nombre": "ALMONACID MATA, ARTEMIO",
+   "anio": 2011,
+   "club": "Club Deportivo Sirenas de Catarroja",
+   "id": "ALMONACID MATA, ARTEMIO|2011"
+  },
+  {
+   "dorsal": 467,
+   "nombre": "ALONSO DE LA CRUZ, IVAN",
+   "anio": 2004,
+   "club": "Club Multideporte Valladolid",
+   "id": "ALONSO DE LA CRUZ, IVAN|2004"
+  },
+  {
+   "dorsal": 125,
+   "nombre": "ALONSO DELGADO, ADRIAN ANTONIO",
+   "anio": 2009,
+   "club": "Club Salvamento y Socorrismo Merida",
+   "id": "ALONSO DELGADO, ADRIAN ANTONIO|2009"
+  },
+  {
+   "dorsal": 485,
+   "nombre": "ALONSO MARTIN, ADRIANA",
+   "anio": 2011,
+   "club": "CLUB DEPORTIVO SALVAMENTO Y SOCORRISMO SYRENIA",
+   "id": "ALONSO MARTIN, ADRIANA|2011"
+  },
+  {
+   "dorsal": 260,
+   "nombre": "ALONSO PERAL, LOLA",
+   "anio": 2010,
+   "club": "Club Deportivo Oca S.O.S",
+   "id": "ALONSO PERAL, LOLA|2010"
+  },
+  {
+   "dorsal": 106,
+   "nombre": "ALVAREZ ACERON, LEO",
+   "anio": 2009,
+   "club": "Club A.C.N. Marisma",
+   "id": "ALVAREZ ACERON, LEO|2009"
+  },
+  {
+   "dorsal": 248,
+   "nombre": "ALVAREZ ALVES, TAMIRA",
+   "anio": 2012,
+   "club": "Club Deportivo Neptuno Benidorm",
+   "id": "ALVAREZ ALVES, TAMIRA|2012"
+  },
+  {
+   "dorsal": 108,
+   "nombre": "ALVAREZ VALIÑO, CELIA",
+   "anio": 2012,
+   "club": "Club A.C.N. Marisma",
+   "id": "ALVAREZ VALINO, CELIA|2012"
+  },
+  {
+   "dorsal": 230,
+   "nombre": "AMADO VILLAR, PABLO",
+   "anio": 2004,
+   "club": "Club Salvamento Acuático Laracha - SAL",
+   "id": "AMADO VILLAR, PABLO|2004"
+  },
+  {
+   "dorsal": 432,
+   "nombre": "AMORES CORDOBA, CINTHYA",
+   "anio": 2008,
+   "club": "Club Natación y Salvamento Oriol Imperial",
+   "id": "AMORES CORDOBA, CINTHYA|2008"
+  },
+  {
+   "dorsal": 228,
+   "nombre": "AÑÓN SÁNCHEZ, LUCÍA",
+   "anio": 2008,
+   "club": "Club Salvamento Acuático Laracha - SAL",
+   "id": "ANON SANCHEZ, LUCIA|2008"
+  },
+  {
+   "dorsal": 377,
+   "nombre": "ARETXABALETA LARRABIDE, ENAITZ",
+   "anio": 2007,
+   "club": "CLUB TABIRA NATACIÓN Y SALVAMENTO",
+   "id": "ARETXABALETA LARRABIDE, ENAITZ|2007"
+  },
+  {
+   "dorsal": 453,
+   "nombre": "AREVALO VELASCO, BERTA",
+   "anio": 2007,
+   "club": "Club Multideporte Valladolid",
+   "id": "AREVALO VELASCO, BERTA|2007"
+  },
+  {
+   "dorsal": 164,
+   "nombre": "ARNAL ORON, IRENE",
+   "anio": 2008,
+   "club": "Club Natación SOS Bétera",
+   "id": "ARNAL ORON, IRENE|2008"
+  },
+  {
+   "dorsal": 60,
+   "nombre": "ARRIBAS FERNANDEZ DE HEREDIA, CELIA",
+   "anio": 2004,
+   "club": "C.D.B. Vallecas S.O.S",
+   "id": "ARRIBAS FERNANDEZ DE HEREDIA, CELIA|2004"
+  },
+  {
+   "dorsal": 211,
+   "nombre": "ARTAL MATEO, FRANCHO",
+   "anio": 1999,
+   "club": "Club Actividades Acuáticas Calatayud",
+   "id": "ARTAL MATEO, FRANCHO|1999"
+  },
+  {
+   "dorsal": 258,
+   "nombre": "ARUFE CASTRILLO, EMMA",
+   "anio": 2009,
+   "club": "Club Deportivo Oca S.O.S",
+   "id": "ARUFE CASTRILLO, EMMA|2009"
+  },
+  {
+   "dorsal": 47,
+   "nombre": "AVIVAR MARTINEZ, LORENA",
+   "anio": 2006,
+   "club": "Club Natación y Salvamento Albasit",
+   "id": "AVIVAR MARTINEZ, LORENA|2006"
+  },
+  {
+   "dorsal": 335,
+   "nombre": "AYUSO NIETO, ANA",
+   "anio": 2006,
+   "club": "Club Laguna SOS",
+   "id": "AYUSO NIETO, ANA|2006"
+  },
+  {
+   "dorsal": 371,
+   "nombre": "BACCHINE, BEATRICE",
+   "anio": 2004,
+   "club": "Club Deportivo Natación Aldaia",
+   "id": "BACCHINE, BEATRICE|2004"
+  },
+  {
+   "dorsal": 5,
+   "nombre": "BALDOMINOS OLMEDA, MARA",
+   "anio": 2008,
+   "club": "Alcarreño de Salvamento y Socorrismo",
+   "id": "BALDOMINOS OLMEDA, MARA|2008"
+  },
+  {
+   "dorsal": 97,
+   "nombre": "BANNATYNE SANCHEZ-BARCAIZTEGUI, LOLA",
+   "anio": 2011,
+   "club": "Club A.C.N. Marisma",
+   "id": "BANNATYNE SANCHEZ-BARCAIZTEGUI, LOLA|2011"
+  },
+  {
+   "dorsal": 454,
+   "nombre": "BARBILLO RODRÍGUEZ, DIEGO",
+   "anio": 2007,
+   "club": "Club Multideporte Valladolid",
+   "id": "BARBILLO RODRIGUEZ, DIEGO|2007"
+  },
+  {
+   "dorsal": 121,
+   "nombre": "BARCA PERISCAL, RODRIGO",
+   "anio": 2012,
+   "club": "Club Salvamento y Socorrismo Carballo - SYSCA",
+   "id": "BARCA PERISCAL, RODRIGO|2012"
+  },
+  {
+   "dorsal": 355,
+   "nombre": "BARRANCO GARCIA, ANGEL",
+   "anio": 2010,
+   "club": "Club Deportivo Natación Aldaia",
+   "id": "BARRANCO GARCIA, ANGEL|2010"
+  },
+  {
+   "dorsal": 231,
+   "nombre": "BARREIRO MATOS, IRIA",
+   "anio": 2009,
+   "club": "Club Salvamento Acuático Laracha - SAL",
+   "id": "BARREIRO MATOS, IRIA|2009"
+  },
+  {
+   "dorsal": 372,
+   "nombre": "BARRENETXEA PARRA, ERENOITZ",
+   "anio": 2003,
+   "club": "CLUB TABIRA NATACIÓN Y SALVAMENTO",
+   "id": "BARRENETXEA PARRA, ERENOITZ|2003"
+  },
+  {
+   "dorsal": 175,
+   "nombre": "BARRIENTOS FERNANDEZ, ESTHER",
+   "anio": 2000,
+   "club": "Club Deportivo Unión Esgueva SOSVA",
+   "id": "BARRIENTOS FERNANDEZ, ESTHER|2000"
+  },
+  {
+   "dorsal": 476,
+   "nombre": "BERMAL PADILLA, LUCIA",
+   "anio": 2009,
+   "club": "Club Salvamento Rhinos Ciudad Real",
+   "id": "BERMAL PADILLA, LUCIA|2009"
+  },
+  {
+   "dorsal": 30,
+   "nombre": "BERNAL IRUELA, DAVID",
+   "anio": 2011,
+   "club": "Alcarreño de Salvamento y Socorrismo",
+   "id": "BERNAL IRUELA, DAVID|2011"
+  },
+  {
+   "dorsal": 350,
+   "nombre": "BLASCO ALVAREZ, EDUARDO",
+   "anio": 1994,
+   "club": "Club Deportivo Natación Aldaia",
+   "id": "BLASCO ALVAREZ, EDUARDO|1994"
+  },
+  {
+   "dorsal": 332,
+   "nombre": "BLAZQUEZ DIAZ, SALOME",
+   "anio": 1999,
+   "club": "Club Laguna SOS",
+   "id": "BLAZQUEZ DIAZ, SALOME|1999"
+  },
+  {
+   "dorsal": 450,
+   "nombre": "BRAVO CONDE, CRISTIAN",
+   "anio": 2000,
+   "club": "Club Salvamento Coruña",
+   "id": "BRAVO CONDE, CRISTIAN|2000"
+  },
+  {
+   "dorsal": 267,
+   "nombre": "BRAVO VALDIVIA, ATENEA",
+   "anio": 2010,
+   "club": "Club Elemental Salvamento Arganda",
+   "id": "BRAVO VALDIVIA, ATENEA|2010"
+  },
+  {
+   "dorsal": 268,
+   "nombre": "BRAVO VALDIVIA, ARES",
+   "anio": 2012,
+   "club": "Club Elemental Salvamento Arganda",
+   "id": "BRAVO VALDIVIA, ARES|2012"
+  },
+  {
+   "dorsal": 161,
+   "nombre": "BRICIO MORENO, ALICIA",
+   "anio": 2007,
+   "club": "Club Natación SOS Bétera",
+   "id": "BRICIO MORENO, ALICIA|2007"
+  },
+  {
+   "dorsal": 149,
+   "nombre": "BUCETA SILVA, LUCIA",
+   "anio": 2010,
+   "club": "Club Acuático Umia",
+   "id": "BUCETA SILVA, LUCIA|2010"
+  },
+  {
+   "dorsal": 234,
+   "nombre": "CAAMAÑO VERDÍA, PEDRO",
+   "anio": 2011,
+   "club": "Club Salvamento Acuático Laracha - SAL",
+   "id": "CAAMANO VERDIA, PEDRO|2011"
+  },
+  {
+   "dorsal": 140,
+   "nombre": "CABARCOS ALONSO, ZOILA",
+   "anio": 2009,
+   "club": "Club Acuático Umia",
+   "id": "CABARCOS ALONSO, ZOILA|2009"
+  },
+  {
+   "dorsal": 306,
+   "nombre": "CABO SANTOS, RAFAEL",
+   "anio": 2009,
+   "club": "C. D. SOS La Bañeza",
+   "id": "CABO SANTOS, RAFAEL|2009"
+  },
+  {
+   "dorsal": 219,
+   "nombre": "CACERES PEREZ, MARTINA",
+   "anio": 2012,
+   "club": "Club Actividades Acuáticas Calatayud",
+   "id": "CACERES PEREZ, MARTINA|2012"
+  },
+  {
+   "dorsal": 66,
+   "nombre": "CALDERON BIOSCA, ALBA",
+   "anio": 2011,
+   "club": "C.D.B. Vallecas S.O.S",
+   "id": "CALDERON BIOSCA, ALBA|2011"
+  },
+  {
+   "dorsal": 241,
+   "nombre": "CALVO SANTOS, IAN",
+   "anio": 2006,
+   "club": "Club Noja Playa Dorada NetCan",
+   "id": "CALVO SANTOS, IAN|2006"
+  },
+  {
+   "dorsal": 430,
+   "nombre": "CALZADA GIL DE PAREJA, JUAN JOSE",
+   "anio": 2009,
+   "club": "Club Natación y Salvamento Oriol Imperial",
+   "id": "CALZADA GIL DE PAREJA, JUAN JOSE|2009"
+  },
+  {
+   "dorsal": 261,
+   "nombre": "CAMINERO QUIJANO, LOLA",
+   "anio": 2012,
+   "club": "Club Deportivo Oca S.O.S",
+   "id": "CAMINERO QUIJANO, LOLA|2012"
+  },
+  {
+   "dorsal": 9,
+   "nombre": "CAMPANARIO DEL CASTILLO, NOA",
+   "anio": 2010,
+   "club": "Alcarreño de Salvamento y Socorrismo",
+   "id": "CAMPANARIO DEL CASTILLO, NOA|2010"
+  },
+  {
+   "dorsal": 102,
+   "nombre": "CAMPO BLANCO, LUCIA",
+   "anio": 2010,
+   "club": "Club A.C.N. Marisma",
+   "id": "CAMPO BLANCO, LUCIA|2010"
+  },
+  {
+   "dorsal": 169,
+   "nombre": "CAMPOS PALACIOS, MARTA",
+   "anio": 2011,
+   "club": "Club Natación SOS Bétera",
+   "id": "CAMPOS PALACIOS, MARTA|2011"
+  },
+  {
+   "dorsal": 187,
+   "nombre": "CAMPOS PARDO, HUGO",
+   "anio": 2008,
+   "club": "Club Deportivo Unión Esgueva SOSVA",
+   "id": "CAMPOS PARDO, HUGO|2008"
+  },
+  {
+   "dorsal": 237,
+   "nombre": "CAMPOS VARELA, SERGIO",
+   "anio": 1996,
+   "club": "Club Salvamento Acuático Laracha - SAL",
+   "id": "CAMPOS VARELA, SERGIO|1996"
+  },
+  {
+   "dorsal": 63,
+   "nombre": "CANALES GARCÍA, MARCOS",
+   "anio": 2004,
+   "club": "C.D.B. Vallecas S.O.S",
+   "id": "CANALES GARCIA, MARCOS|2004"
+  },
+  {
+   "dorsal": 441,
+   "nombre": "CÁNOVAS MÉNDEZ, NAIARA",
+   "anio": 2007,
+   "club": "Club Inia Salvamento y Socorrismo",
+   "id": "CANOVAS MENDEZ, NAIARA|2007"
+  },
+  {
+   "dorsal": 59,
+   "nombre": "CARAMES MERINO, MARCO",
+   "anio": 2011,
+   "club": "Club Natación y Salvamento Albasit",
+   "id": "CARAMES MERINO, MARCO|2011"
+  },
+  {
+   "dorsal": 381,
+   "nombre": "CARBALLEDA ABEIJÓN, ANDRÉS",
+   "anio": 2009,
+   "club": "Club Natación y Salvamento A Estrada",
+   "id": "CARBALLEDA ABEIJON, ANDRES|2009"
+  },
+  {
+   "dorsal": 468,
+   "nombre": "CARLON DE FUENTES, ELISA",
+   "anio": 2010,
+   "club": "Club Multideporte Valladolid",
+   "id": "CARLON DE FUENTES, ELISA|2010"
+  },
+  {
+   "dorsal": 123,
+   "nombre": "CARO DURÁN, IRENE",
+   "anio": 2006,
+   "club": "Club Salvamento y Socorrismo Merida",
+   "id": "CARO DURAN, IRENE|2006"
+  },
+  {
+   "dorsal": 273,
+   "nombre": "CARPINTERO MORENO, RUTH",
+   "anio": 2008,
+   "club": "C.D.E Pacífico Salvamento",
+   "id": "CARPINTERO MORENO, RUTH|2008"
+  },
+  {
+   "dorsal": 464,
+   "nombre": "CARPINTERO MUÑOZ, IVAN",
+   "anio": 2009,
+   "club": "Club Multideporte Valladolid",
+   "id": "CARPINTERO MUNOZ, IVAN|2009"
+  },
+  {
+   "dorsal": 356,
+   "nombre": "CARRASCO HERRAIZ, CARLOS",
+   "anio": 2004,
+   "club": "Club Deportivo Natación Aldaia",
+   "id": "CARRASCO HERRAIZ, CARLOS|2004"
+  },
+  {
+   "dorsal": 259,
+   "nombre": "CARRETERO DURAN, CARLA",
+   "anio": 2011,
+   "club": "Club Deportivo Oca S.O.S",
+   "id": "CARRETERO DURAN, CARLA|2011"
+  },
+  {
+   "dorsal": 373,
+   "nombre": "CASADO FERNANDEZ, SARA",
+   "anio": 2003,
+   "club": "CLUB TABIRA NATACIÓN Y SALVAMENTO",
+   "id": "CASADO FERNANDEZ, SARA|2003"
+  },
+  {
+   "dorsal": 312,
+   "nombre": "CASADO GALLEGO, PAULA",
+   "anio": 2012,
+   "club": "C. D. SOS La Bañeza",
+   "id": "CASADO GALLEGO, PAULA|2012"
+  },
+  {
+   "dorsal": 479,
+   "nombre": "CASADO MARTIN, JOEL",
+   "anio": 2005,
+   "club": "CLUB DEPORTIVO SALVAMENTO Y SOCORRISMO SYRENIA",
+   "id": "CASADO MARTIN, JOEL|2005"
+  },
+  {
+   "dorsal": 482,
+   "nombre": "CASADO MARTIN, IKER",
+   "anio": 2009,
+   "club": "CLUB DEPORTIVO SALVAMENTO Y SOCORRISMO SYRENIA",
+   "id": "CASADO MARTIN, IKER|2009"
+  },
+  {
+   "dorsal": 274,
+   "nombre": "CASTELLANOS RODRIGUEZ, ADRIÁN",
+   "anio": 2006,
+   "club": "C.D.E Pacífico Salvamento",
+   "id": "CASTELLANOS RODRIGUEZ, ADRIAN|2006"
+  },
+  {
+   "dorsal": 118,
+   "nombre": "CASTELO VARELA, MATEO",
+   "anio": 2011,
+   "club": "Club Salvamento y Socorrismo Carballo - SYSCA",
+   "id": "CASTELO VARELA, MATEO|2011"
+  },
+  {
+   "dorsal": 272,
+   "nombre": "CASTILLA YEBENES, IKER",
+   "anio": 2004,
+   "club": "C.D.E Pacífico Salvamento",
+   "id": "CASTILLA YEBENES, IKER|2004"
+  },
+  {
+   "dorsal": 99,
+   "nombre": "CASTILLO CUETOS, NICOLAS",
+   "anio": 2012,
+   "club": "Club A.C.N. Marisma",
+   "id": "CASTILLO CUETOS, NICOLAS|2012"
+  },
+  {
+   "dorsal": 446,
+   "nombre": "CAZORLA BENEDICTO, MARIELA",
+   "anio": 2010,
+   "club": "Club Inia Salvamento y Socorrismo",
+   "id": "CAZORLA BENEDICTO, MARIELA|2010"
+  },
+  {
+   "dorsal": 180,
+   "nombre": "CENDON CARRERA, HELENA",
+   "anio": 2006,
+   "club": "Club Deportivo Unión Esgueva SOSVA",
+   "id": "CENDON CARRERA, HELENA|2006"
+  },
+  {
+   "dorsal": 189,
+   "nombre": "CENDON CARRERA, MIGUEL",
+   "anio": 2011,
+   "club": "Club Deportivo Unión Esgueva SOSVA",
+   "id": "CENDON CARRERA, MIGUEL|2011"
+  },
+  {
+   "dorsal": 119,
+   "nombre": "CERVIÑO GARCÍA, MATEO",
+   "anio": 2010,
+   "club": "Club Salvamento y Socorrismo Carballo - SYSCA",
+   "id": "CERVINO GARCIA, MATEO|2010"
+  },
+  {
+   "dorsal": 67,
+   "nombre": "CHAVEZ CELIS, CRISTINA",
+   "anio": 2011,
+   "club": "C.D.B. Vallecas S.O.S",
+   "id": "CHAVEZ CELIS, CRISTINA|2011"
+  },
+  {
+   "dorsal": 157,
+   "nombre": "COLOM ESCOTS, CARLOTTA",
+   "anio": 2006,
+   "club": "Club Amics de Riudoms",
+   "id": "COLOM ESCOTS, CARLOTTA|2006"
+  },
+  {
+   "dorsal": 159,
+   "nombre": "COLOM ESCOTS, MARTA",
+   "anio": 2010,
+   "club": "Club Amics de Riudoms",
+   "id": "COLOM ESCOTS, MARTA|2010"
+  },
+  {
+   "dorsal": 49,
+   "nombre": "CONTRERAS CHOVGANYUK, MARTA",
+   "anio": 2010,
+   "club": "Club Natación y Salvamento Albasit",
+   "id": "CONTRERAS CHOVGANYUK, MARTA|2010"
+  },
+  {
+   "dorsal": 285,
+   "nombre": "CONTRERAS ORELLANA, LUCIA DEL CARMEN",
+   "anio": 2011,
+   "club": "C.D.E Pacífico Salvamento",
+   "id": "CONTRERAS ORELLANA, LUCIA DEL CARMEN|2011"
+  },
+  {
+   "dorsal": 302,
+   "nombre": "CORCOBA GIL, DIEGO",
+   "anio": 2007,
+   "club": "C. D. SOS La Bañeza",
+   "id": "CORCOBA GIL, DIEGO|2007"
+  },
+  {
+   "dorsal": 271,
+   "nombre": "CRUZ GONZALEZ, MARIA",
+   "anio": 2000,
+   "club": "C.D.E Pacífico Salvamento",
+   "id": "CRUZ GONZALEZ, MARIA|2000"
+  },
+  {
+   "dorsal": 279,
+   "nombre": "CUAIRÁN GARAY, IÑAKI",
+   "anio": 2009,
+   "club": "C.D.E Pacífico Salvamento",
+   "id": "CUAIRAN GARAY, INAKI|2009"
+  },
+  {
+   "dorsal": 338,
+   "nombre": "CUENCA BLANCO, ALEJANDRA",
+   "anio": 2002,
+   "club": "Club Laguna SOS",
+   "id": "CUENCA BLANCO, ALEJANDRA|2002"
+  },
+  {
+   "dorsal": 472,
+   "nombre": "CUESTA KCHITIL, CARLA",
+   "anio": 2010,
+   "club": "Club Natació Salou",
+   "id": "CUESTA KCHITIL, CARLA|2010"
+  },
+  {
+   "dorsal": 429,
+   "nombre": "DARQUISTADE MOLLEDO, JULEN",
+   "anio": 2012,
+   "club": "Club Playas de Castro Urdiales",
+   "id": "DARQUISTADE MOLLEDO, JULEN|2012"
+  },
+  {
+   "dorsal": 459,
+   "nombre": "DE LAS HERAS INGILIDOU, ARIADNA",
+   "anio": 2008,
+   "club": "Club Multideporte Valladolid",
+   "id": "DE LAS HERAS INGILIDOU, ARIADNA|2008"
+  },
+  {
+   "dorsal": 336,
+   "nombre": "DECHEVA MACHEVA, SIMONA",
+   "anio": 2004,
+   "club": "Club Laguna SOS",
+   "id": "DECHEVA MACHEVA, SIMONA|2004"
+  },
+  {
+   "dorsal": 93,
+   "nombre": "DEL AMO GARCIA, RODRIGO",
+   "anio": 2009,
+   "club": "Club A.C.N. Marisma",
+   "id": "DEL AMO GARCIA, RODRIGO|2009"
+  },
+  {
+   "dorsal": 304,
+   "nombre": "DEL POZO CANO, CLAUDIA",
+   "anio": 2010,
+   "club": "C. D. SOS La Bañeza",
+   "id": "DEL POZO CANO, CLAUDIA|2010"
+  },
+  {
+   "dorsal": 415,
+   "nombre": "DELGADO CUENCA, CLARA",
+   "anio": 2009,
+   "club": "Club Leucante",
+   "id": "DELGADO CUENCA, CLARA|2009"
+  },
+  {
+   "dorsal": 412,
+   "nombre": "DELGADO CUENCA, CARLA",
+   "anio": 2007,
+   "club": "Club Leucante",
+   "id": "DELGADO CUENCA, CARLA|2007"
+  },
+  {
+   "dorsal": 150,
+   "nombre": "DESCARREGA ROVIRA, ARNAU",
+   "anio": 2007,
+   "club": "Club Natació Reus Ploms",
+   "id": "DESCARREGA ROVIRA, ARNAU|2007"
+  },
+  {
+   "dorsal": 225,
+   "nombre": "DIAZ DE LOSADA BUJAN, SILVIA",
+   "anio": 2012,
+   "club": "Real Club Náutico de Tenerife",
+   "id": "DIAZ DE LOSADA BUJAN, SILVIA|2012"
+  },
+  {
+   "dorsal": 436,
+   "nombre": "DÍAZ GÓMEZ, BLANCA",
+   "anio": 2010,
+   "club": "Club Natación y Salvamento Oriol Imperial",
+   "id": "DIAZ GOMEZ, BLANCA|2010"
+  },
+  {
+   "dorsal": 246,
+   "nombre": "DIAZ MARTIN, SAMUEL",
+   "anio": 2011,
+   "club": "Club Deportivo Neptuno Benidorm",
+   "id": "DIAZ MARTIN, SAMUEL|2011"
+  },
+  {
+   "dorsal": 462,
+   "nombre": "DIAZ-REGAÑON HERNANDEZ, NAROA",
+   "anio": 2010,
+   "club": "Club Multideporte Valladolid",
+   "id": "DIAZ-REGANON HERNANDEZ, NAROA|2010"
+  },
+  {
+   "dorsal": 311,
+   "nombre": "DIEZ FERNÁNDEZ, JORGE",
+   "anio": 2008,
+   "club": "C. D. SOS La Bañeza",
+   "id": "DIEZ FERNANDEZ, JORGE|2008"
+  },
+  {
+   "dorsal": 423,
+   "nombre": "DOMENECH VALERO, VIRGINIA",
+   "anio": 2009,
+   "club": "Club Deportivo Sacualud",
+   "id": "DOMENECH VALERO, VIRGINIA|2009"
+  },
+  {
+   "dorsal": 427,
+   "nombre": "DOMINGUEZ SAMPER, INES",
+   "anio": 2011,
+   "club": "Club Deportivo Sacualud",
+   "id": "DOMINGUEZ SAMPER, INES|2011"
+  },
+  {
+   "dorsal": 12,
+   "nombre": "DOÑORO GONZALEZ, ALEJANDRO",
+   "anio": 2008,
+   "club": "Alcarreño de Salvamento y Socorrismo",
+   "id": "DONORO GONZALEZ, ALEJANDRO|2008"
+  },
+  {
+   "dorsal": 244,
+   "nombre": "DURAN IVARS, SERGI",
+   "anio": 2012,
+   "club": "Club Deportivo Neptuno Benidorm",
+   "id": "DURAN IVARS, SERGI|2012"
+  },
+  {
+   "dorsal": 388,
+   "nombre": "EIRAS ALONSO, IGNACIO",
+   "anio": 2012,
+   "club": "Club Natación y Salvamento A Estrada",
+   "id": "EIRAS ALONSO, IGNACIO|2012"
+  },
+  {
+   "dorsal": 120,
+   "nombre": "EIRÍS VAZQUEZ, MARTA",
+   "anio": 2010,
+   "club": "Club Salvamento y Socorrismo Carballo - SYSCA",
+   "id": "EIRIS VAZQUEZ, MARTA|2010"
+  },
+  {
+   "dorsal": 92,
+   "nombre": "ELISEEV, IGOR",
+   "anio": 2009,
+   "club": "Club A.C.N. Marisma",
+   "id": "ELISEEV, IGOR|2009"
+  },
+  {
+   "dorsal": 475,
+   "nombre": "ESCOBAR RODRIGUEZ, HUGO",
+   "anio": 2009,
+   "club": "Club Salvamento Rhinos Ciudad Real",
+   "id": "ESCOBAR RODRIGUEZ, HUGO|2009"
+  },
+  {
+   "dorsal": 404,
+   "nombre": "ESPARCIA DYACHENKO, DANIEL",
+   "anio": 2011,
+   "club": "Club Natación Top Ten Alicante",
+   "id": "ESPARCIA DYACHENKO, DANIEL|2011"
+  },
+  {
+   "dorsal": 107,
+   "nombre": "ESPEJO ALDEANUEVA, JAIME",
+   "anio": 2012,
+   "club": "Club A.C.N. Marisma",
+   "id": "ESPEJO ALDEANUEVA, JAIME|2012"
+  },
+  {
+   "dorsal": 402,
+   "nombre": "FERNANDEZ CASTELLANOS, ERIK",
+   "anio": 2007,
+   "club": "Club Natación Top Ten Alicante",
+   "id": "FERNANDEZ CASTELLANOS, ERIK|2007"
+  },
+  {
+   "dorsal": 376,
+   "nombre": "FERNANDEZ DE ARROYABE ZABALA, IÑIGO",
+   "anio": 2002,
+   "club": "CLUB TABIRA NATACIÓN Y SALVAMENTO",
+   "id": "FERNANDEZ DE ARROYABE ZABALA, INIGO|2002"
+  },
+  {
+   "dorsal": 463,
+   "nombre": "FERNANDEZ GONZALEZ, FERNANDO",
+   "anio": 2011,
+   "club": "Club Multideporte Valladolid",
+   "id": "FERNANDEZ GONZALEZ, FERNANDO|2011"
+  },
+  {
+   "dorsal": 374,
+   "nombre": "FERNANDEZ MONTES, ADRIAN",
+   "anio": 2002,
+   "club": "CLUB TABIRA NATACIÓN Y SALVAMENTO",
+   "id": "FERNANDEZ MONTES, ADRIAN|2002"
+  },
+  {
+   "dorsal": 435,
+   "nombre": "FERNÁNDEZ MORALEDA, ERIK",
+   "anio": 2009,
+   "club": "Club Natación y Salvamento Oriol Imperial",
+   "id": "FERNANDEZ MORALEDA, ERIK|2009"
+  },
+  {
+   "dorsal": 327,
+   "nombre": "FERNÁNDEZ MORELLÓ, ALVARO",
+   "anio": 2008,
+   "club": "Club Salvamento y Natación Silla",
+   "id": "FERNANDEZ MORELLO, ALVARO|2008"
+  },
+  {
+   "dorsal": 410,
+   "nombre": "FERRANDIZ POLO, ALEJANDRO",
+   "anio": 2003,
+   "club": "Club Leucante",
+   "id": "FERRANDIZ POLO, ALEJANDRO|2003"
+  },
+  {
+   "dorsal": 236,
+   "nombre": "FERREÑO VARELA, HUGO",
+   "anio": 2012,
+   "club": "Club Salvamento Acuático Laracha - SAL",
+   "id": "FERRENO VARELA, HUGO|2012"
+  },
+  {
+   "dorsal": 144,
+   "nombre": "FERRÍN RUIBAL, LOIS",
+   "anio": 2011,
+   "club": "Club Acuático Umia",
+   "id": "FERRIN RUIBAL, LOIS|2011"
+  },
+  {
+   "dorsal": 428,
+   "nombre": "FRANCOS MANRIQUE, ANE",
+   "anio": 2011,
+   "club": "Club Playas de Castro Urdiales",
+   "id": "FRANCOS MANRIQUE, ANE|2011"
+  },
+  {
+   "dorsal": 127,
+   "nombre": "FREIXAS TORRENT, BLANCA",
+   "anio": 2009,
+   "club": "Club Natació Banyoles",
+   "id": "FREIXAS TORRENT, BLANCA|2009"
+  },
+  {
+   "dorsal": 137,
+   "nombre": "FUENTES AGUSTÉN, NOELIA",
+   "anio": 2011,
+   "club": "Club Deportivo Sirenas de Catarroja",
+   "id": "FUENTES AGUSTEN, NOELIA|2011"
+  },
+  {
+   "dorsal": 358,
+   "nombre": "FUENTES GARCIA, MARCOS",
+   "anio": 2009,
+   "club": "Club Deportivo Natación Aldaia",
+   "id": "FUENTES GARCIA, MARCOS|2009"
+  },
+  {
+   "dorsal": 314,
+   "nombre": "FUERTES MORAN, CINTIA",
+   "anio": 2012,
+   "club": "C. D. SOS La Bañeza",
+   "id": "FUERTES MORAN, CINTIA|2012"
+  },
+  {
+   "dorsal": 103,
+   "nombre": "FUSCO PRIETO, LUCIA",
+   "anio": 2012,
+   "club": "Club A.C.N. Marisma",
+   "id": "FUSCO PRIETO, LUCIA|2012"
+  },
+  {
+   "dorsal": 73,
+   "nombre": "GAMEZ LASO, EVA",
+   "anio": 2011,
+   "club": "C.D.B. Vallecas S.O.S",
+   "id": "GAMEZ LASO, EVA|2011"
+  },
+  {
+   "dorsal": 298,
+   "nombre": "GANADO AMADOR, CAROLINA",
+   "anio": 1999,
+   "club": "C. D. SOS La Bañeza",
+   "id": "GANADO AMADOR, CAROLINA|1999"
+  },
+  {
+   "dorsal": 160,
+   "nombre": "GARCIA CASTILLO, JOSE VICTOR",
+   "anio": 1988,
+   "club": "Club Natación Martiánez Coral Hotels",
+   "id": "GARCIA CASTILLO, JOSE VICTOR|1988"
+  },
+  {
+   "dorsal": 72,
+   "nombre": "GARCIA CASTRO, DANIEL",
+   "anio": 2008,
+   "club": "C.D.B. Vallecas S.O.S",
+   "id": "GARCIA CASTRO, DANIEL|2008"
+  },
+  {
+   "dorsal": 247,
+   "nombre": "GARCIA CONTRERAS, YOEL",
+   "anio": 2011,
+   "club": "Club Deportivo Neptuno Benidorm",
+   "id": "GARCIA CONTRERAS, YOEL|2011"
+  },
+  {
+   "dorsal": 116,
+   "nombre": "GARCÍA LEMA, JOEL",
+   "anio": 2008,
+   "club": "Club Salvamento y Socorrismo Carballo - SYSCA",
+   "id": "GARCIA LEMA, JOEL|2008"
+  },
+  {
+   "dorsal": 342,
+   "nombre": "GARCÍA LÓPEZ, CHRISTIAN",
+   "anio": 2006,
+   "club": "Club Laguna SOS",
+   "id": "GARCIA LOPEZ, CHRISTIAN|2006"
+  },
+  {
+   "dorsal": 41,
+   "nombre": "GARCIA MAIZ, ALEJANDRA",
+   "anio": 2010,
+   "club": "Club Natación y Salvamento Albasit",
+   "id": "GARCIA MAIZ, ALEJANDRA|2010"
+  },
+  {
+   "dorsal": 167,
+   "nombre": "GARCIA NAVARRO, ADRIANA",
+   "anio": 2010,
+   "club": "Club Natación SOS Bétera",
+   "id": "GARCIA NAVARRO, ADRIANA|2010"
+  },
+  {
+   "dorsal": 346,
+   "nombre": "GARCIA NEVOT, GUILLERMO",
+   "anio": 2010,
+   "club": "Club Laguna SOS",
+   "id": "GARCIA NEVOT, GUILLERMO|2010"
+  },
+  {
+   "dorsal": 24,
+   "nombre": "GARCÍA RECIO, CLAUDIA",
+   "anio": 2011,
+   "club": "Alcarreño de Salvamento y Socorrismo",
+   "id": "GARCIA RECIO, CLAUDIA|2011"
+  },
+  {
+   "dorsal": 50,
+   "nombre": "GARCIA RUIZ, EMMA",
+   "anio": 2011,
+   "club": "Club Natación y Salvamento Albasit",
+   "id": "GARCIA RUIZ, EMMA|2011"
+  },
+  {
+   "dorsal": 305,
+   "nombre": "GARCÍA SAMPRON, MARIO",
+   "anio": 2009,
+   "club": "C. D. SOS La Bañeza",
+   "id": "GARCIA SAMPRON, MARIO|2009"
+  },
+  {
+   "dorsal": 45,
+   "nombre": "GARCIA VECINA, IRENE",
+   "anio": 2009,
+   "club": "Club Natación y Salvamento Albasit",
+   "id": "GARCIA VECINA, IRENE|2009"
+  },
+  {
+   "dorsal": 61,
+   "nombre": "GARRIDO GARCIA, LIDIA",
+   "anio": 2005,
+   "club": "C.D.B. Vallecas S.O.S",
+   "id": "GARRIDO GARCIA, LIDIA|2005"
+  },
+  {
+   "dorsal": 337,
+   "nombre": "GAYO ENCINAS, ALEX",
+   "anio": 2004,
+   "club": "Club Laguna SOS",
+   "id": "GAYO ENCINAS, ALEX|2004"
+  },
+  {
+   "dorsal": 262,
+   "nombre": "GENTO ALONSO, MARIO",
+   "anio": 2011,
+   "club": "Club Deportivo Oca S.O.S",
+   "id": "GENTO ALONSO, MARIO|2011"
+  },
+  {
+   "dorsal": 449,
+   "nombre": "GERPE BAR, ALBA",
+   "anio": 2011,
+   "club": "Club Natación Santa Comba LB",
+   "id": "GERPE BAR, ALBA|2011"
+  },
+  {
+   "dorsal": 31,
+   "nombre": "GIL CARAVACA, DANIEL",
+   "anio": 2012,
+   "club": "Alcarreño de Salvamento y Socorrismo",
+   "id": "GIL CARAVACA, DANIEL|2012"
+  },
+  {
+   "dorsal": 37,
+   "nombre": "GIL PARRO, SOFIA",
+   "anio": 2012,
+   "club": "Alcarreño de Salvamento y Socorrismo",
+   "id": "GIL PARRO, SOFIA|2012"
+  },
+  {
+   "dorsal": 151,
+   "nombre": "GILABERT FERNANDEZ, ONA",
+   "anio": 2007,
+   "club": "Club Natació Reus Ploms",
+   "id": "GILABERT FERNANDEZ, ONA|2007"
+  },
+  {
+   "dorsal": 471,
+   "nombre": "GILABERT FERNANDEZ, LAIA",
+   "anio": 2010,
+   "club": "Club Natació Salou",
+   "id": "GILABERT FERNANDEZ, LAIA|2010"
+  },
+  {
+   "dorsal": 111,
+   "nombre": "GOIMIL LIÑARES, ANDREA",
+   "anio": 2006,
+   "club": "Club Salvamento y Socorrismo Carballo - SYSCA",
+   "id": "GOIMIL LINARES, ANDREA|2006"
+  },
+  {
+   "dorsal": 242,
+   "nombre": "GOMEZ ASUMENDI, ASIER",
+   "anio": 2003,
+   "club": "Club Noja Playa Dorada NetCan",
+   "id": "GOMEZ ASUMENDI, ASIER|2003"
+  },
+  {
+   "dorsal": 208,
+   "nombre": "GOMEZ HERNANDO, ALEJANDRO",
+   "anio": 2012,
+   "club": "Club Deportivo Unión Esgueva SOSVA",
+   "id": "GOMEZ HERNANDO, ALEJANDRO|2012"
+  },
+  {
+   "dorsal": 458,
+   "nombre": "GOMEZ JORGE, NORA",
+   "anio": 2008,
+   "club": "Club Multideporte Valladolid",
+   "id": "GOMEZ JORGE, NORA|2008"
+  },
+  {
+   "dorsal": 431,
+   "nombre": "GOMEZ LOPEZ, RODRIGO",
+   "anio": 2008,
+   "club": "Club Natación y Salvamento Oriol Imperial",
+   "id": "GOMEZ LOPEZ, RODRIGO|2008"
+  },
+  {
+   "dorsal": 68,
+   "nombre": "GÓMEZ LOZANO, DANIELA",
+   "anio": 2011,
+   "club": "C.D.B. Vallecas S.O.S",
+   "id": "GOMEZ LOZANO, DANIELA|2011"
+  },
+  {
+   "dorsal": 98,
+   "nombre": "GOMIS FERNANDEZ, CARMEN",
+   "anio": 2012,
+   "club": "Club A.C.N. Marisma",
+   "id": "GOMIS FERNANDEZ, CARMEN|2012"
+  },
+  {
+   "dorsal": 341,
+   "nombre": "GONZALEZ CANTARERO, CARLA",
+   "anio": 2007,
+   "club": "Club Laguna SOS",
+   "id": "GONZALEZ CANTARERO, CARLA|2007"
+  },
+  {
+   "dorsal": 340,
+   "nombre": "GONZALEZ CANTARERO, CLAUDIA",
+   "anio": 2006,
+   "club": "Club Laguna SOS",
+   "id": "GONZALEZ CANTARERO, CLAUDIA|2006"
+  },
+  {
+   "dorsal": 362,
+   "nombre": "GONZALEZ CAÑO, ALVARO",
+   "anio": 2010,
+   "club": "Club Deportivo Natación Aldaia",
+   "id": "GONZALEZ CANO, ALVARO|2010"
+  },
+  {
+   "dorsal": 142,
+   "nombre": "GONZALEZ CARBALLO, ABEL",
+   "anio": 2007,
+   "club": "Club Acuático Umia",
+   "id": "GONZALEZ CARBALLO, ABEL|2007"
+  },
+  {
+   "dorsal": 184,
+   "nombre": "GONZALEZ GALLEGO, BORJA",
+   "anio": 2011,
+   "club": "Club Deportivo Unión Esgueva SOSVA",
+   "id": "GONZALEZ GALLEGO, BORJA|2011"
+  },
+  {
+   "dorsal": 183,
+   "nombre": "GONZALEZ GALLEGO, ADRIAN",
+   "anio": 2008,
+   "club": "Club Deportivo Unión Esgueva SOSVA",
+   "id": "GONZALEZ GALLEGO, ADRIAN|2008"
+  },
+  {
+   "dorsal": 437,
+   "nombre": "GONZALEZ GARCIA, ALVARO",
+   "anio": 2004,
+   "club": "Club Deportivo Guardavidas Cuenca",
+   "id": "GONZALEZ GARCIA, ALVARO|2004"
+  },
+  {
+   "dorsal": 434,
+   "nombre": "GOMEZ DE AGUERO, SERGIO GONZALEZ",
+   "anio": 2008,
+   "club": "Club Natación y Salvamento Oriol Imperial",
+   "id": "GOMEZ DE AGUERO, SERGIO GONZALEZ|2008"
+  },
+  {
+   "dorsal": 352,
+   "nombre": "GONZALEZ RODRIGUEZ, ALEX",
+   "anio": 2007,
+   "club": "Club Deportivo Natación Aldaia",
+   "id": "GONZALEZ RODRIGUEZ, ALEX|2007"
+  },
+  {
+   "dorsal": 486,
+   "nombre": "GONZALEZ RUIZ ROSO, ANTONIO",
+   "anio": 2010,
+   "club": "CLUB DEPORTIVO SALVAMENTO Y SOCORRISMO SYRENIA",
+   "id": "GONZALEZ RUIZ ROSO, ANTONIO|2010"
+  },
+  {
+   "dorsal": 461,
+   "nombre": "GONZALEZ SAEZ, LARA",
+   "anio": 2012,
+   "club": "Club Multideporte Valladolid",
+   "id": "GONZALEZ SAEZ, LARA|2012"
+  },
+  {
+   "dorsal": 286,
+   "nombre": "GONZALO FERNÁNDEZ, HECTOR",
+   "anio": 2012,
+   "club": "C.D.E Pacífico Salvamento",
+   "id": "GONZALO FERNANDEZ, HECTOR|2012"
+  },
+  {
+   "dorsal": 308,
+   "nombre": "GRANDE PALAZUELO, CELIA",
+   "anio": 2009,
+   "club": "C. D. SOS La Bañeza",
+   "id": "GRANDE PALAZUELO, CELIA|2009"
+  },
+  {
+   "dorsal": 349,
+   "nombre": "GUERRERO FERNANDEZ, JOSE VICENTE",
+   "anio": 1998,
+   "club": "Club Deportivo Natación Aldaia",
+   "id": "GUERRERO FERNANDEZ, JOSE VICENTE|1998"
+  },
+  {
+   "dorsal": 389,
+   "nombre": "GUIU NUÑEZ, SERGIO",
+   "anio": 2011,
+   "club": "Club Polideportivo Andorra",
+   "id": "GUIU NUNEZ, SERGIO|2011"
+  },
+  {
+   "dorsal": 218,
+   "nombre": "HERNANDEZ CARNICERO, NOELIA",
+   "anio": 2012,
+   "club": "Club Actividades Acuáticas Calatayud",
+   "id": "HERNANDEZ CARNICERO, NOELIA|2012"
+  },
+  {
+   "dorsal": 171,
+   "nombre": "HERNANDEZ CLARAMUNT, SOFIA",
+   "anio": 2012,
+   "club": "Club Natación SOS Bétera",
+   "id": "HERNANDEZ CLARAMUNT, SOFIA|2012"
+  },
+  {
+   "dorsal": 58,
+   "nombre": "HERNANDEZ GONZALEZ, ZOE",
+   "anio": 2009,
+   "club": "Club Natación y Salvamento Albasit",
+   "id": "HERNANDEZ GONZALEZ, ZOE|2009"
+  },
+  {
+   "dorsal": 76,
+   "nombre": "HERNÁNDEZ SERENA, MARCOS",
+   "anio": 2009,
+   "club": "C.D.B. Vallecas S.O.S",
+   "id": "HERNANDEZ SERENA, MARCOS|2009"
+  },
+  {
+   "dorsal": 361,
+   "nombre": "HERRAIZ LOPEZ, DIANA",
+   "anio": 2010,
+   "club": "Club Deportivo Natación Aldaia",
+   "id": "HERRAIZ LOPEZ, DIANA|2010"
+  },
+  {
+   "dorsal": 213,
+   "nombre": "HERRERO OROZ, JULIA DE JESUS",
+   "anio": 2009,
+   "club": "Club Actividades Acuáticas Calatayud",
+   "id": "HERRERO OROZ, JULIA DE JESUS|2009"
+  },
+  {
+   "dorsal": 444,
+   "nombre": "HRISTOV DIMITROV, ANTONIO",
+   "anio": 2011,
+   "club": "Club Inia Salvamento y Socorrismo",
+   "id": "HRISTOV DIMITROV, ANTONIO|2011"
+  },
+  {
+   "dorsal": 278,
+   "nombre": "HUERTAS SÁNCHEZ, GABRIELA",
+   "anio": 2009,
+   "club": "C.D.E Pacífico Salvamento",
+   "id": "HUERTAS SANCHEZ, GABRIELA|2009"
+  },
+  {
+   "dorsal": 282,
+   "nombre": "IBAÑEZ GONZALEZ, NEREA",
+   "anio": 2008,
+   "club": "C.D.E Pacífico Salvamento",
+   "id": "IBANEZ GONZALEZ, NEREA|2008"
+  },
+  {
+   "dorsal": 283,
+   "nombre": "IBÁÑEZ GONZÁLEZ, ANDREA",
+   "anio": 2009,
+   "club": "C.D.E Pacífico Salvamento",
+   "id": "IBANEZ GONZALEZ, ANDREA|2009"
+  },
+  {
+   "dorsal": 238,
+   "nombre": "INCERA SALAS, OLIVIA",
+   "anio": 2008,
+   "club": "Club Noja Playa Dorada NetCan",
+   "id": "INCERA SALAS, OLIVIA|2008"
+  },
+  {
+   "dorsal": 403,
+   "nombre": "INIESTA CARREÑO, LUCAS",
+   "anio": 2011,
+   "club": "Club Natación Top Ten Alicante",
+   "id": "INIESTA CARRENO, LUCAS|2011"
+  },
+  {
+   "dorsal": 69,
+   "nombre": "IZQUIERDO MINGUILLÁN, ÁLVARO",
+   "anio": 2008,
+   "club": "C.D.B. Vallecas S.O.S",
+   "id": "IZQUIERDO MINGUILLAN, ALVARO|2008"
+  },
+  {
+   "dorsal": 421,
+   "nombre": "JIMENEZ MARTIN DE LA SIERRA, HUGO",
+   "anio": 2011,
+   "club": "Club Leucante",
+   "id": "JIMENEZ MARTIN DE LA SIERRA, HUGO|2011"
+  },
+  {
+   "dorsal": 129,
+   "nombre": "JUAN GOMEZ, AILA",
+   "anio": 2011,
+   "club": "Club Deportivo Sirenas de Catarroja",
+   "id": "JUAN GOMEZ, AILA|2011"
+  },
+  {
+   "dorsal": 168,
+   "nombre": "JUAN ROIG, JAUME",
+   "anio": 2008,
+   "club": "Club Natación SOS Bétera",
+   "id": "JUAN ROIG, JAUME|2008"
+  },
+  {
+   "dorsal": 393,
+   "nombre": "JUANAS ESCOLAR, RENEE",
+   "anio": 2010,
+   "club": "C.D 27 Grados",
+   "id": "JUANAS ESCOLAR, RENEE|2010"
+  },
+  {
+   "dorsal": 95,
+   "nombre": "LANZA MARTINEZ, JONAS",
+   "anio": 2012,
+   "club": "Club A.C.N. Marisma",
+   "id": "LANZA MARTINEZ, JONAS|2012"
+  },
+  {
+   "dorsal": 115,
+   "nombre": "LAVANDEIRA AMADO, ÁLVARO",
+   "anio": 2009,
+   "club": "Club Salvamento y Socorrismo Carballo - SYSCA",
+   "id": "LAVANDEIRA AMADO, ALVARO|2009"
+  },
+  {
+   "dorsal": 134,
+   "nombre": "LIMONGE GARCIA, AARON",
+   "anio": 2012,
+   "club": "Club Deportivo Sirenas de Catarroja",
+   "id": "LIMONGE GARCIA, AARON|2012"
+  },
+  {
+   "dorsal": 13,
+   "nombre": "LLANOS DE LAS HERAS, ABRIL",
+   "anio": 2008,
+   "club": "Alcarreño de Salvamento y Socorrismo",
+   "id": "LLANOS DE LAS HERAS, ABRIL|2008"
+  },
+  {
+   "dorsal": 20,
+   "nombre": "LLANOS DE LAS HERAS, CAROLINA",
+   "anio": 2010,
+   "club": "Alcarreño de Salvamento y Socorrismo",
+   "id": "LLANOS DE LAS HERAS, CAROLINA|2010"
+  },
+  {
+   "dorsal": 21,
+   "nombre": "LLANOS DE LAS HERAS, PAULA",
+   "anio": 2010,
+   "club": "Alcarreño de Salvamento y Socorrismo",
+   "id": "LLANOS DE LAS HERAS, PAULA|2010"
+  },
+  {
+   "dorsal": 329,
+   "nombre": "LLUCH RODRIGUEZ, MARINA",
+   "anio": 2009,
+   "club": "Club Salvamento y Natación Silla",
+   "id": "LLUCH RODRIGUEZ, MARINA|2009"
+  },
+  {
+   "dorsal": 413,
+   "nombre": "LOPEZ ALCOLEA, SERGIO",
+   "anio": 2007,
+   "club": "Club Leucante",
+   "id": "LOPEZ ALCOLEA, SERGIO|2007"
+  },
+  {
+   "dorsal": 323,
+   "nombre": "LÓPEZ FERNÁNDEZ, LARA",
+   "anio": 2002,
+   "club": "Club Salvamento Arteixo - SALVAR",
+   "id": "LOPEZ FERNANDEZ, LARA|2002"
+  },
+  {
+   "dorsal": 190,
+   "nombre": "LOPEZ GARCIA, ANGELA",
+   "anio": 2007,
+   "club": "Club Deportivo Unión Esgueva SOSVA",
+   "id": "LOPEZ GARCIA, ANGELA|2007"
+  },
+  {
+   "dorsal": 343,
+   "nombre": "LÓPEZ PÉREZ, INÉS",
+   "anio": 2005,
+   "club": "Club Laguna SOS",
+   "id": "LOPEZ PEREZ, INES|2005"
+  },
+  {
+   "dorsal": 339,
+   "nombre": "LÓPEZ PÉREZ, MARTÍN",
+   "anio": 2008,
+   "club": "Club Laguna SOS",
+   "id": "LOPEZ PEREZ, MARTIN|2008"
+  },
+  {
+   "dorsal": 418,
+   "nombre": "LOPEZ PIQUERAS, PEDRO",
+   "anio": 2009,
+   "club": "Club Leucante",
+   "id": "LOPEZ PIQUERAS, PEDRO|2009"
+  },
+  {
+   "dorsal": 409,
+   "nombre": "LOPEZ VICENTE, IKER",
+   "anio": 2004,
+   "club": "Club Leucante",
+   "id": "LOPEZ VICENTE, IKER|2004"
+  },
+  {
+   "dorsal": 411,
+   "nombre": "LÓPEZ VICENTE, AMAIA",
+   "anio": 2006,
+   "club": "Club Leucante",
+   "id": "LOPEZ VICENTE, AMAIA|2006"
+  },
+  {
+   "dorsal": 147,
+   "nombre": "LOUREIRO NUÑEZ, ANTON",
+   "anio": 2010,
+   "club": "Club Acuático Umia",
+   "id": "LOUREIRO NUNEZ, ANTON|2010"
+  },
+  {
+   "dorsal": 353,
+   "nombre": "LOXLEY HINOJOSA, SARA",
+   "anio": 2008,
+   "club": "Club Deportivo Natación Aldaia",
+   "id": "LOXLEY HINOJOSA, SARA|2008"
+  },
+  {
+   "dorsal": 57,
+   "nombre": "LOZANO CASTILLA, AURELIO",
+   "anio": 2011,
+   "club": "Club Natación y Salvamento Albasit",
+   "id": "LOZANO CASTILLA, AURELIO|2011"
+  },
+  {
+   "dorsal": 216,
+   "nombre": "LOZANO MORAN, CRISTINA",
+   "anio": 2009,
+   "club": "Club Actividades Acuáticas Calatayud",
+   "id": "LOZANO MORAN, CRISTINA|2009"
+  },
+  {
+   "dorsal": 264,
+   "nombre": "LUCAS MARTINEZ, MIGUEL",
+   "anio": 2011,
+   "club": "Club Deportivo Oca S.O.S",
+   "id": "LUCAS MARTINEZ, MIGUEL|2011"
+  },
+  {
+   "dorsal": 257,
+   "nombre": "LUCAS PASCUA, SAMUEL",
+   "anio": 2009,
+   "club": "Club Deportivo Oca S.O.S",
+   "id": "LUCAS PASCUA, SAMUEL|2009"
+  },
+  {
+   "dorsal": 489,
+   "nombre": "LUO, JAVIER",
+   "anio": 2010,
+   "club": "CLUB DEPORTIVO SALVAMENTO Y SOCORRISMO SYRENIA",
+   "id": "LUO, JAVIER|2010"
+  },
+  {
+   "dorsal": 473,
+   "nombre": "MADRID BORRAS, LUCIA",
+   "anio": 2011,
+   "club": "Club Natació Salou",
+   "id": "MADRID BORRAS, LUCIA|2011"
+  },
+  {
+   "dorsal": 295,
+   "nombre": "MALLO RAFAEL, GABRIELA",
+   "anio": 2012,
+   "club": "Club Salvamento y Socorrismo Benavente",
+   "id": "MALLO RAFAEL, GABRIELA|2012"
+  },
+  {
+   "dorsal": 300,
+   "nombre": "MANTECON RUIZ-SANTAQUITERIA, YAEL",
+   "anio": 2008,
+   "club": "C. D. SOS La Bañeza",
+   "id": "MANTECON RUIZ-SANTAQUITERIA, YAEL|2008"
+  },
+  {
+   "dorsal": 440,
+   "nombre": "MANZANARES MORALES, DANIEL",
+   "anio": 2006,
+   "club": "Club Deportivo Guardavidas Cuenca",
+   "id": "MANZANARES MORALES, DANIEL|2006"
+  },
+  {
+   "dorsal": 64,
+   "nombre": "MARTÍNEZ CABALLERO, DAVID",
+   "anio": 2002,
+   "club": "C.D.B. Vallecas S.O.S",
+   "id": "MARTINEZ CABALLERO, DAVID|2002"
+  },
+  {
+   "dorsal": 162,
+   "nombre": "MARTÍNEZ CASADO, MIGUEL",
+   "anio": 2009,
+   "club": "Club Natación SOS Bétera",
+   "id": "MARTINEZ CASADO, MIGUEL|2009"
+  },
+  {
+   "dorsal": 367,
+   "nombre": "MARTÍNEZ GARCIA, SONIA",
+   "anio": 2009,
+   "club": "Club Deportivo Natación Aldaia",
+   "id": "MARTINEZ GARCIA, SONIA|2009"
+  },
+  {
+   "dorsal": 368,
+   "nombre": "MARTÍNEZ GARCÍA, ESTELA",
+   "anio": 2008,
+   "club": "Club Deportivo Natación Aldaia",
+   "id": "MARTINEZ GARCIA, ESTELA|2008"
+  },
+  {
+   "dorsal": 186,
+   "nombre": "MARTINEZ GONZALEZ, PAULA",
+   "anio": 2011,
+   "club": "Club Deportivo Unión Esgueva SOSVA",
+   "id": "MARTINEZ GONZALEZ, PAULA|2011"
+  },
+  {
+   "dorsal": 401,
+   "nombre": "MARTINEZ JACA, JORGE",
+   "anio": 2009,
+   "club": "Club Stadium Venecia",
+   "id": "MARTINEZ JACA, JORGE|2009"
+  },
+  {
+   "dorsal": 166,
+   "nombre": "MARTINEZ LAU, FRANCISCO",
+   "anio": 2004,
+   "club": "Club Natación SOS Bétera",
+   "id": "MARTINEZ LAU, FRANCISCO|2004"
+  },
+  {
+   "dorsal": 34,
+   "nombre": "MARTÍNEZ MARTÍNEZ, CANDELA",
+   "anio": 2012,
+   "club": "Alcarreño de Salvamento y Socorrismo",
+   "id": "MARTINEZ MARTINEZ, CANDELA|2012"
+  },
+  {
+   "dorsal": 416,
+   "nombre": "MARTINEZ PEREZ, PABLO",
+   "anio": 2009,
+   "club": "Club Leucante",
+   "id": "MARTINEZ PEREZ, PABLO|2009"
+  },
+  {
+   "dorsal": 233,
+   "nombre": "MATA LÓPEZ, SOFÍA",
+   "anio": 2010,
+   "club": "Club Salvamento Acuático Laracha - SAL",
+   "id": "MATA LOPEZ, SOFIA|2010"
+  },
+  {
+   "dorsal": 288,
+   "nombre": "MATE GARCÍA, CLAUDIA",
+   "anio": 2010,
+   "club": "C.D.E Pacífico Salvamento",
+   "id": "MATE GARCIA, CLAUDIA|2010"
+  },
+  {
+   "dorsal": 81,
+   "nombre": "MAYORGA CASADO, PABLO",
+   "anio": 2010,
+   "club": "C.D.B. Vallecas S.O.S",
+   "id": "MAYORGA CASADO, PABLO|2010"
+  },
+  {
+   "dorsal": 65,
+   "nombre": "MEIRELES DE DIEGO, BERTÍN",
+   "anio": 2002,
+   "club": "C.D.B. Vallecas S.O.S",
+   "id": "MEIRELES DE DIEGO, BERTIN|2002"
+  },
+  {
+   "dorsal": 75,
+   "nombre": "MEJIAS ESCOBAR, MIGUEL ANGEL",
+   "anio": 2011,
+   "club": "C.D.B. Vallecas S.O.S",
+   "id": "MEJIAS ESCOBAR, MIGUEL ANGEL|2011"
+  },
+  {
+   "dorsal": 163,
+   "nombre": "MELITON CAÑADAS, AITANA",
+   "anio": 2010,
+   "club": "Club Natación SOS Bétera",
+   "id": "MELITON CANADAS, AITANA|2010"
+  },
+  {
+   "dorsal": 287,
+   "nombre": "MÉNDEZ BODAS, ÍÑIGO",
+   "anio": 2010,
+   "club": "C.D.E Pacífico Salvamento",
+   "id": "MENDEZ BODAS, INIGO|2010"
+  },
+  {
+   "dorsal": 207,
+   "nombre": "MERINO DELGADO, DANIELA",
+   "anio": 2011,
+   "club": "Club Deportivo Unión Esgueva SOSVA",
+   "id": "MERINO DELGADO, DANIELA|2011"
+  },
+  {
+   "dorsal": 354,
+   "nombre": "MESA ROCA, PAU",
+   "anio": 2010,
+   "club": "Club Deportivo Natación Aldaia",
+   "id": "MESA ROCA, PAU|2010"
+  },
+  {
+   "dorsal": 309,
+   "nombre": "MICOVSCHI FUNDIUR, PATRICIA",
+   "anio": 2007,
+   "club": "C. D. SOS La Bañeza",
+   "id": "MICOVSCHI FUNDIUR, PATRICIA|2007"
+  },
+  {
+   "dorsal": 54,
+   "nombre": "MIGUEL LERMA, ALBA",
+   "anio": 2011,
+   "club": "Club Natación y Salvamento Albasit",
+   "id": "MIGUEL LERMA, ALBA|2011"
+  },
+  {
+   "dorsal": 294,
+   "nombre": "MIGUELEZ MARTINEZ, CARMEN",
+   "anio": 2012,
+   "club": "Club Salvamento y Socorrismo Benavente",
+   "id": "MIGUELEZ MARTINEZ, CARMEN|2012"
+  },
+  {
+   "dorsal": 193,
+   "nombre": "MIÑAMBRES MELGOSA, ALEX",
+   "anio": 2011,
+   "club": "Club Deportivo Unión Esgueva SOSVA",
+   "id": "MINAMBRES MELGOSA, ALEX|2011"
+  },
+  {
+   "dorsal": 239,
+   "nombre": "MIRANDA TOMEY, AARON",
+   "anio": 2012,
+   "club": "Club Noja Playa Dorada NetCan",
+   "id": "MIRANDA TOMEY, AARON|2012"
+  },
+  {
+   "dorsal": 172,
+   "nombre": "MIRAVET SERRANO, ANGELA",
+   "anio": 2009,
+   "club": "Club Natación SOS Bétera",
+   "id": "MIRAVET SERRANO, ANGELA|2009"
+  },
+  {
+   "dorsal": 53,
+   "nombre": "MOLINA CANTARERO, LUCIA",
+   "anio": 2011,
+   "club": "Club Natación y Salvamento Albasit",
+   "id": "MOLINA CANTARERO, LUCIA|2011"
+  },
+  {
+   "dorsal": 8,
+   "nombre": "MONGE MACHO, DIEGO",
+   "anio": 2009,
+   "club": "Alcarreño de Salvamento y Socorrismo",
+   "id": "MONGE MACHO, DIEGO|2009"
+  },
+  {
+   "dorsal": 178,
+   "nombre": "MONTAÑA ANTOLIN, RUBEN",
+   "anio": 2008,
+   "club": "Club Deportivo Unión Esgueva SOSVA",
+   "id": "MONTANA ANTOLIN, RUBEN|2008"
+  },
+  {
+   "dorsal": 170,
+   "nombre": "MONTEMAYOR LOPEZ, MARCOS",
+   "anio": 2010,
+   "club": "Club Natación SOS Bétera",
+   "id": "MONTEMAYOR LOPEZ, MARCOS|2010"
+  },
+  {
+   "dorsal": 405,
+   "nombre": "MONTES MAÑOGIL, RUBÉN",
+   "anio": 2011,
+   "club": "Club Natación Top Ten Alicante",
+   "id": "MONTES MANOGIL, RUBEN|2011"
+  },
+  {
+   "dorsal": 215,
+   "nombre": "MORA LOPEZ, ANA",
+   "anio": 2011,
+   "club": "Club Actividades Acuáticas Calatayud",
+   "id": "MORA LOPEZ, ANA|2011"
+  },
+  {
+   "dorsal": 124,
+   "nombre": "MORALES MEMBRILLO, MARTA",
+   "anio": 2007,
+   "club": "Club Salvamento y Socorrismo Merida",
+   "id": "MORALES MEMBRILLO, MARTA|2007"
+  },
+  {
+   "dorsal": 265,
+   "nombre": "MORENO LORENZO, MIGUEL",
+   "anio": 2010,
+   "club": "Club Deportivo Oca S.O.S",
+   "id": "MORENO LORENZO, MIGUEL|2010"
+  },
+  {
+   "dorsal": 407,
+   "nombre": "MORENO SALAZAR, DANIEL",
+   "anio": 2011,
+   "club": "Club Natación Top Ten Alicante",
+   "id": "MORENO SALAZAR, DANIEL|2011"
+  },
+  {
+   "dorsal": 94,
+   "nombre": "MORIN TORRALBO, RAUL",
+   "anio": 2009,
+   "club": "Club A.C.N. Marisma",
+   "id": "MORIN TORRALBO, RAUL|2009"
+  },
+  {
+   "dorsal": 101,
+   "nombre": "MORIN TORRALBO, ANA",
+   "anio": 2012,
+   "club": "Club A.C.N. Marisma",
+   "id": "MORIN TORRALBO, ANA|2012"
+  },
+  {
+   "dorsal": 277,
+   "nombre": "MURCIA CONDE, JORGE",
+   "anio": 2009,
+   "club": "C.D.E Pacífico Salvamento",
+   "id": "MURCIA CONDE, JORGE|2009"
+  },
+  {
+   "dorsal": 328,
+   "nombre": "MURGUI ALCOY, HECTOR",
+   "anio": 2008,
+   "club": "Club Salvamento y Natación Silla",
+   "id": "MURGUI ALCOY, HECTOR|2008"
+  },
+  {
+   "dorsal": 379,
+   "nombre": "MURILLO GONZALEZ, OIHANE",
+   "anio": 2010,
+   "club": "CLUB TABIRA NATACIÓN Y SALVAMENTO",
+   "id": "MURILLO GONZALEZ, OIHANE|2010"
+  },
+  {
+   "dorsal": 100,
+   "nombre": "NAVALON HOYA, GONZALO",
+   "anio": 2009,
+   "club": "Club A.C.N. Marisma",
+   "id": "NAVALON HOYA, GONZALO|2009"
+  },
+  {
+   "dorsal": 347,
+   "nombre": "NAVARRETE VIGO, GUILLERMO",
+   "anio": 2009,
+   "club": "Club Laguna SOS",
+   "id": "NAVARRETE VIGO, GUILLERMO|2009"
+  },
+  {
+   "dorsal": 232,
+   "nombre": "NEGREIRA MARIÑO, LUIS",
+   "anio": 2008,
+   "club": "Club Salvamento Acuático Laracha - SAL",
+   "id": "NEGREIRA MARINO, LUIS|2008"
+  },
+  {
+   "dorsal": 447,
+   "nombre": "NEGREIRA MARTINEZ, VICTOR",
+   "anio": 2010,
+   "club": "Club Natación Santa Comba LB",
+   "id": "NEGREIRA MARTINEZ, VICTOR|2010"
+  },
+  {
+   "dorsal": 46,
+   "nombre": "NIETO GARCIA, MANUEL",
+   "anio": 2009,
+   "club": "Club Natación y Salvamento Albasit",
+   "id": "NIETO GARCIA, MANUEL|2009"
+  },
+  {
+   "dorsal": 457,
+   "nombre": "NIETO HERNANDEZ, CRISTINA",
+   "anio": 2010,
+   "club": "Club Multideporte Valladolid",
+   "id": "NIETO HERNANDEZ, CRISTINA|2010"
+  },
+  {
+   "dorsal": 456,
+   "nombre": "NIETO HERNANDEZ, IRENE",
+   "anio": 2007,
+   "club": "Club Multideporte Valladolid",
+   "id": "NIETO HERNANDEZ, IRENE|2007"
+  },
+  {
+   "dorsal": 196,
+   "nombre": "NUÑEZ HERRERO, SARA",
+   "anio": 2008,
+   "club": "Club Deportivo Unión Esgueva SOSVA",
+   "id": "NUNEZ HERRERO, SARA|2008"
+  },
+  {
+   "dorsal": 250,
+   "nombre": "ONDICOL MAYORDOMO, HÉCTOR",
+   "anio": 2008,
+   "club": "Club Deportivo Oca S.O.S",
+   "id": "ONDICOL MAYORDOMO, HECTOR|2008"
+  },
+  {
+   "dorsal": 253,
+   "nombre": "ONDICOL MAYORDOMO, IRENE",
+   "anio": 2010,
+   "club": "Club Deportivo Oca S.O.S",
+   "id": "ONDICOL MAYORDOMO, IRENE|2010"
+  },
+  {
+   "dorsal": 408,
+   "nombre": "ORTS JIMÉNEZ, MARTINA",
+   "anio": 2011,
+   "club": "Club Natación Top Ten Alicante",
+   "id": "ORTS JIMENEZ, MARTINA|2011"
+  },
+  {
+   "dorsal": 194,
+   "nombre": "OTERO HERRERO, DIEGO",
+   "anio": 2008,
+   "club": "Club Deportivo Unión Esgueva SOSVA",
+   "id": "OTERO HERRERO, DIEGO|2008"
+  },
+  {
+   "dorsal": 307,
+   "nombre": "PABLO MONTAÑES, INES",
+   "anio": 2006,
+   "club": "C. D. SOS La Bañeza",
+   "id": "PABLO MONTANES, INES|2006"
+  },
+  {
+   "dorsal": 35,
+   "nombre": "PADORNO BRAVO, LIVIA",
+   "anio": 2012,
+   "club": "Alcarreño de Salvamento y Socorrismo",
+   "id": "PADORNO BRAVO, LIVIA|2012"
+  },
+  {
+   "dorsal": 2,
+   "nombre": "PADRINO SANCHEZ, AARON",
+   "anio": 2006,
+   "club": "Alcarreño de Salvamento y Socorrismo",
+   "id": "PADRINO SANCHEZ, AARON|2006"
+  },
+  {
+   "dorsal": 363,
+   "nombre": "PALACIOS LOZANO, UNAI",
+   "anio": 2010,
+   "club": "Club Deportivo Natación Aldaia",
+   "id": "PALACIOS LOZANO, UNAI|2010"
+  },
+  {
+   "dorsal": 344,
+   "nombre": "PALAO LORENTE, SANDRA",
+   "anio": 2005,
+   "club": "Club Laguna SOS",
+   "id": "PALAO LORENTE, SANDRA|2005"
+  },
+  {
+   "dorsal": 181,
+   "nombre": "PALAZUELO TOLA, DIEGO",
+   "anio": 2010,
+   "club": "Club Deportivo Unión Esgueva SOSVA",
+   "id": "PALAZUELO TOLA, DIEGO|2010"
+  },
+  {
+   "dorsal": 420,
+   "nombre": "PALMA PEREZ, CAROLA",
+   "anio": 2010,
+   "club": "Club Leucante",
+   "id": "PALMA PEREZ, CAROLA|2010"
+  },
+  {
+   "dorsal": 422,
+   "nombre": "PALMA PEREZ, PEDRO",
+   "anio": 2007,
+   "club": "Club Leucante",
+   "id": "PALMA PEREZ, PEDRO|2007"
+  },
+  {
+   "dorsal": 148,
+   "nombre": "PARADA GARCÍA, HUGO",
+   "anio": 2011,
+   "club": "Club Acuático Umia",
+   "id": "PARADA GARCIA, HUGO|2011"
+  },
+  {
+   "dorsal": 14,
+   "nombre": "PARADINAS GILABERTE, MARIO",
+   "anio": 2007,
+   "club": "Alcarreño de Salvamento y Socorrismo",
+   "id": "PARADINAS GILABERTE, MARIO|2007"
+  },
+  {
+   "dorsal": 152,
+   "nombre": "PAREJA LOPEZ, DIEGO",
+   "anio": 2010,
+   "club": "Club Natació Reus Ploms",
+   "id": "PAREJA LOPEZ, DIEGO|2010"
+  },
+  {
+   "dorsal": 487,
+   "nombre": "PARRA MARTIN, ASIER",
+   "anio": 2010,
+   "club": "CLUB DEPORTIVO SALVAMENTO Y SOCORRISMO SYRENIA",
+   "id": "PARRA MARTIN, ASIER|2010"
+  },
+  {
+   "dorsal": 439,
+   "nombre": "PÁRRAGA RASPEÑO, ÁNGEL",
+   "anio": 2005,
+   "club": "Club Deportivo Guardavidas Cuenca",
+   "id": "PARRAGA RASPENO, ANGEL|2005"
+  },
+  {
+   "dorsal": 1,
+   "nombre": "PASTOR PAJARES, ENRIQUE",
+   "anio": 2005,
+   "club": "Alcarreño de Salvamento y Socorrismo",
+   "id": "PASTOR PAJARES, ENRIQUE|2005"
+  },
+  {
+   "dorsal": 78,
+   "nombre": "PAVLINOVA YAKIMOVA, ALEKSANDRA",
+   "anio": 2012,
+   "club": "C.D.B. Vallecas S.O.S",
+   "id": "PAVLINOVA YAKIMOVA, ALEKSANDRA|2012"
+  },
+  {
+   "dorsal": 139,
+   "nombre": "PAZ BUGALLO, ROI",
+   "anio": 2009,
+   "club": "Club Acuático Umia",
+   "id": "PAZ BUGALLO, ROI|2009"
+  },
+  {
+   "dorsal": 386,
+   "nombre": "PENA MANTILLA, PAULA",
+   "anio": 2012,
+   "club": "Club Natación y Salvamento A Estrada",
+   "id": "PENA MANTILLA, PAULA|2012"
+  },
+  {
+   "dorsal": 176,
+   "nombre": "PEÑA MERINO, SARA",
+   "anio": 2006,
+   "club": "Club Deportivo Unión Esgueva SOSVA",
+   "id": "PENA MERINO, SARA|2006"
+  },
+  {
+   "dorsal": 179,
+   "nombre": "PEÑA MERINO, MARIA",
+   "anio": 2008,
+   "club": "Club Deportivo Unión Esgueva SOSVA",
+   "id": "PENA MERINO, MARIA|2008"
+  },
+  {
+   "dorsal": 88,
+   "nombre": "PEÑALVO GARCIA, INES",
+   "anio": 2011,
+   "club": "Club Deportivo Cisne S.O.S.",
+   "id": "PENALVO GARCIA, INES|2011"
+  },
+  {
+   "dorsal": 249,
+   "nombre": "PERET ARIAS, SARAH",
+   "anio": 2010,
+   "club": "Club Deportivo Neptuno Benidorm",
+   "id": "PERET ARIAS, SARAH|2010"
+  },
+  {
+   "dorsal": 91,
+   "nombre": "PEREZ MENDEZ, RODRIGO",
+   "anio": 2009,
+   "club": "Club A.C.N. Marisma",
+   "id": "PEREZ MENDEZ, RODRIGO|2009"
+  },
+  {
+   "dorsal": 197,
+   "nombre": "PINTOS FERNANDEZ, BOSCO",
+   "anio": 2011,
+   "club": "Club Deportivo Unión Esgueva SOSVA",
+   "id": "PINTOS FERNANDEZ, BOSCO|2011"
+  },
+  {
+   "dorsal": 301,
+   "nombre": "PIÑAN GALLEGUILLOS, DAVID",
+   "anio": 2008,
+   "club": "C. D. SOS La Bañeza",
+   "id": "PINAN GALLEGUILLOS, DAVID|2008"
+  },
+  {
+   "dorsal": 334,
+   "nombre": "PLAZUELO JIMENEZ, PABLO",
+   "anio": 2002,
+   "club": "Club Laguna SOS",
+   "id": "PLAZUELO JIMENEZ, PABLO|2002"
+  },
+  {
+   "dorsal": 27,
+   "nombre": "POLO ALVIR, CLAUDIA",
+   "anio": 2012,
+   "club": "Alcarreño de Salvamento y Socorrismo",
+   "id": "POLO ALVIR, CLAUDIA|2012"
+  },
+  {
+   "dorsal": 18,
+   "nombre": "POLO ALVIR, CRISTINA",
+   "anio": 2010,
+   "club": "Alcarreño de Salvamento y Socorrismo",
+   "id": "POLO ALVIR, CRISTINA|2010"
+  },
+  {
+   "dorsal": 79,
+   "nombre": "PRADO GARCIA, LLEDO",
+   "anio": 2012,
+   "club": "C.D.B. Vallecas S.O.S",
+   "id": "PRADO GARCIA, LLEDO|2012"
+  },
+  {
+   "dorsal": 406,
+   "nombre": "PRATS MARTÍNEZ, ANDRES",
+   "anio": 2011,
+   "club": "Club Natación Top Ten Alicante",
+   "id": "PRATS MARTINEZ, ANDRES|2011"
+  },
+  {
+   "dorsal": 433,
+   "nombre": "PRIETO GARCIA, EDUARDO",
+   "anio": 2006,
+   "club": "Club Natación y Salvamento Oriol Imperial",
+   "id": "PRIETO GARCIA, EDUARDO|2006"
+  },
+  {
+   "dorsal": 480,
+   "nombre": "PULIDO ROSA, FRANCISCO JAVIER",
+   "anio": 2006,
+   "club": "CLUB DEPORTIVO SALVAMENTO Y SOCORRISMO SYRENIA",
+   "id": "PULIDO ROSA, FRANCISCO JAVIER|2006"
+  },
+  {
+   "dorsal": 113,
+   "nombre": "PUÑAL PEREIRO, SARA",
+   "anio": 2009,
+   "club": "Club Salvamento y Socorrismo Carballo - SYSCA",
+   "id": "PUNAL PEREIRO, SARA|2009"
+  },
+  {
+   "dorsal": 325,
+   "nombre": "QUEIJAS IGLESIAS, UNAI",
+   "anio": 2011,
+   "club": "Club Salvamento Arteixo - SALVAR",
+   "id": "QUEIJAS IGLESIAS, UNAI|2011"
+  },
+  {
+   "dorsal": 333,
+   "nombre": "QUILES MARTIN, MARA",
+   "anio": 2003,
+   "club": "Club Laguna SOS",
+   "id": "QUILES MARTIN, MARA|2003"
+  },
+  {
+   "dorsal": 256,
+   "nombre": "QUINTANA FERNANDEZ, VICTOR",
+   "anio": 2011,
+   "club": "Club Deportivo Oca S.O.S",
+   "id": "QUINTANA FERNANDEZ, VICTOR|2011"
+  },
+  {
+   "dorsal": 105,
+   "nombre": "RADA RESPUELA, SEBASTIAN",
+   "anio": 2012,
+   "club": "Club A.C.N. Marisma",
+   "id": "RADA RESPUELA, SEBASTIAN|2012"
+  },
+  {
+   "dorsal": 380,
+   "nombre": "RAMILO TRIGO, JOSE ENRIQUE",
+   "anio": 1994,
+   "club": "Club Natación y Salvamento A Estrada",
+   "id": "RAMILO TRIGO, JOSE ENRIQUE|1994"
+  },
+  {
+   "dorsal": 141,
+   "nombre": "RAMOS GONZALEZ, ASIER",
+   "anio": 2006,
+   "club": "Club Acuático Umia",
+   "id": "RAMOS GONZALEZ, ASIER|2006"
+  },
+  {
+   "dorsal": 146,
+   "nombre": "REBOLLAR CALDAS, MARCO",
+   "anio": 2011,
+   "club": "Club Acuático Umia",
+   "id": "REBOLLAR CALDAS, MARCO|2011"
+  },
+  {
+   "dorsal": 214,
+   "nombre": "REMACHA MONTESINOS, ALEJANDRA",
+   "anio": 2012,
+   "club": "Club Actividades Acuáticas Calatayud",
+   "id": "REMACHA MONTESINOS, ALEJANDRA|2012"
+  },
+  {
+   "dorsal": 326,
+   "nombre": "RENGEL ORTEGA, AITOR",
+   "anio": 2007,
+   "club": "Club Salvamento y Natación Silla",
+   "id": "RENGEL ORTEGA, AITOR|2007"
+  },
+  {
+   "dorsal": 96,
+   "nombre": "RESINES GUEMES, SOFIA",
+   "anio": 2011,
+   "club": "Club A.C.N. Marisma",
+   "id": "RESINES GUEMES, SOFIA|2011"
+  },
+  {
+   "dorsal": 191,
+   "nombre": "RETUERTO LIAÑO, DIEGO",
+   "anio": 2010,
+   "club": "Club Deportivo Unión Esgueva SOSVA",
+   "id": "RETUERTO LIANO, DIEGO|2010"
+  },
+  {
+   "dorsal": 255,
+   "nombre": "REVILLA DE CASTRO, MARCOS",
+   "anio": 2009,
+   "club": "Club Deportivo Oca S.O.S",
+   "id": "REVILLA DE CASTRO, MARCOS|2009"
+  },
+  {
+   "dorsal": 182,
+   "nombre": "REVILLA LLAMAS, GUILLERMO",
+   "anio": 2009,
+   "club": "Club Deportivo Unión Esgueva SOSVA",
+   "id": "REVILLA LLAMAS, GUILLERMO|2009"
+  },
+  {
+   "dorsal": 385,
+   "nombre": "REY NUÑEZ, INES",
+   "anio": 2013,
+   "club": "Club Natación y Salvamento A Estrada",
+   "id": "REY NUNEZ, INES|2013"
+  },
+  {
+   "dorsal": 204,
+   "nombre": "REY RUIZ, SARA",
+   "anio": 2012,
+   "club": "Club Deportivo Unión Esgueva SOSVA",
+   "id": "REY RUIZ, SARA|2012"
+  },
+  {
+   "dorsal": 357,
+   "nombre": "ROBLEDO TEBA, HECTOR",
+   "anio": 2010,
+   "club": "Club Deportivo Natación Aldaia",
+   "id": "ROBLEDO TEBA, HECTOR|2010"
+  },
+  {
+   "dorsal": 284,
+   "nombre": "ROCHA JORDAN, MIA MONTSERRAT",
+   "anio": 2006,
+   "club": "C.D.E Pacífico Salvamento",
+   "id": "ROCHA JORDAN, MIA MONTSERRAT|2006"
+  },
+  {
+   "dorsal": 126,
+   "nombre": "RODRÍGUEZ BOSCH, LAURA",
+   "anio": 2008,
+   "club": "Club Natació Banyoles",
+   "id": "RODRIGUEZ BOSCH, LAURA|2008"
+  },
+  {
+   "dorsal": 112,
+   "nombre": "RODRÍGUEZ COLFERAI, GABRIEL",
+   "anio": 2005,
+   "club": "Club Salvamento y Socorrismo Carballo - SYSCA",
+   "id": "RODRIGUEZ COLFERAI, GABRIEL|2005"
+  },
+  {
+   "dorsal": 254,
+   "nombre": "RODRIGUEZ GARCIA, ALBA",
+   "anio": 2011,
+   "club": "Club Deportivo Oca S.O.S",
+   "id": "RODRIGUEZ GARCIA, ALBA|2011"
+  },
+  {
+   "dorsal": 229,
+   "nombre": "RODRÍGUEZ LAFUENTE, JUAN MARTÍN",
+   "anio": 2009,
+   "club": "Club Salvamento Acuático Laracha - SAL",
+   "id": "RODRIGUEZ LAFUENTE, JUAN MARTIN|2009"
+  },
+  {
+   "dorsal": 221,
+   "nombre": "RODRIGUEZ NAVARRO, HUGO",
+   "anio": 2009,
+   "club": "Real Club Náutico de Tenerife",
+   "id": "RODRIGUEZ NAVARRO, HUGO|2009"
+  },
+  {
+   "dorsal": 117,
+   "nombre": "RODRIGUEZ PAZOS, NOA",
+   "anio": 2010,
+   "club": "Club Salvamento y Socorrismo Carballo - SYSCA",
+   "id": "RODRIGUEZ PAZOS, NOA|2010"
+  },
+  {
+   "dorsal": 32,
+   "nombre": "RODRÍGUEZ RAMIRO, ADA",
+   "anio": 2011,
+   "club": "Alcarreño de Salvamento y Socorrismo",
+   "id": "RODRIGUEZ RAMIRO, ADA|2011"
+  },
+  {
+   "dorsal": 235,
+   "nombre": "RODRIGUEZ RODRIGUEZ, SHAILA",
+   "anio": 2011,
+   "club": "Club Salvamento Acuático Laracha - SAL",
+   "id": "RODRIGUEZ RODRIGUEZ, SHAILA|2011"
+  },
+  {
+   "dorsal": 243,
+   "nombre": "ROGEL MORENO, PAULA",
+   "anio": 2011,
+   "club": "Club Deportivo Neptuno Benidorm",
+   "id": "ROGEL MORENO, PAULA|2011"
+  },
+  {
+   "dorsal": 227,
+   "nombre": "ROJAS MORALES, ATENEA",
+   "anio": 2012,
+   "club": "Real Club Náutico de Tenerife",
+   "id": "ROJAS MORALES, ATENEA|2012"
+  },
+  {
+   "dorsal": 290,
+   "nombre": "ROJO PAZ, ÁLVARO",
+   "anio": 2010,
+   "club": "C.D.E Pacífico Salvamento",
+   "id": "ROJO PAZ, ALVARO|2010"
+  },
+  {
+   "dorsal": 201,
+   "nombre": "ROMAN ALONSO, ADRIANA",
+   "anio": 2010,
+   "club": "Club Deportivo Unión Esgueva SOSVA",
+   "id": "ROMAN ALONSO, ADRIANA|2010"
+  },
+  {
+   "dorsal": 276,
+   "nombre": "ROMERO GÓMEZ-ORGAZ, DANIEL",
+   "anio": 2004,
+   "club": "C.D.E Pacífico Salvamento",
+   "id": "ROMERO GOMEZ-ORGAZ, DANIEL|2004"
+  },
+  {
+   "dorsal": 122,
+   "nombre": "ROMERO MENDOZA, MARIO",
+   "anio": 2010,
+   "club": "Escuela Salvamento Almendralejo",
+   "id": "ROMERO MENDOZA, MARIO|2010"
+  },
+  {
+   "dorsal": 414,
+   "nombre": "RONCANCIO CARRILLO, DANNA",
+   "anio": 2007,
+   "club": "Club Leucante",
+   "id": "RONCANCIO CARRILLO, DANNA|2007"
+  },
+  {
+   "dorsal": 83,
+   "nombre": "RUFES GONZALEZ, PAULA",
+   "anio": 2008,
+   "club": "Club Deportivo Cisne S.O.S.",
+   "id": "RUFES GONZALEZ, PAULA|2008"
+  },
+  {
+   "dorsal": 240,
+   "nombre": "RUIZ ALONSO, HUGO",
+   "anio": 2011,
+   "club": "Club Noja Playa Dorada NetCan",
+   "id": "RUIZ ALONSO, HUGO|2011"
+  },
+  {
+   "dorsal": 23,
+   "nombre": "RUÍZ JIMÉNEZ, MARÍA",
+   "anio": 2011,
+   "club": "Alcarreño de Salvamento y Socorrismo",
+   "id": "RUIZ JIMENEZ, MARIA|2011"
+  },
+  {
+   "dorsal": 43,
+   "nombre": "RUIZ MANZANARES, ERIKA",
+   "anio": 2009,
+   "club": "Club Natación y Salvamento Albasit",
+   "id": "RUIZ MANZANARES, ERIKA|2009"
+  },
+  {
+   "dorsal": 90,
+   "nombre": "SAIZ GOMEZ, DANIEL",
+   "anio": 2009,
+   "club": "Club A.C.N. Marisma",
+   "id": "SAIZ GOMEZ, DANIEL|2009"
+  },
+  {
+   "dorsal": 6,
+   "nombre": "SAIZ RODERO, MICHELLE",
+   "anio": 2009,
+   "club": "Alcarreño de Salvamento y Socorrismo",
+   "id": "SAIZ RODERO, MICHELLE|2009"
+  },
+  {
+   "dorsal": 153,
+   "nombre": "SALINAS GIMÉNEZ, NEO",
+   "anio": 2010,
+   "club": "Club Natació Reus Ploms",
+   "id": "SALINAS GIMENEZ, NEO|2010"
+  },
+  {
+   "dorsal": 466,
+   "nombre": "SAN JOSE GONZALEZ, MARCOS",
+   "anio": 2008,
+   "club": "Club Multideporte Valladolid",
+   "id": "SAN JOSE GONZALEZ, MARCOS|2008"
+  },
+  {
+   "dorsal": 70,
+   "nombre": "SANANDRÉS ARELLANO, MARIO",
+   "anio": 2010,
+   "club": "C.D.B. Vallecas S.O.S",
+   "id": "SANANDRES ARELLANO, MARIO|2010"
+  },
+  {
+   "dorsal": 42,
+   "nombre": "SANCHEZ ARMERO, LUCIA",
+   "anio": 2010,
+   "club": "Club Natación y Salvamento Albasit",
+   "id": "SANCHEZ ARMERO, LUCIA|2010"
+  },
+  {
+   "dorsal": 56,
+   "nombre": "SANCHEZ GOMEZ, ANTONIO",
+   "anio": 2012,
+   "club": "Club Natación y Salvamento Albasit",
+   "id": "SANCHEZ GOMEZ, ANTONIO|2012"
+  },
+  {
+   "dorsal": 203,
+   "nombre": "SÁNCHEZ GUTIÉRREZ, MARIO",
+   "anio": 2011,
+   "club": "Club Deportivo Unión Esgueva SOSVA",
+   "id": "SANCHEZ GUTIERREZ, MARIO|2011"
+  },
+  {
+   "dorsal": 22,
+   "nombre": "SANCHEZ MARTINEZ, CLAUDIA",
+   "anio": 2010,
+   "club": "Alcarreño de Salvamento y Socorrismo",
+   "id": "SANCHEZ MARTINEZ, CLAUDIA|2010"
+  },
+  {
+   "dorsal": 442,
+   "nombre": "SÁNCHEZ MOLINA, LUIS ÁNGEL",
+   "anio": 2009,
+   "club": "Club Inia Salvamento y Socorrismo",
+   "id": "SANCHEZ MOLINA, LUIS ANGEL|2009"
+  },
+  {
+   "dorsal": 25,
+   "nombre": "SANCHEZ MONGE, RUBEN",
+   "anio": 2010,
+   "club": "Alcarreño de Salvamento y Socorrismo",
+   "id": "SANCHEZ MONGE, RUBEN|2010"
+  },
+  {
+   "dorsal": 136,
+   "nombre": "SANCHEZ PORTALES, SARA",
+   "anio": 2011,
+   "club": "Club Deportivo Sirenas de Catarroja",
+   "id": "SANCHEZ PORTALES, SARA|2011"
+  },
+  {
+   "dorsal": 11,
+   "nombre": "SANCHEZ-ABARCA CASTAÑO, GONZALO",
+   "anio": 2012,
+   "club": "Alcarreño de Salvamento y Socorrismo",
+   "id": "SANCHEZ-ABARCA CASTANO, GONZALO|2012"
+  },
+  {
+   "dorsal": 7,
+   "nombre": "SÁNCHEZ-ABARCA CASTAÑO, JOSÉ LUIS",
+   "anio": 2009,
+   "club": "Alcarreño de Salvamento y Socorrismo",
+   "id": "SANCHEZ-ABARCA CASTANO, JOSE LUIS|2009"
+  },
+  {
+   "dorsal": 330,
+   "nombre": "SANTAMANS FUENTES, ALBA",
+   "anio": 2009,
+   "club": "Club Salvamento y Natación Silla",
+   "id": "SANTAMANS FUENTES, ALBA|2009"
+  },
+  {
+   "dorsal": 348,
+   "nombre": "SANTANO PEREZ, JOSE MANUEL",
+   "anio": 2000,
+   "club": "Club Deportivo Natación Aldaia",
+   "id": "SANTANO PEREZ, JOSE MANUEL|2000"
+  },
+  {
+   "dorsal": 252,
+   "nombre": "SANTOS MARTINEZ, SANDRA",
+   "anio": 2010,
+   "club": "Club Deportivo Oca S.O.S",
+   "id": "SANTOS MARTINEZ, SANDRA|2010"
+  },
+  {
+   "dorsal": 251,
+   "nombre": "SANTOS MARTINEZ, LIDIA",
+   "anio": 2006,
+   "club": "Club Deportivo Oca S.O.S",
+   "id": "SANTOS MARTINEZ, LIDIA|2006"
+  },
+  {
+   "dorsal": 419,
+   "nombre": "SANZ FERNANDEZ, JULIETA",
+   "anio": 2009,
+   "club": "Club Leucante",
+   "id": "SANZ FERNANDEZ, JULIETA|2009"
+  },
+  {
+   "dorsal": 4,
+   "nombre": "SANZ MORENO, MARIA",
+   "anio": 2008,
+   "club": "Alcarreño de Salvamento y Socorrismo",
+   "id": "SANZ MORENO, MARIA|2008"
+  },
+  {
+   "dorsal": 188,
+   "nombre": "SANZ RODRIGUEZ, ESTELA",
+   "anio": 2005,
+   "club": "Club Deportivo Unión Esgueva SOSVA",
+   "id": "SANZ RODRIGUEZ, ESTELA|2005"
+  },
+  {
+   "dorsal": 174,
+   "nombre": "SANZ VILLELGA, IÑIGO",
+   "anio": 2000,
+   "club": "Club Deportivo Unión Esgueva SOSVA",
+   "id": "SANZ VILLELGA, INIGO|2000"
+  },
+  {
+   "dorsal": 206,
+   "nombre": "SASTRE LOPEZ, MARCOS",
+   "anio": 2011,
+   "club": "Club Deportivo Unión Esgueva SOSVA",
+   "id": "SASTRE LOPEZ, MARCOS|2011"
+  },
+  {
+   "dorsal": 383,
+   "nombre": "SEOANE DURO, MARTIN",
+   "anio": 2010,
+   "club": "Club Natación y Salvamento A Estrada",
+   "id": "SEOANE DURO, MARTIN|2010"
+  },
+  {
+   "dorsal": 365,
+   "nombre": "SERRANO ARJONA, NEREA",
+   "anio": 2010,
+   "club": "Club Deportivo Natación Aldaia",
+   "id": "SERRANO ARJONA, NEREA|2010"
+  },
+  {
+   "dorsal": 74,
+   "nombre": "SERRANO RODRIGUEZ, LUCAS",
+   "anio": 2010,
+   "club": "C.D.B. Vallecas S.O.S",
+   "id": "SERRANO RODRIGUEZ, LUCAS|2010"
+  },
+  {
+   "dorsal": 316,
+   "nombre": "SEVILLA CASTRILLO, ASER",
+   "anio": 2012,
+   "club": "C. D. SOS La Bañeza",
+   "id": "SEVILLA CASTRILLO, ASER|2012"
+  },
+  {
+   "dorsal": 445,
+   "nombre": "SOLANO GUILLÉN, JAVIER",
+   "anio": 2011,
+   "club": "Club Inia Salvamento y Socorrismo",
+   "id": "SOLANO GUILLEN, JAVIER|2011"
+  },
+  {
+   "dorsal": 391,
+   "nombre": "SOLANO MARTINEZ DE BANOS, ALVARO",
+   "anio": 2011,
+   "club": "C.D 27 Grados",
+   "id": "SOLANO MARTINEZ DE BANOS, ALVARO|2011"
+  },
+  {
+   "dorsal": 185,
+   "nombre": "SOLANO RODRIGUEZ, PABLO",
+   "anio": 2006,
+   "club": "Club Deportivo Unión Esgueva SOSVA",
+   "id": "SOLANO RODRIGUEZ, PABLO|2006"
+  },
+  {
+   "dorsal": 443,
+   "nombre": "STILIYANOV KRASTEV, RADOSLAV",
+   "anio": 2011,
+   "club": "Club Inia Salvamento y Socorrismo",
+   "id": "STILIYANOV KRASTEV, RADOSLAV|2011"
+  },
+  {
+   "dorsal": 114,
+   "nombre": "SUAREZ PUGA, RAQUEL",
+   "anio": 2009,
+   "club": "Club Salvamento y Socorrismo Carballo - SYSCA",
+   "id": "SUAREZ PUGA, RAQUEL|2009"
+  },
+  {
+   "dorsal": 33,
+   "nombre": "TABATAZDE, ANA",
+   "anio": 2011,
+   "club": "Alcarreño de Salvamento y Socorrismo",
+   "id": "TABATAZDE, ANA|2011"
+  },
+  {
+   "dorsal": 222,
+   "nombre": "TALLO PEREZ, BRUNO",
+   "anio": 2010,
+   "club": "Real Club Náutico de Tenerife",
+   "id": "TALLO PEREZ, BRUNO|2010"
+  },
+  {
+   "dorsal": 320,
+   "nombre": "TAPIADOR VEGA, GABRIELA",
+   "anio": 2010,
+   "club": "Club Arriacense de Natación",
+   "id": "TAPIADOR VEGA, GABRIELA|2010"
+  },
+  {
+   "dorsal": 351,
+   "nombre": "TARANCON MORENO, HECTOR",
+   "anio": 2006,
+   "club": "Club Deportivo Natación Aldaia",
+   "id": "TARANCON MORENO, HECTOR|2006"
+  },
+  {
+   "dorsal": 17,
+   "nombre": "TEJEIRO MARTINEZ, JULIA",
+   "anio": 2010,
+   "club": "Alcarreño de Salvamento y Socorrismo",
+   "id": "TEJEIRO MARTINEZ, JULIA|2010"
+  },
+  {
+   "dorsal": 3,
+   "nombre": "TENAGUILLO ROMERO, GABRIELA",
+   "anio": 2006,
+   "club": "Alcarreño de Salvamento y Socorrismo",
+   "id": "TENAGUILLO ROMERO, GABRIELA|2006"
+  },
+  {
+   "dorsal": 133,
+   "nombre": "TIDO SOTO, NOEMI",
+   "anio": 2011,
+   "club": "Club Deportivo Sirenas de Catarroja",
+   "id": "TIDO SOTO, NOEMI|2011"
+  },
+  {
+   "dorsal": 15,
+   "nombre": "TORRES MARTÍN, PABLO",
+   "anio": 2008,
+   "club": "Alcarreño de Salvamento y Socorrismo",
+   "id": "TORRES MARTIN, PABLO|2008"
+  },
+  {
+   "dorsal": 387,
+   "nombre": "TRIGO SOENGAS, ÁNGELA",
+   "anio": 2012,
+   "club": "Club Natación y Salvamento A Estrada",
+   "id": "TRIGO SOENGAS, ANGELA|2012"
+  },
+  {
+   "dorsal": 177,
+   "nombre": "TURRADO ALVAREZ, DIANA",
+   "anio": 2005,
+   "club": "Club Deportivo Unión Esgueva SOSVA",
+   "id": "TURRADO ALVAREZ, DIANA|2005"
+  },
+  {
+   "dorsal": 310,
+   "nombre": "TURRADO RAMOS, NAYELI",
+   "anio": 2009,
+   "club": "C. D. SOS La Bañeza",
+   "id": "TURRADO RAMOS, NAYELI|2009"
+  },
+  {
+   "dorsal": 130,
+   "nombre": "URBANO ROBLEDO, AITANA",
+   "anio": 2011,
+   "club": "Club Deportivo Sirenas de Catarroja",
+   "id": "URBANO ROBLEDO, AITANA|2011"
+  },
+  {
+   "dorsal": 245,
+   "nombre": "URS URS, DENISA-MARIA",
+   "anio": 2010,
+   "club": "Club Deportivo Neptuno Benidorm",
+   "id": "URS URS, DENISA-MARIA|2010"
+  },
+  {
+   "dorsal": 364,
+   "nombre": "UTRERO LÓPEZ, VICTOR",
+   "anio": 2010,
+   "club": "Club Deportivo Natación Aldaia",
+   "id": "UTRERO LOPEZ, VICTOR|2010"
+  },
+  {
+   "dorsal": 266,
+   "nombre": "VALLADARES ROBLES, JULIA",
+   "anio": 2008,
+   "club": "Club Deportivo Salvamento León",
+   "id": "VALLADARES ROBLES, JULIA|2008"
+  },
+  {
+   "dorsal": 345,
+   "nombre": "VARAS GONZÁLEZ, MIRIAM",
+   "anio": 2009,
+   "club": "Club Laguna SOS",
+   "id": "VARAS GONZALEZ, MIRIAM|2009"
+  },
+  {
+   "dorsal": 145,
+   "nombre": "VARELA GONZALEZ, RAUL",
+   "anio": 2012,
+   "club": "Club Acuático Umia",
+   "id": "VARELA GONZALEZ, RAUL|2012"
+  },
+  {
+   "dorsal": 104,
+   "nombre": "VEGA CONDE, AFRICA",
+   "anio": 2012,
+   "club": "Club A.C.N. Marisma",
+   "id": "VEGA CONDE, AFRICA|2012"
+  },
+  {
+   "dorsal": 16,
+   "nombre": "VERA CAMPOY, LAURA",
+   "anio": 2010,
+   "club": "Alcarreño de Salvamento y Socorrismo",
+   "id": "VERA CAMPOY, LAURA|2010"
+  },
+  {
+   "dorsal": 82,
+   "nombre": "VERA GARCIA, LUIS ANDRES",
+   "anio": 2011,
+   "club": "C.D.B. Vallecas S.O.S",
+   "id": "VERA GARCIA, LUIS ANDRES|2011"
+  },
+  {
+   "dorsal": 384,
+   "nombre": "VICENTE RICO, LAURA",
+   "anio": 2012,
+   "club": "Club Natación y Salvamento A Estrada",
+   "id": "VICENTE RICO, LAURA|2012"
+  },
+  {
+   "dorsal": 382,
+   "nombre": "VICENTE RICO, JOSÉ MANUEL",
+   "anio": 2011,
+   "club": "Club Natación y Salvamento A Estrada",
+   "id": "VICENTE RICO, JOSE MANUEL|2011"
+  },
+  {
+   "dorsal": 28,
+   "nombre": "VIEJO PALAFOX, RODRIGO",
+   "anio": 2012,
+   "club": "Alcarreño de Salvamento y Socorrismo",
+   "id": "VIEJO PALAFOX, RODRIGO|2012"
+  },
+  {
+   "dorsal": 451,
+   "nombre": "VILARNOVO SÚAREZ, NOELIA",
+   "anio": 2006,
+   "club": "Club Salvamento Coruña",
+   "id": "VILARNOVO SUAREZ, NOELIA|2006"
+  },
+  {
+   "dorsal": 156,
+   "nombre": "VILLALBA MALDONADO, ALEJANDRO",
+   "anio": 2004,
+   "club": "Club Amics de Riudoms",
+   "id": "VILLALBA MALDONADO, ALEJANDRO|2004"
+  },
+  {
+   "dorsal": 51,
+   "nombre": "VILLAVERDE GARCIA, MARIA",
+   "anio": 2011,
+   "club": "Club Natación y Salvamento Albasit",
+   "id": "VILLAVERDE GARCIA, MARIA|2011"
+  },
+  {
+   "dorsal": 324,
+   "nombre": "VIÑA ESMORIS, ALBA",
+   "anio": 2009,
+   "club": "Club Salvamento Arteixo - SALVAR",
+   "id": "VINA ESMORIS, ALBA|2009"
+  },
+  {
+   "dorsal": 438,
+   "nombre": "YUNTA CANTARERO, ISAAC",
+   "anio": 2004,
+   "club": "Club Deportivo Guardavidas Cuenca",
+   "id": "YUNTA CANTARERO, ISAAC|2004"
+  },
+  {
+   "dorsal": 71,
+   "nombre": "ZAPATA DE LA IGLESIA, LUNA",
+   "anio": 2011,
+   "club": "C.D.B. Vallecas S.O.S",
+   "id": "ZAPATA DE LA IGLESIA, LUNA|2011"
+  },
+  {
+   "dorsal": 321,
+   "nombre": "ZARZOSO DE ISIDRO, JAVIER",
+   "anio": 2011,
+   "club": "Club Arriacense de Natación",
+   "id": "ZARZOSO DE ISIDRO, JAVIER|2011"
+  },
+  {
+   "dorsal": 299,
+   "nombre": "ZORRILLA FERNANDEZ, LUCIA",
+   "anio": 2007,
+   "club": "C. D. SOS La Bañeza",
+   "id": "ZORRILLA FERNANDEZ, LUCIA|2007"
+  }
+ ],
  "piscina": 25
 }
