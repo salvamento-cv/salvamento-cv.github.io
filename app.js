@@ -21,6 +21,8 @@ const tH = s => fmt(s).replace(/,(\d\d)$/,'<small class="dec">,$1</small>');
 const dif = d => (d<0?'−':'+') + Math.abs(d).toFixed(2).replace('.',',');
 const cap = s => String(s??"").toLowerCase().replace(/(^|[\s\-'])(\p{L})/gu,(m,a,b)=>a+b.toUpperCase());
 const person = n => { const [ap,no=''] = String(n??'').split(','); return {nombre:cap(no.trim()), apellidos:cap(ap.trim()), full:`${cap(no.trim())} ${cap(ap.trim())}`.trim()}; };
+// Club y año de nacimiento (el año sale del propio registro o de su id 'NOMBRE|año')
+const clubAnio = r => { const a = r.anio || (String(r.id||'').match(/\|(\d{4})$/)||[])[1]; return a ? `${r.club} · ${a}` : r.club; };
 const initials = n => { const p = person(n); return (p.nombre[0]||'') + (p.apellidos[0]||''); };
 const MES = ['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
 const MESL = ['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
@@ -652,7 +654,7 @@ function vDoc(cid, kind){
       h += `<h2 class="sec" style="font-size:17px;margin-top:24px"><span class="hora" style="width:auto;margin-right:6px">${p.hora||''}</span>${esc(pretty(p))}<span style="display:block;font:400 14px var(--font);color:var(--label2);margin-top:2px">${esc(subPrueba(p))}</span></h2>`;
       series.forEach(n => {
         h += `<div class="subsec">Serie ${n}</div><div class="group">` + p.series.filter(s=>s.serie===n).sort((a,b)=>a.calle-b.calle).map(s=>{
-          const inner = `<span class="calle">${s.calle}</span><div class="main"><div class="t">${esc(s.nombre?person(s.nombre).full:s.club)}</div><div class="s">${esc(s.nombre?s.club:'Equipo '+(s.equipo||''))}</div></div>${s.marca?`<span class="time" style="font-size:16px;color:var(--label2)">${tH(s.marca_seg)}</span>`:''}`;
+          const inner = `<span class="calle">${s.calle}</span><div class="main"><div class="t">${esc(s.nombre?person(s.nombre).full:s.club)}</div><div class="s">${esc(s.nombre?clubAnio(s):'Equipo '+(s.equipo||''))}</div></div>${s.marca?`<span class="time" style="font-size:16px;color:var(--label2)">${tH(s.marca_seg)}</span>`:''}`;
           return s.id ? `<a class="cell ${isFollow(s.id)?'hl':''}" href="#/d/${encodeURIComponent(s.id)}">${inner}</a>` : `<div class="cell">${inner}</div>`;
         }).join('') + `</div>`;
       });
@@ -663,7 +665,7 @@ function vDoc(cid, kind){
     filt(c).forEach(p => {
       if(!p.resultados.length) return;
       h += `<h2 class="sec" style="font-size:17px;margin-top:24px">${esc(pretty(p))}<span style="display:block;font:400 14px var(--font);color:var(--label2);margin-top:2px">${esc(subPrueba(p))}</span></h2><div class="group">` + p.resultados.map(r=>{
-        const name = r.nombre ? person(r.nombre).full : r.club, sub = r.nombre ? r.club : r.integrantes.map(x=>person(x).nombre).join(', ');
+        const name = r.nombre ? person(r.nombre).full : r.club, sub = r.nombre ? clubAnio(r) : (r.integrantes||[]).map(x=>person(x).nombre).join(', ');
         const inner = `${posCell(r)}<div class="main"><div class="t">${esc(name)}</div><div class="s">${esc(sub)}${r.id?deltaTag(deltaOf(c,p,r)):''}</div></div>${timeCell(r)}`;
         return r.id ? `<button class="cell bt ${isFollow(r.id)?'hl':''}" data-res="${c.id}|${p.num}|${esc(r.id)}">${inner}</button>` : `<div class="cell">${inner}</div>`;
       }).join('') + `</div>`;
@@ -979,7 +981,7 @@ function openPrueba(cid, num, club, mode){
   if(mode==='res'){
     if(!p.resultados.length) h += `<div class="empty"><b>Aún sin resultados</b>Mira las series para saber quién nada en cada calle.</div>`;
     else h += `<div class="group">` + p.resultados.map(r=>{
-      const name = r.nombre ? person(r.nombre).full : r.club, sub = r.nombre ? r.club : r.integrantes.map(x=>person(x).nombre).join(', ');
+      const name = r.nombre ? person(r.nombre).full : r.club, sub = r.nombre ? clubAnio(r) : (r.integrantes||[]).map(x=>person(x).nombre).join(', ');
       const inner = `${posCell(r)}<div class="main"><div class="t">${esc(name)}</div><div class="s">${esc(sub)}${r.id?deltaTag(deltaOf(c,p,r)):''}</div></div>${timeCell(r)}`;
       return r.id ? `<button class="cell bt ${mark(r.id,r.club)}" data-res="${c.id}|${p.num}|${esc(r.id)}">${inner}</button>` : `<div class="cell ${mark(null,r.club)}">${inner}</div>`;
     }).join('') + `</div>`;
@@ -988,7 +990,7 @@ function openPrueba(cid, num, club, mode){
     if(!ns.length) h += `<div class="empty"><b>Sin series publicadas</b></div>`;
     ns.forEach(n => {
       h += `<div class="subsec">Serie ${n}</div><div class="group">` + p.series.filter(x=>x.serie===n).sort((a,b)=>a.calle-b.calle).map(x=>{
-        const inner = `<span class="calle">${x.calle}</span><div class="main"><div class="t">${esc(x.nombre?person(x.nombre).full:x.club)}</div><div class="s">${esc(x.nombre?x.club:'Equipo '+(x.equipo||''))}</div></div><span class="time" style="font-size:16px;color:var(--label2)">${x.marca?fmt(x.marca_seg):'Sin marca'}</span>`;
+        const inner = `<span class="calle">${x.calle}</span><div class="main"><div class="t">${esc(x.nombre?person(x.nombre).full:x.club)}</div><div class="s">${esc(x.nombre?clubAnio(x):'Equipo '+(x.equipo||''))}</div></div><span class="time" style="font-size:16px;color:var(--label2)">${x.marca?fmt(x.marca_seg):'Sin marca'}</span>`;
         return x.id && p.resultados.some(r=>r.id===x.id) ? `<button class="cell bt ${mark(x.id,x.club)}" data-res="${c.id}|${p.num}|${esc(x.id)}">${inner}</button>` : `<div class="cell ${mark(x.id,x.club)}">${inner}</div>`;
       }).join('') + `</div>`;
     });
