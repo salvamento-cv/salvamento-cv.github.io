@@ -962,7 +962,7 @@ function clubLinea(p){
   if(!CLUB_FAV) return '';
   const filas = (p.resultados.length ? p.resultados : p.series).filter(r => r.club===CLUB_FAV);
   if(!filas.length) return '';
-  const nombres = [...new Set(filas.map(r => p.relevo ? 'Equipo del club' : person(r.nombre).nombre))];
+  const nombres = [...new Set(filas.map(r => (p.relevo || !r.nombre) ? 'Equipo del club' : person(r.nombre).nombre))];
   const txt = nombres.slice(0,4).join(', ') + (nombres.length>4 ? ` y ${nombres.length-4} más` : '');
   return `<div class="clubline">${esc(txt)}</div>`;
 }
@@ -1080,7 +1080,8 @@ function ajustarHoras(c){
 function enDirecto(c){
   if(!esHoy(c)) return null;
   const m = nowMin(), ps = c.pruebas.filter(p=>p.hora && !p.hueco);
-  if(!ps.length || m < minOf(ps[0].hora)-30) return {antes:true, primera:ps[0]};
+  if(!ps.length) return null;   // sin horario publicado (p. ej. campeonatos RFESS): no hay aviso de "ahora"
+  if(m < minOf(ps[0].hora)-30) return {antes:true, primera:ps[0]};
   let cur = null; ps.forEach(p => { if(minOf(p.hora)<=m) cur = p; });
   const next = ps.find(p => minOf(p.hora) > m);
   return {cur, next};
@@ -1575,7 +1576,7 @@ function gruposHoy(c){
     if(CLUB_FAV){
       const filas = p.resultados.length ? p.resultados : p.series;
       filas.filter(r => r.club===CLUB_FAV).forEach(r => {
-        if(p.relevo){ const k = 'rel|'+(r.equipo||''); if(visto.has(k)) return; visto.add(k);
+        if(p.relevo || !r.nombre){ const k = 'rel|'+(r.equipo||''); if(visto.has(k)) return; visto.add(k);
           const mio = (r.integrantes||[]).some(n => S.follows.some(id => A.get(id)?.nombre===n));
           if(!mio) quien.push({nombre: 'Relevo del club', r: p.resultados.length ? r : null, s: p.resultados.length ? null : r, mio:false});
           return; }
