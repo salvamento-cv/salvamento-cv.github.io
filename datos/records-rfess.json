@@ -1,10 +1,10 @@
 {
- "fecha": "2026-11-25",
+ "fecha": "2026-11-28",
  "pagina": "https://rfess.es/deporte/records-en-vigor/",
  "fuentes": [
   "https://rfess.es/wp-content/uploads/2026/10/20261001-Records-Infantil-y-Cadete-P25.pdf",
   "https://rfess.es/wp-content/uploads/2026/10/20261001-Records-Juvenil-Junior-Absoluto-P25.pdf",
-  "https://rfess.es/wp-content/uploads/2026/11/20261125-Records-Distancias-Cortas.pdf"
+  "https://rfess.es/wp-content/uploads/2026/12/20261128-Records-Distancias-Cortas.pdf"
  ],
  "records": {
   "200 m natación con obstáculos|cadete|femenina|25": 135.27,
@@ -67,7 +67,7 @@
   "25 m remolque de maniquí|absoluto|femenina|25": 15.72,
   "50 m socorrista|absoluto|femenina|25": 26.91,
   "100 m supersocorrista|absoluto|femenina|25": 73.23,
-  "50 m natación con obstáculos|absoluto|masculina|25": 24.28,
+  "50 m natación con obstáculos|absoluto|masculina|25": 23.99,
   "50 m remolque de maniquí con aletas|absoluto|masculina|25": 20.54,
   "50 m combinada de salvamento|absoluto|masculina|25": 26.39,
   "25 m remolque de maniquí|absoluto|masculina|25": 13.63,
