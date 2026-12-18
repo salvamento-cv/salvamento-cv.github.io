@@ -1285,8 +1285,32 @@ function vClubes(){
     <div id="clres">${listaClubes(xs, T)}</div>`;
   return h;
 }
+// Dónde compite cada club: de la Comunitat (2 o más competiciones autonómicas que no sean abiertas),
+// internacional (solo en abiertas tipo Full Lifeguard Cup, nunca en un campeonato de España) o resto de España.
+let AMB_CLUB = null;
+function ambitoClub(club){
+  if(!AMB_CLUB){
+    AMB_CLUB = {};
+    const cal = Object.fromEntries(D.calendario.map(e=>[e.id,e]));
+    const abierta = c => /flg|full-life|open|liga-espanola/i.test(c.id+' '+(cal[c.id]?.titulo||''));
+    const M = {};
+    D.competiciones.forEach(c => {
+      const amb = cal[c.id]?.ambito || 'autonomico', tipo = amb==='nacional' ? 'nac' : amb==='internacional' ? 'int' : abierta(c) ? 'abierta' : 'cv';
+      c.pruebas.forEach(p => [...p.series,...p.resultados].forEach(r => { if(!r.club) return; const m = M[r.club] ||= {cv:new Set(), nac:0, int:0, abierta:0}; if(tipo==='cv') m.cv.add(c.id); else m[tipo]++; }));
+    });
+    Object.entries(M).forEach(([k,m]) => AMB_CLUB[k] = m.cv.size>=2 ? 'cv' : (!m.nac && !m.cv.size && (m.int || m.abierta)) ? 'int' : 'nac');
+  }
+  return AMB_CLUB[club] || 'nac';
+}
 function listaClubes(xs, T){
   if(!xs.length) return `<div class="empty"><b>Ningún club coincide</b>Prueba con otra palabra del nombre.</div>`;
+  const busca = !!norm(T.q).trim();
+  const grupos = [['cv','Comunitat Valenciana'],['nac','Resto de España'],['int','Internacional']].map(([k,t])=>[k,t,xs.filter(x=>ambitoClub(x.club)===k)]).filter(g=>g[2].length);
+  return grupos.map(([k,t,g]) => k==='cv'
+    ? `<h2 class="sec" style="margin-top:18px">${t}</h2>${listaClubesG(g,T)}`
+    : `<details class="more"${busca?' open':''}><summary>${t} · ${g.length} ${g.length===1?'club':'clubes'}</summary>${listaClubesG(g,T)}</details>`).join('');
+}
+function listaClubesG(xs, T){
   return `<div class="group">` + xs.map((x,i)=>`<a class="cell" href="#/club/${encodeURIComponent(x.club)}">${T.orden!=='az'?posCell({estado:'OK',puesto:i+1}):''}
     <div class="main"><div class="t wrap">${esc(x.club)}</div><div class="s">${x.dep.size} deportistas, ${x.comps.size} ${x.comps.size===1?'competición':'competiciones'}${x.oros?`, ${x.oros} ${x.oros===1?'victoria':'victorias'}`:''}</div></div>
     <span class="tc"><span class="time" style="font-size:17px">${x.pts}</span><span class="s">puntos</span></span>${I.chev}</a>`).join('') + `</div>`;
