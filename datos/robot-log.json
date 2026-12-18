@@ -1,5 +1,5 @@
 {
- "inicio": "2026-12-17T16:00:38+00:00",
+ "inicio": "2026-12-18T06:00:35+00:00",
  "nuevas": [],
  "procesadas": [],
  "pendientes": [],
@@ -9,6 +9,7 @@
  "aviso_directo": "apagado (HTTP 200)",
  "repaso": "3 de 52 (nuevas, próximas y recientes)",
  "competiciones_revisadas": 3,
+ "records_rfess": "90 récords leídos",
  "calendario_anual_nuevo": "https://fsscv.es/wp-content/uploads/2026/12/CALENDARIO-COMPETICION-1.pdf",
- "fin": "2026-12-17T16:01:24+00:00"
+ "fin": "2026-12-18T06:01:54+00:00"
 }
