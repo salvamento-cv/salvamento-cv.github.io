@@ -1288,6 +1288,8 @@ function vClubes(){
 // Dónde compite cada club: de la Comunitat (2 o más competiciones autonómicas que no sean abiertas),
 // internacional (solo en abiertas tipo Full Lifeguard Cup, nunca en un campeonato de España) o resto de España.
 let AMB_CLUB = null;
+// Correcciones a mano cuando la regla se equivoca (club, ámbito: 'cv' | 'nac' | 'int')
+const AMB_FIJO = {'Club Inia Salvamento y Socorrismo':'nac'};   // Totana (Murcia)
 function ambitoClub(club){
   if(!AMB_CLUB){
     AMB_CLUB = {};
@@ -1300,7 +1302,7 @@ function ambitoClub(club){
     });
     Object.entries(M).forEach(([k,m]) => AMB_CLUB[k] = m.cv.size>=2 ? 'cv' : (!m.nac && !m.cv.size && (m.int || m.abierta)) ? 'int' : 'nac');
   }
-  return AMB_CLUB[club] || 'nac';
+  return AMB_FIJO[club] || AMB_CLUB[club] || 'nac';
 }
 function listaClubes(xs, T){
   if(!xs.length) return `<div class="empty"><b>Ningún club coincide</b>Prueba con otra palabra del nombre.</div>`;
