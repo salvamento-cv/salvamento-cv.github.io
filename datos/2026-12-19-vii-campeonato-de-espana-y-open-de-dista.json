@@ -7287,7 +7287,383 @@
    "categoria": "absoluto",
    "sexo": "X",
    "relevo": true,
-   "resultados": [],
+   "resultados": [
+    {
+     "puesto": 1,
+     "club": "C. D. SOS La Bañeza",
+     "equipo": "absoluta",
+     "integrantes": [
+      "MANTECON RUIZ-SANTAQUITERIA, YAEL",
+      "MICOVSCHI FUNDIUR, PATRICIA",
+      "PIÑAN GALLEGUILLOS, DAVID",
+      "CORCOBA GIL, DIEGO"
+     ],
+     "tiempo": "00:52:60",
+     "segundos": 52.6,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 2,
+     "club": "Club Laguna SOS",
+     "equipo": "absoluta",
+     "integrantes": [
+      "AYUSO NIETO, ANA",
+      "DECHEVA MACHEVA, SIMONA",
+      "GARCÍA LÓPEZ, CHRISTIAN",
+      "PLAZUELO JIMENEZ, PABLO"
+     ],
+     "tiempo": "00:52:81",
+     "segundos": 52.81,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 3,
+     "club": "Club Salvamento y Socorrismo Carballo - SYSCA",
+     "equipo": "absoluta",
+     "integrantes": [
+      "GOIMIL LIÑARES, ANDREA",
+      "SUAREZ PUGA, RAQUEL",
+      "LAVANDEIRA AMADO, ÁLVARO",
+      "RODRÍGUEZ COLFERAI, GABRIEL"
+     ],
+     "tiempo": "00:53:48",
+     "segundos": 53.48,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 4,
+     "club": "Alcarreño de Salvamento y Socorrismo",
+     "equipo": "absoluta",
+     "integrantes": [
+      "BALDOMINOS OLMEDA, MARA",
+      "VERA CAMPOY, LAURA",
+      "TORRES MARTÍN, PABLO",
+      "MONGE MACHO, DIEGO"
+     ],
+     "tiempo": "00:54:27",
+     "segundos": 54.27,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 5,
+     "club": "Club Deportivo Unión Esgueva SOSVA",
+     "equipo": "absoluta",
+     "integrantes": [
+      "CENDON CARRERA, HELENA",
+      "TURRADO ALVAREZ, DIANA",
+      "RETUERTO LIAÑO, DIEGO",
+      "SOLANO RODRIGUEZ, PABLO"
+     ],
+     "tiempo": "00:54:55",
+     "segundos": 54.55,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 6,
+     "club": "Club Acuático Umia",
+     "equipo": "absoluta",
+     "integrantes": [
+      "BUCETA SILVA, LUCIA",
+      "CABARCOS ALONSO, ZOILA",
+      "RAMOS GONZALEZ, ASIER",
+      "GONZALEZ CARBALLO, ABEL"
+     ],
+     "tiempo": "00:55:17",
+     "segundos": 55.17,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 7,
+     "club": "Club Natación SOS Bétera",
+     "equipo": "absoluta",
+     "integrantes": [
+      "CAMPOS PALACIOS, MARTA",
+      "BRICIO MORENO, ALICIA",
+      "MARTINEZ LAU, FRANCISCO",
+      "MARTÍNEZ CASADO, MIGUEL"
+     ],
+     "tiempo": "00:55:28",
+     "segundos": 55.28,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 8,
+     "club": "Club Deportivo Natación Aldaia",
+     "equipo": "absoluta",
+     "integrantes": [
+      "CARRASCO HERRAIZ, CARLOS",
+      "SANTANO PEREZ, JOSE MANUEL",
+      "BACCHINE, BEATRICE",
+      "LOXLEY HINOJOSA, SARA"
+     ],
+     "tiempo": "00:55:44",
+     "segundos": 55.44,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 9,
+     "club": "Club Leucante",
+     "equipo": "absoluta",
+     "integrantes": [
+      "DELGADO CUENCA, CLARA",
+      "LOPEZ VICENTE, IKER",
+      "DELGADO CUENCA, CARLA",
+      "LOPEZ ALCOLEA, SERGIO"
+     ],
+     "tiempo": "00:55:70",
+     "segundos": 55.7,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 10,
+     "club": "Club Salvamento Acuático Laracha - SAL",
+     "equipo": "absoluta",
+     "integrantes": [
+      "AMADO VILLAR, PABLO",
+      "AÑÓN SÁNCHEZ, LUCÍA",
+      "BARREIRO MATOS, IRIA",
+      "NEGREIRA MARIÑO, LUIS"
+     ],
+     "tiempo": "00:56:29",
+     "segundos": 56.29,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 11,
+     "club": "Club Actividades Acuáticas Calatayud",
+     "equipo": "absoluta",
+     "integrantes": [
+      "ALBU, DAVID NORBERT",
+      "CACERES PEREZ, MARTINA",
+      "ARTAL MATEO, FRANCHO",
+      "REMACHA MONTESINOS, ALEJANDRA"
+     ],
+     "tiempo": "00:56:96",
+     "segundos": 56.96,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 12,
+     "club": "Club Multideporte Valladolid",
+     "equipo": "absoluta",
+     "integrantes": [
+      "SAN JOSE GONZALEZ, MARCOS",
+      "AREVALO VELASCO, BERTA",
+      "BARBILLO RODRÍGUEZ, DIEGO",
+      "GOMEZ JORGE, NORA"
+     ],
+     "tiempo": "00:56:98",
+     "segundos": 56.98,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 13,
+     "club": "Club Salvamento y Natación Silla",
+     "equipo": "absoluta",
+     "integrantes": [
+      "FERNÁNDEZ MORELLÓ, ALVARO",
+      "LLUCH RODRIGUEZ, MARINA",
+      "SANTAMANS FUENTES, ALBA",
+      "RENGEL ORTEGA, AITOR"
+     ],
+     "tiempo": "00:57:20",
+     "segundos": 57.2,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 14,
+     "club": "Club Natación y Salvamento Albasit",
+     "equipo": "absoluta",
+     "integrantes": [
+      "GARCIA VECINA, IRENE",
+      "HERNANDEZ GONZALEZ, ZOE",
+      "NIETO GARCIA, MANUEL",
+      "CARAMES MERINO, MARCO"
+     ],
+     "tiempo": "00:57:45",
+     "segundos": 57.45,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 15,
+     "club": "Club Natación y Salvamento Oriol Imperial",
+     "equipo": "absoluta",
+     "integrantes": [
+      "DÍAZ GÓMEZ, BLANCA",
+      "AMORES CORDOBA, CINTHYA",
+      "CALZADA GIL DE PAREJA, JUAN JOSE",
+      "GOMEZ LOPEZ, RODRIGO"
+     ],
+     "tiempo": "00:57:54",
+     "segundos": 57.54,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 16,
+     "club": "C.D.B. Vallecas S.O.S",
+     "equipo": "absoluta",
+     "integrantes": [
+      "CANALES GARCÍA, MARCOS",
+      "MARTÍNEZ CABALLERO, DAVID",
+      "ARRIBAS FERNANDEZ DE HEREDIA, CELIA",
+      "GARRIDO GARCIA, LIDIA"
+     ],
+     "tiempo": "00:57:72",
+     "segundos": 57.72,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 17,
+     "club": "C.D.E Pacífico Salvamento",
+     "equipo": "absoluta",
+     "integrantes": [
+      "CASTELLANOS RODRIGUEZ, ADRIÁN",
+      "CRUZ GONZALEZ, MARIA",
+      "CASTILLA YEBENES, IKER",
+      "IBÁÑEZ GONZÁLEZ, ANDREA"
+     ],
+     "tiempo": "00:58:22",
+     "segundos": 58.22,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 18,
+     "club": "Club Natación y Salvamento A Estrada",
+     "equipo": "absoluta",
+     "integrantes": [
+      "VICENTE RICO, LAURA",
+      "PENA MANTILLA, PAULA",
+      "SEOANE DURO, MARTIN"
+     ],
+     "tiempo": "00:59:01",
+     "segundos": 59.01,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 19,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "equipo": "absoluta",
+     "integrantes": [
+      "JUAN GOMEZ, AILA",
+      "SANCHEZ PORTALES, SARA",
+      "ALMONACID MATA, ARTEMIO",
+      "LIMONGE GARCIA, AARON"
+     ],
+     "tiempo": "01:00:29",
+     "segundos": 60.29,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 20,
+     "club": "Club Deportivo Neptuno Benidorm",
+     "equipo": "absoluta",
+     "integrantes": [
+      "PERET ARIAS, SARAH",
+      "URS URS, DENISA-MARIA",
+      "DIAZ MARTIN, SAMUEL",
+      "GARCIA CONTRERAS, YOEL"
+     ],
+     "tiempo": "01:00:76",
+     "segundos": 60.76,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 21,
+     "club": "Club Deportivo Oca S.O.S",
+     "equipo": "absoluta",
+     "integrantes": [
+      "ONDICOL MAYORDOMO, HÉCTOR",
+      "ONDICOL MAYORDOMO, IRENE",
+      "CARRETERO DURAN, CARLA",
+      "QUINTANA FERNANDEZ, VICTOR"
+     ],
+     "tiempo": "01:03:46",
+     "segundos": 63.46,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 22,
+     "club": "Club Amics de Riudoms",
+     "equipo": "absoluta",
+     "integrantes": [
+      "AGUDO MATEO, ADRIÁN",
+      "VILLALBA MALDONADO, ALEJANDRO",
+      "COLOM ESCOTS, CARLOTTA",
+      "COLOM ESCOTS, MARTA"
+     ],
+     "tiempo": null,
+     "segundos": null,
+     "estado": "Baja",
+     "puntos": 0
+    },
+    {
+     "puesto": 23,
+     "club": "Club A.C.N. Marisma",
+     "equipo": "absoluta",
+     "integrantes": [
+      "CAMPO BLANCO, LUCIA",
+      "GOMIS FERNANDEZ, CARMEN",
+      "NAVALON HOYA, GONZALO",
+      "ALVAREZ ACERON, LEO"
+     ],
+     "tiempo": null,
+     "segundos": null,
+     "estado": "Baja",
+     "puntos": 0
+    },
+    {
+     "puesto": 24,
+     "club": "Real Club Náutico de Tenerife",
+     "equipo": "absoluta",
+     "integrantes": [
+      "DIAZ DE LOSADA BUJAN, SILVIA",
+      "ROJAS MORALES, ATENEA",
+      "TALLO PEREZ, BRUNO",
+      "RODRIGUEZ NAVARRO, HUGO"
+     ],
+     "tiempo": null,
+     "segundos": null,
+     "estado": "Baja",
+     "puntos": 0
+    },
+    {
+     "puesto": 25,
+     "club": "Club Inia Salvamento y Socorrismo",
+     "equipo": "absoluta",
+     "integrantes": [
+      "CÁNOVAS MÉNDEZ, NAIARA",
+      "CAZORLA BENEDICTO, MARIELA",
+      "HRISTOV DIMITROV, ANTONIO",
+      "SÁNCHEZ MOLINA, LUIS ÁNGEL"
+     ],
+     "tiempo": null,
+     "segundos": null,
+     "estado": "Descalificado",
+     "puntos": 0,
+     "codigo": "16"
+    }
+   ],
    "hora": null,
    "series": [
     {

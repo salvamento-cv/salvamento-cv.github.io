@@ -2209,10 +2209,11 @@
  },
  "2026-12-19-vii-campeonato-de-espana-y-open-de-dista": {
   "huellas": {
-   "Resultados|03-DCopen26_resultados.pdf": "4f89fff5e09a8dcc",
-   "Resultados|04-DCopen26_resultados.pdf": "33928c48c4b902f2",
+   "Resultados|09-DCopen26_Resultados.pdf": "28f23dff01d841a7",
    "Dorsales": "2162ee9ffa3c4779",
-   "Series": "b36d750bf363668c"
+   "Series": "b36d750bf363668c",
+   "Resultados|03-DCopen26_resultados.pdf": "4f89fff5e09a8dcc",
+   "Resultados|04-DCopen26_resultados.pdf": "33928c48c4b902f2"
   },
   "http": {
    "Dorsales": {
@@ -2230,6 +2231,10 @@
    "Resultados|04-DCopen26_resultados.pdf": {
     "etag": "\"6b265931-2d4d7\"",
     "lm": "Sat, 19 Dec 2026 10:15:13 GMT"
+   },
+   "Resultados|09-DCopen26_Resultados.pdf": {
+    "etag": "\"6b267275-327502\"",
+    "lm": "Sat, 19 Dec 2026 12:03:01 GMT"
    }
   },
   "urls": {
@@ -2240,14 +2245,16 @@
   "lector": "8cbf05bfa39f",
   "urls_partes": {
    "Resultados|03-DCopen26_resultados.pdf": "https://rfess.es/wp-content/uploads/2026/12/03-DCopen26_resultados.pdf",
-   "Resultados|04-DCopen26_resultados.pdf": "https://rfess.es/wp-content/uploads/2026/12/04-DCopen26_resultados.pdf"
+   "Resultados|04-DCopen26_resultados.pdf": "https://rfess.es/wp-content/uploads/2026/12/04-DCopen26_resultados.pdf",
+   "Resultados|09-DCopen26_Resultados.pdf": "https://rfess.es/wp-content/uploads/2026/12/09-DCopen26_Resultados.pdf"
   },
   "estado": "ok",
-  "resultados": 39,
-  "faltan": 1,
+  "resultados": 64,
+  "faltan": 2,
   "muestra": {
    "filas": [
-    "3 ARETXABALETA LARRABIDE, ENAITZ CLUB TABIRA NATACIÓN Y SALVAMENTO (absoluta) 00:47:37"
+    "3 ARETXABALETA LARRABIDE, ENAITZ CLUB TABIRA NATACIÓN Y SALVAMENTO (absoluta) 00:47:37",
+    "26 CASADO FERNANDEZ, SARA CLUB TABIRA NATACIÓN Y SALVAMENTO (absoluta) Descalificado 16"
    ],
    "pruebas_leidas": [
     "50 m. natación con obstáculos categoría femenina",
@@ -2269,6 +2276,6 @@
     "4x25 m. relevo combinado absoluta masculina"
    ]
   },
-  "fecha_proceso": "2026-12-19T10:31:01+00:00"
+  "fecha_proceso": "2026-12-19T12:16:04+00:00"
  }
 }
