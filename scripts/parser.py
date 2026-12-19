@@ -207,6 +207,9 @@ CAT_FINAL = re.compile(r"\b(juvenil|j[uú]nior|absolut[ao])\b", re.I)
 ROW_RFESS = re.compile(rf"^(\d+) (.+?,.+?) ((?:19|20)\d{{2}}) (.+?)(?: ({TIME}|Baja|Descalificad[oa]|No presentad[oa]|Retirad[oa]))?\s*$")
 
 
+TITULO_CAT = re.compile(r"^\d+(?:x[\d,.]+)? ?m\.? .*\b(juvenil|j[uú]nior|absolut[ao])\b", re.I)   # "50 m. combinada de salvamento junior femenino"
+
+
 def _cat(t):
     t = norm(t)
     return "júnior" if t.startswith("JUNIOR") else "juvenil" if t.startswith("JUVENIL") else "absoluta"
@@ -237,7 +240,7 @@ def parse_resultados_rfess(pdf):
     """Resultados finales por categoría: las de la final con tiempo de preliminares y de final; el resto, solo preliminares."""
     cat, filas = None, []
     for l in text_lines(pdf):
-        if m := CAT_LINE.match(l):
+        if m := CAT_LINE.match(l) or TITULO_CAT.match(l):   # algunas páginas traen la categoría solo en el título
             cat = _cat(m.group(1)); continue
         if cat and (m := ROW_FINAL.match(l)):
             pos, name, year, club, t1, t2, pts = m.groups()
