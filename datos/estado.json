@@ -2209,8 +2209,10 @@
  },
  "2026-12-19-vii-campeonato-de-espana-y-open-de-dista": {
   "huellas": {
-   "Series": "b36d750bf363668c",
-   "Dorsales": "2162ee9ffa3c4779"
+   "Resultados|03-DCopen26_resultados.pdf": "4f89fff5e09a8dcc",
+   "Resultados|04-DCopen26_resultados.pdf": "33928c48c4b902f2",
+   "Dorsales": "2162ee9ffa3c4779",
+   "Series": "b36d750bf363668c"
   },
   "http": {
    "Dorsales": {
@@ -2220,15 +2222,53 @@
    "Series": {
     "etag": "\"6b1fd018-1116ef\"",
     "lm": "Mon, 14 Dec 2026 11:16:40 GMT"
+   },
+   "Resultados|03-DCopen26_resultados.pdf": {
+    "etag": "\"6b26592e-22a06a\"",
+    "lm": "Sat, 19 Dec 2026 10:15:10 GMT"
+   },
+   "Resultados|04-DCopen26_resultados.pdf": {
+    "etag": "\"6b265931-2d4d7\"",
+    "lm": "Sat, 19 Dec 2026 10:15:13 GMT"
    }
   },
   "urls": {
    "Series": "https://rfess.es/wp-content/uploads/2026/11/DCOPEN26_ListadesalidaV5.pdf",
-   "Dorsales": "https://rfess.es/wp-content/uploads/2026/11/DCOPEN26_Dorsales.pdf"
+   "Dorsales": "https://rfess.es/wp-content/uploads/2026/11/DCOPEN26_Dorsales.pdf",
+   "Resultados": "https://rfess.es/wp-content/uploads/2026/12/03-DCopen26_resultados.pdf"
   },
-  "lector": "7fb032aad2e6",
+  "lector": "8cbf05bfa39f",
+  "urls_partes": {
+   "Resultados|03-DCopen26_resultados.pdf": "https://rfess.es/wp-content/uploads/2026/12/03-DCopen26_resultados.pdf",
+   "Resultados|04-DCopen26_resultados.pdf": "https://rfess.es/wp-content/uploads/2026/12/04-DCopen26_resultados.pdf"
+  },
   "estado": "ok",
-  "resultados": 0,
-  "fecha_proceso": "2026-12-14T16:03:11+00:00"
+  "resultados": 39,
+  "faltan": 1,
+  "muestra": {
+   "filas": [
+    "3 ARETXABALETA LARRABIDE, ENAITZ CLUB TABIRA NATACIÓN Y SALVAMENTO (absoluta) 00:47:37"
+   ],
+   "pruebas_leidas": [
+    "50 m. natación con obstáculos categoría femenina",
+    "50 m. natación con obstáculos categoría masculina",
+    "4x25 m. relevo natación con obstáculos absoluta femenina",
+    "4x25 m. relevo natación con obstáculos absoluta masculina",
+    "50 m. socorrista categoría femenina",
+    "50 m. socorrista categoría masculina",
+    "50 m. combinada de salvamento categoría femenina",
+    "50 m. combinada de salvamento categoría masculina",
+    "4x25 m. relevo socorrista mixto absoluta mixta",
+    "100 m. supersocorrista categoría femenina",
+    "100 m. supersocorrista categoría masculina",
+    "25 m. remolque de maniquí categoría femenina",
+    "25 m. remolque de maniquí categoría masculina",
+    "50 m. remolque de maniquí con aletas categoría femenina",
+    "50 m. remolque de maniquí con aletas categoría masculina",
+    "4x25 m. relevo combinado absoluta femenina",
+    "4x25 m. relevo combinado absoluta masculina"
+   ]
+  },
+  "fecha_proceso": "2026-12-19T10:31:01+00:00"
  }
 }
