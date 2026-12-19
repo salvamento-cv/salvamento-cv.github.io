@@ -1794,8 +1794,11 @@ addEventListener('blur', () => setTimeout(() => { if(document.activeElement?.clo
 function vidFlota(){
   const h = $('.vidhueco'), w = h?.querySelector('.vidwrap'); if(!w) return;
   const tope = $('.nav')?.getBoundingClientRect().bottom || 48;
-  const fuera = h.getBoundingClientRect().top < tope;   // se queda pegado bajo la barra de arriba, a su tamaño; lo demás pasa por debajo
-  w.classList.toggle('flota', VID_ON && fuera);
+  const fuera = h.getBoundingClientRect().top < tope || document.body.classList.contains('open');   // pegado bajo la barra; con una ventana abierta, también
+  const fl = VID_ON && fuera;
+  w.classList.toggle('flota', fl);
+  document.body.classList.toggle('con-video', fl);
+  if(fl) document.documentElement.style.setProperty('--vidb', `${Math.round(tope + w.getBoundingClientRect().width * 9/16)}px`);
 }
 const subir = document.createElement('button');
 subir.className = 'subir'; subir.setAttribute('aria-label','Subir arriba del todo'); subir.hidden = true;
@@ -1803,7 +1806,8 @@ subir.innerHTML = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" s
 subir.onclick = () => scrollTo({top:0, behavior:'smooth'});
 document.body.appendChild(subir);
 addEventListener('scroll', () => { subir.hidden = scrollY < 900; vidFlota(); }, {passive:true});
-addEventListener('hashchange', () => { VID_ON = false; });
+addEventListener('hashchange', () => { VID_ON = false; document.body.classList.remove('con-video'); });
+new MutationObserver(() => vidFlota()).observe(document.body, {attributes:true, attributeFilter:['class']});
 document.addEventListener('click', e => { const x = e.target.closest('[data-vidx]'); if(!x) return;
   const f = x.parentElement.querySelector('iframe'); VID_ON = false; x.parentElement.classList.remove('flota'); if(f) f.src = f.src;   // lo para
 }, true);
