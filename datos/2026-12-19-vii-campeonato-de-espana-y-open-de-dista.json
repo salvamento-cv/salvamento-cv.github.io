@@ -3694,7 +3694,1280 @@
    "categoria": "absoluto",
    "sexo": "M",
    "relevo": false,
-   "resultados": [],
+   "resultados": [
+    {
+     "puesto": 1,
+     "nombre": "GONZALEZ GALLEGO, BORJA",
+     "anio": 2011,
+     "club": "Club Deportivo Unión Esgueva SOSVA",
+     "id": "GONZALEZ GALLEGO, BORJA|2011",
+     "cat": "juvenil",
+     "final": true,
+     "tiempo": "00:25:57",
+     "segundos": 25.57,
+     "estado": "OK",
+     "puntos": 20,
+     "elim": 25.71
+    },
+    {
+     "puesto": 2,
+     "nombre": "CASTELO VARELA, MATEO",
+     "anio": 2011,
+     "club": "Club Salvamento y Socorrismo Carballo - SYSCA",
+     "id": "CASTELO VARELA, MATEO|2011",
+     "cat": "juvenil",
+     "final": true,
+     "tiempo": "00:26:27",
+     "segundos": 26.27,
+     "estado": "OK",
+     "puntos": 18,
+     "elim": 26.67
+    },
+    {
+     "puesto": 3,
+     "nombre": "AGUADO MENDEZ, ALEJANDRO",
+     "anio": 2011,
+     "club": "Alcarreño de Salvamento y Socorrismo",
+     "id": "AGUADO MENDEZ, ALEJANDRO|2011",
+     "cat": "juvenil",
+     "final": true,
+     "tiempo": "00:26:50",
+     "segundos": 26.5,
+     "estado": "OK",
+     "puntos": 16,
+     "elim": 26.78
+    },
+    {
+     "puesto": 4,
+     "nombre": "RUIZ ALONSO, HUGO",
+     "anio": 2011,
+     "club": "Club Noja Playa Dorada NetCan",
+     "id": "RUIZ ALONSO, HUGO|2011",
+     "cat": "juvenil",
+     "final": true,
+     "tiempo": "00:26:79",
+     "segundos": 26.79,
+     "estado": "OK",
+     "puntos": 14,
+     "elim": 27.44
+    },
+    {
+     "puesto": 5,
+     "nombre": "LIMONGE GARCIA, AARON",
+     "anio": 2012,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "LIMONGE GARCIA, AARON|2012",
+     "cat": "juvenil",
+     "final": true,
+     "tiempo": "00:27:27",
+     "segundos": 27.27,
+     "estado": "OK",
+     "puntos": 13,
+     "elim": 27.76
+    },
+    {
+     "puesto": 6,
+     "nombre": "ALMONACID MATA, ARTEMIO",
+     "anio": 2011,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "ALMONACID MATA, ARTEMIO|2011",
+     "cat": "juvenil",
+     "final": true,
+     "tiempo": "00:27:41",
+     "segundos": 27.41,
+     "estado": "OK",
+     "puntos": 12,
+     "elim": 27.77
+    },
+    {
+     "puesto": 7,
+     "nombre": "CASTILLO CUETOS, NICOLAS",
+     "anio": 2012,
+     "club": "Club A.C.N. Marisma",
+     "id": "CASTILLO CUETOS, NICOLAS|2012",
+     "cat": "juvenil",
+     "final": true,
+     "tiempo": "00:27:71",
+     "segundos": 27.71,
+     "estado": "OK",
+     "puntos": 11,
+     "elim": 27.39
+    },
+    {
+     "puesto": 8,
+     "nombre": "MIÑAMBRES MELGOSA, ALEX",
+     "anio": 2011,
+     "club": "Club Deportivo Unión Esgueva SOSVA",
+     "id": "MINAMBRES MELGOSA, ALEX|2011",
+     "cat": "juvenil",
+     "final": true,
+     "tiempo": "00:27:74",
+     "segundos": 27.74,
+     "estado": "OK",
+     "puntos": 10,
+     "elim": 27.83
+    },
+    {
+     "puesto": 9,
+     "nombre": "QUINTANA FERNANDEZ, VICTOR",
+     "anio": 2011,
+     "club": "Club Deportivo Oca S.O.S",
+     "id": "QUINTANA FERNANDEZ, VICTOR|2011",
+     "cat": "juvenil",
+     "final": false,
+     "tiempo": "00:28:01",
+     "segundos": 28.01,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 10,
+     "nombre": "FERRÍN RUIBAL, LOIS",
+     "anio": 2011,
+     "club": "Club Acuático Umia",
+     "id": "FERRIN RUIBAL, LOIS|2011",
+     "cat": "juvenil",
+     "final": false,
+     "tiempo": "00:28:21",
+     "segundos": 28.21,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 11,
+     "nombre": "ESPARCIA DYACHENKO, DANIEL",
+     "anio": 2011,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "ESPARCIA DYACHENKO, DANIEL|2011",
+     "cat": "juvenil",
+     "final": false,
+     "tiempo": "00:28:24",
+     "segundos": 28.24,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 12,
+     "nombre": "INIESTA CARREÑO, LUCAS",
+     "anio": 2011,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "INIESTA CARRENO, LUCAS|2011",
+     "cat": "juvenil",
+     "final": false,
+     "tiempo": "00:28:48",
+     "segundos": 28.48,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 13,
+     "nombre": "QUEIJAS IGLESIAS, UNAI",
+     "anio": 2011,
+     "club": "Club Salvamento Arteixo - SALVAR",
+     "id": "QUEIJAS IGLESIAS, UNAI|2011",
+     "cat": "juvenil",
+     "final": false,
+     "tiempo": "00:28:58",
+     "segundos": 28.58,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 14,
+     "nombre": "MIRANDA TOMEY, AARON",
+     "anio": 2012,
+     "club": "Club Noja Playa Dorada NetCan",
+     "id": "MIRANDA TOMEY, AARON|2012",
+     "cat": "juvenil",
+     "final": false,
+     "tiempo": "00:28:75",
+     "segundos": 28.75,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 15,
+     "nombre": "ABELLA BOUZAS, CARLOS",
+     "anio": 2011,
+     "club": "Club Acuático Umia",
+     "id": "ABELLA BOUZAS, CARLOS|2011",
+     "cat": "juvenil",
+     "final": false,
+     "tiempo": "00:28:83",
+     "segundos": 28.83,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 16,
+     "nombre": "PRATS MARTÍNEZ, ANDRES",
+     "anio": 2011,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "PRATS MARTINEZ, ANDRES|2011",
+     "cat": "juvenil",
+     "final": false,
+     "tiempo": "00:28:95",
+     "segundos": 28.95,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 17,
+     "nombre": "FERREÑO VARELA, HUGO",
+     "anio": 2012,
+     "club": "Club Salvamento Acuático Laracha - SAL",
+     "id": "FERRENO VARELA, HUGO|2012",
+     "cat": "juvenil",
+     "final": false,
+     "tiempo": "00:29:12",
+     "segundos": 29.12,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 18,
+     "nombre": "BERNAL IRUELA, DAVID",
+     "anio": 2011,
+     "club": "Alcarreño de Salvamento y Socorrismo",
+     "id": "BERNAL IRUELA, DAVID|2011",
+     "cat": "juvenil",
+     "final": false,
+     "tiempo": "00:29:23",
+     "segundos": 29.23,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 19,
+     "nombre": "JIMENEZ MARTIN DE LA SIERRA, HUGO",
+     "anio": 2011,
+     "club": "Club Leucante",
+     "id": "JIMENEZ MARTIN DE LA SIERRA, HUGO|2011",
+     "cat": "juvenil",
+     "final": false,
+     "tiempo": "00:29:36",
+     "segundos": 29.36,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 20,
+     "nombre": "ZARZOSO DE ISIDRO, JAVIER",
+     "anio": 2011,
+     "club": "Club Arriacense de Natación",
+     "id": "ZARZOSO DE ISIDRO, JAVIER|2011",
+     "cat": "juvenil",
+     "final": false,
+     "tiempo": "00:29:45",
+     "segundos": 29.45,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 21,
+     "nombre": "FERNANDEZ GONZALEZ, FERNANDO",
+     "anio": 2011,
+     "club": "Club Multideporte Valladolid",
+     "id": "FERNANDEZ GONZALEZ, FERNANDO|2011",
+     "cat": "juvenil",
+     "final": false,
+     "tiempo": "00:29:50",
+     "segundos": 29.5,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 22,
+     "nombre": "VARELA GONZALEZ, RAUL",
+     "anio": 2012,
+     "club": "Club Acuático Umia",
+     "id": "VARELA GONZALEZ, RAUL|2012",
+     "cat": "juvenil",
+     "final": false,
+     "tiempo": "00:29:66",
+     "segundos": 29.66,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 23,
+     "nombre": "SANCHEZ-ABARCA CASTAÑO, GONZALO",
+     "anio": 2012,
+     "club": "Alcarreño de Salvamento y Socorrismo",
+     "id": "SANCHEZ-ABARCA CASTANO, GONZALO|2012",
+     "cat": "juvenil",
+     "final": false,
+     "tiempo": "00:29:70",
+     "segundos": 29.7,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 24,
+     "nombre": "GIL CARAVACA, DANIEL",
+     "anio": 2012,
+     "club": "Alcarreño de Salvamento y Socorrismo",
+     "id": "GIL CARAVACA, DANIEL|2012",
+     "cat": "juvenil",
+     "final": false,
+     "tiempo": "00:29:81",
+     "segundos": 29.81,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 25,
+     "nombre": "CENDON CARRERA, MIGUEL",
+     "anio": 2011,
+     "club": "Club Deportivo Unión Esgueva SOSVA",
+     "id": "CENDON CARRERA, MIGUEL|2011",
+     "cat": "juvenil",
+     "final": false,
+     "tiempo": "00:30:03",
+     "segundos": 30.03,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 26,
+     "nombre": "RADA RESPUELA, SEBASTIAN",
+     "anio": 2012,
+     "club": "Club A.C.N. Marisma",
+     "id": "RADA RESPUELA, SEBASTIAN|2012",
+     "cat": "juvenil",
+     "final": false,
+     "tiempo": "00:30:21",
+     "segundos": 30.21,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 27,
+     "nombre": "SANCHEZ GOMEZ, ANTONIO",
+     "anio": 2012,
+     "club": "Club Natación y Salvamento Albasit",
+     "id": "SANCHEZ GOMEZ, ANTONIO|2012",
+     "cat": "juvenil",
+     "final": false,
+     "tiempo": "00:30:24",
+     "segundos": 30.24,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 28,
+     "nombre": "DARQUISTADE MOLLEDO, JULEN",
+     "anio": 2012,
+     "club": "Club Playas de Castro Urdiales",
+     "id": "DARQUISTADE MOLLEDO, JULEN|2012",
+     "cat": "juvenil",
+     "final": false,
+     "tiempo": "00:30:33",
+     "segundos": 30.33,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 29,
+     "nombre": "LOZANO CASTILLA, AURELIO",
+     "anio": 2011,
+     "club": "Club Natación y Salvamento Albasit",
+     "id": "LOZANO CASTILLA, AURELIO|2011",
+     "cat": "juvenil",
+     "final": false,
+     "tiempo": "00:30:36",
+     "segundos": 30.36,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 30,
+     "nombre": "CARAMES MERINO, MARCO",
+     "anio": 2011,
+     "club": "Club Natación y Salvamento Albasit",
+     "id": "CARAMES MERINO, MARCO|2011",
+     "cat": "juvenil",
+     "final": false,
+     "tiempo": "00:30:87",
+     "segundos": 30.87,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 31,
+     "nombre": "GONZALO FERNÁNDEZ, HECTOR",
+     "anio": 2012,
+     "club": "C.D.E Pacífico Salvamento",
+     "id": "GONZALO FERNANDEZ, HECTOR|2012",
+     "cat": "juvenil",
+     "final": false,
+     "tiempo": "00:30:98",
+     "segundos": 30.98,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 32,
+     "nombre": "SOLANO MARTINEZ DE BANOS, ALVARO",
+     "anio": 2011,
+     "club": "C.D 27 Grados Descalificado 1",
+     "id": "SOLANO MARTINEZ DE BANOS, ALVARO|2011",
+     "cat": "juvenil",
+     "final": false,
+     "tiempo": null,
+     "segundos": null,
+     "estado": "Descalificado",
+     "puntos": 0
+    },
+    {
+     "puesto": 33,
+     "nombre": "MORENO SALAZAR, DANIEL",
+     "anio": 2011,
+     "club": "Club Natación Top Ten Alicante Descalificado 10",
+     "id": "MORENO SALAZAR, DANIEL|2011",
+     "cat": "juvenil",
+     "final": false,
+     "tiempo": null,
+     "segundos": null,
+     "estado": "Descalificado",
+     "puntos": 0
+    },
+    {
+     "puesto": 1,
+     "nombre": "ALVAREZ ACERON, LEO",
+     "anio": 2009,
+     "club": "Club A.C.N. Marisma",
+     "id": "ALVAREZ ACERON, LEO|2009",
+     "cat": "júnior",
+     "final": true,
+     "tiempo": "00:25:11",
+     "segundos": 25.11,
+     "estado": "OK",
+     "puntos": 20,
+     "elim": 26.14
+    },
+    {
+     "puesto": 2,
+     "nombre": "NAVALON HOYA, GONZALO",
+     "anio": 2009,
+     "club": "Club A.C.N. Marisma",
+     "id": "NAVALON HOYA, GONZALO|2009",
+     "cat": "júnior",
+     "final": true,
+     "tiempo": "00:25:18",
+     "segundos": 25.18,
+     "estado": "OK",
+     "puntos": 18,
+     "elim": 25.85
+    },
+    {
+     "puesto": 3,
+     "nombre": "CALZADA GIL DE PAREJA, JUAN JOSE",
+     "anio": 2009,
+     "club": "Club Natación y Salvamento Oriol Imperial",
+     "id": "CALZADA GIL DE PAREJA, JUAN JOSE|2009",
+     "cat": "júnior",
+     "final": true,
+     "tiempo": "00:25:65",
+     "segundos": 25.65,
+     "estado": "OK",
+     "puntos": 16,
+     "elim": 26.1
+    },
+    {
+     "puesto": 4,
+     "nombre": "LOPEZ PIQUERAS, PEDRO",
+     "anio": 2009,
+     "club": "Club Leucante",
+     "id": "LOPEZ PIQUERAS, PEDRO|2009",
+     "cat": "júnior",
+     "final": true,
+     "tiempo": "00:25:91",
+     "segundos": 25.91,
+     "estado": "OK",
+     "puntos": 14,
+     "elim": 26.3
+    },
+    {
+     "puesto": 5,
+     "nombre": "CARBALLEDA ABEIJÓN, ANDRÉS",
+     "anio": 2009,
+     "club": "Club Natación y Salvamento A Estrada",
+     "id": "CARBALLEDA ABEIJON, ANDRES|2009",
+     "cat": "júnior",
+     "final": true,
+     "tiempo": "00:26:42",
+     "segundos": 26.42,
+     "estado": "OK",
+     "puntos": 13,
+     "elim": 26.48
+    },
+    {
+     "puesto": 6,
+     "nombre": "REVILLA LLAMAS, GUILLERMO",
+     "anio": 2009,
+     "club": "Club Deportivo Unión Esgueva SOSVA",
+     "id": "REVILLA LLAMAS, GUILLERMO|2009",
+     "cat": "júnior",
+     "final": true,
+     "tiempo": "00:26:74",
+     "segundos": 26.74,
+     "estado": "OK",
+     "puntos": 12,
+     "elim": 26.92
+    },
+    {
+     "puesto": 7,
+     "nombre": "SALINAS GIMÉNEZ, NEO",
+     "anio": 2010,
+     "club": "Club Natació Reus Ploms",
+     "id": "SALINAS GIMENEZ, NEO|2010",
+     "cat": "júnior",
+     "final": true,
+     "tiempo": "00:27:09",
+     "segundos": 27.09,
+     "estado": "OK",
+     "puntos": 11,
+     "elim": 26.96
+    },
+    {
+     "puesto": 8,
+     "nombre": "ROMERO MENDOZA, MARIO",
+     "anio": 2010,
+     "club": "Escuela Salvamento Almendralejo",
+     "id": "ROMERO MENDOZA, MARIO|2010",
+     "cat": "júnior",
+     "final": true,
+     "tiempo": "00:27:58",
+     "segundos": 27.58,
+     "estado": "OK",
+     "puntos": 10,
+     "elim": 26.89
+    },
+    {
+     "puesto": 9,
+     "nombre": "UTRERO LÓPEZ, VICTOR",
+     "anio": 2010,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "UTRERO LOPEZ, VICTOR|2010",
+     "cat": "júnior",
+     "final": false,
+     "tiempo": "00:27:06",
+     "segundos": 27.06,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 10,
+     "nombre": "LAVANDEIRA AMADO, ÁLVARO",
+     "anio": 2009,
+     "club": "Club Salvamento y Socorrismo Carballo - SYSCA",
+     "id": "LAVANDEIRA AMADO, ALVARO|2009",
+     "cat": "júnior",
+     "final": false,
+     "tiempo": "00:27:15",
+     "segundos": 27.15,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 11,
+     "nombre": "TALLO PEREZ, BRUNO",
+     "anio": 2010,
+     "club": "Real Club Náutico de Tenerife",
+     "id": "TALLO PEREZ, BRUNO|2010",
+     "cat": "júnior",
+     "final": false,
+     "tiempo": "00:27:19",
+     "segundos": 27.19,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 12,
+     "nombre": "SÁNCHEZ-ABARCA CASTAÑO, JOSÉ LUIS",
+     "anio": 2009,
+     "club": "Alcarreño de Salvamento y Socorrismo",
+     "id": "SANCHEZ-ABARCA CASTANO, JOSE LUIS|2009",
+     "cat": "júnior",
+     "final": false,
+     "tiempo": "00:27:38",
+     "segundos": 27.38,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 13,
+     "nombre": "FERNÁNDEZ MORALEDA, ERIK",
+     "anio": 2009,
+     "club": "Club Natación y Salvamento Oriol Imperial",
+     "id": "FERNANDEZ MORALEDA, ERIK|2009",
+     "cat": "júnior",
+     "final": false,
+     "tiempo": "00:27:78",
+     "segundos": 27.78,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 14,
+     "nombre": "BARRANCO GARCIA, ANGEL",
+     "anio": 2010,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "BARRANCO GARCIA, ANGEL|2010",
+     "cat": "júnior",
+     "final": false,
+     "tiempo": "00:27:82",
+     "segundos": 27.82,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 15,
+     "nombre": "MARTINEZ PEREZ, PABLO",
+     "anio": 2009,
+     "club": "Club Leucante",
+     "id": "MARTINEZ PEREZ, PABLO|2009",
+     "cat": "júnior",
+     "final": false,
+     "tiempo": "00:27:90",
+     "segundos": 27.9,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 16,
+     "nombre": "ALMENDROS DIAZ, JORGE",
+     "anio": 2010,
+     "club": "Club Natación SOS Bétera",
+     "id": "ALMENDROS DIAZ, JORGE|2010",
+     "cat": "júnior",
+     "final": false,
+     "tiempo": "00:27:97",
+     "segundos": 27.97,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 17,
+     "nombre": "ALIS BANDRES, ROBERTO",
+     "anio": 2009,
+     "club": "Alcarreño de Salvamento y Socorrismo",
+     "id": "ALIS BANDRES, ROBERTO|2009",
+     "cat": "júnior",
+     "final": false,
+     "tiempo": "00:27:97",
+     "segundos": 27.97,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 18,
+     "nombre": "ELISEEV, IGOR",
+     "anio": 2009,
+     "club": "Club A.C.N. Marisma",
+     "id": "ELISEEV, IGOR|2009",
+     "cat": "júnior",
+     "final": false,
+     "tiempo": "00:28:06",
+     "segundos": 28.06,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 19,
+     "nombre": "MARTÍNEZ CASADO, MIGUEL",
+     "anio": 2009,
+     "club": "Club Natación SOS Bétera",
+     "id": "MARTINEZ CASADO, MIGUEL|2009",
+     "cat": "júnior",
+     "final": false,
+     "tiempo": "00:28:06",
+     "segundos": 28.06,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 20,
+     "nombre": "PALAZUELO TOLA, DIEGO",
+     "anio": 2010,
+     "club": "Club Deportivo Unión Esgueva SOSVA",
+     "id": "PALAZUELO TOLA, DIEGO|2010",
+     "cat": "júnior",
+     "final": false,
+     "tiempo": "00:28:07",
+     "segundos": 28.07,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 21,
+     "nombre": "CUAIRÁN GARAY, IÑAKI",
+     "anio": 2009,
+     "club": "C.D.E Pacífico Salvamento",
+     "id": "CUAIRAN GARAY, INAKI|2009",
+     "cat": "júnior",
+     "final": false,
+     "tiempo": "00:28:11",
+     "segundos": 28.11,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 22,
+     "nombre": "ROJO PAZ, ÁLVARO",
+     "anio": 2010,
+     "club": "C.D.E Pacífico Salvamento",
+     "id": "ROJO PAZ, ALVARO|2010",
+     "cat": "júnior",
+     "final": false,
+     "tiempo": "00:28:13",
+     "segundos": 28.13,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 23,
+     "nombre": "GONZALEZ RUIZ ROSO, ANTONIO",
+     "anio": 2010,
+     "club": "C.D. SALVAMENTO Y SOCORRISMO SYRENIA",
+     "id": "GONZALEZ RUIZ ROSO, ANTONIO|2010",
+     "cat": "júnior",
+     "final": false,
+     "tiempo": "00:28:16",
+     "segundos": 28.16,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 24,
+     "nombre": "ALBU, DAVID NORBERT",
+     "anio": 2009,
+     "club": "Club Actividades Acuáticas Calatayud",
+     "id": "ALBU, DAVID NORBERT|2009",
+     "cat": "júnior",
+     "final": false,
+     "tiempo": "00:28:22",
+     "segundos": 28.22,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 25,
+     "nombre": "HERNÁNDEZ SERENA, MARCOS",
+     "anio": 2009,
+     "club": "C.D.B. Vallecas S.O.S",
+     "id": "HERNANDEZ SERENA, MARCOS|2009",
+     "cat": "júnior",
+     "final": false,
+     "tiempo": "00:28:47",
+     "segundos": 28.47,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 26,
+     "nombre": "MONTEMAYOR LOPEZ, MARCOS",
+     "anio": 2010,
+     "club": "Club Natación SOS Bétera",
+     "id": "MONTEMAYOR LOPEZ, MARCOS|2010",
+     "cat": "júnior",
+     "final": false,
+     "tiempo": "00:28:69",
+     "segundos": 28.69,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 27,
+     "nombre": "ESCOBAR RODRIGUEZ, HUGO",
+     "anio": 2009,
+     "club": "Club Salvamento Rhinos Ciudad Real",
+     "id": "ESCOBAR RODRIGUEZ, HUGO|2009",
+     "cat": "júnior",
+     "final": false,
+     "tiempo": "00:28:72",
+     "segundos": 28.72,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 28,
+     "nombre": "SANCHEZ MONGE, RUBEN",
+     "anio": 2010,
+     "club": "Alcarreño de Salvamento y Socorrismo",
+     "id": "SANCHEZ MONGE, RUBEN|2010",
+     "cat": "júnior",
+     "final": false,
+     "tiempo": "00:28:85",
+     "segundos": 28.85,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 29,
+     "nombre": "PAZ BUGALLO, ROI",
+     "anio": 2009,
+     "club": "Club Acuático Umia",
+     "id": "PAZ BUGALLO, ROI|2009",
+     "cat": "júnior",
+     "final": false,
+     "tiempo": "00:28:96",
+     "segundos": 28.96,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 30,
+     "nombre": "GONZALEZ CAÑO, ALVARO",
+     "anio": 2010,
+     "club": "Club Deportivo Natación Aldaia Descalificado 10",
+     "id": "GONZALEZ CANO, ALVARO|2010",
+     "cat": "júnior",
+     "final": false,
+     "tiempo": null,
+     "segundos": null,
+     "estado": "Descalificado",
+     "puntos": 0
+    },
+    {
+     "puesto": 31,
+     "nombre": "FUENTES GARCIA, MARCOS",
+     "anio": 2009,
+     "club": "Club Deportivo Natación Aldaia Descalificado 10",
+     "id": "FUENTES GARCIA, MARCOS|2009",
+     "cat": "júnior",
+     "final": false,
+     "tiempo": null,
+     "segundos": null,
+     "estado": "Descalificado",
+     "puntos": 0
+    },
+    {
+     "puesto": 1,
+     "nombre": "CAMPOS VARELA, SERGIO",
+     "anio": 1996,
+     "club": "Club Salvamento Acuático Laracha - SAL",
+     "id": "CAMPOS VARELA, SERGIO|1996",
+     "cat": "absoluta",
+     "final": true,
+     "tiempo": "00:24:39",
+     "segundos": 24.39,
+     "estado": "OK",
+     "puntos": 20,
+     "elim": 24.77
+    },
+    {
+     "puesto": 2,
+     "nombre": "ARETXABALETA LARRABIDE, ENAITZ",
+     "anio": 2007,
+     "club": "CLUB TABIRA NATACIÓN Y SALVAMENTO",
+     "id": "ARETXABALETA LARRABIDE, ENAITZ|2007",
+     "cat": "absoluta",
+     "final": true,
+     "tiempo": "00:24:81",
+     "segundos": 24.81,
+     "estado": "OK",
+     "puntos": 18,
+     "elim": 25.05
+    },
+    {
+     "puesto": 3,
+     "nombre": "GARCÍA LÓPEZ, CHRISTIAN",
+     "anio": 2006,
+     "club": "Club Laguna SOS",
+     "id": "GARCIA LOPEZ, CHRISTIAN|2006",
+     "cat": "absoluta",
+     "final": true,
+     "tiempo": "00:24:86",
+     "segundos": 24.86,
+     "estado": "OK",
+     "puntos": 16,
+     "elim": 25.16
+    },
+    {
+     "puesto": 4,
+     "nombre": "LOPEZ VICENTE, IKER",
+     "anio": 2004,
+     "club": "Club Leucante",
+     "id": "LOPEZ VICENTE, IKER|2004",
+     "cat": "absoluta",
+     "final": true,
+     "tiempo": "00:24:87",
+     "segundos": 24.87,
+     "estado": "OK",
+     "puntos": 14,
+     "elim": 25.44
+    },
+    {
+     "puesto": 5,
+     "nombre": "CARRASCO HERRAIZ, CARLOS",
+     "anio": 2004,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "CARRASCO HERRAIZ, CARLOS|2004",
+     "cat": "absoluta",
+     "final": true,
+     "tiempo": "00:25:09",
+     "segundos": 25.09,
+     "estado": "OK",
+     "puntos": 13,
+     "elim": 25.44
+    },
+    {
+     "puesto": 6,
+     "nombre": "BARBILLO RODRÍGUEZ, DIEGO",
+     "anio": 2007,
+     "club": "Club Multideporte Valladolid",
+     "id": "BARBILLO RODRIGUEZ, DIEGO|2007",
+     "cat": "absoluta",
+     "final": true,
+     "tiempo": "00:25:46",
+     "segundos": 25.46,
+     "estado": "OK",
+     "puntos": 12,
+     "elim": 25.54
+    },
+    {
+     "puesto": 7,
+     "nombre": "SAN JOSE GONZALEZ, MARCOS",
+     "anio": 2008,
+     "club": "Club Multideporte Valladolid",
+     "id": "SAN JOSE GONZALEZ, MARCOS|2008",
+     "cat": "absoluta",
+     "final": true,
+     "tiempo": "00:25:63",
+     "segundos": 25.63,
+     "estado": "OK",
+     "puntos": 11,
+     "elim": 25.45
+    },
+    {
+     "puesto": 8,
+     "nombre": "FERNANDEZ DE ARROYABE ZABALA, IÑIGO",
+     "anio": 2002,
+     "club": "CLUB TABIRA NATACIÓN Y SALVAMENTO",
+     "id": "FERNANDEZ DE ARROYABE ZABALA, INIGO|2002",
+     "cat": "absoluta",
+     "final": true,
+     "tiempo": "00:26:35",
+     "segundos": 26.35,
+     "estado": "OK",
+     "puntos": 10,
+     "elim": 25.71
+    },
+    {
+     "puesto": 9,
+     "nombre": "CALVO SANTOS, IAN",
+     "anio": 2006,
+     "club": "Club Noja Playa Dorada NetCan",
+     "id": "CALVO SANTOS, IAN|2006",
+     "cat": "absoluta",
+     "final": false,
+     "tiempo": "00:25:74",
+     "segundos": 25.74,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 10,
+     "nombre": "BRAVO CONDE, CRISTIAN",
+     "anio": 2000,
+     "club": "Club Salvamento Coruña",
+     "id": "BRAVO CONDE, CRISTIAN|2000",
+     "cat": "absoluta",
+     "final": false,
+     "tiempo": "00:25:74",
+     "segundos": 25.74,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 11,
+     "nombre": "PIÑAN GALLEGUILLOS, DAVID",
+     "anio": 2008,
+     "club": "C. D. SOS La Bañeza",
+     "id": "PINAN GALLEGUILLOS, DAVID|2008",
+     "cat": "absoluta",
+     "final": false,
+     "tiempo": "00:25:87",
+     "segundos": 25.87,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 12,
+     "nombre": "ARTAL MATEO, FRANCHO",
+     "anio": 1999,
+     "club": "Club Actividades Acuáticas Calatayud",
+     "id": "ARTAL MATEO, FRANCHO|1999",
+     "cat": "absoluta",
+     "final": false,
+     "tiempo": "00:25:91",
+     "segundos": 25.91,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 13,
+     "nombre": "FERNANDEZ CASTELLANOS, ERIK",
+     "anio": 2007,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "FERNANDEZ CASTELLANOS, ERIK|2007",
+     "cat": "absoluta",
+     "final": false,
+     "tiempo": "00:26:18",
+     "segundos": 26.18,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 14,
+     "nombre": "PARADINAS GILABERTE, MARIO",
+     "anio": 2007,
+     "club": "Alcarreño de Salvamento y Socorrismo",
+     "id": "PARADINAS GILABERTE, MARIO|2007",
+     "cat": "absoluta",
+     "final": false,
+     "tiempo": "00:26:19",
+     "segundos": 26.19,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 15,
+     "nombre": "TORRES MARTÍN, PABLO",
+     "anio": 2008,
+     "club": "Alcarreño de Salvamento y Socorrismo",
+     "id": "TORRES MARTIN, PABLO|2008",
+     "cat": "absoluta",
+     "final": false,
+     "tiempo": "00:26:22",
+     "segundos": 26.22,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 16,
+     "nombre": "SANZ VILLELGA, IÑIGO",
+     "anio": 2000,
+     "club": "Club Deportivo Unión Esgueva SOSVA",
+     "id": "SANZ VILLELGA, INIGO|2000",
+     "cat": "absoluta",
+     "final": false,
+     "tiempo": "00:26:52",
+     "segundos": 26.52,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 17,
+     "nombre": "CASTELLANOS RODRIGUEZ, ADRIÁN",
+     "anio": 2006,
+     "club": "C.D.E Pacífico Salvamento",
+     "id": "CASTELLANOS RODRIGUEZ, ADRIAN|2006",
+     "cat": "absoluta",
+     "final": false,
+     "tiempo": "00:26:85",
+     "segundos": 26.85,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 18,
+     "nombre": "FERNANDEZ MONTES, ADRIAN",
+     "anio": 2002,
+     "club": "CLUB TABIRA NATACIÓN Y SALVAMENTO",
+     "id": "FERNANDEZ MONTES, ADRIAN|2002",
+     "cat": "absoluta",
+     "final": false,
+     "tiempo": "00:26:88",
+     "segundos": 26.88,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 19,
+     "nombre": "YUNTA CANTARERO, ISAAC",
+     "anio": 2004,
+     "club": "Club Deportivo Guardavidas Cuenca",
+     "id": "YUNTA CANTARERO, ISAAC|2004",
+     "cat": "absoluta",
+     "final": false,
+     "tiempo": "00:26:90",
+     "segundos": 26.9,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 20,
+     "nombre": "BARRENETXEA PARRA, ERENOITZ",
+     "anio": 2003,
+     "club": "CLUB TABIRA NATACIÓN Y SALVAMENTO",
+     "id": "BARRENETXEA PARRA, ERENOITZ|2003",
+     "cat": "absoluta",
+     "final": false,
+     "tiempo": "00:27:01",
+     "segundos": 27.01,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 21,
+     "nombre": "JUAN ROIG, JAUME",
+     "anio": 2008,
+     "club": "Club Natación SOS Bétera",
+     "id": "JUAN ROIG, JAUME|2008",
+     "cat": "absoluta",
+     "final": false,
+     "tiempo": "00:27:03",
+     "segundos": 27.03,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 22,
+     "nombre": "PRIETO GARCIA, EDUARDO",
+     "anio": 2006,
+     "club": "Club Natación y Salvamento Oriol Imperial",
+     "id": "PRIETO GARCIA, EDUARDO|2006",
+     "cat": "absoluta",
+     "final": false,
+     "tiempo": "00:27:04",
+     "segundos": 27.04,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 23,
+     "nombre": "PASTOR PAJARES, ENRIQUE",
+     "anio": 2005,
+     "club": "Alcarreño de Salvamento y Socorrismo",
+     "id": "PASTOR PAJARES, ENRIQUE|2005",
+     "cat": "absoluta",
+     "final": false,
+     "tiempo": "00:27:30",
+     "segundos": 27.3,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 24,
+     "nombre": "GONZALEZ GALLEGO, ADRIAN",
+     "anio": 2008,
+     "club": "Club Deportivo Unión Esgueva SOSVA",
+     "id": "GONZALEZ GALLEGO, ADRIAN|2008",
+     "cat": "absoluta",
+     "final": false,
+     "tiempo": "00:27:37",
+     "segundos": 27.37,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 25,
+     "nombre": "AGRELO CANEDO, JAVIER",
+     "anio": 2003,
+     "club": "Club Salvamento y Socorrismo Carballo - SYSCA",
+     "id": "AGRELO CANEDO, JAVIER|2003",
+     "cat": "absoluta",
+     "final": false,
+     "tiempo": "00:27:59",
+     "segundos": 27.59,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 26,
+     "nombre": "GARCÍA LEMA, JOEL",
+     "anio": 2008,
+     "club": "Club Salvamento y Socorrismo Carballo - SYSCA",
+     "id": "GARCIA LEMA, JOEL|2008",
+     "cat": "absoluta",
+     "final": false,
+     "tiempo": "00:27:80",
+     "segundos": 27.8,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 27,
+     "nombre": "SOLANO RODRIGUEZ, PABLO",
+     "anio": 2006,
+     "club": "Club Deportivo Unión Esgueva SOSVA",
+     "id": "SOLANO RODRIGUEZ, PABLO|2006",
+     "cat": "absoluta",
+     "final": false,
+     "tiempo": "00:27:93",
+     "segundos": 27.93,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 28,
+     "nombre": "PALMA PEREZ, PEDRO",
+     "anio": 2007,
+     "club": "Club Leucante",
+     "id": "PALMA PEREZ, PEDRO|2007",
+     "cat": "absoluta",
+     "final": false,
+     "tiempo": "00:27:95",
+     "segundos": 27.95,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 29,
+     "nombre": "ALONSO DE LA CRUZ, IVAN",
+     "anio": 2004,
+     "club": "Club Multideporte Valladolid",
+     "id": "ALONSO DE LA CRUZ, IVAN|2004",
+     "cat": "absoluta",
+     "final": false,
+     "tiempo": "00:28:31",
+     "segundos": 28.31,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 30,
+     "nombre": "CANALES GARCÍA, MARCOS",
+     "anio": 2004,
+     "club": "C.D.B. Vallecas S.O.S",
+     "id": "CANALES GARCIA, MARCOS|2004",
+     "cat": "absoluta",
+     "final": false,
+     "tiempo": "00:28:42",
+     "segundos": 28.42,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 31,
+     "nombre": "PADRINO SANCHEZ, AARON",
+     "anio": 2006,
+     "club": "Alcarreño de Salvamento y Socorrismo",
+     "id": "PADRINO SANCHEZ, AARON|2006",
+     "cat": "absoluta",
+     "final": false,
+     "tiempo": null,
+     "segundos": null,
+     "estado": "Baja",
+     "puntos": 0
+    },
+    {
+     "puesto": 32,
+     "nombre": "PÁRRAGA RASPEÑO, ÁNGEL",
+     "anio": 2005,
+     "club": "Club Deportivo Guardavidas Cuenca",
+     "id": "PARRAGA RASPENO, ANGEL|2005",
+     "cat": "absoluta",
+     "final": false,
+     "tiempo": null,
+     "segundos": null,
+     "estado": "Baja",
+     "puntos": 0
+    }
+   ],
    "hora": null,
    "series": [
     {
@@ -6123,7 +7396,7 @@
      "tiempo": "00:52:62",
      "segundos": 52.62,
      "estado": "OK",
-     "puntos": 0
+     "puntos": 20
     },
     {
      "puesto": 2,
@@ -6138,7 +7411,7 @@
      "tiempo": "00:54:12",
      "segundos": 54.12,
      "estado": "OK",
-     "puntos": 0
+     "puntos": 18
     },
     {
      "puesto": 3,
@@ -6153,7 +7426,7 @@
      "tiempo": "00:55:94",
      "segundos": 55.94,
      "estado": "OK",
-     "puntos": 0
+     "puntos": 16
     },
     {
      "puesto": 4,
@@ -6168,7 +7441,7 @@
      "tiempo": "00:56:21",
      "segundos": 56.21,
      "estado": "OK",
-     "puntos": 0
+     "puntos": 14
     },
     {
      "puesto": 5,
@@ -6183,7 +7456,7 @@
      "tiempo": "00:56:75",
      "segundos": 56.75,
      "estado": "OK",
-     "puntos": 0
+     "puntos": 13
     },
     {
      "puesto": 6,
@@ -6198,7 +7471,7 @@
      "tiempo": "00:57:51",
      "segundos": 57.51,
      "estado": "OK",
-     "puntos": 0
+     "puntos": 12
     },
     {
      "puesto": 7,
@@ -6213,7 +7486,7 @@
      "tiempo": "00:57:62",
      "segundos": 57.62,
      "estado": "OK",
-     "puntos": 0
+     "puntos": 11
     },
     {
      "puesto": 8,
@@ -6228,7 +7501,7 @@
      "tiempo": "00:58:53",
      "segundos": 58.53,
      "estado": "OK",
-     "puntos": 0
+     "puntos": 10
     },
     {
      "puesto": 9,
@@ -6243,7 +7516,7 @@
      "tiempo": "00:58:56",
      "segundos": 58.56,
      "estado": "OK",
-     "puntos": 0
+     "puntos": 8
     },
     {
      "puesto": 10,
@@ -6258,7 +7531,7 @@
      "tiempo": "00:58:64",
      "segundos": 58.64,
      "estado": "OK",
-     "puntos": 0
+     "puntos": 7
     },
     {
      "puesto": 11,
@@ -6273,7 +7546,7 @@
      "tiempo": "00:58:71",
      "segundos": 58.71,
      "estado": "OK",
-     "puntos": 0
+     "puntos": 6
     },
     {
      "puesto": 12,
@@ -6288,7 +7561,7 @@
      "tiempo": "00:59:37",
      "segundos": 59.37,
      "estado": "OK",
-     "puntos": 0
+     "puntos": 5
     },
     {
      "puesto": 13,
@@ -6303,7 +7576,7 @@
      "tiempo": "00:59:68",
      "segundos": 59.68,
      "estado": "OK",
-     "puntos": 0
+     "puntos": 4
     },
     {
      "puesto": 14,
@@ -6318,7 +7591,7 @@
      "tiempo": "01:00:17",
      "segundos": 60.17,
      "estado": "OK",
-     "puntos": 0
+     "puntos": 3
     },
     {
      "puesto": 15,
@@ -6333,7 +7606,7 @@
      "tiempo": "01:00:29",
      "segundos": 60.29,
      "estado": "OK",
-     "puntos": 0
+     "puntos": 2
     },
     {
      "puesto": 16,
@@ -6348,7 +7621,7 @@
      "tiempo": "01:01:40",
      "segundos": 61.4,
      "estado": "OK",
-     "puntos": 0
+     "puntos": 1
     },
     {
      "puesto": 17,
@@ -6525,7 +7798,7 @@
      "tiempo": "00:45:88",
      "segundos": 45.88,
      "estado": "OK",
-     "puntos": 0
+     "puntos": 20
     },
     {
      "puesto": 2,
@@ -6540,7 +7813,7 @@
      "tiempo": "00:47:34",
      "segundos": 47.34,
      "estado": "OK",
-     "puntos": 0
+     "puntos": 18
     },
     {
      "puesto": 4,
@@ -6555,7 +7828,7 @@
      "tiempo": "00:47:96",
      "segundos": 47.96,
      "estado": "OK",
-     "puntos": 0
+     "puntos": 14
     },
     {
      "puesto": 5,
@@ -6570,7 +7843,7 @@
      "tiempo": "00:47:98",
      "segundos": 47.98,
      "estado": "OK",
-     "puntos": 0
+     "puntos": 13
     },
     {
      "puesto": 6,
@@ -6585,7 +7858,7 @@
      "tiempo": "00:48:02",
      "segundos": 48.02,
      "estado": "OK",
-     "puntos": 0
+     "puntos": 12
     },
     {
      "puesto": 7,
@@ -6600,7 +7873,7 @@
      "tiempo": "00:48:08",
      "segundos": 48.08,
      "estado": "OK",
-     "puntos": 0
+     "puntos": 11
     },
     {
      "puesto": 8,
@@ -6615,7 +7888,7 @@
      "tiempo": "00:48:70",
      "segundos": 48.7,
      "estado": "OK",
-     "puntos": 0
+     "puntos": 10
     },
     {
      "puesto": 9,
@@ -6630,7 +7903,7 @@
      "tiempo": "00:48:81",
      "segundos": 48.81,
      "estado": "OK",
-     "puntos": 0
+     "puntos": 8
     },
     {
      "puesto": 10,
@@ -6645,7 +7918,7 @@
      "tiempo": "00:49:56",
      "segundos": 49.56,
      "estado": "OK",
-     "puntos": 0
+     "puntos": 7
     },
     {
      "puesto": 11,
@@ -6660,7 +7933,7 @@
      "tiempo": "00:49:65",
      "segundos": 49.65,
      "estado": "OK",
-     "puntos": 0
+     "puntos": 6
     },
     {
      "puesto": 12,
@@ -6675,7 +7948,7 @@
      "tiempo": "00:49:82",
      "segundos": 49.82,
      "estado": "OK",
-     "puntos": 0
+     "puntos": 5
     },
     {
      "puesto": 13,
@@ -6690,7 +7963,7 @@
      "tiempo": "00:50:09",
      "segundos": 50.09,
      "estado": "OK",
-     "puntos": 0
+     "puntos": 4
     },
     {
      "puesto": 14,
@@ -6705,7 +7978,7 @@
      "tiempo": "00:50:15",
      "segundos": 50.15,
      "estado": "OK",
-     "puntos": 0
+     "puntos": 3
     },
     {
      "puesto": 15,
@@ -6720,7 +7993,7 @@
      "tiempo": "00:50:61",
      "segundos": 50.61,
      "estado": "OK",
-     "puntos": 0
+     "puntos": 2
     },
     {
      "puesto": 16,
@@ -6735,7 +8008,7 @@
      "tiempo": "00:51:51",
      "segundos": 51.51,
      "estado": "OK",
-     "puntos": 0
+     "puntos": 1
     },
     {
      "puesto": 17,

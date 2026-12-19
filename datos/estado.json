@@ -2209,11 +2209,12 @@
  },
  "2026-12-19-vii-campeonato-de-espana-y-open-de-dista": {
   "huellas": {
+   "Resultados|02-DCopen26_resultados.pdf": "f30172e7acaf2b9b",
+   "Resultados|03-DCopen26_resultados-1.pdf": "cf5d89d5d82a3e3a",
+   "Resultados|04-DCopen26_resultados-1.pdf": "516afd09957a541f",
    "Dorsales": "2162ee9ffa3c4779",
    "Series": "b36d750bf363668c",
    "Resultados|01-DCopen26_resultados.pdf": "c4e9b2dc7013680d",
-   "Resultados|03-DCopen26_resultados.pdf": "4f89fff5e09a8dcc",
-   "Resultados|04-DCopen26_resultados.pdf": "33928c48c4b902f2",
    "Resultados|09-DCopen26_Resultados.pdf": "28f23dff01d841a7",
    "Preliminares|01-DCopen26_preliminares.pdf": "86df97887ccd27ec",
    "Preliminares|02-DCopen26_preliminares.pdf": "a484812c7112de11",
@@ -2241,13 +2242,17 @@
     "etag": "\"6b26b524-249e7b\"",
     "lm": "Sat, 19 Dec 2026 16:47:32 GMT"
    },
-   "Resultados|03-DCopen26_resultados.pdf": {
-    "etag": "\"6b26592e-22a06a\"",
-    "lm": "Sat, 19 Dec 2026 10:15:10 GMT"
+   "Resultados|02-DCopen26_resultados.pdf": {
+    "etag": "\"6b26b9cc-17f43b\"",
+    "lm": "Sat, 19 Dec 2026 17:07:24 GMT"
    },
-   "Resultados|04-DCopen26_resultados.pdf": {
-    "etag": "\"6b265931-2d4d7\"",
-    "lm": "Sat, 19 Dec 2026 10:15:13 GMT"
+   "Resultados|03-DCopen26_resultados-1.pdf": {
+    "etag": "\"6b26b9d5-128d65\"",
+    "lm": "Sat, 19 Dec 2026 17:07:33 GMT"
+   },
+   "Resultados|04-DCopen26_resultados-1.pdf": {
+    "etag": "\"6b26b9dd-12943c\"",
+    "lm": "Sat, 19 Dec 2026 17:07:41 GMT"
    },
    "Resultados|09-DCopen26_Resultados.pdf": {
     "etag": "\"6b267275-327502\"",
@@ -2312,8 +2317,9 @@
   "lector": "ab07966ff692",
   "urls_partes": {
    "Resultados|01-DCopen26_resultados.pdf": "https://rfess.es/wp-content/uploads/2026/12/01-DCopen26_resultados.pdf",
-   "Resultados|03-DCopen26_resultados.pdf": "https://rfess.es/wp-content/uploads/2026/12/03-DCopen26_resultados.pdf",
-   "Resultados|04-DCopen26_resultados.pdf": "https://rfess.es/wp-content/uploads/2026/12/04-DCopen26_resultados.pdf",
+   "Resultados|02-DCopen26_resultados.pdf": "https://rfess.es/wp-content/uploads/2026/12/02-DCopen26_resultados.pdf",
+   "Resultados|03-DCopen26_resultados-1.pdf": "https://rfess.es/wp-content/uploads/2026/12/03-DCopen26_resultados-1.pdf",
+   "Resultados|04-DCopen26_resultados-1.pdf": "https://rfess.es/wp-content/uploads/2026/12/04-DCopen26_resultados-1.pdf",
    "Resultados|09-DCopen26_Resultados.pdf": "https://rfess.es/wp-content/uploads/2026/12/09-DCopen26_Resultados.pdf",
    "Preliminares|01-DCopen26_preliminares.pdf": "https://rfess.es/wp-content/uploads/2026/12/01-DCopen26_preliminares.pdf",
    "Preliminares|02-DCopen26_preliminares.pdf": "https://rfess.es/wp-content/uploads/2026/12/02-DCopen26_preliminares.pdf",
@@ -2329,12 +2335,10 @@
    "Finales|08-DCOpen26_Finales-1.pdf": "https://rfess.es/wp-content/uploads/2026/12/08-DCOpen26_Finales-1.pdf"
   },
   "estado": "ok",
-  "resultados": 160,
+  "resultados": 256,
   "faltan": 2,
   "muestra": {
-   "filas": [
-    "3 ARETXABALETA LARRABIDE, ENAITZ CLUB TABIRA NATACIÓN Y SALVAMENTO (absoluta) 00:47:37"
-   ],
+   "filas": [],
    "pruebas_leidas": [
     "50 m. natación con obstáculos categoría femenina",
     "50 m. natación con obstáculos categoría masculina",
@@ -2355,6 +2359,6 @@
     "4x25 m. relevo combinado absoluta masculina"
    ]
   },
-  "fecha_proceso": "2026-12-19T17:05:55+00:00"
+  "fecha_proceso": "2026-12-19T17:17:29+00:00"
  }
 }
