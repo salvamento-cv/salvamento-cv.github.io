@@ -183,7 +183,8 @@ img{display:block}
 .sheet h2{font:700 22px/1.2 var(--display);margin:6px 4px 2px}
 .open .scrim{opacity:1;pointer-events:auto}
 .open .sheet{transform:none}
-.close{position:absolute;right:14px;top:12px;width:30px;height:30px;border-radius:50%;border:0;background:var(--fill);display:grid;place-items:center;color:var(--label2)}
+.close{position:absolute;right:10px;top:8px;z-index:5;width:38px;height:38px;border-radius:50%;border:0;background:var(--surface);box-shadow:0 1px 6px rgba(0,0,0,.18);display:grid;place-items:center;color:var(--label);font-size:16px;cursor:pointer}
+.close::after{content:'';position:absolute;inset:-8px}   /* zona de toque más grande */
 .tc{display:inline-flex;flex-direction:column;align-items:flex-end;gap:3px}
 .pts{font:700 12px/1 var(--round);font-variant-numeric:tabular-nums;color:#8A6400;background:rgba(242,179,0,.18);padding:4px 8px;border-radius:99px;white-space:nowrap}
 :root[data-theme=dark] .pts{color:var(--gold)}
@@ -435,8 +436,8 @@ details.more[open]>summary{margin-bottom:8px}
 <nav class="tabs" id="tabs" aria-label="Secciones"></nav>
 <div id="sheetWrap"><div class="scrim" id="scrim"></div><section class="sheet" id="sheet" role="dialog" aria-modal="true"><div class="grab"></div><button class="close" id="closeSheet" aria-label="Cerrar">✕</button><div class="body" id="sheetBody"></div></section></div>
 
-<script src="data/data.js?v=56"></script>
-<script src="data/rfess.js?v=56"></script>
-<script src="app.js?v=56"></script>
+<script src="data/data.js?v=57"></script>
+<script src="data/rfess.js?v=57"></script>
+<script src="app.js?v=57"></script>
 </body>
 </html>
