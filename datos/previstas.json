@@ -141,10 +141,17 @@
    "inscripcion": "2026-12-04",
    "estado": "",
    "ambito": "nacional",
-   "directo": "https://www.youtube.com/@rfess.oficial",
+   "directo": "https://www.youtube.com/@rfess.oficial/streams",
    "resultados": "https://rfess.es/deporte/resultados/",
    "web": "https://rfess.es/eventos/vii-campeonato-de-espana-de-distancias-cortas-open/",
-   "cartel": "https://rfess.es/wp-content/uploads/2026/11/DCOpen26_cartel_A3_v3.jpg"
+   "cartel": "https://rfess.es/wp-content/uploads/2026/11/DCOpen26_cartel_A3_v3.jpg",
+   "directo_etiqueta": "Canal de la RFESS",
+   "videos": [
+    {
+     "nombre": "RFESS",
+     "canal": "UCP5YHCb4aYZg2gBo8i5X0uQ"
+    }
+   ]
   },
   {
    "inicio": "2027-01-24",

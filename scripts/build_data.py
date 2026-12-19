@@ -46,6 +46,9 @@ if prev_p.exists():
             if x.get("inscripcion"): gemela.setdefault("inscripcion", x["inscripcion"])
             for k in ("directo", "resultados", "ambito", "organiza"):
                 if x.get(k): gemela.setdefault(k, x[k])
+            for k in ("videos", "directo_etiqueta", "directo2", "horarios"):   # vídeo en directo: lo revisado a mano manda
+                if x.get(k): gemela[k] = x[k]
+            if x.get("videos") and x.get("directo"): gemela["directo"] = x["directo"]
             continue
         y, m = int(x["inicio"][:4]), int(x["inicio"][5:7])
         slug = "".join(c if c.isalnum() else "-" for c in x["titulo"].lower())[:40].strip("-")
