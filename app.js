@@ -1682,6 +1682,14 @@ function gruposHoy(c){
   const out = [];
   for(const p of c.pruebas){
     const quien = [], visto = new Set();
+    if(p.ronda==='final' && !p.resultados.length && p.finales){   // final: solo los tuyos o los del club que la nadan
+      p.finales.filter(f => isFollow(f.id) || (CLUB_FAV && f.club===CLUB_FAV)).sort((a,b)=>isFollow(b.id)-isFollow(a.id)).forEach(f => {
+        if(visto.has(f.id)) return; visto.add(f.id);
+        quien.push({nombre: person(f.nombre).nombre, r:null, s:{serie:'final', calle:f.calle}, mio:isFollow(f.id), aid:f.id});
+      });
+      if(quien.length) out.push({c, p, quien, res:false});
+      continue;
+    }
     misPruebas(c).filter(x=>x.p===p).forEach(x => {
       const k = x.a.id; if(visto.has(k)) return; visto.add(k);
       quien.push({nombre: person(x.a.nombre).nombre, r: x.r, s: x.s, mio: true, aid: x.a.id});
@@ -1709,7 +1717,8 @@ function avisoHoy(){
   if(!G.length) return null;
   const nuevos = G.filter(g => g.res && !v.has(`${g.c.id}|${g.p.num}|grupo`));
   if(nuevos.length){ const g = nuevos.at(-1); return {tipo:'res', g, mas: nuevos.length-1}; }
-  const prox = G.filter(g => !g.res && g.p.hora && minOf(g.p.hora) >= m-20).sort((x,y)=>minOf(x.p.hora)-minOf(y.p.hora));
+  const fuera = new Set(store.get('avisoFuera', []));
+  const prox = G.filter(g => !g.res && g.p.hora && minOf(g.p.hora) >= m-20 && !fuera.has(`${g.c.id}|${g.p.num}|${g.p.ronda||''}`)).sort((x,y)=>minOf(x.p.hora)-minOf(y.p.hora));
   if(prox.length) return {tipo:'prox', g: prox[0], mas: prox.length-1};
   return null;
 }
@@ -1729,9 +1738,10 @@ function pintarAviso(){
   } else {
     const d = minOf(p.hora) - nowMin(), uno = quien.length===1 ? quien[0] : null;
     el.innerHTML = `<div class="ah">≈${p.hora}<small>${d<=0?'ahora':faltan(p.hora)}</small></div>
-      <div class="am" data-avres="${c.id}|${p.num}|"><b>${esc(pretty(p))}</b><span>${esc(nombresAviso(quien, x=>x.nombre))}${uno?.s?.serie?`. Serie ${uno.s.serie}, calle ${uno.s.calle}`:''}${a.mas?`. Después, ${a.mas} prueba${a.mas>1?'s':''} más`:''}</span></div>`;
+      <div class="am" data-avres="${c.id}|${p.num}|"><b>${esc(pretty(p))}</b><span>${esc(nombresAviso(quien, x=>x.nombre))}${uno?.s?.serie==='final'?`. Final, calle ${uno.s.calle}`:uno?.s?.serie?`. Serie ${uno.s.serie}, calle ${uno.s.calle}`:''}${a.mas?`. Después, ${a.mas} prueba${a.mas>1?'s':''} más`:''}</span></div>`;
     el.className = 'aviso';
   }
+  el.dataset.quitar = a.tipo==='res' ? `res|${c.id}|${p.num}|grupo` : `prox|${c.id}|${p.num}|${p.ronda||''}`;
   if(el.dataset.k !== clave) el.classList.add('entra');
   el.dataset.k = clave; el.hidden = false; document.body.classList.add('con-aviso');
 }
@@ -1771,3 +1781,26 @@ document.addEventListener('click', e => {
 })();
 
 pintarAviso();
+// Arrastrar el aviso a un lado lo quita; el de la siguiente prueba sale a su hora. Un toque sigue abriendo la prueba.
+(() => {
+  const el = $('#aviso'); if(!el) return;
+  let x0 = null, y0 = null, dx = 0, movido = false;
+  el.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; dx = 0; movido = false; el.style.transition = 'none'; }, {passive:true});
+  el.addEventListener('touchmove', e => { if(x0==null) return;
+    dx = e.touches[0].clientX - x0; const dy = e.touches[0].clientY - y0;
+    if(!movido && Math.abs(dx) > 10 && Math.abs(dx) > Math.abs(dy)) movido = true;
+    if(movido){ el.style.transform = `translateX(calc(-50% + ${dx}px))`; el.style.opacity = String(Math.max(0.2, 1 - Math.abs(dx)/300)); }
+  }, {passive:true});
+  el.addEventListener('touchend', () => { if(x0==null) return; x0 = null; el.style.transition = '';
+    if(movido && Math.abs(dx) > 90){
+      el.style.transform = `translateX(calc(-50% + ${dx>0?'110vw':'-110vw'}))`; el.style.opacity = '0';
+      const q = el.dataset.quitar || '';
+      setTimeout(() => {
+        if(q.startsWith('res|')) marcarVisto(q.slice(4));
+        else if(q.startsWith('prox|')){ const f = store.get('avisoFuera', []); f.push(q.slice(5)); store.set('avisoFuera', f.slice(-200)); }
+        el.style.transform = ''; el.style.opacity = ''; pintarAviso();
+      }, 200);
+    } else { el.style.transform = ''; el.style.opacity = ''; }
+  });
+  el.addEventListener('click', e => { if(movido){ e.stopPropagation(); e.preventDefault(); movido = false; } }, true);
+})();
