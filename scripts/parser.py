@@ -229,6 +229,27 @@ def parse_preliminares(pdf):
     return nombre, filas
 
 
+EST = r"Baja|Descalificad[oa]|No presentad[oa]|Retirad[oa]|DSQ|DNS|DNF"
+ROW_FINAL = re.compile(rf"^(\d+) (.+?,.+?) ((?:19|20)\d{{2}}) (.+?) ({TIME}|{EST})(?: ({TIME}|{EST}))?(?: (\d+))?\s*$")
+
+
+def parse_resultados_rfess(pdf):
+    """Resultados finales por categoría: las de la final con tiempo de preliminares y de final; el resto, solo preliminares."""
+    cat, filas = None, []
+    for l in text_lines(pdf):
+        if m := CAT_LINE.match(l):
+            cat = _cat(m.group(1)); continue
+        if cat and (m := ROW_FINAL.match(l)):
+            pos, name, year, club, t1, t2, pts = m.groups()
+            r = {"puesto": int(pos), "nombre": clean_name(name), "anio": int(year), "club": club.strip(),
+                 "id": athlete_id(name, year), "cat": cat, "final": bool(t2 and re.match(TIME, t2))}
+            add_time(r, t2 or t1, pts)
+            if t2 and re.match(TIME, t1):
+                r["elim"] = secs(t1)
+            filas.append(r)
+    return filas
+
+
 def parse_finales(pdf):
     """Composición de finales: una final por categoría; el número de la izquierda es la calle."""
     cat, filas = None, []
@@ -275,6 +296,11 @@ def build(folder):
     res_pdf, ser_pdf = (res_pdfs or [None])[0], (ser_pdfs or [None])[0]
     dor_pdf, cir_pdf = first_pdf(folder, "dorsales"), first_pdf(folder, "circular")
     comp = header(res_pdf or ser_pdf or dor_pdf)
+    # RFESS en campeonato: los resultados de las pruebas con preliminares van por categoría y se leen aparte
+    num = lambda f: (re.match(r"\d+", f.name) or [None])[0]
+    con_pre = {num(f) for f in all_pdfs(folder, "preliminares")}
+    res_cat = {num(f): parse_resultados_rfess(f) for f in res_pdfs if num(f) in con_pre}
+    res_pdfs = [f for f in res_pdfs if num(f) not in res_cat]
     results = [ev for f in res_pdfs for ev in parse_results(f)]
     series = {}
     for f in ser_pdfs:
@@ -292,7 +318,6 @@ def build(folder):
         ev = next((e for e in results if e["nombre"] == name), {"nombre": name, **event_meta(name), "resultados": []})
         pruebas.append({"num": i, **ev, "hora": timing.get(i), "series": series.get(name, [])})
     # RFESS en campeonato: preliminares y composición de finales, emparejadas por el número del archivo (01-...)
-    num = lambda f: (re.match(r"\d+", f.name) or [None])[0]
     pre = {num(f): parse_preliminares(f) for f in all_pdfs(folder, "preliminares")}
     fin = {num(f): parse_finales(f) for f in all_pdfs(folder, "finales")}
     por_nombre = {p["nombre"]: p for p in pruebas}
@@ -303,6 +328,8 @@ def build(folder):
         p["preliminares"] = filas
         if fin.get(k):
             p["finales"] = fin[k]
+        if res_cat.get(k):
+            p["resultados"] = res_cat[k]
     comp["pruebas"] = pruebas
     comp["dorsales"] = parse_dorsales(dor_pdf) if dor_pdf else []
     if dor_pdf and not comp["dorsales"]:   # formato RFESS (nombre antes que apellidos)

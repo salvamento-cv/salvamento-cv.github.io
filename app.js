@@ -600,7 +600,7 @@ function vComp(id){
   if(e.videos?.length){
     const iv = Math.min(S.vid?.[e.id] ?? 0, e.videos.length-1), v = e.videos[iv];
     h += `<h2 class="sec">Directo</h2>${e.videos.length>1?`<div class="seg vidseg" role="group" aria-label="Canal">${e.videos.map((x,i)=>`<button data-vid="${e.id}|${i}" aria-pressed="${i===iv}">${i===iv?'<span class="vdot"></span>':''}${esc(x.nombre)}</button>`).join('')}</div>`:''}
-      <div class="vidwrap"><iframe src="${v.video ? `https://www.youtube-nocookie.com/embed/${esc(v.video)}?hl=es&rel=0` : `https://www.youtube.com/embed/live_stream?channel=${esc(v.canal)}&hl=es`}" title="Directo de ${esc(v.nombre)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+      <div class="vidhueco"><div class="vidwrap"><button class="vidx" data-vidx aria-label="Cerrar el vídeo">✕</button><iframe src="${v.video ? `https://www.youtube-nocookie.com/embed/${esc(v.video)}?hl=es&rel=0` : `https://www.youtube.com/embed/live_stream?channel=${esc(v.canal)}&hl=es`}" title="Directo de ${esc(v.nombre)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div></div>
       <p class="hint">Sale la emisión que esté en marcha. Si no hay ninguna, mira los horarios de emisión más abajo.</p>`;
   }
   if(e.lh) h += lhBloque(e.lh, e.id);
@@ -1027,19 +1027,25 @@ function openPrueba(cid, num, club, mode){
     <div class="seg" role="group" aria-label="Vista de la prueba"><button data-pmode="ser" aria-pressed="${mode==='ser'}">Series</button><button data-pmode="res" aria-pressed="${mode==='res'}">Resultados</button></div>`;
   const mark = (id, cl) => isFollow(id) ? 'hl' : (club && cl===club ? 'club' : '');
   if(mode==='res'){
-    if(!p.resultados.length && p.preliminares){
-      const cats = ['juvenil','júnior','absoluta'].filter(k=>p.preliminares.some(r=>r.cat===k));
-      const suya = p.preliminares.find(r=>isFollow(r.id)) || p.preliminares.find(r=>club && r.club===club);
+    const porCat = p.resultados.some(r=>r.cat) ? p.resultados : (!p.resultados.length && p.preliminares ? p.preliminares : null);
+    const esFinal = porCat === p.resultados;
+    if(porCat){
+      const cats = ['juvenil','júnior','absoluta'].filter(k=>porCat.some(r=>r.cat===k));
+      const suya = porCat.find(r=>isFollow(r.id)) || porCat.find(r=>club && r.club===club);
       const cat = cats.includes(SH.cat) && SH.pcat===`${cid}|${num}` ? SH.cat : (suya?.cat || cats[0]);
       SH.cat = cat; SH.pcat = `${cid}|${num}`;
-      const nf = (p.finales||[]).filter(x=>x.cat===cat).length;
+      const nf = esFinal ? p.resultados.filter(x=>x.cat===cat && x.final).length : (p.finales||[]).filter(x=>x.cat===cat).length;
       h += `<div class="seg" role="group" aria-label="Categoría" style="margin-top:10px">${cats.map(k=>`<button data-pcat="${k}" aria-pressed="${k===cat}">${k[0].toUpperCase()+k.slice(1)}</button>`).join('')}</div>
-        <p class="hint">Preliminares. ${nf?`Las ${nf} primeras de cada categoría nadan la final.`:'La final se publica después.'}</p>`;
+        <p class="hint">${esFinal?`Clasificación final. Las ${nf} primeras, con el tiempo de la final; el resto, con el de preliminares.`:`Preliminares. ${nf?`Las ${nf} primeras de cada categoría nadan la final.`:'La final se publica después.'}`}</p>`;
       [cat].forEach(cat => {
-        const rs = p.preliminares.filter(r=>r.cat===cat);
+        const rs = porCat.filter(r=>r.cat===cat);
         const ver = r => r.puesto <= (nf||8) + 2 || isFollow(r.id) || (club && r.club===club);
         const vis = rs.filter(ver), resto = rs.filter(r=>!ver(r));
         const fila = r=>{
+          if(esFinal){
+            const inner = `${posCell(r)}<div class="main"><div class="t">${esc(person(r.nombre).full)}</div><div class="s">${esc(clubAnio(r))}</div>${recTag(c,p,r)}${r.elim?`<div class="s">Preliminares ${fmt(r.elim)}</div>`:''}</div>${timeCell(r)}`;
+            return r.id ? `<button class="cell bt ${mark(r.id,r.club)}" data-res="${c.id}|${p.num}|${esc(r.id)}">${inner}</button>` : `<div class="cell ${mark(r.id,r.club)}">${inner}</div>`;
+          }
           const f = finalDe(p,r.id);
           return `<div class="cell ${mark(r.id,r.club)}">${posCell(r)}<div class="main"><div class="t">${esc(person(r.nombre).full)}</div><div class="s">${esc(clubAnio(r))}</div>${recTag(c,p,r)}${f?`<div class="s okline">Final, calle ${f.calle}</div>`:(()=>{const n=p.finales?p.finales.filter(x=>x.cat===cat).length:0;return n&&r.puesto>n&&r.puesto<=n+2?`<div class="s">${r.puesto-n}ª reserva</div>`:''})()}</div>${timeCell(r)}</div>`;
         };
@@ -1071,7 +1077,7 @@ function openResult(cid, num, id){
   const r = p.resultados.find(x=>x.id===id), s = seedOf(p,id), a = A.get(id);
   if(!r) return openPrueba(cid, num);
   if(!(SH.cid===cid && SH.num==num)) SH = {cid, num, club:null, mode:'res'};
-  const tot = p.resultados.filter(x=>x.estado==='OK').length;
+  const tot = p.resultados.filter(x=>x.estado==='OK' && (!r.cat || x.cat===r.cat)).length;
   const d = deltaOf(c,p,r);
   let enSerie = null;
   if(s && r.estado==='OK'){
@@ -1088,7 +1094,8 @@ function openResult(cid, num, id){
     </div>
     ${d!=null?`<div class="rdelta ${d>0?'bad':''}">${d<0?`Bajó ${Math.abs(d).toFixed(2).replace('.',',')} s su marca`:`${d.toFixed(2).replace('.',',')} s más que su marca`}</div>`:''}
     <div class="group" style="margin-top:14px">
-      <div class="cell"><div class="main">Puesto final</div><span class="r">${r.estado==='OK'?`${r.puesto}º de ${tot}`:esc(r.estado)}</span></div>
+      <div class="cell"><div class="main">Puesto final${r.cat?` ${esc(r.cat)}`:''}</div><span class="r">${r.estado==='OK'?`${r.puesto}º de ${tot}`:esc(r.estado)}</span></div>
+      ${r.elim?`<div class="cell"><div class="main">Tiempo en preliminares</div><span class="r">${fmt(r.elim)}</span></div>`:''}
       ${s?`<div class="cell"><div class="main">Serie y calle</div><span class="r">Serie ${s.serie}, calle ${s.calle}</span></div>`:''}
       ${enSerie?`<div class="cell"><div class="main">Puesto en su serie</div><span class="r">${enSerie.pos}º de ${enSerie.de}</span></div>`:''}
       <div class="cell"><div class="main">Puntos para su club</div><span class="r">${r.puntos||0}</span></div>
@@ -1184,7 +1191,7 @@ function misPruebas(c){
 function filaMia(c, x, showName){
   const P = person(x.a.nombre);
   const attr = x.r && !x.rel ? `data-res="${c.id}|${x.p.num}|${esc(x.a.id)}"` : `data-prueba="${c.id}|${x.p.num}"`;
-  const sub = x.r ? (x.r.estado==='OK' ? `${x.r.puesto}º de ${x.p.resultados.filter(y=>y.estado==='OK').length}` : x.r.estado) : textoPrelim(x.p, x.a.id) || (x.s ? `Serie ${x.s.serie}, calle ${x.s.calle}` : x.rel ? 'Relevo' : '');
+  const sub = x.r ? (x.r.estado==='OK' ? `${x.r.puesto}º de ${x.p.resultados.filter(y=>y.estado==='OK' && (!x.r.cat || y.cat===x.r.cat)).length}${x.r.cat?` ${x.r.cat}`:''}` : x.r.estado) : textoPrelim(x.p, x.a.id) || (x.s ? `Serie ${x.s.serie}, calle ${x.s.calle}` : x.rel ? 'Relevo' : '');
   return `<button class="cell bt" ${attr}><span class="hora">${horaTxt(x.p)}</span><div class="main"><div class="t wrap">${showName?`${esc(P.nombre)}: `:''}${esc(pretty(x.p))}${x.rel?' (relevo)':''}</div><div class="s">${esc(sub)}</div></div>${x.r?timeCell(x.r):''}</button>`;
 }
 
@@ -1729,7 +1736,7 @@ function pintarAviso(){
   if(!a){ el.hidden = true; document.body.classList.remove('con-aviso'); el.dataset.k=''; return; }
   const {c, p, quien} = a.g, clave = `${a.tipo}|${c.id}|${p.num}`;
   if(a.tipo==='res'){
-    const tot = p.resultados.filter(y=>y.estado==='OK').length, primero = quien[0].r;
+    const primero = quien[0].r, tot = p.resultados.filter(y=>y.estado==='OK' && (!primero?.cat || y.cat===primero.cat)).length;
     const txt = x => `${x.nombre} ${x.r?.estado==='OK' ? (x.r.segundos?fmt(x.r.segundos)+' ':'')+`(${x.r.puesto}.º)` : x.r ? x.r.estado : ''}`.trim();
     el.innerHTML = `<div class="ah">${primero?.estado==='OK'?`${primero.puesto}.º`:'—'}<small>${primero?.estado==='OK'?`de ${tot}`:esc(primero?.estado||'')}</small></div>
       <div class="am" data-avres="${c.id}|${p.num}|grupo"><b>${esc(pretty(p))}</b><span>${esc(nombresAviso(quien, txt))}${a.mas?`. Hay ${a.mas} resultado${a.mas>1?'s':''} más`:''}</span></div>
@@ -1781,6 +1788,24 @@ document.addEventListener('click', e => {
 })();
 
 pintarAviso();
+// Vídeo en directo: si lo estás viendo y bajas, se queda pequeño arriba a la derecha (sin cortarse). Botón para subir.
+let VID_ON = false;
+addEventListener('blur', () => setTimeout(() => { if(document.activeElement?.closest?.('.vidwrap')) { VID_ON = true; vidFlota(); } }, 0));
+function vidFlota(){
+  const h = $('.vidhueco'), w = h?.querySelector('.vidwrap'); if(!w) return;
+  const fuera = h.getBoundingClientRect().bottom < 70;
+  w.classList.toggle('flota', VID_ON && fuera);
+}
+const subir = document.createElement('button');
+subir.className = 'subir'; subir.setAttribute('aria-label','Subir arriba del todo'); subir.hidden = true;
+subir.innerHTML = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5.5 11.5 12 5l6.5 6.5"/></svg>';
+subir.onclick = () => scrollTo({top:0, behavior:'smooth'});
+document.body.appendChild(subir);
+addEventListener('scroll', () => { subir.hidden = scrollY < 900; vidFlota(); }, {passive:true});
+addEventListener('hashchange', () => { VID_ON = false; });
+document.addEventListener('click', e => { const x = e.target.closest('[data-vidx]'); if(!x) return;
+  const f = x.parentElement.querySelector('iframe'); VID_ON = false; x.parentElement.classList.remove('flota'); if(f) f.src = f.src;   // lo para
+}, true);
 // Arrastrar el aviso a un lado lo quita; el de la siguiente prueba sale a su hora. Un toque sigue abriendo la prueba.
 (() => {
   const el = $('#aviso'); if(!el) return;
