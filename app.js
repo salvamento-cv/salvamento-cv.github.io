@@ -616,7 +616,7 @@ function vComp(id){
     h += catChips(c);
     h += `<div class="group">` + filt(c).map(p=>`<button class="cell" style="width:100%;border:0;background:none;text-align:left" data-prueba="${c.id}|${p.num}">
       <span class="hora">${horaTxt(p)}</span><div class="main"><div class="t wrap">${esc(pretty(p))}</div><div class="s">${esc(subPrueba(p))}</div>${clubLinea(p)}</div>
-      ${p.resultados.length?`<span class="s okline">Resultados</span>`:p.preliminares?`<span class="s okline">Preliminares</span>`:`<span class="s" style="color:var(--label2)">${p.series.length}</span>`}${I.chev}</button>`).join('') + `</div>
+      ${p.resultados.length?`<span class="s okline">Finalizada</span>`:p.preliminares?`<span class="s okline">Preliminares</span>`:`<span class="s" style="color:var(--label2)">${p.series.length}</span>`}${I.chev}</button>`).join('') + `</div>
       <p class="hint" style="margin-top:10px">Horas estimadas según la circular de la federación.</p>`;
   } else {
     const pts = {}, n = {};
@@ -1135,7 +1135,7 @@ const esHoy = c => { const e = calOf(c.id), t = ymd(ahora()); return e && e.inic
 // Campeonatos con horario por ronda (preliminares y final, en días distintos): se enseña la ronda que toca
 const hoyTxt = () => ymd(ahora());
 const DIAS = ['dom','lun','mar','mié','jue','vie','sáb'];
-const horaTxt = p => p.hora ? (p.dia && p.dia!==hoyTxt() ? `<small style="display:block;font-size:11px">${DIAS[d8(p.dia).getDay()]}</small>` : '') + p.hora : '';
+const horaTxt = p => p.hora ? `<span${p.resultados.length?' class="hpasada"':''}>${(p.dia && p.dia!==hoyTxt() ? `<small style="display:block;font-size:11px">${DIAS[d8(p.dia).getDay()]}</small>` : '') + p.hora}</span>` : '';
 function horasRonda(c){
   c.pruebas.forEach(p => { if(!p.horas) return;
     const k = p.resultados.length || p.preliminares || !p.horas.pre ? 'fin' : 'pre';
