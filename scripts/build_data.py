@@ -200,6 +200,32 @@ for corto, grupo in completos.items():
     for g in personas:
         for x in g: LETRAS[_clave(grupo[x], anio)] = n
     distinguidos += len(personas)
+# Récords batidos (tabla de la página de la RFESS): los nombres vienen completos ("Nombre Apellido Apellido").
+# Se casan con la persona de la competición para acortarlos igual que en el resto de la app.
+por_id = {c["id"]: c for c in comps}
+for e in cal:
+    recs = e.get("records_batidos")
+    if not recs:
+        continue
+    c = por_id.get(e["id"], {})
+    idx = {}
+    filas = list(c.get("dorsales", []))
+    for p in c.get("pruebas", []):
+        filas += p.get("resultados", []) + p.get("series", []) + p.get("preliminares", [])
+    for r in filas:
+        if r.get("nombre") and r.get("anio"):
+            idx[frozenset(_n(r["nombre"]).replace(",", " ").split())] = (r["nombre"], r["anio"])
+    for rc in recs:
+        cortos = []
+        for nm in rc.get("nombres", []):
+            full, anio = idx.get(frozenset(_n(nm).replace(",", " ").split()), (None, None))
+            if not full:
+                w = nm.split()
+                full = f"{' '.join(w[1:])}, {w[0]}" if len(w) > 1 else nm
+            if RETIRADOS and retirado(full, anio):
+                continue
+            cortos.append(abreviar(full, anio))
+        rc["nombres"] = cortos
 # 2) Se aplica a todas las filas y se rehace el id con el nombre corto
 for c in comps:
     filas = list(c.get("dorsales", []))

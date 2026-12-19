@@ -19,7 +19,92 @@
    "Series": "https://rfess.es/wp-content/uploads/2026/11/DCOPEN26_ListadesalidaV5.pdf",
    "Dorsales": "https://rfess.es/wp-content/uploads/2026/11/DCOPEN26_Dorsales.pdf",
    "Resultados": "https://rfess.es/wp-content/uploads/2026/12/03-DCopen26_resultados.pdf"
-  }
+  },
+  "records_batidos": [
+   {
+    "nombres": [
+     "Borja Gonzalez Gallego"
+    ],
+    "club": "Club Deportivo Unión Esgueva SOSVA",
+    "categoria": "Juvenil",
+    "sexo": "Masculino",
+    "prueba": "50 m natación con obstáculos",
+    "segundos": 25.71,
+    "anterior": 26.17
+   },
+   {
+    "nombres": [
+     "Carolina Ganado Amador",
+     "Lucía Zorrilla Fernandez",
+     "Inés Pablo Montañes",
+     "Yael Mantecón Ruiz-Santaquiteria"
+    ],
+    "club": "C.D. SOS La Bañeza",
+    "categoria": "Absoluta",
+    "sexo": "Femenino",
+    "prueba": "4x25 m natación con obstáculos",
+    "segundos": 52.62,
+    "anterior": 53.67
+   },
+   {
+    "nombres": [
+     "Eduardo Blasco Alvarez",
+     "Carlos Carrasco Herraiz",
+     "Alvaro González Caño",
+     "Jose Manuel Santano Perez"
+    ],
+    "club": "Club Deportivo Natación Aldaia",
+    "categoria": "Absoluta",
+    "sexo": "Masculino",
+    "prueba": "4x25 m. relevo natación con obstáculos",
+    "segundos": 45.88,
+    "anterior": 45.93
+   },
+   {
+    "nombres": [
+     "Lucia Zorrilla Fernández"
+    ],
+    "club": "C.D. SOS La Bañeza",
+    "categoria": "Absoluta",
+    "sexo": "Femenino",
+    "prueba": "50 m socorrista",
+    "segundos": 26.6,
+    "anterior": 26.91
+   },
+   {
+    "nombres": [
+     "Irene Garcia Vecina"
+    ],
+    "club": "Club Natación y Salvamento Albasit",
+    "categoria": "Junior",
+    "sexo": "Femenino",
+    "prueba": "50 m socorrista",
+    "segundos": 26.83,
+    "anterior": 26.91
+   },
+   {
+    "nombres": [
+     "Álex Miñambres Melgosa"
+    ],
+    "club": "Club Deportivo Unión Esgueva SOSVA",
+    "categoria": "Juvenil",
+    "sexo": "Masculino",
+    "prueba": "50 m. Socorrista",
+    "segundos": 24.4,
+    "anterior": 24.41
+   },
+   {
+    "nombres": [
+     "Diego Monge Macho"
+    ],
+    "club": "Club Alcarreño de Salvamento y Socorrismo",
+    "categoria": "Junior",
+    "sexo": "Masculino",
+    "prueba": "50 m. Socorrista",
+    "segundos": 23.19,
+    "anterior": 23.93
+   }
+  ]
  },
  {
   "id": "2026-12-13-ii-jornada-de-liga-espanola-de-clubes-jo",

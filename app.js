@@ -588,6 +588,15 @@ function vComp(id){
         : `<div class="group">${hechas.map(x=>filaMia(c,x,dos)).join('')}</div>`;
     }
   }
+  if(e.records_batidos?.length){
+    const rs = e.records_batidos, mio = x => CLUB_FAV && normClub(x.club)===normClub(CLUB_FAV);
+    h += `<details class="more"><summary>Récords de España batidos · ${rs.length}</summary><div class="group">${rs.map(x=>`<div class="cell ${mio(x)?'club':''}"><div class="main">
+      <div class="t wrap">${esc(x.prueba.replace(/ m\. /,' m ').replace(/^(.)/,m=>m.toUpperCase()).replace(/ Socorrista/,' socorrista'))}</div>
+      <div class="s">${esc(cap(x.categoria).replace('Junior','Júnior'))} ${esc(x.sexo.toLowerCase())}</div>
+      <div class="s">${esc(x.nombres.map(n=>person(n).full).join(', '))}</div><div class="s">${esc(x.club)}</div></div>
+      <div style="text-align:right">${x.segundos?`<span class="time">${fmt(x.segundos)}</span>`:''}${x.anterior?`<div class="s">antes ${fmt(x.anterior)}</div>`:''}</div></div>`).join('')}</div>
+      <p class="hint" style="margin:8px 4px 0">Tabla publicada por la organización. Se actualiza durante el campeonato.</p></details>`;
+  }
   if(e.videos?.length){
     const iv = Math.min(S.vid?.[e.id] ?? 0, e.videos.length-1), v = e.videos[iv];
     h += `<h2 class="sec">Directo</h2>${e.videos.length>1?`<div class="seg vidseg" role="group" aria-label="Canal">${e.videos.map((x,i)=>`<button data-vid="${e.id}|${i}" aria-pressed="${i===iv}">${i===iv?'<span class="vdot"></span>':''}${esc(x.nombre)}</button>`).join('')}</div>`:''}
@@ -675,7 +684,7 @@ function vDoc(cid, kind){
       if(!p.resultados.length) return;
       h += `<h2 class="sec" style="font-size:17px;margin-top:24px">${esc(pretty(p))}<span style="display:block;font:400 14px var(--font);color:var(--label2);margin-top:2px">${esc(subPrueba(p))}</span></h2><div class="group">` + p.resultados.map(r=>{
         const name = r.nombre ? person(r.nombre).full : r.club, sub = r.nombre ? clubAnio(r) : (r.integrantes||[]).map(x=>person(x).nombre).join(', ');
-        const inner = `${posCell(r)}<div class="main"><div class="t">${esc(name)}</div><div class="s">${esc(sub)}${r.id?deltaTag(deltaOf(c,p,r)):''}</div></div>${timeCell(r)}`;
+        const inner = `${posCell(r)}<div class="main"><div class="t">${esc(name)}</div><div class="s">${esc(sub)}${r.id?deltaTag(deltaOf(c,p,r)):''}</div>${recTag(c,p,r)}</div>${timeCell(r)}`;
         return r.id ? `<button class="cell bt ${isFollow(r.id)?'hl':''}" data-res="${c.id}|${p.num}|${esc(r.id)}">${inner}</button>` : `<div class="cell">${inner}</div>`;
       }).join('') + `</div>`;
     });
@@ -970,6 +979,16 @@ const deltaTag = d => d==null ? '' : `<span class="delta ${d>0?'bad':''}" style=
 const estado = p => { const ns = new Set(p.series.map(s=>s.serie)).size, n = p.resultados.length || p.series.length;
   return `${ns?`${ns} ${ns===1?'serie':'series'}, `:''}${n} ${p.relevo?'equipos':'nadadores'}, ${p.resultados.length?'terminada':p.preliminares?'preliminares nadadas, falta la final':'pendiente'}`; };
 // Preliminares y finales (RFESS): fila de una persona y texto corto de cómo le ha ido
+// ¿Este tiempo es uno de los récords de España batidos en el campeonato? (mismo tiempo, misma prueba y sexo)
+const normClub = s => norm(s||'').toLowerCase().replace(/[^a-z0-9]/g,'').replace(/^club/,'');
+const clavePrueba = n => { n = norm(n).toLowerCase(); return [(n.match(/^\d+x?[\d,]*/)||[''])[0], ...['obst','socorr','combin','super','remolq','aleta'].filter(k=>n.includes(k))].join('|'); };
+function recordDe(c, p, r){
+  const rs = calOf(c.id)?.records_batidos; if(!rs || !r || !r.segundos) return null;
+  const sx = p.sexo==='F' ? 'fem' : p.sexo==='M' ? 'mas' : '';
+  return rs.find(x => Math.abs(x.segundos - r.segundos) < 0.005 && clavePrueba(x.prueba)===clavePrueba(p.nombre) && (!sx || norm(x.sexo).toLowerCase().startsWith(sx)) && normClub(x.club)===normClub(r.club)
+    && (!r.cat || norm(x.categoria).toLowerCase().startsWith(norm(r.cat).toLowerCase().slice(0,4)))) || null;
+}
+const recTag = (c,p,r) => { const x = recordDe(c,p,r); return x ? `<div class="s rectag">Récord de España ${esc(x.categoria.toLowerCase().replace('junior','júnior'))}</div>` : ''; };
 const prelimDe = (p,id) => (p.preliminares||[]).find(x=>x.id===id);
 const finalDe = (p,id) => (p.finales||[]).find(x=>x.id===id);
 function textoPrelim(p, id){
@@ -1022,7 +1041,7 @@ function openPrueba(cid, num, club, mode){
         const vis = rs.filter(ver), resto = rs.filter(r=>!ver(r));
         const fila = r=>{
           const f = finalDe(p,r.id);
-          return `<div class="cell ${mark(r.id,r.club)}">${posCell(r)}<div class="main"><div class="t">${esc(person(r.nombre).full)}</div><div class="s">${esc(clubAnio(r))}</div>${f?`<div class="s okline">Final, calle ${f.calle}</div>`:(()=>{const n=p.finales?p.finales.filter(x=>x.cat===cat).length:0;return n&&r.puesto>n&&r.puesto<=n+2?`<div class="s">${r.puesto-n}ª reserva</div>`:''})()}</div>${timeCell(r)}</div>`;
+          return `<div class="cell ${mark(r.id,r.club)}">${posCell(r)}<div class="main"><div class="t">${esc(person(r.nombre).full)}</div><div class="s">${esc(clubAnio(r))}</div>${recTag(c,p,r)}${f?`<div class="s okline">Final, calle ${f.calle}</div>`:(()=>{const n=p.finales?p.finales.filter(x=>x.cat===cat).length:0;return n&&r.puesto>n&&r.puesto<=n+2?`<div class="s">${r.puesto-n}ª reserva</div>`:''})()}</div>${timeCell(r)}</div>`;
         };
         h += `<div class="group">${vis.map(fila).join('')}</div>` + (resto.length ? `<details class="more"><summary>Ver ${resto.length===1?'el resto':`los ${resto.length} restantes`}</summary><div class="group">${resto.map(fila).join('')}</div></details>` : '');
       });
@@ -1030,7 +1049,7 @@ function openPrueba(cid, num, club, mode){
     else if(!p.resultados.length) h += `<div class="empty"><b>Aún sin resultados</b>Mira las series para saber quién nada en cada calle.</div>`;
     else h += `<div class="group">` + p.resultados.map(r=>{
       const name = r.nombre ? person(r.nombre).full : r.club, sub = r.nombre ? clubAnio(r) : (r.integrantes||[]).map(x=>person(x).nombre).join(', ');
-      const inner = `${posCell(r)}<div class="main"><div class="t">${esc(name)}</div><div class="s">${esc(sub)}${r.id?deltaTag(deltaOf(c,p,r)):''}</div></div>${timeCell(r)}`;
+      const inner = `${posCell(r)}<div class="main"><div class="t">${esc(name)}</div><div class="s">${esc(sub)}${r.id?deltaTag(deltaOf(c,p,r)):''}</div>${recTag(c,p,r)}</div>${timeCell(r)}`;
       return r.id ? `<button class="cell bt ${mark(r.id,r.club)}" data-res="${c.id}|${p.num}|${esc(r.id)}">${inner}</button>` : `<div class="cell ${mark(null,r.club)}">${inner}</div>`;
     }).join('') + `</div>`;
   } else {

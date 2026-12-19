@@ -106,6 +106,23 @@ def bonito(t):
     return t[:1].upper() + t[1:]
 
 
+def records_batidos(h):
+    """Tabla "Récords batidos" de la página de un campeonato de la RFESS (nadador o relevo, club, categoría, sexo, prueba, tiempos)."""
+    m = re.search(r"R[ÉE]CORDS\s+BATIDOS.*?(<table.*?</table>)", h, re.S | re.I)
+    if not m:
+        return []
+    out = []
+    for fila in re.findall(r"<tr[^>]*>(.*?)</tr>", m.group(1), re.S):
+        celdas = re.findall(r"<td[^>]*>(.*?)</td>", fila, re.S)
+        if len(celdas) < 8:
+            continue
+        nombres = [texto(x) for x in re.split(r"<br\s*/?>", celdas[1]) if texto(x)]
+        t = lambda x: (lambda m: round(int(m[1]) * 60 + int(m[2]) + int(m[3]) / 100, 2) if m else None)(re.search(r"(\d+)\D+(\d+)\D+(\d+)", texto(x)))
+        out.append({"nombres": nombres, "club": texto(celdas[2]), "categoria": texto(celdas[3]), "sexo": texto(celdas[4]),
+                    "prueba": texto(celdas[5]), "segundos": t(celdas[6]), "anterior": t(celdas[7])})
+    return out
+
+
 def leer_competicion(url, h):
     meta = lambda prop: (re.search(rf'<meta[^>]+property="{prop}"[^>]+content="([^"]*)"', h) or
                          re.search(rf'<meta[^>]+content="([^"]*)"[^>]+property="{prop}"', h))
@@ -173,7 +190,11 @@ def leer_competicion(url, h):
     cats = [c for c in ["Benjamín", "Alevín", "Infantil", "Cadete", "Juvenil", "Júnior", "Absoluta", "Máster"]
             if re.search(c[:5].lower() if c != "Júnior" else "j[uú]nior", unicodedata.normalize("NFC", titulo.lower()).replace("benjamin", "benjamín").replace("alevin", "alevín"))]
     categorias = (", ".join(cats[:-1]) + " y " + cats[-1]).capitalize() if len(cats) > 1 else (cats[0] if cats else "")
-    return {"url": url, "titulo": titulo, "cartel": cartel, "docs": docs, "partes": sueltas, "fecha": fecha,
+    try:
+        records = records_batidos(h) if "rfess.es" in url else []
+    except Exception:   # la tabla de récords nunca para la lectura de la competición
+        records = []
+    return {"url": url, "titulo": titulo, "cartel": cartel, "docs": docs, "partes": sueltas, "fecha": fecha, "records": records,
             "horario": horario, "lugar": lugar, "categorias": categorias}
 
 
@@ -431,6 +452,8 @@ def actualizar(url, cal, por_url, estado):
         log["nuevas"].append({"id": e["id"], "titulo": e["titulo"]})
     if comp["docs"]:
         e["docs"] = {**e.get("docs", {}), **{k: v for k, v in comp["docs"].items() if k not in SOLO_ROBOT}}
+    if comp.get("records"):
+        e["records_batidos"] = comp["records"]
     for k in ("cartel", "horario", "lugar", "categorias"):  # completa lo que falte, sin pisar lo revisado a mano
         if not e.get(k) and comp.get(k):
             e[k] = comp[k]
