@@ -201,6 +201,49 @@ def parse_dorsales_rfess(pdf, conocidos):
     return out
 
 
+# ---------- RFESS en campeonato: preliminares por categoría y composición de finales ----------
+CAT_LINE = re.compile(r"^(juvenil|j[uú]nior|absolut[ao])\s*\((femenin[ao]|masculin[ao]|mixt[ao])\)$", re.I)
+CAT_FINAL = re.compile(r"\b(juvenil|j[uú]nior|absolut[ao])\b", re.I)
+ROW_RFESS = re.compile(rf"^(\d+) (.+?,.+?) ((?:19|20)\d{{2}}) (.+?)(?: ({TIME}|Baja|Descalificad[oa]|No presentad[oa]|Retirad[oa]))?\s*$")
+
+
+def _cat(t):
+    t = norm(t)
+    return "júnior" if t.startswith("JUNIOR") else "juvenil" if t.startswith("JUVENIL") else "absoluta"
+
+
+def parse_preliminares(pdf):
+    """'Series Preliminares - Por Pruebas': una clasificación por categoría (juvenil, júnior, absoluta)."""
+    nombre, cat, filas = None, None, []
+    for l in text_lines(pdf):
+        if m := CAT_LINE.match(l):
+            cat = _cat(m.group(1)); continue
+        if not nombre and EVENT_RE.match(l):
+            nombre = clean_event(l); continue
+        if cat and (m := ROW_RFESS.match(l)):
+            pos, name, year, club, t = m.groups()
+            r = {"puesto": int(pos), "nombre": clean_name(name), "anio": int(year), "club": club.strip(),
+                 "id": athlete_id(name, year), "cat": cat}
+            add_time(r, t or "Baja", None)
+            filas.append(r)
+    return nombre, filas
+
+
+def parse_finales(pdf):
+    """Composición de finales: una final por categoría; el número de la izquierda es la calle."""
+    cat, filas = None, []
+    for l in text_lines(pdf):
+        if EVENT_RE.match(l) or re.match(r"^\d+ ?m\.? ", l) and CAT_FINAL.search(l):
+            if m := CAT_FINAL.search(l):
+                cat = _cat(m.group(1))
+            continue
+        if cat and (m := ROW_RFESS.match(l)):
+            calle, name, year, club, t = m.groups()
+            filas.append({"calle": int(calle), "nombre": clean_name(name), "anio": int(year), "club": club.strip(),
+                          "id": athlete_id(name, year), "cat": cat, **({"tiempo": t} if t else {})})
+    return filas
+
+
 def parse_timing(pdf):
     """Horario estimado de cada prueba, en orden. Ignora filas que no son pruebas
     (calentamiento, desmontar obstáculos) y duplica las filas 'femenino y masculino'."""
@@ -248,6 +291,18 @@ def build(folder):
     for i, name in enumerate(names, 1):
         ev = next((e for e in results if e["nombre"] == name), {"nombre": name, **event_meta(name), "resultados": []})
         pruebas.append({"num": i, **ev, "hora": timing.get(i), "series": series.get(name, [])})
+    # RFESS en campeonato: preliminares y composición de finales, emparejadas por el número del archivo (01-...)
+    num = lambda f: (re.match(r"\d+", f.name) or [None])[0]
+    pre = {num(f): parse_preliminares(f) for f in all_pdfs(folder, "preliminares")}
+    fin = {num(f): parse_finales(f) for f in all_pdfs(folder, "finales")}
+    por_nombre = {p["nombre"]: p for p in pruebas}
+    for k, (nombre, filas) in pre.items():
+        p = por_nombre.get(nombre)
+        if p is None or not filas:
+            continue
+        p["preliminares"] = filas
+        if fin.get(k):
+            p["finales"] = fin[k]
     comp["pruebas"] = pruebas
     comp["dorsales"] = parse_dorsales(dor_pdf) if dor_pdf else []
     if dor_pdf and not comp["dorsales"]:   # formato RFESS (nombre antes que apellidos)

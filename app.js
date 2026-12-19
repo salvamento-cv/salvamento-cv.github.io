@@ -30,7 +30,7 @@ const d8 = s => { const [y,m,d]=s.split('-').map(Number); return new Date(y,m-1,
 const fecha = (e,largo) => { const a=d8(e.inicio), b=d8(e.fin), M=largo?MESL:MES;
   return e.inicio===e.fin ? `${a.getDate()} ${M[a.getMonth()]}${largo?' '+a.getFullYear():''}` : a.getMonth()===b.getMonth() ? `${a.getDate()}–${b.getDate()} ${M[b.getMonth()]}${largo?' '+b.getFullYear():''}` : `${a.getDate()} ${M[a.getMonth()]} – ${b.getDate()} ${M[b.getMonth()]}${largo?' '+b.getFullYear():''}`; };
 const sexo = n => /femenin/i.test(n)?'femenina':/masculin/i.test(n)?'masculina':'mixta';
-const base = n => n.replace(/ (femenin[ao]|masculin[ao]|mixt[ao])$/i,'').replace(/( (benjamín|alevín|infantil|cadete|juvenil|junior|absolut[ao]|máster|mixt[ao]))+$/i,'').replace(/ (mixt[ao])$/i,'').replace(' m. ',' m ');
+const base = n => n.replace(/ (femenin[ao]|masculin[ao]|mixt[ao])$/i,'').replace(/( (benjamín|alevín|infantil|cadete|juvenil|junior|absolut[ao]|máster|mixt[ao]))+$/i,'').replace(/ (mixt[ao])$/i,'').replace(' m. ',' m ').replace(/ categor[ií]a$/i,'');
 const pretty = p => `${base(p.nombre)}`;
 const catTxt = c => c==='absoluto' ? 'Absoluta' : cap(c||'');
 const subPrueba = p => `${catTxt(p.categoria)} ${sexo(p.nombre)}${p.relevo?', relevo':''}`.trim();
@@ -598,7 +598,7 @@ function vComp(id){
     h += catChips(c);
     h += `<div class="group">` + filt(c).map(p=>`<button class="cell" style="width:100%;border:0;background:none;text-align:left" data-prueba="${c.id}|${p.num}">
       <span class="hora">${p.hora||''}</span><div class="main"><div class="t wrap">${esc(pretty(p))}</div><div class="s">${esc(subPrueba(p))}</div>${clubLinea(p)}</div>
-      <span class="s" style="color:var(--label2)">${p.resultados.length||p.series.length}</span>${I.chev}</button>`).join('') + `</div>
+      ${p.resultados.length?`<span class="s okline">Resultados</span>`:p.preliminares?`<span class="s okline">Preliminares</span>`:`<span class="s" style="color:var(--label2)">${p.series.length}</span>`}${I.chev}</button>`).join('') + `</div>
       <p class="hint" style="margin-top:10px">Horas estimadas según la circular de la federación.</p>`;
   } else {
     const pts = {}, n = {};
@@ -959,27 +959,57 @@ const seedOf = (p,id) => id ? p.series.find(x=>x.id===id) : null;
 const deltaOf = (c,p,r) => { const s = seedOf(p,r.id); return r.segundos && seedOk(c,s) ? r.segundos - s.marca_seg : null; };
 const deltaTag = d => d==null ? '' : `<span class="delta ${d>0?'bad':''}" style="margin-left:6px">${dif(d)}</span>`;
 const estado = p => { const ns = new Set(p.series.map(s=>s.serie)).size, n = p.resultados.length || p.series.length;
-  return `${ns?`${ns} ${ns===1?'serie':'series'}, `:''}${n} ${p.relevo?'equipos':'nadadores'}, ${p.resultados.length?'terminada':'pendiente'}`; };
+  return `${ns?`${ns} ${ns===1?'serie':'series'}, `:''}${n} ${p.relevo?'equipos':'nadadores'}, ${p.resultados.length?'terminada':p.preliminares?'preliminares nadadas, falta la final':'pendiente'}`; };
+// Preliminares y finales (RFESS): fila de una persona y texto corto de cómo le ha ido
+const prelimDe = (p,id) => (p.preliminares||[]).find(x=>x.id===id);
+const finalDe = (p,id) => (p.finales||[]).find(x=>x.id===id);
+function textoPrelim(p, id){
+  const r = prelimDe(p,id); if(!r) return '';
+  const f = finalDe(p,id), cat = r.cat;
+  if(f) return `A la final ${cat}, calle ${f.calle}`;
+  if(r.estado!=='OK') return `${r.estado} en preliminares`;
+  const enFinal = (p.finales||[]).filter(x=>x.cat===cat).length;
+  const reserva = enFinal && r.puesto>enFinal && r.puesto<=enFinal+2 ? ` · ${r.puesto-enFinal}ª reserva` : '';
+  return `${r.puesto}º en preliminares ${cat}${reserva}`;
+}
 let SH = {};
 // Con club favorito: debajo de cada prueba, quién del club nada en ella (máx. 4 nombres)
 function clubLinea(p){
-  if(!CLUB_FAV) return '';
-  const filas = (p.resultados.length ? p.resultados : p.series).filter(r => r.club===CLUB_FAV);
+  const base = p.resultados.length ? p.resultados : p.series;
+  const mios = base.filter(r => r.id && isFollow(r.id)), del = CLUB_FAV ? base.filter(r => r.club===CLUB_FAV && !(r.id && isFollow(r.id))) : [];
+  const filas = [...mios, ...del];
   if(!filas.length) return '';
-  const nombres = [...new Set(filas.map(r => (p.relevo || !r.nombre) ? 'Equipo del club' : person(r.nombre).nombre))];
+  const como = r => {
+    const n = (p.relevo || !r.nombre) ? 'Equipo del club' : person(r.nombre).nombre;
+    if(p.resultados.length) return r.estado==='OK' ? `${n} ${r.puesto}º` : n;
+    if(r.id && finalDe(p,r.id)) return `${n}, final`;
+    const pr = r.id && prelimDe(p,r.id);
+    return pr && pr.estado==='OK' ? `${n} ${pr.puesto}º` : n;
+  };
+  const nombres = [...new Set(filas.map(como))];
   const txt = nombres.slice(0,4).join(', ') + (nombres.length>4 ? ` y ${nombres.length-4} más` : '');
   return `<div class="clubline">${esc(txt)}</div>`;
 }
 function openPrueba(cid, num, club, mode){
   club = club || CLUB_FAV || '';
   const c = compOf(cid), p = c.pruebas.find(x=>x.num==num), e = calOf(cid);
-  mode = mode || (p.resultados.length ? 'res' : 'ser');
+  mode = mode || (p.resultados.length || p.preliminares ? 'res' : 'ser');
   SH = {cid, num, club, mode};
   let h = `<h2>${esc(pretty(p))}</h2><p class="hint">${esc(subPrueba(p))}${p.hora?`, hacia las ${p.hora}`:''}. ${esc(estado(p))}.${club?`<br>${esc(club)} resaltado.`:''}</p>
     <div class="seg" role="group" aria-label="Vista de la prueba"><button data-pmode="ser" aria-pressed="${mode==='ser'}">Series</button><button data-pmode="res" aria-pressed="${mode==='res'}">Resultados</button></div>`;
   const mark = (id, cl) => isFollow(id) ? 'hl' : (club && cl===club ? 'club' : '');
   if(mode==='res'){
-    if(!p.resultados.length) h += `<div class="empty"><b>Aún sin resultados</b>Mira las series para saber quién nada en cada calle.</div>`;
+    if(!p.resultados.length && p.preliminares){
+      h += `<p class="hint">Resultados de las preliminares. Cada categoría tiene su clasificación; las 8 primeras nadan la final.</p>`;
+      ['juvenil','júnior','absoluta'].forEach(cat => {
+        const rs = p.preliminares.filter(r=>r.cat===cat); if(!rs.length) return;
+        h += `<div class="subsec">${cat[0].toUpperCase()+cat.slice(1)}</div><div class="group">` + rs.map(r=>{
+          const f = finalDe(p,r.id);
+          return `<div class="cell ${mark(r.id,r.club)}">${posCell(r)}<div class="main"><div class="t">${esc(person(r.nombre).full)}</div><div class="s">${esc(clubAnio(r))}</div>${f?`<div class="s okline">Final, calle ${f.calle}</div>`:(()=>{const n=p.finales?p.finales.filter(x=>x.cat===cat).length:0;return n&&r.puesto>n&&r.puesto<=n+2?`<div class="s">${r.puesto-n}ª reserva</div>`:''})()}</div>${timeCell(r)}</div>`;
+        }).join('') + `</div>`;
+      });
+    }
+    else if(!p.resultados.length) h += `<div class="empty"><b>Aún sin resultados</b>Mira las series para saber quién nada en cada calle.</div>`;
     else h += `<div class="group">` + p.resultados.map(r=>{
       const name = r.nombre ? person(r.nombre).full : r.club, sub = r.nombre ? clubAnio(r) : (r.integrantes||[]).map(x=>person(x).nombre).join(', ');
       const inner = `${posCell(r)}<div class="main"><div class="t">${esc(name)}</div><div class="s">${esc(sub)}${r.id?deltaTag(deltaOf(c,p,r)):''}</div></div>${timeCell(r)}`;
@@ -1102,7 +1132,7 @@ function misPruebas(c){
 function filaMia(c, x, showName){
   const P = person(x.a.nombre);
   const attr = x.r && !x.rel ? `data-res="${c.id}|${x.p.num}|${esc(x.a.id)}"` : `data-prueba="${c.id}|${x.p.num}"`;
-  const sub = x.r ? (x.r.estado==='OK' ? `${x.r.puesto}º de ${x.p.resultados.filter(y=>y.estado==='OK').length}` : x.r.estado) : x.s ? `Serie ${x.s.serie}, calle ${x.s.calle}` : x.rel ? 'Relevo' : '';
+  const sub = x.r ? (x.r.estado==='OK' ? `${x.r.puesto}º de ${x.p.resultados.filter(y=>y.estado==='OK').length}` : x.r.estado) : textoPrelim(x.p, x.a.id) || (x.s ? `Serie ${x.s.serie}, calle ${x.s.calle}` : x.rel ? 'Relevo' : '');
   return `<button class="cell bt" ${attr}><span class="hora">${x.p.hora||''}</span><div class="main"><div class="t wrap">${showName?`${esc(P.nombre)}: `:''}${esc(pretty(x.p))}${x.rel?' (relevo)':''}</div><div class="s">${esc(sub)}</div></div>${x.r?timeCell(x.r):''}</button>`;
 }
 

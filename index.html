@@ -198,6 +198,9 @@ img{display:block}
 .official{display:flex;width:max-content;margin:22px auto 0}
 .cell.bt{width:100%;border:0;background:none;text-align:left;font:inherit;color:inherit}
 .cell.club{background:rgba(242,179,0,.16);box-shadow:inset 3px 0 0 var(--gold)}
+.okline,.s.okline,.cell .s.okline{color:#1f9d55;font-weight:600}
+[data-theme=dark] .okline,[data-theme=dark] .s.okline{color:#4cd07d}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .okline{color:#4cd07d}}
 .clubline{font-size:13px;color:var(--accent);margin-top:2px;white-space:normal}
 .rhead{display:flex;gap:16px;align-items:center;margin:2px 4px 16px}
 .rpos{font:700 64px/1 var(--round);letter-spacing:-2px;color:var(--accent);min-width:74px;text-align:center}
@@ -432,8 +435,8 @@ details.more[open]>summary{margin-bottom:8px}
 <nav class="tabs" id="tabs" aria-label="Secciones"></nav>
 <div id="sheetWrap"><div class="scrim" id="scrim"></div><section class="sheet" id="sheet" role="dialog" aria-modal="true"><div class="grab"></div><button class="close" id="closeSheet" aria-label="Cerrar">✕</button><div class="body" id="sheetBody"></div></section></div>
 
-<script src="data/data.js?v=54"></script>
-<script src="data/rfess.js?v=54"></script>
-<script src="app.js?v=54"></script>
+<script src="data/data.js?v=55"></script>
+<script src="data/rfess.js?v=55"></script>
+<script src="app.js?v=55"></script>
 </body>
 </html>

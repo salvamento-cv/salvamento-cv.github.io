@@ -154,7 +154,7 @@ if RETIRADOS:
         c["dorsales"] = [r for r in c.get("dorsales", []) if not retirado(r.get("nombre"), r.get("anio"))]
         quitadas += antes - len(c["dorsales"])
         for p in c.get("pruebas", []):
-            for k in ("resultados", "series"):
+            for k in ("resultados", "series", "preliminares", "finales"):
                 antes = len(p.get(k, []))
                 p[k] = [r for r in p.get(k, []) if not retirado(r.get("nombre"), r.get("anio"))]
                 quitadas += antes - len(p[k])
@@ -171,7 +171,7 @@ completos = {}
 for c in comps:
     filas = list(c.get("dorsales", []))
     for p in c.get("pruebas", []):
-        filas += p.get("resultados", []) + p.get("series", [])
+        filas += p.get("resultados", []) + p.get("series", []) + p.get("preliminares", []) + p.get("finales", [])
     for r in filas:
         if r.get("nombre") and r.get("anio"):
             completos.setdefault(f"{_n(abreviar(r['nombre']))}|{r['anio']}", {})[_n(r["nombre"])] = r["nombre"]
@@ -196,7 +196,7 @@ for corto, grupo in completos.items():
 for c in comps:
     filas = list(c.get("dorsales", []))
     for p in c.get("pruebas", []):
-        filas += p.get("resultados", []) + p.get("series", [])
+        filas += p.get("resultados", []) + p.get("series", []) + p.get("preliminares", []) + p.get("finales", [])
     for r in filas:
         if r.get("nombre"):
             r["nombre"] = abreviar(r["nombre"], r.get("anio"))

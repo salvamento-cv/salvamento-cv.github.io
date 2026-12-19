@@ -30,7 +30,8 @@ DATOS = RAIZ / "datos"
 LISTADO = "https://fsscv.es/proximas-competiciones/"
 UA = "SalvamentoCV-robot/1.0 (+https://salvamento-cv.github.io; app no oficial)"
 PAUSA = 2.0  # segundos entre peticiones, para no cargar la web de la federación
-DOCS = ["Circular", "Dorsales", "Series", "Resultados"]
+DOCS = ["Circular", "Dorsales", "Series", "Resultados", "Preliminares", "Finales"]
+SOLO_ROBOT = ("Preliminares", "Finales")   # se leen, pero no salen como botón en la app
 MESES = {m: i for i, m in enumerate(["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto",
                                      "septiembre", "octubre", "noviembre", "diciembre"], 1)}
 LECTOR = hashlib.sha256((Path(__file__).parent / "parser.py").read_bytes()).hexdigest()[:12]  # versión del lector
@@ -125,7 +126,7 @@ def leer_competicion(url, h):
             if "/wp-content/uploads/" in u and es_fsscv(u) and not re.search(r"logo|icon|favicon|banner|patrocin", nom):
                 cands.append(re.sub(r"-\d+x\d+(?=\.\w+$)", "", u))  # quita el sufijo de miniatura
         cartel = next((c for c in cands if "cartel" in c.lower()), cands[0] if cands else None)
-    docs, partes = {}, {"Resultados": [], "Series": []}
+    docs, partes = {}, {"Resultados": [], "Series": [], "Preliminares": [], "Finales": []}
     for href, cuerpo in re.findall(r'<a[^>]+href="([^"]+\.pdf)"[^>]*>(.*?)</a>', h, re.S | re.I):
         u = urljoin(url, html.unescape(href))
         if not es_fsscv(u):
@@ -134,7 +135,11 @@ def leer_competicion(url, h):
         nombre = Path(urlparse(u).path).name.lower()
         # La RFESS, durante el campeonato, publica un PDF por prueba en una tabla con enlaces "VER"
         if "rfess.es" in u and re.match(r"\d{1,3}[-_]", nombre):
-            if "resultados" in nombre and u not in partes["Resultados"]:
+            if "preliminar" in nombre and u not in partes["Preliminares"]:
+                partes["Preliminares"].append(u)
+            elif "final" in nombre and "resultado" not in nombre and u not in partes["Finales"]:
+                partes["Finales"].append(u)   # composición de finales (quién nada la final y en qué calle)
+            elif "resultados" in nombre and u not in partes["Resultados"]:
                 partes["Resultados"].append(u)
             elif re.search(r"listas?de?salidas?|listas?-de-salidas?", nombre) and u not in partes["Series"]:
                 partes["Series"].append(u)
@@ -151,7 +156,7 @@ def leer_competicion(url, h):
     # Si no hay PDF con todo junto, se leen las pruebas sueltas (en orden de número)
     orden = lambda u: int(re.match(r"\d+", Path(urlparse(u).path).name).group(0))
     sueltas = {}
-    for d in ("Resultados", "Series"):
+    for d in ("Resultados", "Series", "Preliminares", "Finales"):
         if partes[d] and d not in docs:
             sueltas[d] = sorted(partes[d], key=orden)
             docs[d] = sueltas[d][0]
@@ -425,7 +430,7 @@ def actualizar(url, cal, por_url, estado):
         cal.append(e); por_url[url] = e
         log["nuevas"].append({"id": e["id"], "titulo": e["titulo"]})
     if comp["docs"]:
-        e["docs"] = {**e.get("docs", {}), **comp["docs"]}
+        e["docs"] = {**e.get("docs", {}), **{k: v for k, v in comp["docs"].items() if k not in SOLO_ROBOT}}
     for k in ("cartel", "horario", "lugar", "categorias"):  # completa lo que falte, sin pisar lo revisado a mano
         if not e.get(k) and comp.get(k):
             e[k] = comp[k]
