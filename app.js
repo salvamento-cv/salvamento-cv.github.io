@@ -577,7 +577,16 @@ function vComp(id){
     if(L?.antes) h += `<div class="livebar"><div class="dot"></div><div><b>Hoy se compite aquí</b><span>Primera prueba hacia las ${L.primera.hora}, ${faltan(L.primera.hora)}</span></div></div>`;
     else if(L) h += `<div class="livebar"><div class="dot"></div><div><b>Ahora, aproximadamente: ${L.cur?esc(pretty(L.cur)):'calentamiento'}</b><span>${L.cur?esc(subPrueba(L.cur))+'. ':''}${L.next?`Después: ${esc(pretty(L.next))}, ${L.next.hora}`:'Última prueba de la jornada'}. ${c.pruebas.some(p=>p.hueco)?'Estimado con la circular y los resultados.':'Estimado con el horario de la circular.'}</span></div></div>`;
     const mias = misPruebas(c);
-    if(mias.length) h += `<h2 class="sec">Tus pruebas</h2><div class="group">${mias.map(x=>filaMia(c,x,S.follows.length>1)).join('')}</div>`;
+    if(mias.length){
+      // Nadada: con resultado, o con preliminares sin pasar a la final. Las que faltan van arriba.
+      const hecha = x => !!x.r || (!!x.p.preliminares && !!prelimDe(x.p, x.a.id) && !finalDe(x.p, x.a.id));
+      const pend = mias.filter(x=>!hecha(x)), hechas = mias.filter(hecha), dos = S.follows.length>1;
+      h += `<h2 class="sec">Tus pruebas</h2>`;
+      if(pend.length) h += `<div class="group">${pend.map(x=>filaMia(c,x,dos)).join('')}</div>`;
+      if(hechas.length) h += pend.length
+        ? `<details class="more"><summary>Ya nadadas · ${hechas.length}</summary><div class="group">${hechas.map(x=>filaMia(c,x,dos)).join('')}</div></details>`
+        : `<div class="group">${hechas.map(x=>filaMia(c,x,dos)).join('')}</div>`;
+    }
   }
   if(e.videos?.length){
     const iv = Math.min(S.vid?.[e.id] ?? 0, e.videos.length-1), v = e.videos[iv];
@@ -994,19 +1003,28 @@ function openPrueba(cid, num, club, mode){
   club = club || CLUB_FAV || '';
   const c = compOf(cid), p = c.pruebas.find(x=>x.num==num), e = calOf(cid);
   mode = mode || (p.resultados.length || p.preliminares ? 'res' : 'ser');
-  SH = {cid, num, club, mode};
+  SH = {cid, num, club, mode, cat: SH.cat, pcat: SH.pcat};
   let h = `<h2>${esc(pretty(p))}</h2><p class="hint">${esc(subPrueba(p))}${p.hora?`, hacia las ${p.hora}`:''}. ${esc(estado(p))}.${club?`<br>${esc(club)} resaltado.`:''}</p>
     <div class="seg" role="group" aria-label="Vista de la prueba"><button data-pmode="ser" aria-pressed="${mode==='ser'}">Series</button><button data-pmode="res" aria-pressed="${mode==='res'}">Resultados</button></div>`;
   const mark = (id, cl) => isFollow(id) ? 'hl' : (club && cl===club ? 'club' : '');
   if(mode==='res'){
     if(!p.resultados.length && p.preliminares){
-      h += `<p class="hint">Resultados de las preliminares. Cada categoría tiene su clasificación; las 8 primeras nadan la final.</p>`;
-      ['juvenil','júnior','absoluta'].forEach(cat => {
-        const rs = p.preliminares.filter(r=>r.cat===cat); if(!rs.length) return;
-        h += `<div class="subsec">${cat[0].toUpperCase()+cat.slice(1)}</div><div class="group">` + rs.map(r=>{
+      const cats = ['juvenil','júnior','absoluta'].filter(k=>p.preliminares.some(r=>r.cat===k));
+      const suya = p.preliminares.find(r=>isFollow(r.id)) || p.preliminares.find(r=>club && r.club===club);
+      const cat = cats.includes(SH.cat) && SH.pcat===`${cid}|${num}` ? SH.cat : (suya?.cat || cats[0]);
+      SH.cat = cat; SH.pcat = `${cid}|${num}`;
+      const nf = (p.finales||[]).filter(x=>x.cat===cat).length;
+      h += `<div class="seg" role="group" aria-label="Categoría" style="margin-top:10px">${cats.map(k=>`<button data-pcat="${k}" aria-pressed="${k===cat}">${k[0].toUpperCase()+k.slice(1)}</button>`).join('')}</div>
+        <p class="hint">Preliminares. ${nf?`Las ${nf} primeras de cada categoría nadan la final.`:'La final se publica después.'}</p>`;
+      [cat].forEach(cat => {
+        const rs = p.preliminares.filter(r=>r.cat===cat);
+        const ver = r => r.puesto <= (nf||8) + 2 || isFollow(r.id) || (club && r.club===club);
+        const vis = rs.filter(ver), resto = rs.filter(r=>!ver(r));
+        const fila = r=>{
           const f = finalDe(p,r.id);
           return `<div class="cell ${mark(r.id,r.club)}">${posCell(r)}<div class="main"><div class="t">${esc(person(r.nombre).full)}</div><div class="s">${esc(clubAnio(r))}</div>${f?`<div class="s okline">Final, calle ${f.calle}</div>`:(()=>{const n=p.finales?p.finales.filter(x=>x.cat===cat).length:0;return n&&r.puesto>n&&r.puesto<=n+2?`<div class="s">${r.puesto-n}ª reserva</div>`:''})()}</div>${timeCell(r)}</div>`;
-        }).join('') + `</div>`;
+        };
+        h += `<div class="group">${vis.map(fila).join('')}</div>` + (resto.length ? `<details class="more"><summary>Ver ${resto.length===1?'el resto':`los ${resto.length} restantes`}</summary><div class="group">${resto.map(fila).join('')}</div></details>` : '');
       });
     }
     else if(!p.resultados.length) h += `<div class="empty"><b>Aún sin resultados</b>Mira las series para saber quién nada en cada calle.</div>`;
@@ -1025,7 +1043,7 @@ function openPrueba(cid, num, club, mode){
       }).join('') + `</div>`;
     });
   }
-  const doc = mode==='res' ? e.docs?.Resultados : e.docs?.Series;
+  const doc = mode==='res' ? (p.resultados.length ? e.docs?.Resultados : null) : e.docs?.Series;   // en preliminares, el PDF de resultados sería de otra prueba
   if(doc) h += `<a class="chip official" href="${esc(doc)}" target="_blank" rel="noopener">${I.doc}${mode==='res'?'Resultados':'Series'} oficiales en PDF</a>`;
   showSheet(h, true);
 }
@@ -1603,6 +1621,7 @@ document.addEventListener('click', e => {
   const rs = e.target.closest('[data-res]');
   if(rs){ const [cid,num,...rest] = rs.dataset.res.split('|'); openResult(cid,num,rest.join('|')); return; }
   const pm = e.target.closest('[data-pmode]'); if(pm){ openPrueba(SH.cid, SH.num, SH.club, pm.dataset.pmode); return; }
+  const pc = e.target.closest('[data-pcat]'); if(pc){ SH.cat = pc.dataset.pcat; openPrueba(SH.cid, SH.num, SH.club, 'res'); return; }
   if(e.target.closest('[data-back-prueba]')){ openPrueba(SH.cid, SH.num, SH.club, 'res'); return; }
 });
 addEventListener('hashchange', () => { route(); scrollTo(0,0); pintarAviso(); });
