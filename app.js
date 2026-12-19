@@ -1135,7 +1135,7 @@ const esHoy = c => { const e = calOf(c.id), t = ymd(ahora()); return e && e.inic
 // Campeonatos con horario por ronda (preliminares y final, en días distintos): se enseña la ronda que toca
 const hoyTxt = () => ymd(ahora());
 const DIAS = ['dom','lun','mar','mié','jue','vie','sáb'];
-const horaTxt = p => p.hora ? `<span${p.resultados.length?' class="hpasada"':''}>${(p.dia && p.dia!==hoyTxt() ? `<small style="display:block;font-size:11px">${DIAS[d8(p.dia).getDay()]}</small>` : '') + p.hora}</span>` : '';
+const horaTxt = p => p.hora ? `<span${p.resultados.length?' class="hpasada"':''}>${(p.dia && p.dia!==hoyTxt() ? `<small style="display:block;font-size:11px">${DIAS[d8(p.dia).getDay()]}</small>` : '') + p.hora + (p.ronda==='final' && !p.resultados.length ? `<small style="display:block;font-size:11px;font-weight:500">final</small>` : '')}</span>` : '';
 function horasRonda(c){
   c.pruebas.forEach(p => { if(!p.horas) return;
     const k = p.resultados.length || p.preliminares || !p.horas.pre ? 'fin' : 'pre';
