@@ -2208,26 +2208,7 @@
   }
  },
  "2026-12-19-vii-campeonato-de-espana-y-open-de-dista": {
-  "huellas": {
-   "Resultados|01-DCopen26_resultados.pdf": "c4e9b2dc7013680d",
-   "Dorsales": "2162ee9ffa3c4779",
-   "Series": "b36d750bf363668c",
-   "Resultados|03-DCopen26_resultados.pdf": "4f89fff5e09a8dcc",
-   "Resultados|04-DCopen26_resultados.pdf": "33928c48c4b902f2",
-   "Resultados|09-DCopen26_Resultados.pdf": "28f23dff01d841a7",
-   "Preliminares|01-DCopen26_preliminares.pdf": "86df97887ccd27ec",
-   "Preliminares|02-DCopen26_preliminares.pdf": "a484812c7112de11",
-   "Preliminares|05-DCopen26_preliminares.pdf": "2fd7e5145db0a83e",
-   "Preliminares|06-DCopen26_preliminares.pdf": "c853fa1b56151f10",
-   "Preliminares|07-DCopen26_preliminares.pdf": "fb00cf7bfbc3ee5f",
-   "Preliminares|08-DCopen26_preliminares.pdf": "82aa7334fd247abb",
-   "Finales|01-DCOpen26_Finales.pdf": "7daccbcf2ec906ad",
-   "Finales|02-DCOpen26_Finales.pdf": "ce80a0012cd7b503",
-   "Finales|05-DCOpen26_Finales.pdf": "79faff23ee4ca241",
-   "Finales|06-DCOpen26_Finales.pdf": "1005dd0facb17abc",
-   "Finales|07-DCOpen26_Finales.pdf": "c39d4cae45081b4a",
-   "Finales|08-DCOpen26_Finales-1.pdf": "ba8a96009a2dbd34"
-  },
+  "huellas": {},
   "http": {
    "Dorsales": {
     "etag": "\"6b1985e0-55f790\"",
