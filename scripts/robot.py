@@ -530,7 +530,16 @@ def main():
             print(f"Son las {ahora:%H:%M} en Madrid: el rastreo diario es a las {HORAS_DIARIO[0]}:00 y a las {HORAS_DIARIO[1]}:00.")
             return
         ajustar_directo(cal, ahora)
-        todas = enlaces_competiciones(bajar(LISTADO))[:maximo]
+        todas = []
+        for intento in range(3):   # si la web de la FSSCV no responde, se reintenta y, si sigue caída, se sigue con el resto
+            try:
+                todas = enlaces_competiciones(bajar(LISTADO))[:maximo]
+                break
+            except Exception as ex:
+                if intento == 2:
+                    log.setdefault("avisos", []).append({"url": LISTADO, "error": f"web de la FSSCV sin respuesta: {type(ex).__name__}: {ex}"[:300]})
+                else:
+                    time.sleep(20)
         hoy = ahora
         completo = "--completo" in sys.argv or (hoy.weekday() == 0 and hoy.hour == HORAS_DIARIO[0])   # repaso completo solo los lunes
         if completo:
