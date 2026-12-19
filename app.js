@@ -1793,7 +1793,8 @@ let VID_ON = false;
 addEventListener('blur', () => setTimeout(() => { if(document.activeElement?.closest?.('.vidwrap')) { VID_ON = true; vidFlota(); } }, 0));
 function vidFlota(){
   const h = $('.vidhueco'), w = h?.querySelector('.vidwrap'); if(!w) return;
-  const fuera = h.getBoundingClientRect().bottom < 70;
+  const tope = $('.nav')?.getBoundingClientRect().bottom || 48;
+  const fuera = h.getBoundingClientRect().top < tope;   // se queda pegado bajo la barra de arriba, a su tamaño; lo demás pasa por debajo
   w.classList.toggle('flota', VID_ON && fuera);
 }
 const subir = document.createElement('button');
