@@ -486,6 +486,10 @@ def volcar(urls):
 
 
 def main():
+    if "--html" in sys.argv:   # imprime el trozo de HTML de una tabla de la página (para preparar un lector nuevo)
+        u, palabra = sys.argv[sys.argv.index("--html") + 1].split("|")
+        h = bajar(u); i = h.upper().find(palabra.upper())
+        print(h[i:i + 6000] if i >= 0 else "NO ENCONTRADO"); return
     if "--volcar" in sys.argv:
         volcar(sys.argv[sys.argv.index("--volcar") + 1])
         return
