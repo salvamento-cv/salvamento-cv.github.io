@@ -1,0 +1,74 @@
+{
+ "fuente": "Previsión horaria RFESS (Timing-Camp-Espana-Distancias-Cortas-Valladolid)",
+ "pruebas": {
+  "50 m. natación con obstáculos categoría femenina": {
+   "pre": "2026-12-19 10:00",
+   "fin": "2026-12-19 17:30"
+  },
+  "50 m. natación con obstáculos categoría masculina": {
+   "pre": "2026-12-19 10:13",
+   "fin": "2026-12-19 17:42"
+  },
+  "4x25 m. relevo natación con obstáculos absoluta femenina": {
+   "fin": "2026-12-19 10:27"
+  },
+  "4x25 m. relevo natación con obstáculos absoluta masculina": {
+   "fin": "2026-12-19 10:36"
+  },
+  "50 m. socorrista categoría femenina": {
+   "pre": "2026-12-19 10:55",
+   "fin": "2026-12-19 18:09"
+  },
+  "50 m. socorrista categoría masculina": {
+   "pre": "2026-12-19 11:21",
+   "fin": "2026-12-19 18:21"
+  },
+  "50 m. combinada de salvamento categoría femenina": {
+   "pre": "2026-12-19 11:45",
+   "fin": "2026-12-19 18:48"
+  },
+  "50 m. combinada de salvamento categoría masculina": {
+   "pre": "2026-12-19 12:11",
+   "fin": "2026-12-19 19:00"
+  },
+  "4x25 m. relevo socorrista mixto absoluta mixta": {
+   "fin": "2026-12-19 12:45"
+  },
+  "100 m. supersocorrista categoría femenina": {
+   "pre": "2026-12-20 9:30",
+   "fin": "2026-12-20 17:00"
+  },
+  "100 m. supersocorrista categoría masculina": {
+   "pre": "2026-12-20 10:10",
+   "fin": "2026-12-20 17:15"
+  },
+  "25 m. remolque de maniquí categoría femenina": {
+   "pre": "2026-12-20 11:00",
+   "fin": "2026-12-20 17:44"
+  },
+  "25 m. remolque de maniquí categoría masculina": {
+   "pre": "2026-12-20 11:22",
+   "fin": "2026-12-20 17:56"
+  },
+  "4x12,5 m. relevo remolque de maniquí absoluta femenina": {
+   "fin": "2026-12-20 11:57"
+  },
+  "4x12,5 m. relevo remolque de maniquí absoluta masculina": {
+   "fin": "2026-12-20 12:05"
+  },
+  "50 m. remolque de maniquí con aletas categoría femenina": {
+   "pre": "2026-12-20 12:13",
+   "fin": "2026-12-20 18:22"
+  },
+  "50 m. remolque de maniquí con aletas categoría masculina": {
+   "pre": "2026-12-20 12:39",
+   "fin": "2026-12-20 18:34"
+  },
+  "4x25 m. relevo combinado absoluta femenina": {
+   "fin": "2026-12-20 13:17"
+  },
+  "4x25 m. relevo combinado absoluta masculina": {
+   "fin": "2026-12-20 13:25"
+  }
+ }
+}

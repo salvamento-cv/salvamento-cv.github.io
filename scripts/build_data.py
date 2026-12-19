@@ -17,6 +17,14 @@ for p in sorted(src.glob("*.json")):
     c["id"] = p.stem
     comps.append(c)
 ids = {c["id"] for c in comps}
+# Horario por prueba que la federación publica aparte (datos/horarios/<id>.json, p. ej. la "Previsión horaria" de la RFESS)
+for c in comps:
+    hp = src / "horarios" / f"{c['id']}.json"
+    if hp.exists():
+        hs = json.loads(hp.read_text(encoding="utf-8"))["pruebas"]
+        for pr in c.get("pruebas", []):
+            if pr["nombre"] in hs:
+                pr["horas"] = hs[pr["nombre"]]
 for e in cal:
     e["conDatos"] = e["id"] in ids
 

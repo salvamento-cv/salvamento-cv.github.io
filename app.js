@@ -574,8 +574,8 @@ function vComp(id){
     <a class="chip" href="${esc(e.url)}" target="_blank" rel="noopener">${I.ext}${e.ambito==='nacional'||e.ambito==='internacional'?'Web oficial':e.prevista?'Calendario de la federación':'Web de la federación'}</a>
     ${d8(e.fin)>=HOY?`<button class="chip" data-ics="${e.id}">${I.cal.replace('width="24" height="24"','width="16" height="16"')}Añadir al calendario</button>`:''}</div>`;
   if(c){ const L = enDirecto(c);
-    if(L?.antes) h += `<div class="livebar"><div class="dot"></div><div><b>Hoy se compite aquí</b><span>Primera prueba hacia las ${L.primera.hora}, ${faltan(L.primera.hora)}</span></div></div>`;
-    else if(L) h += `<div class="livebar"><div class="dot"></div><div><b>Ahora, aproximadamente: ${L.cur?esc(pretty(L.cur)):'calentamiento'}</b><span>${L.cur?esc(subPrueba(L.cur))+'. ':''}${L.next?`Después: ${esc(pretty(L.next))}, ${L.next.hora}`:'Última prueba de la jornada'}. ${c.pruebas.some(p=>p.hueco)?'Estimado con la circular y los resultados.':'Estimado con el horario de la circular.'}</span></div></div>`;
+    if(L?.antes) h += `<div class="livebar"><div class="dot"></div><div><b>Hoy se compite aquí</b><span>${L.descanso?'Siguiente':'Primera'} prueba: ${esc(pretty(L.primera))}, hacia las ${L.primera.hora}, ${faltan(L.primera.hora)}</span></div></div>`;
+    else if(L) h += `<div class="livebar"><div class="dot"></div><div><b>Ahora, aproximadamente: ${L.cur?esc(pretty(L.cur)):'calentamiento'}</b><span>${L.cur?esc(subPrueba(L.cur))+'. ':''}${L.next?`Después: ${esc(pretty(L.next))}, ${L.next.hora}`:'Última prueba de la jornada'}. ${c.pruebas.some(p=>p.horas)?'Según la previsión horaria de la organización.':c.pruebas.some(p=>p.hueco)?'Estimado con la circular y los resultados.':'Estimado con el horario de la circular.'}</span></div></div>`;
     const mias = misPruebas(c);
     if(mias.length){
       // Nadada: con resultado, o con preliminares sin pasar a la final. Las que faltan van arriba.
@@ -606,7 +606,7 @@ function vComp(id){
   if(S.seg==='programa'){
     h += catChips(c);
     h += `<div class="group">` + filt(c).map(p=>`<button class="cell" style="width:100%;border:0;background:none;text-align:left" data-prueba="${c.id}|${p.num}">
-      <span class="hora">${p.hora||''}</span><div class="main"><div class="t wrap">${esc(pretty(p))}</div><div class="s">${esc(subPrueba(p))}</div>${clubLinea(p)}</div>
+      <span class="hora">${horaTxt(p)}</span><div class="main"><div class="t wrap">${esc(pretty(p))}</div><div class="s">${esc(subPrueba(p))}</div>${clubLinea(p)}</div>
       ${p.resultados.length?`<span class="s okline">Resultados</span>`:p.preliminares?`<span class="s okline">Preliminares</span>`:`<span class="s" style="color:var(--label2)">${p.series.length}</span>`}${I.chev}</button>`).join('') + `</div>
       <p class="hint" style="margin-top:10px">Horas estimadas según la circular de la federación.</p>`;
   } else {
@@ -651,7 +651,7 @@ function vDoc(cid, kind){
       <div class="cell"><div class="main"><div class="s">Categorías</div><div class="t wrap">${esc(e.categorias||catsOf(c).map(cap).join(', '))}</div></div></div>
       <div class="cell"><div class="main"><div class="s">Inscritos</div><div class="t">${c.dorsales.length} deportistas de ${new Set(c.dorsales.map(d=>d.club)).size} clubes</div></div></div>
     </div><h2 class="sec">Horario de pruebas</h2><p class="hint">Hora estimada de cada prueba según la circular.</p>${catChips(c)}
-    <div class="group">` + filt(c).map(p=>`<button class="cell" style="width:100%;border:0;background:none;text-align:left" data-prueba="${c.id}|${p.num}"><span class="hora">${p.hora||''}</span><div class="main"><div class="t wrap">${esc(pretty(p))}</div><div class="s">${esc(subPrueba(p))}</div></div>${I.chev}</button>`).join('') + `</div>`;
+    <div class="group">` + filt(c).map(p=>`<button class="cell" style="width:100%;border:0;background:none;text-align:left" data-prueba="${c.id}|${p.num}"><span class="hora">${horaTxt(p)}</span><div class="main"><div class="t wrap">${esc(pretty(p))}</div><div class="s">${esc(subPrueba(p))}</div></div>${I.chev}</button>`).join('') + `</div>`;
   }
   if(kind==='dorsales'){
     h += `<div class="search">${I.search}<input id="dq" type="search" placeholder="Nombre, dorsal o club" value="${esc(S.dq)}" autocomplete="off" aria-label="Buscar en los dorsales"></div><div id="dres">${dorsalList(c, S.dq)}</div>`;
@@ -1004,7 +1004,7 @@ function openPrueba(cid, num, club, mode){
   const c = compOf(cid), p = c.pruebas.find(x=>x.num==num), e = calOf(cid);
   mode = mode || (p.resultados.length || p.preliminares ? 'res' : 'ser');
   SH = {cid, num, club, mode, cat: SH.cat, pcat: SH.pcat};
-  let h = `<h2>${esc(pretty(p))}</h2><p class="hint">${esc(subPrueba(p))}${p.hora?`, hacia las ${p.hora}`:''}. ${esc(estado(p))}.${club?`<br>${esc(club)} resaltado.`:''}</p>
+  let h = `<h2>${esc(pretty(p))}</h2><p class="hint">${esc(subPrueba(p))}${p.hora?`, ${p.ronda==='final'?'final ':''}${p.dia&&p.dia!==hoyTxt()?DIAS[d8(p.dia).getDay()]+' ':''}hacia las ${p.hora}`:''}. ${esc(estado(p))}.${club?`<br>${esc(club)} resaltado.`:''}</p>
     <div class="seg" role="group" aria-label="Vista de la prueba"><button data-pmode="ser" aria-pressed="${mode==='ser'}">Series</button><button data-pmode="res" aria-pressed="${mode==='res'}">Resultados</button></div>`;
   const mark = (id, cl) => isFollow(id) ? 'hl' : (club && cl===club ? 'club' : '');
   if(mode==='res'){
@@ -1113,7 +1113,19 @@ const nowMin = () => { const d = ahora(); return d.getHours()*60 + d.getMinutes(
 const esHoy = c => { const e = calOf(c.id), t = ymd(ahora()); return e && e.inicio<=t && e.fin>=t; };
 // Pruebas de una sesión posterior nadadas antes (p. ej. relevos de la tarde nadados por la mañana) dejan su hueco:
 // las pruebas pendientes de detrás adelantan su hora, sin cruzar el inicio de la sesión. Nunca se retrasa nada.
+// Campeonatos con horario por ronda (preliminares y final, en días distintos): se enseña la ronda que toca
+const hoyTxt = () => ymd(ahora());
+const DIAS = ['dom','lun','mar','mié','jue','vie','sáb'];
+const horaTxt = p => p.hora ? (p.dia && p.dia!==hoyTxt() ? `<small style="display:block;font-size:11px">${DIAS[d8(p.dia).getDay()]}</small>` : '') + p.hora : '';
+function horasRonda(c){
+  c.pruebas.forEach(p => { if(!p.horas) return;
+    const k = p.resultados.length || p.preliminares || !p.horas.pre ? 'fin' : 'pre';
+    const [dia, hora] = (p.horas[k] || p.horas.pre || '').split(' ');
+    p.dia = dia; p.hora = p.horaC = hora; p.ronda = k==='fin' && p.horas.pre ? 'final' : k==='pre' ? 'preliminares' : ''; p.hueco = false;
+  });
+}
 function ajustarHoras(c){
+  if(c.pruebas.some(p=>p.horas)) return horasRonda(c);   // horario oficial por ronda: no se recalcula
   const ps = c.pruebas.filter(p=>p.hora||p.horaC);
   ps.forEach(p => { if(p.horaC===undefined) p.horaC = p.hora; p.hora = p.horaC; p.hueco = false; });
   if(!esHoy(c)) return;
@@ -1131,11 +1143,13 @@ function ajustarHoras(c){
 }
 function enDirecto(c){
   if(!esHoy(c)) return null;
-  const m = nowMin(), ps = c.pruebas.filter(p=>p.hora && !p.hueco);
+  const m = nowMin(), ps = c.pruebas.filter(p=>p.hora && !p.hueco && (!p.dia || p.dia===hoyTxt())).sort((a,b)=>minOf(a.hora)-minOf(b.hora));
   if(!ps.length) return null;   // sin horario publicado (p. ej. campeonatos RFESS): no hay aviso de "ahora"
   if(m < minOf(ps[0].hora)-30) return {antes:true, primera:ps[0]};
   let cur = null; ps.forEach(p => { if(minOf(p.hora)<=m) cur = p; });
   const next = ps.find(p => minOf(p.hora) > m);
+  // descanso entre sesiones (mañana y tarde): se anuncia la siguiente en vez de dar por buena la última de la mañana
+  if(cur && next && minOf(next.hora)-minOf(cur.hora) > 90 && m > minOf(cur.hora)+30) return {antes:true, primera:next, descanso:true};
   return {cur, next};
 }
 const faltan = h => { const d = minOf(h) - nowMin(); return d<=0 ? 'ahora' : d<60 ? `en ${d} min` : `en ${Math.floor(d/60)} h ${d%60} min`; };
@@ -1145,13 +1159,14 @@ function misPruebas(c){
     a.entradas.filter(e=>e.c===c).forEach(e => out.push({a, p:e.p, r:e.r, s:e.s}));
     a.relevos.filter(x=>x.c===c).forEach(x => out.push({a, p:x.p, r:x.r, rel:true}));
   });
-  return out.sort((x,y)=>(x.p.hora||'99').localeCompare(y.p.hora||'99') || x.p.num-y.p.num);
+  const k = p => (p.dia||'') + (p.hora ? String(minOf(p.hora)).padStart(4,'0') : '9999');
+  return out.sort((x,y)=>k(x.p).localeCompare(k(y.p)) || x.p.num-y.p.num);
 }
 function filaMia(c, x, showName){
   const P = person(x.a.nombre);
   const attr = x.r && !x.rel ? `data-res="${c.id}|${x.p.num}|${esc(x.a.id)}"` : `data-prueba="${c.id}|${x.p.num}"`;
   const sub = x.r ? (x.r.estado==='OK' ? `${x.r.puesto}º de ${x.p.resultados.filter(y=>y.estado==='OK').length}` : x.r.estado) : textoPrelim(x.p, x.a.id) || (x.s ? `Serie ${x.s.serie}, calle ${x.s.calle}` : x.rel ? 'Relevo' : '');
-  return `<button class="cell bt" ${attr}><span class="hora">${x.p.hora||''}</span><div class="main"><div class="t wrap">${showName?`${esc(P.nombre)}: `:''}${esc(pretty(x.p))}${x.rel?' (relevo)':''}</div><div class="s">${esc(sub)}</div></div>${x.r?timeCell(x.r):''}</button>`;
+  return `<button class="cell bt" ${attr}><span class="hora">${horaTxt(x.p)}</span><div class="main"><div class="t wrap">${showName?`${esc(P.nombre)}: `:''}${esc(pretty(x.p))}${x.rel?' (relevo)':''}</div><div class="s">${esc(sub)}</div></div>${x.r?timeCell(x.r):''}</button>`;
 }
 
 // ---------- calendario (.ics) ----------
@@ -1494,7 +1509,7 @@ function contarVisita(){
 }
 function route(){
   closeSheet();
-  D.competiciones.forEach(c => { if(c.pruebas && (esHoy(c) || c.pruebas.some(p=>p.horaC!==undefined))) ajustarHoras(c); });
+  D.competiciones.forEach(c => { if(c.pruebas && (esHoy(c) || c.pruebas.some(p=>p.horaC!==undefined || p.horas))) ajustarHoras(c); });
   const [r,x,y,z] = location.hash.replace(/^#\/?/,'').split('/').map(decodeURIComponent);
   let html, tab, back = null;
   if(r==='c' && y==='club'){ html = vClub(x,z); back = `#/c/${x}`; tab='home'; }
