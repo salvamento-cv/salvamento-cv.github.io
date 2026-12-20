@@ -73,7 +73,7 @@
    },
    {
     "nombres": [
-     "Irene Garcia Vecina"
+     "Irene García Vecina"
     ],
     "club": "Club Natación y Salvamento Albasit",
     "categoria": "Junior",
@@ -136,6 +136,61 @@
     "prueba": "50 m. Socorrista",
     "segundos": 23.59,
     "anterior": 24.4
+   },
+   {
+    "nombres": [
+     "Lucia Zorrilla Fernández"
+    ],
+    "club": "C.D. SOS La Bañeza",
+    "categoria": "Absoluta",
+    "sexo": "Femenino",
+    "prueba": "100 m supersocorrista",
+    "segundos": 72.14,
+    "anterior": 73.23
+   },
+   {
+    "nombres": [
+     "Irene García Vecina"
+    ],
+    "club": "Club Natación y Salvamento Albasit",
+    "categoria": "Junior",
+    "sexo": "Femenino",
+    "prueba": "100 m supersocorrista",
+    "segundos": 72.99,
+    "anterior": 73.23
+   },
+   {
+    "nombres": [
+     "Sandra Santos Martinez"
+    ],
+    "club": "Club Oca SOS",
+    "categoria": "Junior",
+    "sexo": "Femenino",
+    "prueba": "25 m remolque de maniquí",
+    "segundos": 15.52,
+    "anterior": 15.72
+   },
+   {
+    "nombres": [
+     "Sandra Santos Martinez"
+    ],
+    "club": "Club Oca SOS",
+    "categoria": "Absoluta",
+    "sexo": "Femenino",
+    "prueba": "25 m remolque de maniquí",
+    "segundos": 15.52,
+    "anterior": 15.72
+   },
+   {
+    "nombres": [
+     "Leo Álvarez Acerón"
+    ],
+    "club": "Club A.C.N. Marisma",
+    "categoria": "Junior",
+    "sexo": "Masculino",
+    "prueba": "25 m remolque de maniquí",
+    "segundos": 14.09,
+    "anterior": 14.29
    }
   ]
  },
