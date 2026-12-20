@@ -2209,7 +2209,7 @@
  },
  "2026-12-19-vii-campeonato-de-espana-y-open-de-dista": {
   "huellas": {
-   "Resultados|13-DCOpen26_resultados.pdf": "52749437c768ce31",
+   "Resultados|16-DCOpen26_resultados.pdf": "3cfa5a50cd51d6aa",
    "Dorsales": "2162ee9ffa3c4779",
    "Series": "b36d750bf363668c",
    "Resultados|01-DCopen26_resultados.pdf": "c4e9b2dc7013680d",
@@ -2224,6 +2224,7 @@
    "Resultados|10-DCOpen26_resultados.pdf": "220cbbb45d987383",
    "Resultados|11-DCOpen26_resultados.pdf": "b028cced717e9422",
    "Resultados|12-DCOpen26_resultados.pdf": "07c6330415f6396e",
+   "Resultados|13-DCOpen26_resultados.pdf": "52749437c768ce31",
    "Resultados|14-DCOpen26_Resultados.pdf": "d057f8bbe16c4277",
    "Resultados|15-DCOpen26_Resultados.pdf": "019d33d061bc597f",
    "Resultados|18-DCOpen26_Resultados.pdf": "95b8153d3f20c861",
@@ -2321,6 +2322,10 @@
    "Resultados|15-DCOpen26_Resultados.pdf": {
     "etag": "\"6b27ba0f-129823\"",
     "lm": "Sun, 20 Dec 2026 11:20:47 GMT"
+   },
+   "Resultados|16-DCOpen26_resultados.pdf": {
+    "etag": "\"6b2815a4-17fe97\"",
+    "lm": "Sun, 20 Dec 2026 17:51:32 GMT"
    },
    "Resultados|18-DCOpen26_Resultados.pdf": {
     "etag": "\"6b27cc60-127cbb\"",
@@ -2451,6 +2456,7 @@
    "Resultados|13-DCOpen26_resultados.pdf": "https://rfess.es/wp-content/uploads/2026/12/13-DCOpen26_resultados.pdf",
    "Resultados|14-DCOpen26_Resultados.pdf": "https://rfess.es/wp-content/uploads/2026/12/14-DCOpen26_Resultados.pdf",
    "Resultados|15-DCOpen26_Resultados.pdf": "https://rfess.es/wp-content/uploads/2026/12/15-DCOpen26_Resultados.pdf",
+   "Resultados|16-DCOpen26_resultados.pdf": "https://rfess.es/wp-content/uploads/2026/12/16-DCOpen26_resultados.pdf",
    "Resultados|18-DCOpen26_Resultados.pdf": "https://rfess.es/wp-content/uploads/2026/12/18-DCOpen26_Resultados.pdf",
    "Resultados|19-DCOpen26_Resultados.pdf": "https://rfess.es/wp-content/uploads/2026/12/19-DCOpen26_Resultados.pdf",
    "Preliminares|01-DCopen26_preliminares.pdf": "https://rfess.es/wp-content/uploads/2026/12/01-DCopen26_preliminares.pdf",
@@ -2479,7 +2485,7 @@
    "Finales|17-DCOpen26_Finales.pdf": "https://rfess.es/wp-content/uploads/2026/12/17-DCOpen26_Finales.pdf"
   },
   "estado": "ok",
-  "resultados": 1064,
+  "resultados": 1160,
   "faltan": 43,
   "muestra": {
    "filas": [
@@ -2505,6 +2511,6 @@
     "4x25 m. relevo combinado absoluta masculina"
    ]
   },
-  "fecha_proceso": "2026-12-20T17:49:49+00:00"
+  "fecha_proceso": "2026-12-20T18:06:02+00:00"
  }
 }

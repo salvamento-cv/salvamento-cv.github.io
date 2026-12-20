@@ -260,6 +260,17 @@
     "prueba": "25 m. remolque de maniquí",
     "segundos": 14.0,
     "anterior": 14.09
+   },
+   {
+    "nombres": [
+     "Alex Miñambres Melgosa"
+    ],
+    "club": "Club Deportivo Unión Esgueva SOSVA",
+    "categoria": "Juvenil",
+    "sexo": "Masculino",
+    "prueba": "50 m remolque de maniquí con aletas",
+    "segundos": 21.87,
+    "anterior": 22.04
    }
   ]
  },
