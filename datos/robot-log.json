@@ -1,11 +1,11 @@
 {
- "inicio": "2026-12-20T17:30:36+00:00",
+ "inicio": "2026-12-20T17:45:25+00:00",
  "nuevas": [],
  "procesadas": [
   {
    "id": "2026-12-19-vii-campeonato-de-espana-y-open-de-dista",
    "titulo": "VII Campeonato de España y Open de Distancias Cortas",
-   "resultados": 968
+   "resultados": 1064
   }
  ],
  "pendientes": [],
@@ -16,5 +16,5 @@
   "RFESS": "sin directo"
  },
  "competiciones_revisadas": 1,
- "fin": "2026-12-20T17:35:16+00:00"
+ "fin": "2026-12-20T17:49:49+00:00"
 }
