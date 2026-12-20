@@ -38194,6 +38194,200 @@
      "estado": "Baja",
      "puntos": 0
     }
+   ],
+   "finales": [
+    {
+     "calle": 1,
+     "nombre": "QUINTANA FERNANDEZ, VICTOR",
+     "anio": 2011,
+     "club": "Club Deportivo Oca S.O.S",
+     "id": "QUINTANA FERNANDEZ, VICTOR|2011",
+     "cat": "juvenil"
+    },
+    {
+     "calle": 2,
+     "nombre": "RUIZ ALONSO, HUGO",
+     "anio": 2011,
+     "club": "Club Noja Playa Dorada NetCan",
+     "id": "RUIZ ALONSO, HUGO|2011",
+     "cat": "juvenil"
+    },
+    {
+     "calle": 3,
+     "nombre": "REBOLLAR CALDAS, MARCO",
+     "anio": 2011,
+     "club": "Club Acuático Umia",
+     "id": "REBOLLAR CALDAS, MARCO|2011",
+     "cat": "juvenil"
+    },
+    {
+     "calle": 4,
+     "nombre": "MIÑAMBRES MELGOSA, ALEX",
+     "anio": 2011,
+     "club": "Club Deportivo Unión Esgueva SOSVA",
+     "id": "MINAMBRES MELGOSA, ALEX|2011",
+     "cat": "juvenil"
+    },
+    {
+     "calle": 5,
+     "nombre": "CAAMAÑO VERDÍA, PEDRO",
+     "anio": 2011,
+     "club": "Club Salvamento Acuático Laracha - SAL",
+     "id": "CAAMANO VERDIA, PEDRO|2011",
+     "cat": "juvenil"
+    },
+    {
+     "calle": 6,
+     "nombre": "ESPARCIA DYACHENKO, DANIEL",
+     "anio": 2011,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "ESPARCIA DYACHENKO, DANIEL|2011",
+     "cat": "juvenil"
+    },
+    {
+     "calle": 7,
+     "nombre": "HRISTOV DIMITROV, ANTONIO",
+     "anio": 2011,
+     "club": "Club Inia Salvamento y Socorrismo",
+     "id": "HRISTOV DIMITROV, ANTONIO|2011",
+     "cat": "juvenil"
+    },
+    {
+     "calle": 8,
+     "nombre": "MONTES MAÑOGIL, RUBÉN",
+     "anio": 2011,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "MONTES MANOGIL, RUBEN|2011",
+     "cat": "juvenil"
+    },
+    {
+     "calle": 1,
+     "nombre": "ALIS BANDRES, ROBERTO",
+     "anio": 2009,
+     "club": "Alcarreño de Salvamento y Socorrismo",
+     "id": "ALIS BANDRES, ROBERTO|2009",
+     "cat": "júnior"
+    },
+    {
+     "calle": 2,
+     "nombre": "ALBU, DAVID NORBERT",
+     "anio": 2009,
+     "club": "Club Actividades Acuáticas Calatayud",
+     "id": "ALBU, DAVID NORBERT|2009",
+     "cat": "júnior"
+    },
+    {
+     "calle": 3,
+     "nombre": "GARCIA NEVOT, GUILLERMO",
+     "anio": 2010,
+     "club": "Club Laguna SOS",
+     "id": "GARCIA NEVOT, GUILLERMO|2010",
+     "cat": "júnior"
+    },
+    {
+     "calle": 4,
+     "nombre": "MONGE MACHO, DIEGO",
+     "anio": 2009,
+     "club": "Alcarreño de Salvamento y Socorrismo",
+     "id": "MONGE MACHO, DIEGO|2009",
+     "cat": "júnior"
+    },
+    {
+     "calle": 5,
+     "nombre": "NAVALON HOYA, GONZALO",
+     "anio": 2009,
+     "club": "Club A.C.N. Marisma",
+     "id": "NAVALON HOYA, GONZALO|2009",
+     "cat": "júnior"
+    },
+    {
+     "calle": 6,
+     "nombre": "RETUERTO LIAÑO, DIEGO",
+     "anio": 2010,
+     "club": "Club Deportivo Unión Esgueva SOSVA",
+     "id": "RETUERTO LIANO, DIEGO|2010",
+     "cat": "júnior"
+    },
+    {
+     "calle": 7,
+     "nombre": "NEGREIRA MARTINEZ, VICTOR",
+     "anio": 2010,
+     "club": "Club Natación Santa Comba LB",
+     "id": "NEGREIRA MARTINEZ, VICTOR|2010",
+     "cat": "júnior"
+    },
+    {
+     "calle": 8,
+     "nombre": "LOUREIRO NUÑEZ, ANTON",
+     "anio": 2010,
+     "club": "Club Acuático Umia",
+     "id": "LOUREIRO NUNEZ, ANTON|2010",
+     "cat": "júnior"
+    },
+    {
+     "calle": 1,
+     "nombre": "GAYO ENCINAS, ALEX",
+     "anio": 2004,
+     "club": "Club Laguna SOS",
+     "id": "GAYO ENCINAS, ALEX|2004",
+     "cat": "absoluta"
+    },
+    {
+     "calle": 2,
+     "nombre": "RODRÍGUEZ COLFERAI, GABRIEL",
+     "anio": 2005,
+     "club": "Club Salvamento y Socorrismo Carballo - SYSCA",
+     "id": "RODRIGUEZ COLFERAI, GABRIEL|2005",
+     "cat": "absoluta"
+    },
+    {
+     "calle": 3,
+     "nombre": "PLAZUELO JIMENEZ, PABLO",
+     "anio": 2002,
+     "club": "Club Laguna SOS",
+     "id": "PLAZUELO JIMENEZ, PABLO|2002",
+     "cat": "absoluta"
+    },
+    {
+     "calle": 4,
+     "nombre": "SANTANO PEREZ, JOSE MANUEL",
+     "anio": 2000,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "SANTANO PEREZ, JOSE MANUEL|2000",
+     "cat": "absoluta"
+    },
+    {
+     "calle": 5,
+     "nombre": "CORCOBA GIL, DIEGO",
+     "anio": 2007,
+     "club": "C. D. SOS La Bañeza",
+     "id": "CORCOBA GIL, DIEGO|2007",
+     "cat": "absoluta"
+    },
+    {
+     "calle": 6,
+     "nombre": "FERNÁNDEZ MORELLÓ, ALVARO",
+     "anio": 2008,
+     "club": "Club Salvamento y Natación Silla",
+     "id": "FERNANDEZ MORELLO, ALVARO|2008",
+     "cat": "absoluta"
+    },
+    {
+     "calle": 7,
+     "nombre": "BARBILLO RODRÍGUEZ, DIEGO",
+     "anio": 2007,
+     "club": "Club Multideporte Valladolid",
+     "id": "BARBILLO RODRIGUEZ, DIEGO|2007",
+     "cat": "absoluta"
+    },
+    {
+     "calle": 8,
+     "nombre": "PARADINAS GILABERTE, MARIO",
+     "anio": 2007,
+     "club": "Alcarreño de Salvamento y Socorrismo",
+     "id": "PARADINAS GILABERTE, MARIO|2007",
+     "cat": "absoluta"
+    }
    ]
   },
   {
