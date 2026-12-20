@@ -191,6 +191,20 @@
     "prueba": "25 m remolque de maniquí",
     "segundos": 14.09,
     "anterior": 14.29
+   },
+   {
+    "nombres": [
+     "Pablo Plazuelo Jimenez",
+     "Guillermo Garcia Nevot",
+     "Martín López Pérez",
+     "Christian García López"
+    ],
+    "club": "Club Laguna SOS",
+    "categoria": "Absoluta",
+    "sexo": "Masculino",
+    "prueba": "4x25 m relevo combinado",
+    "segundos": 41.07,
+    "anterior": 41.32
    }
   ]
  },
