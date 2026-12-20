@@ -1,20 +1,17 @@
 {
- "inicio": "2026-12-20T13:00:39+00:00",
+ "inicio": "2026-12-20T16:02:40+00:00",
  "nuevas": [],
- "procesadas": [
-  {
-   "id": "2026-12-19-vii-campeonato-de-espana-y-open-de-dista",
-   "titulo": "VII Campeonato de España y Open de Distancias Cortas",
-   "resultados": 681
-  }
- ],
+ "procesadas": [],
  "pendientes": [],
  "errores": [],
- "sin_cambios": 0,
- "modo": "directo",
+ "sin_cambios": 3,
+ "modo": "diario",
  "videos_vistos": {
-  "RFESS": "Decp1rdSQ_4"
+  "RFESS": "sin directo"
  },
- "competiciones_revisadas": 1,
- "fin": "2026-12-20T13:04:33+00:00"
+ "aviso_directo": "encendido desde las 9:00 (HTTP 200)",
+ "repaso": "3 de 52 (nuevas, próximas y recientes)",
+ "competiciones_revisadas": 3,
+ "calendario_anual_nuevo": "https://fsscv.es/wp-content/uploads/2026/12/CALENDARIO-COMPETICION-1.pdf",
+ "fin": "2026-12-20T16:05:01+00:00"
 }
