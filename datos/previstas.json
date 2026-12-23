@@ -182,14 +182,15 @@
    "fin": "2027-02-07",
    "titulo": "Nippers RFESS de Piscina",
    "medio": "piscina",
-   "categorias": "Nippers",
+   "categorias": "Alevín e infantil",
    "lugar": "Medina del Campo (Valladolid)",
    "organiza": "RFESS",
    "inscripcion": "",
    "estado": "",
    "ambito": "nacional",
    "directo": "https://www.youtube.com/@rfess.oficial",
-   "resultados": "https://rfess.es/deporte/resultados/"
+   "tipo": "tecnificacion",
+   "nota": "Festival formativo de la RFESS, sin clasificaciones ni mínimas. Sábado: campus técnico con deportistas absolutos y evaluaciones. Domingo: relevos con equipos mixtos de distintos clubes, medalla para todos y cierre abierto a las familias. Inscripción por el programa habitual de la RFESS."
   },
   {
    "inicio": "2027-02-14",
@@ -312,14 +313,15 @@
    "fin": "2027-05-30",
    "titulo": "Nippers RFESS de Playa",
    "medio": "playa",
-   "categorias": "Nippers",
+   "categorias": "Alevín e infantil",
    "lugar": "Playa del Campello (Alicante)",
    "organiza": "RFESS",
    "inscripcion": "",
    "estado": "",
    "ambito": "nacional",
    "directo": "https://www.youtube.com/@rfess.oficial",
-   "resultados": "https://rfess.es/deporte/resultados/"
+   "tipo": "tecnificacion",
+   "nota": "Festival formativo de la RFESS, sin clasificaciones ni mínimas. Sábado: campus técnico con deportistas absolutos y evaluaciones. Domingo: relevos con equipos mixtos de distintos clubes, medalla para todos y cierre abierto a las familias. Inscripción por el programa habitual de la RFESS."
   },
   {
    "inicio": "2027-06-05",
