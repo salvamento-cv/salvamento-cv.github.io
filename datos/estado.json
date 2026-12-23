@@ -2209,27 +2209,9 @@
  },
  "2026-12-19-vii-campeonato-de-espana-y-open-de-dista": {
   "huellas": {
-   "Resultados|16-DCOpen26_resultados.pdf": "9dfe52f582429e55",
-   "Resultados|17-DCOpen26_resultados.pdf": "48479f026167d90e",
+   "Resultados": "1f22b24c2b718e20",
    "Dorsales": "2162ee9ffa3c4779",
    "Series": "b36d750bf363668c",
-   "Resultados|01-DCopen26_resultados.pdf": "c4e9b2dc7013680d",
-   "Resultados|02-DCopen26_resultados.pdf": "f30172e7acaf2b9b",
-   "Resultados|03-DCopen26_resultados-1.pdf": "cf5d89d5d82a3e3a",
-   "Resultados|04-DCopen26_resultados-1.pdf": "516afd09957a541f",
-   "Resultados|05-DCopen26_resultados.pdf": "d659b98b9f713f76",
-   "Resultados|06-DCopen26_resultados.pdf": "0544da1cb8b18a22",
-   "Resultados|07-DCopen26_resultados.pdf": "3b24a1bfe5c1ca74",
-   "Resultados|08-DCopen26_resultados.pdf": "c2cf22115ef3fc6f",
-   "Resultados|09-DCopen26_Resultados-1.pdf": "2dba9be4e0bacde3",
-   "Resultados|10-DCOpen26_resultados.pdf": "220cbbb45d987383",
-   "Resultados|11-DCOpen26_resultados.pdf": "b028cced717e9422",
-   "Resultados|12-DCOpen26_resultados.pdf": "07c6330415f6396e",
-   "Resultados|13-DCOpen26_resultados.pdf": "52749437c768ce31",
-   "Resultados|14-DCOpen26_Resultados.pdf": "d057f8bbe16c4277",
-   "Resultados|15-DCOpen26_Resultados.pdf": "019d33d061bc597f",
-   "Resultados|18-DCOpen26_Resultados.pdf": "95b8153d3f20c861",
-   "Resultados|19-DCOpen26_Resultados.pdf": "42e030e4b78b4e79",
    "Preliminares|01-DCopen26_preliminares.pdf": "86df97887ccd27ec",
    "Preliminares|02-DCopen26_preliminares.pdf": "a484812c7112de11",
    "Preliminares|05-DCopen26_preliminares.pdf": "2fd7e5145db0a83e",
@@ -2264,81 +2246,9 @@
     "etag": "\"6b1fd018-1116ef\"",
     "lm": "Mon, 14 Dec 2026 11:16:40 GMT"
    },
-   "Resultados|01-DCopen26_resultados.pdf": {
-    "etag": "\"6b26b524-249e7b\"",
-    "lm": "Sat, 19 Dec 2026 16:47:32 GMT"
-   },
-   "Resultados|02-DCopen26_resultados.pdf": {
-    "etag": "\"6b26b9cc-17f43b\"",
-    "lm": "Sat, 19 Dec 2026 17:07:24 GMT"
-   },
-   "Resultados|03-DCopen26_resultados-1.pdf": {
-    "etag": "\"6b26b9d5-128d65\"",
-    "lm": "Sat, 19 Dec 2026 17:07:33 GMT"
-   },
-   "Resultados|04-DCopen26_resultados-1.pdf": {
-    "etag": "\"6b26b9dd-12943c\"",
-    "lm": "Sat, 19 Dec 2026 17:07:41 GMT"
-   },
-   "Resultados|05-DCopen26_resultados.pdf": {
-    "etag": "\"6b26c291-169e33\"",
-    "lm": "Sat, 19 Dec 2026 17:44:49 GMT"
-   },
-   "Resultados|06-DCopen26_resultados.pdf": {
-    "etag": "\"6b26c31f-169ea2\"",
-    "lm": "Sat, 19 Dec 2026 17:47:11 GMT"
-   },
-   "Resultados|07-DCopen26_resultados.pdf": {
-    "etag": "\"6b26c8d4-15612a\"",
-    "lm": "Sat, 19 Dec 2026 18:11:32 GMT"
-   },
-   "Resultados|08-DCopen26_resultados.pdf": {
-    "etag": "\"6b26cad6-2357a9\"",
-    "lm": "Sat, 19 Dec 2026 18:20:06 GMT"
-   },
-   "Resultados|09-DCopen26_Resultados-1.pdf": {
-    "etag": "\"6b26d03f-128327\"",
-    "lm": "Sat, 19 Dec 2026 18:43:11 GMT"
-   },
-   "Resultados|10-DCOpen26_resultados.pdf": {
-    "etag": "\"6b2804c6-1694a5\"",
-    "lm": "Sun, 20 Dec 2026 16:39:34 GMT"
-   },
-   "Resultados|11-DCOpen26_resultados.pdf": {
-    "etag": "\"6b280519-2351c5\"",
-    "lm": "Sun, 20 Dec 2026 16:40:57 GMT"
-   },
-   "Resultados|12-DCOpen26_resultados.pdf": {
-    "etag": "\"6b280d24-17f6e9\"",
-    "lm": "Sun, 20 Dec 2026 17:15:16 GMT"
-   },
-   "Resultados|13-DCOpen26_resultados.pdf": {
-    "etag": "\"6b2812ae-381480\"",
-    "lm": "Sun, 20 Dec 2026 17:38:54 GMT"
-   },
-   "Resultados|14-DCOpen26_Resultados.pdf": {
-    "etag": "\"6b27b97b-128e76\"",
-    "lm": "Sun, 20 Dec 2026 11:18:19 GMT"
-   },
-   "Resultados|15-DCOpen26_Resultados.pdf": {
-    "etag": "\"6b27ba0f-129823\"",
-    "lm": "Sun, 20 Dec 2026 11:20:47 GMT"
-   },
-   "Resultados|16-DCOpen26_resultados.pdf": {
-    "etag": "\"6b281af4-19682c\"",
-    "lm": "Sun, 20 Dec 2026 18:14:12 GMT"
-   },
-   "Resultados|17-DCOpen26_resultados.pdf": {
-    "etag": "\"6b281968-1801fd\"",
-    "lm": "Sun, 20 Dec 2026 18:07:36 GMT"
-   },
-   "Resultados|18-DCOpen26_Resultados.pdf": {
-    "etag": "\"6b27cc60-127cbb\"",
-    "lm": "Sun, 20 Dec 2026 12:38:56 GMT"
-   },
-   "Resultados|19-DCOpen26_Resultados.pdf": {
-    "etag": "\"6b27cc62-128876\"",
-    "lm": "Sun, 20 Dec 2026 12:38:58 GMT"
+   "Resultados": {
+    "etag": "\"6b2aa8df-23ac54d\"",
+    "lm": "Tue, 22 Dec 2026 16:44:15 GMT"
    },
    "Preliminares|01-DCopen26_preliminares.pdf": {
     "etag": "\"6b265921-12a324\"",
@@ -2440,31 +2350,12 @@
   "urls": {
    "Series": "https://rfess.es/wp-content/uploads/2026/11/DCOPEN26_ListadesalidaV5.pdf",
    "Dorsales": "https://rfess.es/wp-content/uploads/2026/11/DCOPEN26_Dorsales.pdf",
-   "Resultados": "https://rfess.es/wp-content/uploads/2026/12/01-DCopen26_resultados.pdf",
+   "Resultados": "https://rfess.es/wp-content/uploads/2026/12/DCOpen_Resultados-3.pdf",
    "Preliminares": "https://rfess.es/wp-content/uploads/2026/12/01-DCopen26_preliminares.pdf",
    "Finales": "https://rfess.es/wp-content/uploads/2026/12/01-DCOpen26_Finales.pdf"
   },
   "lector": "a9ab5accf3cd",
   "urls_partes": {
-   "Resultados|01-DCopen26_resultados.pdf": "https://rfess.es/wp-content/uploads/2026/12/01-DCopen26_resultados.pdf",
-   "Resultados|02-DCopen26_resultados.pdf": "https://rfess.es/wp-content/uploads/2026/12/02-DCopen26_resultados.pdf",
-   "Resultados|03-DCopen26_resultados-1.pdf": "https://rfess.es/wp-content/uploads/2026/12/03-DCopen26_resultados-1.pdf",
-   "Resultados|04-DCopen26_resultados-1.pdf": "https://rfess.es/wp-content/uploads/2026/12/04-DCopen26_resultados-1.pdf",
-   "Resultados|05-DCopen26_resultados.pdf": "https://rfess.es/wp-content/uploads/2026/12/05-DCopen26_resultados.pdf",
-   "Resultados|06-DCopen26_resultados.pdf": "https://rfess.es/wp-content/uploads/2026/12/06-DCopen26_resultados.pdf",
-   "Resultados|07-DCopen26_resultados.pdf": "https://rfess.es/wp-content/uploads/2026/12/07-DCopen26_resultados.pdf",
-   "Resultados|08-DCopen26_resultados.pdf": "https://rfess.es/wp-content/uploads/2026/12/08-DCopen26_resultados.pdf",
-   "Resultados|09-DCopen26_Resultados-1.pdf": "https://rfess.es/wp-content/uploads/2026/12/09-DCopen26_Resultados-1.pdf",
-   "Resultados|10-DCOpen26_resultados.pdf": "https://rfess.es/wp-content/uploads/2026/12/10-DCOpen26_resultados.pdf",
-   "Resultados|11-DCOpen26_resultados.pdf": "https://rfess.es/wp-content/uploads/2026/12/11-DCOpen26_resultados.pdf",
-   "Resultados|12-DCOpen26_resultados.pdf": "https://rfess.es/wp-content/uploads/2026/12/12-DCOpen26_resultados.pdf",
-   "Resultados|13-DCOpen26_resultados.pdf": "https://rfess.es/wp-content/uploads/2026/12/13-DCOpen26_resultados.pdf",
-   "Resultados|14-DCOpen26_Resultados.pdf": "https://rfess.es/wp-content/uploads/2026/12/14-DCOpen26_Resultados.pdf",
-   "Resultados|15-DCOpen26_Resultados.pdf": "https://rfess.es/wp-content/uploads/2026/12/15-DCOpen26_Resultados.pdf",
-   "Resultados|16-DCOpen26_resultados.pdf": "https://rfess.es/wp-content/uploads/2026/12/16-DCOpen26_resultados.pdf",
-   "Resultados|17-DCOpen26_resultados.pdf": "https://rfess.es/wp-content/uploads/2026/12/17-DCOpen26_resultados.pdf",
-   "Resultados|18-DCOpen26_Resultados.pdf": "https://rfess.es/wp-content/uploads/2026/12/18-DCOpen26_Resultados.pdf",
-   "Resultados|19-DCOpen26_Resultados.pdf": "https://rfess.es/wp-content/uploads/2026/12/19-DCOpen26_Resultados.pdf",
    "Preliminares|01-DCopen26_preliminares.pdf": "https://rfess.es/wp-content/uploads/2026/12/01-DCopen26_preliminares.pdf",
    "Preliminares|02-DCopen26_preliminares.pdf": "https://rfess.es/wp-content/uploads/2026/12/02-DCopen26_preliminares.pdf",
    "Preliminares|05-DCopen26_preliminares.pdf": "https://rfess.es/wp-content/uploads/2026/12/05-DCopen26_preliminares.pdf",
@@ -2491,30 +2382,54 @@
    "Finales|17-DCOpen26_Finales.pdf": "https://rfess.es/wp-content/uploads/2026/12/17-DCOpen26_Finales.pdf"
   },
   "estado": "ok",
-  "resultados": 1256,
-  "faltan": 43,
+  "resultados": 1293,
+  "faltan": 3,
   "muestra": {
    "filas": [],
    "pruebas_leidas": [
-    "50 m. natación con obstáculos categoría femenina",
-    "50 m. natación con obstáculos categoría masculina",
+    "50 m. natación con obstáculos juvenil femenino",
+    "50 m. natación con obstáculos junior femenino",
+    "50 m. natación con obstáculos absoluta femenina",
+    "50 m. natación con obstáculos juvenil masculino",
+    "50 m. natación con obstáculos junior masculino",
+    "50 m. natación con obstáculos absoluta masculino",
     "4x25 m. relevo natación con obstáculos absoluta femenina",
     "4x25 m. relevo natación con obstáculos absoluta masculina",
-    "50 m. socorrista categoría femenina",
-    "50 m. socorrista categoría masculina",
-    "50 m. combinada de salvamento categoría femenina",
-    "50 m. combinada de salvamento categoría masculina",
+    "50 m. socorrista juvenil femenino",
+    "50 m. socorrista junior femenino",
+    "50 m. socorrista absoluta femenino",
+    "50 m. socorrista juvenil masculino",
+    "50 m. socorrista junior masculino",
+    "50 m. socorrista absoluta masculino",
+    "50 m. combinada de salvamento juvenil femenino",
+    "50 m. combinada de salvamento junior femenino",
+    "50 m. combinada de salvamento absoluta femenino",
+    "50 m. combinada de salvamento juvenil masculino",
+    "50 m. combinada de salvamento junior masculino",
+    "50 m. combinada de salvamento absoluta masculino",
     "4x25 m. relevo socorrista mixto absoluta mixta",
-    "100 m. supersocorrista categoría femenina",
-    "100 m. supersocorrista categoría masculina",
-    "25 m. remolque de maniquí categoría femenina",
-    "25 m. remolque de maniquí categoría masculina",
-    "50 m. remolque de maniquí con aletas categoría femenina",
-    "50 m. remolque de maniquí con aletas categoría masculina",
+    "100 m. supersocorrista juvenil femenino",
+    "100 m. supersocorrista junior femenino",
+    "100 m. supersocorrista absoluta femenino",
+    "100 m. supersocorrista juvenil masculino",
+    "100 m. supersocorrista junior masculino",
+    "100 m. supersocorrista absoluta masculino",
+    "25 m. remolque de maniquí juvenil femenino",
+    "25 m. remolque de maniquí junior femenino",
+    "25 m. remolque de maniquí absoluta femenino",
+    "25 m. remolque de maniquí juvenil masculino",
+    "25 m. remolque de maniquí junior masculino",
+    "25 m. remolque de maniquí absoluta masculino",
+    "50 m. remolque de maniquí con aletas juvenil femenino",
+    "50 m. remolque de maniquí con aletas junior femenino",
+    "50 m. remolque de maniquí con aleta absoluta femenino",
+    "50 m. remolque de maniquí con aleta juvenil masculino",
+    "50 m. remolque de maniquí con aleta junior masculino",
+    "50 m. remolque de maniquí con aleta absoluta masculino",
     "4x25 m. relevo combinado absoluta femenina",
     "4x25 m. relevo combinado absoluta masculina"
    ]
   },
-  "fecha_proceso": "2026-12-20T18:20:20+00:00"
+  "fecha_proceso": "2026-12-23T06:03:48+00:00"
  }
 }
