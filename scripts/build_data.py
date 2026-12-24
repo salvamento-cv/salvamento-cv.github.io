@@ -16,7 +16,7 @@ for p in sorted(src.glob("*.json")):
     c = json.loads(p.read_text(encoding="utf-8"))
     c["id"] = p.stem
     comps.append(c)
-ids = {c["id"] for c in comps}
+ids = {c["id"] for c in comps if c.get("medio") != "playa"}   # la playa va en su propio archivo (data/playa.js), que lee la app
 # Horario por prueba que la federación publica aparte (datos/horarios/<id>.json, p. ej. la "Previsión horaria" de la RFESS)
 for c in comps:
     hp = src / "horarios" / f"{c['id']}.json"
@@ -122,6 +122,8 @@ for c in comps:
     for r in filas:
         if r.get("club") in MISMO_CLUB:
             r["club"] = MISMO_CLUB[r["club"]]
+    if c.get("clubes_oficial"):
+        c["clubes_oficial"] = {MISMO_CLUB.get(k, k): v for k, v in c["clubes_oficial"].items()}
 completados = 0
 for c in comps:
     for p in c.get("pruebas", []):
@@ -302,10 +304,16 @@ def rfess_corto(f):
     return json.dumps(rk, ensure_ascii=False)
 (out.parent / "rfess.js").write_text("window.RFESS = " + rfess_corto(rk_p) + ";\nwindow.RECORDS = " + leer_js(rc_p) +
                                      ";\nwindow.MINIMAS = " + leer_js(mn_p) + ";\n", encoding="utf-8")
+playas = [c for c in comps if c.get("medio") == "playa"]
+comps = [c for c in comps if c.get("medio") != "playa"]
 texto = json.dumps({"calendario": cal, "competiciones": comps, "robot": robot}, ensure_ascii=False)
 # Huella de los datos: la app abierta consulta data/version.json (pocos bytes) para saber si hay datos nuevos.
 import hashlib
 huella = hashlib.sha1(texto.encode("utf-8")).hexdigest()[:12]
 out.write_text("window.DATA = " + texto + ";\nwindow.DATA_V = " + json.dumps(huella) + ";\n", encoding="utf-8")
-(out.parent / "version.json").write_text(json.dumps({"v": huella}), encoding="utf-8")
-print(f"{limpiados} clubes limpiados; {separadas} filas de lanzamiento separadas; {completados} años completados; {len(cal)} en calendario, {len(comps)} con datos -> {out}")
+# Playa: puestos y puntos, sin tiempos. Lleva su propia huella para que la app sepa cuándo cambia.
+playa = json.dumps({"competiciones": playas}, ensure_ascii=False)
+huella_playa = hashlib.sha1(playa.encode("utf-8")).hexdigest()[:12]
+(out.parent / "playa.js").write_text("window.PLAYA = " + playa + ";\nwindow.PLAYA_V = " + json.dumps(huella_playa) + ";\n", encoding="utf-8")
+(out.parent / "version.json").write_text(json.dumps({"v": huella, "playa": huella_playa}), encoding="utf-8")
+print(f"{limpiados} clubes limpiados; {separadas} filas de lanzamiento separadas; {completados} años completados; {len(cal)} en calendario, {len(comps)} con datos, {len(playas)} de playa -> {out}")

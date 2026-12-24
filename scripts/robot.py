@@ -20,6 +20,7 @@ import pdfplumber
 
 sys.path.insert(0, str(Path(__file__).parent))
 import parser as P  # noqa: E402
+import playa as PY  # noqa: E402
 import ranking_rfess as RK  # noqa: E402
 import records_rfess as RC  # noqa: E402
 import liveheats as LH  # noqa: E402
@@ -34,7 +35,7 @@ DOCS = ["Circular", "Dorsales", "Series", "Resultados", "Preliminares", "Finales
 SOLO_ROBOT = ("Preliminares", "Finales")   # se leen, pero no salen como botón en la app
 MESES = {m: i for i, m in enumerate(["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto",
                                      "septiembre", "octubre", "noviembre", "diciembre"], 1)}
-LECTOR = hashlib.sha256((Path(__file__).parent / "parser.py").read_bytes()).hexdigest()[:12]  # versión del lector
+LECTOR = hashlib.sha256(b"".join((Path(__file__).parent / f).read_bytes() for f in ("parser.py", "playa.py"))).hexdigest()[:12]  # versión del lector
 log = {"inicio": datetime.now(timezone.utc).isoformat(timespec="seconds"), "nuevas": [], "procesadas": [],
        "pendientes": [], "errores": [], "sin_cambios": 0}
 
@@ -271,11 +272,17 @@ def procesar(comp, cal_e, estado):
         huellas = {k: huella(b) for k, b in contenidos.items()}
         base = {"huellas": huellas, "http": http_nuevo, "urls": dict(docs), "lector": LECTOR,
                 **({"urls_partes": {k: u for _, u, k in piezas if "|" in k}} if any("|" in k for _, _, k in piezas) else {})}
-        data = P.build(tmp)
-        leidas = sum(len(p["resultados"]) for p in data["pruebas"])
-        res_pdfs = sorted((tmp / "resultados").glob("*.pdf")) if (tmp / "resultados").exists() else []
+        res_pdfs = P.all_pdfs(tmp, "resultados")
         res_pdf = res_pdfs[0] if res_pdfs else None
-        filas = [f for rp in res_pdfs for f in filas_pdf(rp)]
+        ser_pdfs, dor_pdfs = P.all_pdfs(tmp, "series"), P.all_pdfs(tmp, "dorsales")
+        playa = PY.es_playa((res_pdfs + ser_pdfs)[0])
+        if playa:   # la playa no lleva tiempos: tiene su propio lector
+            data, leidas = PY.construir(res_pdfs, ser_pdfs, dor_pdfs)
+            filas = [f for rp in res_pdfs for f in PY.filas(rp)]
+        else:
+            data = P.build(tmp)
+            leidas = sum(len(p["resultados"]) for p in data["pruebas"])
+            filas = [f for rp in res_pdfs for f in filas_pdf(rp)]
         esperadas = len(filas)
         if res_pdf and "--diagnostico" in sys.argv and leidas != esperadas:   # copia del texto para mejorar el lector
             (DATOS / "diagnostico").mkdir(exist_ok=True)
@@ -292,7 +299,7 @@ def procesar(comp, cal_e, estado):
                                    "muestra": no_leidas(filas, data)}
             log["pendientes"].append({"id": cal_e["id"], "titulo": cal_e["titulo"], "motivo": estado[cal_e["id"]]["motivo"]})
             return True
-        if data.get("piscina") is None:
+        if data.get("piscina") is None and not playa:
             data["piscina"] = 25
         (DATOS / f"{cal_e['id']}.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
         extra = {"faltan": esperadas - leidas, "muestra": no_leidas(filas, data)} if res_pdf and leidas < esperadas else {}
