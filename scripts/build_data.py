@@ -305,6 +305,12 @@ def rfess_corto(f):
 (out.parent / "rfess.js").write_text("window.RFESS = " + rfess_corto(rk_p) + ";\nwindow.RECORDS = " + leer_js(rc_p) +
                                      ";\nwindow.MINIMAS = " + leer_js(mn_p) + ";\n", encoding="utf-8")
 playas = [c for c in comps if c.get("medio") == "playa"]
+# Entre la inscripción y el día, a veces se cambia una prueba por otra. Cuando ya ha pasado, las que no
+# tienen resultados no se hicieron: se quitan para que no salgan como pendientes.
+fin_de = {e["id"]: e.get("fin") or e["inicio"] for e in cal}
+for c in playas:
+    if fin_de.get(c["id"], "9999") < date.today().isoformat() and any(p["resultados"] for p in c["pruebas"]):
+        c["pruebas"] = [p for p in c["pruebas"] if p["resultados"]]
 comps = [c for c in comps if c.get("medio") != "playa"]
 texto = json.dumps({"calendario": cal, "competiciones": comps, "robot": robot}, ensure_ascii=False)
 # Huella de los datos: la app abierta consulta data/version.json (pocos bytes) para saber si hay datos nuevos.

@@ -161,7 +161,9 @@ def leer_inscritos(pdf):
     pruebas, actual, serie = {}, None, 0
     for lineas in paginas(pdf):
         for l in lineas:
-            if PRUEBA.match(l):
+            if "ampeonato" in l:   # el nombre del campeonato, a veces encima de otra línea: no es una prueba
+                actual = None
+            elif PRUEBA.match(l):
                 titulo = nombre_prueba(l)
                 if actual is not pruebas.get(titulo):
                     serie = 0
