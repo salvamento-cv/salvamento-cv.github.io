@@ -135,29 +135,10 @@
    "Series": "https://fsscv.es/wp-content/uploads/2026/10/Series-Full-Playa-24102026.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2026/10/RESULTADOS-FULL-BEACH-24102026.pdf"
   },
-  "lector": "a9ab5accf3cd",
-  "estado": "pendiente",
-  "motivo": "filas PDF 17, leídas 0",
-  "muestra": {
-   "filas": [
-    "15 SERENO RÍOS, PABLO 2014 Club Leucante Descalificado",
-    "6 JUAN GÓMEZ, VERA 2015 Club Deportivo Sirenas de Catarroja Descalificado",
-    "24 MORENO DE LA OSSA, MARTIN 2015 Club Salvamento y Natación Silla Baja",
-    "8 AGUILERA GUTIÉRREZ, LAIA 2018 Club Deportivo Sirenas de Catarroja Baja",
-    "25 GARCIA ENCARNACION, IRENE 2012 Club Deportivo Natación Aldaia Baja",
-    "32 ALMENDROS DÍAZ, PEDRO 2004 Club Natación SOS Bétera Baja",
-    "13 OLAVE SÁNCHEZ, UNAI 2014 Club Leucante Baja",
-    "24 MORENO DE LA OSSA, MARTIN 2015 Club Salvamento y Natación Silla Baja",
-    "31 ARNAL GARCIA, AINA 2008 Club Natación SOS Bétera Baja",
-    "32 SÁENZ MORALES, SOFIA 2010 Club Amics de Riudoms Descalificado",
-    "33 VIDAL GARCIA, RUT 2006 Club Amics de Riudoms Descalificado",
-    "35 ALMENDROS DIAZ, JORGE 2010 Club Natación SOS Bétera Baja",
-    "36 ALMENDROS DÍAZ, PEDRO 2004 Club Natación SOS Bétera Baja",
-    "37 RODES GALVEZ, DANIEL 2000 Club Salvamento y Natación Silla Descalificado",
-    "4 CABALLERO FUSET, LOLA Club Natación SOS Bétera (absoluta) Descalificado"
-   ],
-   "pruebas_leidas": []
-  }
+  "lector": "177aef1813ca",
+  "estado": "ok",
+  "resultados": 325,
+  "fecha_proceso": "2026-12-24T17:10:07+00:00"
  },
  "2026-10-24-flg-piscina": {
   "huellas": {
@@ -251,24 +232,10 @@
    "Series": "https://fsscv.es/wp-content/uploads/2026/05/Lista-inscritos-cpto.-autonomico-benjalev-28062026.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2026/05/Resultados-autonomico-benjalev-28062026.pdf"
   },
-  "lector": "a9ab5accf3cd",
-  "estado": "pendiente",
-  "motivo": "filas PDF 10, leídas 0",
-  "muestra": {
-   "filas": [
-    "32 PLASENCIA MONROY, DORIAN MANUEL 2017 Club Deportivo Sirenas de Catarroja Baja",
-    "7 SABIROV, DANIEL 2018 Club Leucante Baja",
-    "25 DIEZ IBAÑEZ, ADRIANA 2017 Club Natación Top Ten Alicante Descalificado",
-    "32 PLASENCIA MONROY, DORIAN MANUEL 2017 Club Deportivo Sirenas de Catarroja Baja",
-    "6 SABIROV, DANIEL 2018 Club Leucante Baja",
-    "7 PEIRÓ ALFONSO, NICOLÁS 2018 Club Deportivo Sirenas de Catarroja Descalificado",
-    "31 PLASENCIA MONROY, DORIAN MANUEL 2017 Club Deportivo Sirenas de Catarroja Baja",
-    "32 PERONA CAMEROS, VÍCTOR 2017 Club Leucante Descalificado",
-    "8 AGUILERA GUTIÉRREZ, LAIA 2018 Club Deportivo Sirenas de Catarroja Descalificado",
-    "7 SABIROV, DANIEL 2018 Club Leucante Baja"
-   ],
-   "pruebas_leidas": []
-  }
+  "lector": "177aef1813ca",
+  "estado": "ok",
+  "resultados": 223,
+  "fecha_proceso": "2026-12-24T17:10:42+00:00"
  },
  "2026-06-27-playa-infcad": {
   "huellas": {
@@ -301,29 +268,10 @@
    "Series": "https://fsscv.es/wp-content/uploads/2026/05/lista-inscitos-autonomico-infcad-27062026.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2026/05/Resultados-autonomico-infcad-27062026.pdf"
   },
-  "lector": "a9ab5accf3cd",
-  "estado": "pendiente",
-  "motivo": "filas PDF 16, leídas 0",
-  "muestra": {
-   "filas": [
-    "10 VERA VAILLANT, CANDELA 2013 Club Leucante Descalificado 7",
-    "3 GARCIA NAVARRO, EMMA Club Deportivo Sirenas de Catarroja (cadete) Descalificado",
-    "28 ZHANG, SHUHAN 2013 Club Natación SOS Bétera Baja",
-    "21 STANCIU COZAC , AINHOA 2014 Club Natación Top Ten Alicante Baja",
-    "22 GARCÍA GARCÍA, MARTA 2014 Club Deportivo Sirenas de Catarroja Descalificado",
-    "23 GONZÁLEZ CHRISTOPHE, NICOLE 2015 Club Leucante Descalificado",
-    "21 ALVAREZ ALVES, TAMIRA 2012 Club Deportivo Neptuno Benidorm Descalificado",
-    "28 ZHANG, SHUHAN 2013 Club Natación SOS Bétera Baja",
-    "23 STANCIU COZAC , AINHOA 2014 Club Natación Top Ten Alicante Baja",
-    "36 BARQUIN ESPI, PABLO 2015 Club Natación SOS Bétera Descalificado",
-    "37 VASILEV CASANOVA, VICTOR 2015 Club Salvamento y Natación Silla Descalificado",
-    "3 DIAZ MARTIN, MARINA Club Deportivo Neptuno Benidorm (cadete) Descalificado",
-    "5 HIDALGO LLINARES, HECTOR Club Leucante (cadete) Descalificado",
-    "23 STANCIU COZAC , AINHOA 2014 Club Natación Top Ten Alicante Baja",
-    "37 AGUILERA GUTIÉRREZ, BLAI 2015 Club Deportivo Sirenas de Catarroja Descalificado"
-   ],
-   "pruebas_leidas": []
-  }
+  "lector": "177aef1813ca",
+  "estado": "ok",
+  "resultados": 446,
+  "fecha_proceso": "2026-12-24T17:11:12+00:00"
  },
  "2026-06-13-playa-abs": {
   "huellas": {
@@ -356,29 +304,10 @@
    "Series": "https://fsscv.es/wp-content/uploads/2026/05/Lista-inscritos-Cpto.-autonomico-absmaster-13062026.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2026/05/Resultados-Cpto.-autonomico-abs-1314062026.pdf"
   },
-  "lector": "a9ab5accf3cd",
-  "estado": "pendiente",
-  "motivo": "filas PDF 84, leídas 0",
-  "muestra": {
-   "filas": [
-    "37 URBANO ROBLEDO, AITANA 2011 Club Deportivo Sirenas de Catarroja Baja",
-    "38 JUAN GOMEZ, AILA 2011 Club Deportivo Sirenas de Catarroja Baja",
-    "39 JUAN LOBATO, SERENA 1996 Club Leucante Baja",
-    "17 URBANO ROBLEDO, AITANA 2011 Club Deportivo Sirenas de Catarroja Baja",
-    "18 JUAN GOMEZ, AILA 2011 Club Deportivo Sirenas de Catarroja Baja",
-    "53 PERAMOS COMOS, HUGO 2010 Club Deportivo Sirenas de Catarroja Baja",
-    "54 SIRVENT RUIZ, PABLO 2003 Club Leucante Baja",
-    "21 PERAMOS COMOS, HUGO 2010 Club Deportivo Sirenas de Catarroja Baja",
-    "43 ROMAN, CARLA-STEFANIA 2010 Club Deportivo Sirenas de Catarroja Baja",
-    "44 URBANO ROBLEDO, AITANA 2011 Club Deportivo Sirenas de Catarroja Baja",
-    "45 JUAN GOMEZ, AILA 2011 Club Deportivo Sirenas de Catarroja Descalificado",
-    "16 ROMAN, CARLA-STEFANIA 2010 Club Deportivo Sirenas de Catarroja Baja",
-    "17 URBANO ROBLEDO, AITANA 2011 Club Deportivo Sirenas de Catarroja Baja",
-    "18 JUAN GOMEZ, AILA 2011 Club Deportivo Sirenas de Catarroja Descalificado",
-    "64 PERAMOS COMOS, HUGO 2010 Club Deportivo Sirenas de Catarroja Baja"
-   ],
-   "pruebas_leidas": []
-  }
+  "lector": "177aef1813ca",
+  "estado": "ok",
+  "resultados": 1060,
+  "fecha_proceso": "2026-12-24T17:12:01+00:00"
  },
  "2026-06-06-heroes": {
   "huellas": {
@@ -447,29 +376,10 @@
    "Series": "https://fsscv.es/wp-content/uploads/2026/04/Lista-inscritos-III-Jornada-Copa-playa-16052026.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2026/04/Resultados-III-Jornada-I-Copa-playa-16052025.pdf"
   },
-  "lector": "a9ab5accf3cd",
-  "estado": "pendiente",
-  "motivo": "filas PDF 49, leídas 0",
-  "muestra": {
-   "filas": [
-    "21 URBANO ROBLEDO, AITANA 2011 Club Deportivo Sirenas de Catarroja Baja",
-    "30 GOMEZ CASILDA, RICARDO 2008 Club Deportivo Natación Aldaia Baja",
-    "31 DIONIS GONZALEZ, GUILLERMO 2009 Club Leucante Baja",
-    "32 HERRERO LLOPIS, LUCA 2011 Club Natación Top Ten Alicante Baja",
-    "33 AGULLO RODRIGUEZ, DANIEL 2011 Club Leucante Baja",
-    "34 BOVEDA LORENTE, DANIEL 2004 Club Salvamento y Natación Silla Baja",
-    "35 MATEU PLANELLS, MANUEL 2004 Club Salvamento y Natación Silla Baja",
-    "36 CHOCERO SÁNCHEZ, AARÓN 2010 Club Leucante Baja",
-    "3 SERRANO TORRES, LOURDES 1974 Club Natación SOS Bétera Baja",
-    "8 PEREZ PAYNO, IGNACIO 1973 Club Natación SOS Bétera Baja",
-    "18 VILA PEIRO, BRIAN 2012 Club Natación Top Ten Alicante Baja",
-    "19 AKCHICHE, ABDELGHANI RACIM 2013 Club Natación Top Ten Alicante Baja",
-    "19 DIEZ IBÁÑEZ, ROCIO 2014 Club Natación Top Ten Alicante Baja",
-    "16 YAYONARDO PEREZ, ISABELLA ALEJANDRA 2016 Club Natación Top Ten Alicante Baja",
-    "17 REQUENA ROMEU, TELMA 2016 Club Deportivo Sirenas de Catarroja Baja"
-   ],
-   "pruebas_leidas": []
-  }
+  "lector": "177aef1813ca",
+  "estado": "ok",
+  "resultados": 412,
+  "fecha_proceso": "2026-12-24T17:12:43+00:00"
  },
  "2026-04-26-benifaio": {
   "huellas": {
@@ -637,29 +547,10 @@
    "Dorsales": "https://fsscv.es/wp-content/uploads/2026/02/Dorsales-II-Jornada-Copa-Playa-28022026.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2026/02/Resultados-II-Jornada-Copa-playa-28022026.pdf"
   },
-  "lector": "a9ab5accf3cd",
-  "estado": "pendiente",
-  "motivo": "filas PDF 15, leídas 0",
-  "muestra": {
-   "filas": [
-    "14 MIRAVET SERRANO, ANGELA 2009 Club Natación SOS Bétera Baja",
-    "15 ORDOÑEZ BOCHONS, ANA INES 2007 Club Natación SOS Bétera Baja",
-    "29 HERRERO LLOPIS, LUCA 2011 Club Natación Top Ten Alicante Baja",
-    "8 PEREZ PAYNO, IGNACIO 1973 Club Natación SOS Bétera Baja",
-    "16 ORDOÑEZ BOCHONS, ANA INES 2007 Club Natación SOS Bétera Baja",
-    "26 LOPEZ ALCOLEA, SERGIO 2007 Club Leucante Baja",
-    "27 HERRERO LLOPIS, LUCA 2011 Club Natación Top Ten Alicante Baja",
-    "6 MELGUIZO MEGÍAS, DAVID 1980 Club Leucante Baja",
-    "7 PEREZ PAYNO, IGNACIO 1973 Club Natación SOS Bétera Baja",
-    "30 CARBONELL SEMESHKO, YERAY-ENRIQUE 2010 Club Deportivo Sirenas de Catarroja Baja",
-    "31 HERRERO LLOPIS, LUCA 2011 Club Natación Top Ten Alicante Baja",
-    "32 GINERES GARRE, JORGE 2008 Club Leucante Descalificado",
-    "14 PASTOR HERRADOR, ANHEL 2015 Club Deportivo Sirenas de Catarroja Baja",
-    "18 SIRVENT RUIZ, MARTA 2005 Club Leucante Baja",
-    "25 CARBONELL SEMESHKO, YERAY-ENRIQUE 2010 Club Deportivo Sirenas de Catarroja Baja"
-   ],
-   "pruebas_leidas": []
-  }
+  "lector": "177aef1813ca",
+  "estado": "ok",
+  "resultados": 330,
+  "fecha_proceso": "2026-12-24T17:13:57+00:00"
  },
  "2026-02-22-betera": {
   "huellas": {
@@ -940,29 +831,10 @@
    "Series": "https://fsscv.es/wp-content/uploads/2025/10/Lista-inscritos-Full-Live-Beach-25102025-1.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2025/10/Resultados-Full-Life-Beach-25102025.pdf"
   },
-  "lector": "a9ab5accf3cd",
-  "estado": "pendiente",
-  "motivo": "filas PDF 52, leídas 0",
-  "muestra": {
-   "filas": [
-    "40 BRICIO MORENO, ALICIA 2007 Club Natación SOS Bétera Baja",
-    "41 LLUCH RODRIGUEZ, MARINA 2009 Club Salvamento y Natación Silla Baja",
-    "42 MUÑOZ DE MORALES CASTRO, CELIA 1994 Club Salvamento y Natación Silla Baja",
-    "31 INIESTA CARREÑO, LUCAS 2011 Club Natación Top Ten Alicante Baja",
-    "32 ESPARCIA DYACHENKO, DANIEL 2011 Club Natación Top Ten Alicante Baja",
-    "33 RENGEL ORTEGA, AITOR 2007 Club Salvamento y Natación Silla Baja",
-    "34 FERNÁNDEZ MORELLÓ, ALVARO 2008 Club Salvamento y Natación Silla Baja",
-    "14 ROMERO DELGADO, LEYRE 2013 Club Deportivo Natación Aldaia Baja",
-    "20 LIMONGE GARCIA, AARON 2012 Club Deportivo Sirenas de Catarroja Baja",
-    "14 GISPERT GARCÍA, AINA 2015 Club Amics de Riudoms Baja",
-    "15 CHINCHILLA MUELAS, JULIA 2014 Club Natación SOS Bétera Baja",
-    "27 SERENO RÍOS, PABLO 2014 Club Leucante Baja",
-    "28 OLAVE SÁNCHEZ, UNAI 2014 Club Leucante Baja",
-    "19 LOPEZ GOMEZ, CARLA 2016 Club Natación SOS Bétera Baja",
-    "19 BALAN URSU, KEVIN STEFAN 2016 Club Amics de Riudoms Baja"
-   ],
-   "pruebas_leidas": []
-  }
+  "lector": "177aef1813ca",
+  "estado": "ok",
+  "resultados": 441,
+  "fecha_proceso": "2026-12-24T17:15:55+00:00"
  },
  "2025-06-14-campeonato-autonomico-de-playa-jocs-espo": {
   "huellas": {
@@ -995,29 +867,10 @@
    "Series": "https://fsscv.es/wp-content/uploads/2025/06/Series-autonomico-playa-absmaster-1415062025.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2025/06/Resultados-autonomico-absmaster-1415062025.pdf"
   },
-  "lector": "a9ab5accf3cd",
-  "estado": "pendiente",
-  "motivo": "filas PDF 64, leídas 0",
-  "muestra": {
-   "filas": [
-    "37 MUÑOZ DE MORALES CASTRO, CELIA 1994 Club Salvamento y Natación Silla Baja",
-    "38 CABANILLAS RODRIGUEZ, NATALIA 2007 Club Salvamento y Natación Silla Baja",
-    "39 HERRADA RUIZ, LAURA 2010 Club Deportivo Natación Aldaia Baja",
-    "59 CARBONELL SEMESHKO, YERAY-ENRIQUE 2010 Club Deportivo Sirenas de Catarroja Baja",
-    "60 CERVERA LOPEZ, ADRIAN 1992 Club Salvamento y Natación Silla Baja",
-    "5 SERRANO TORRES, LOURDES 1974 Club Natación SOS Bétera Baja",
-    "6 SEMPERE FERRE, VERONICA 1993 Club Leucante Baja",
-    "11 GOMEZ GRACIA, GONZALO 1992 Club Leucante Baja",
-    "4 RUBIO IBAÑEZ, IGNACIO Club Deportivo Sirenas de Catarroja (absoluta) Baja",
-    "5 ALBERT FUENTES, CARLOS Club Salvamento y Natación Silla (absoluta) Descalificado 12",
-    "52 HERRADA RUIZ, LAURA 2010 Club Deportivo Natación Aldaia Baja",
-    "53 ALAGARDA CHIRIVELLA, MAR 2009 Club Deportivo Sirenas de Catarroja Baja",
-    "54 MARTINEZ MATEU, PAULA 2009 Club Salvamento y Natación Silla Baja",
-    "64 CARBONELL SEMESHKO, YERAY-ENRIQUE 2010 Club Deportivo Sirenas de Catarroja Baja",
-    "65 CERVERA LOPEZ, ADRIAN 1992 Club Salvamento y Natación Silla Baja"
-   ],
-   "pruebas_leidas": []
-  }
+  "lector": "177aef1813ca",
+  "estado": "ok",
+  "resultados": 1346,
+  "fecha_proceso": "2026-12-24T17:16:47+00:00"
  },
  "2025-06-08-campeonato-autonomico-de-playa-jocs-espo": {
   "huellas": {
@@ -1050,29 +903,10 @@
    "Series": "https://fsscv.es/wp-content/uploads/2025/05/Series-autonomico-benjalv-08062025.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2025/05/Resultados-autonomico-benjalev-08062025.pdf"
   },
-  "lector": "a9ab5accf3cd",
-  "estado": "pendiente",
-  "motivo": "filas PDF 25, leídas 0",
-  "muestra": {
-   "filas": [
-    "24 ERMACHKOVA, VIKTORIA 2015 PS Water Benidorm Baja",
-    "25 MARTINEZ RUIZ, ANDREA 2016 PS Water Benidorm Baja",
-    "26 SARABIA ARIZA, MIRIAM 2016 Club Natación SOS Bétera Baja",
-    "37 VAZQUEZ MORENO, LUCA 2015 Club Deportivo Sirenas de Catarroja Baja",
-    "23 GONZÁLEZ COLMÁN, CHLOE 2017 Club Deportivo Sirenas de Catarroja Baja",
-    "24 MARTINEZ PEREZ, DANIELA 2017 Club Natación Red Mar Top Ten Alicante Baja",
-    "22 HUERTAS PINILLA, ANGEL 2017 Club Deportivo Sirenas de Catarroja Baja",
-    "23 DEL CASTILLO MARTINEZ, LUIS 2017 Club Natación Red Mar Top Ten Alicante Baja",
-    "24 GARCIA VERDET, HUGO 2017 Club Deportivo Sirenas de Catarroja Baja",
-    "24 ERMACHKOVA, VIKTORIA 2015 PS Water Benidorm Baja",
-    "25 MARTINEZ RUIZ, ANDREA 2016 PS Water Benidorm Baja",
-    "26 SARABIA ARIZA, MIRIAM 2016 Club Natación SOS Bétera Baja",
-    "20 CONTRERAS HORTA, ISRAEL 2016 PS Water Benidorm Baja",
-    "37 VAZQUEZ MORENO, LUCA 2015 Club Deportivo Sirenas de Catarroja Baja",
-    "20 AGUILERA GUTIÉRREZ, LAIA 2018 Club Deportivo Sirenas de Catarroja Baja"
-   ],
-   "pruebas_leidas": []
-  }
+  "lector": "177aef1813ca",
+  "estado": "ok",
+  "resultados": 341,
+  "fecha_proceso": "2026-12-24T17:17:16+00:00"
  },
  "2025-06-07-campeonato-autonomico-de-playa-jocs-espo": {
   "huellas": {
@@ -1105,29 +939,10 @@
    "Series": "https://fsscv.es/wp-content/uploads/2025/05/Series-autonomico-infcad-07062025.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2025/05/Resultados-autonomico-infcad-07062025.pdf"
   },
-  "lector": "a9ab5accf3cd",
-  "estado": "pendiente",
-  "motivo": "filas PDF 38, leídas 0",
-  "muestra": {
-   "filas": [
-    "30 GALLARDO LOPEZ, MARIO 2012 Club Natación Red Mar Top Ten Alicante Baja 30",
-    "5 HEREDIA MARTINEZ, MARCOS PS Water Benidorm (infantil) Descalificado 12",
-    "4 ALEGRE FERNANDEZ, CLAUDIA PS Water Benidorm (cadete) Baja",
-    "27 MAYOR ZILLI, CHLOE 2014 PS Water Benidorm Baja",
-    "28 AVAYAN, MARIA 2014 Club Natación Red Mar Top Ten Alicante Baja",
-    "29 DIEZ IBÁÑEZ, ROCIO 2014 Club Natación Red Mar Top Ten Alicante Baja",
-    "30 MIÑAN BARRANCO , SARA 2013 Club Natación Red Mar Top Ten Alicante Baja",
-    "24 SHAMSHYN, HLIB 2013 PS Water Benidorm Baja",
-    "25 SANTAMARÍA POSTOLACHE, VÍCTOR 2013 Club Leucante Baja",
-    "26 HERNANDEZ ASENSI, LEO 2014 Club Natación SOS Bétera Descalificado 12",
-    "30 GALLARDO LOPEZ, MARIO 2012 Club Natación Red Mar Top Ten Alicante Baja",
-    "27 MIÑAN BARRANCO , SARA 2013 Club Natación Red Mar Top Ten Alicante Baja",
-    "28 AVAYAN, MARIA 2014 Club Natación Red Mar Top Ten Alicante Baja",
-    "29 DIEZ IBÁÑEZ, ROCIO 2014 Club Natación Red Mar Top Ten Alicante Baja",
-    "30 GUILLOT MARTINEZ, DANIELA 2013 Club Natación SOS Bétera Baja"
-   ],
-   "pruebas_leidas": []
-  }
+  "lector": "177aef1813ca",
+  "estado": "ok",
+  "resultados": 416,
+  "fecha_proceso": "2026-12-24T17:17:45+00:00"
  },
  "2025-05-17-ii-jornada-del-circuito-de-playa-de-la-c": {
   "huellas": {
@@ -1160,29 +975,10 @@
    "Series": "https://fsscv.es/wp-content/uploads/2025/04/Series-II-Jornada-circuito-de-playa.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2025/04/Resultados-II-Jornada-circuito-playa-17052025.pdf"
   },
-  "lector": "a9ab5accf3cd",
-  "estado": "pendiente",
-  "motivo": "filas PDF 48, leídas 0",
-  "muestra": {
-   "filas": [
-    "15 IBARS ABELLAN, CARMEN 2011 Club Natación Red Mar Top Ten Alicante Baja",
-    "19 DEL VAL VIZUETE, UXUE 2013 Club Deportivo Natación Aldaia Baja",
-    "16 SANTAMANS FUENTES, ALFONSO 2013 Club Deportivo Sirenas de Catarroja Baja",
-    "15 BOX OLMEDO, MARTINA 2016 Club Natación Red Mar Top Ten Alicante Baja",
-    "16 YAYONARDO PEREZ, ISABELLA ALEJANDRA 2016 Club Natación Red Mar Top Ten Alicante Baja",
-    "17 ALMONACID MATA, ALMA 2016 Club Deportivo Sirenas de Catarroja Descalificado",
-    "25 LOZANO RAGA, PAU 2015 Club Deportivo Sirenas de Catarroja Baja",
-    "9 GARCIA SANTOS, LUCIA 2017 Club Deportivo Natación Aldaia Baja",
-    "10 DIEZ IBAÑEZ, ADRIANA 2017 Club Natación Red Mar Top Ten Alicante Baja",
-    "11 MILLAN LOPEZ, LAURA 2018 Club Natación Red Mar Top Ten Alicante Baja",
-    "12 AGUILERA GUTIÉRREZ, LAIA 2018 Club Deportivo Sirenas de Catarroja Baja",
-    "13 MINAYA AGUADO, INÉS 2017 Club Deportivo Sirenas de Catarroja Descalificado",
-    "13 PLASENCIA MONROY, DORIAN MANUEL 2017 Club Deportivo Sirenas de Catarroja Baja",
-    "14 BUENDÍA RODRIGUEZ, JOSE 2017 Club Deportivo Natación Aldaia Baja",
-    "15 PASTOR IONANOV, LUCAS 2017 Club Natación Red Mar Top Ten Alicante Baja"
-   ],
-   "pruebas_leidas": []
-  }
+  "lector": "177aef1813ca",
+  "estado": "ok",
+  "resultados": 634,
+  "fecha_proceso": "2026-12-24T17:18:29+00:00"
  },
  "2025-05-10-iii-jornada-de-liga-espanola-de-clubes-c": {
   "huellas": {
@@ -1717,29 +1513,10 @@
    "Series": "https://fsscv.es/wp-content/uploads/2024/10/Lista-de-salida-III-Open-Full-Life-Beach.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2024/09/Resultados-III-Open-Full-Life-Beach.pdf"
   },
-  "lector": "a9ab5accf3cd",
-  "estado": "pendiente",
-  "motivo": "filas PDF 23, leídas 0",
-  "muestra": {
-   "filas": [
-    "17 BLANCO GRAU, INÉS 2014 Club Leucante Baja",
-    "22 GIL POLO, ELOY 2014 Club Natación SOS Bétera Baja",
-    "17 AGUILERA GUTIÉRREZ, BLAI 2015 Club Deportivo Sirenas de Catarroja Baja",
-    "6 PASTOR IONANOV, LUCAS 2017 Club Natación Red Mar Top Ten Alicante Baja",
-    "10 GARCIA NAVARRO, EMMA 2012 Club Deportivo Sirenas de Catarroja Descalificado 1",
-    "11 AKCHICHE, SARAH 2011 Club Natación Red Mar Top Ten Alicante Descalificado 1",
-    "22 SAEZ TARRAGA, JORGE 2011 Club Natación Red Mar Top Ten Alicante Baja",
-    "23 GALLARDO LOPEZ, MARIO 2012 Club Natación Red Mar Top Ten Alicante Baja",
-    "24 HERRERO LLOPIS, LUCA 2011 Club Natación Red Mar Top Ten Alicante Descalificado 1",
-    "29 ROMAN, CARLA-STEFANIA 2010 Club Deportivo Sirenas de Catarroja Baja",
-    "30 SANTAMANS FUENTES, ALBA 2009 Club Salvamento y Natación Silla Descalificado 1",
-    "24 MURGUI ALCOY, HECTOR 2008 Club Salvamento y Natación Silla Baja",
-    "25 MEDINA MICO, RAUL 2010 Club Deportivo Sirenas de Catarroja Baja",
-    "26 FERNÁNDEZ MORELLÓ, ALVARO 2008 Club Salvamento y Natación Silla Descalificado 1",
-    "40 GARCIA GARCIA, DAVID 2010 Club Deportivo Sirenas de Catarroja Baja"
-   ],
-   "pruebas_leidas": []
-  }
+  "lector": "177aef1813ca",
+  "estado": "ok",
+  "resultados": 433,
+  "fecha_proceso": "2026-12-24T17:21:32+00:00"
  },
  "2024-10-19-full-lifeguard-cup-pool": {
   "huellas": {
@@ -1988,29 +1765,10 @@
    "Series": "https://fsscv.es/wp-content/uploads/2024/10/Series-full-life-guard-playa.pdf",
    "Resultados": "https://fsscv.es/wp-content/uploads/2024/10/Resultados-Full-Life-Guard-Beach-22102023.pdf"
   },
-  "lector": "a9ab5accf3cd",
-  "estado": "pendiente",
-  "motivo": "filas PDF 111, leídas 0",
-  "muestra": {
-   "filas": [
-    "9 PRATS MARTINEZ, ELENA 2016 Club Natación Red Mar Top Ten Alicante Baja",
-    "18 GIRONA GARCIA, AITANA 2015 Club Natación Benidorm Baja",
-    "26 SENCHENKO, ANDREY 2014 Club Natación Benidorm Baja",
-    "24 FERNANDEZ JUAN, CARMEN 2013 Club Natación Red Mar Top Ten Alicante Baja",
-    "25 PALOP TORROME, CLOE 2013 Club Deportivo Natación Aldaia Baja",
-    "26 LÓPEZ LILLO, ÁLVARO 2012 Club Natación Red Mar Top Ten Alicante Baja",
-    "27 SHLYAPIN, ANDREY 2012 Club Natación Benidorm Baja",
-    "21 CAPARRÓS SÁNCHEZ, VALERIA 2010 Club Natación Red Mar Top Ten Alicante Baja",
-    "22 ESPINOSA PASTOR, MARTINA 2010 Club Natación Red Mar Top Ten Alicante Baja",
-    "37 GARCIA CONTRERAS, YOEL 2011 Club Natación Benidorm Baja",
-    "38 PRATS MARTÍNEZ , ANDRES 2011 Club Natación Red Mar Top Ten Alicante Baja",
-    "39 TORMO NAVARRO , NICOLAS 2010 Club Natación Red Mar Top Ten Alicante Baja",
-    "32 POVEDA MARTINEZ, AITANA 2006 Club Leucante Baja",
-    "35 HOYOS OSPINA, JUAN MIGUEL 2009 Club Natación Red Mar Top Ten Alicante Baja",
-    "2 URBANO ROBLEDO , GADEA 2016 Club Deportivo Sirenas de Catarroja Baja"
-   ],
-   "pruebas_leidas": []
-  }
+  "lector": "177aef1813ca",
+  "estado": "ok",
+  "resultados": 637,
+  "fecha_proceso": "2026-12-24T17:23:23+00:00"
  },
  "2023-10-21-ii-open-full-life-guard-cup-pool-2023": {
   "huellas": {

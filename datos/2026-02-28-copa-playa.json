@@ -1,0 +1,4991 @@
+{
+ "nombre": "PLAYA DE CLUBES- Jocs esportius",
+ "lugar": "Campello",
+ "fecha": "28 febrero 2026",
+ "medio": "playa",
+ "piscina": null,
+ "pruebas": [
+  {
+   "num": 1,
+   "nombre": "sprint absoluta femenina",
+   "categoria": "absoluto",
+   "sexo": "F",
+   "relevo": false,
+   "resultados": [
+    {
+     "puesto": 1,
+     "nombre": "IBARS ABELLAN, CARMEN",
+     "anio": 2011,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "IBARS ABELLAN, CARMEN|2011",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 20
+    },
+    {
+     "puesto": 2,
+     "nombre": "SIRVENT RUIZ, MARTA",
+     "anio": 2005,
+     "club": "Club Leucante",
+     "id": "SIRVENT RUIZ, MARTA|2005",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 18
+    },
+    {
+     "puesto": 3,
+     "nombre": "ARNAL GARCIA, AINA",
+     "anio": 2008,
+     "club": "Club Natación SOS Bétera",
+     "id": "ARNAL GARCIA, AINA|2008",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 16
+    },
+    {
+     "puesto": 4,
+     "nombre": "DELGADO CUENCA, CARLA",
+     "anio": 2007,
+     "club": "Club Leucante",
+     "id": "DELGADO CUENCA, CARLA|2007",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 14
+    },
+    {
+     "puesto": 5,
+     "nombre": "PALMA PEREZ, CAROLA",
+     "anio": 2010,
+     "club": "Club Leucante",
+     "id": "PALMA PEREZ, CAROLA|2010",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 13
+    },
+    {
+     "puesto": 6,
+     "nombre": "GRANÉ SERNA, CLAUDIA",
+     "anio": 2007,
+     "club": "Club Leucante",
+     "id": "GRANE SERNA, CLAUDIA|2007",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 12
+    },
+    {
+     "puesto": 7,
+     "nombre": "RONCANCIO CARRILLO, DANNA",
+     "anio": 2007,
+     "club": "Club Leucante",
+     "id": "RONCANCIO CARRILLO, DANNA|2007",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 11
+    },
+    {
+     "puesto": 8,
+     "nombre": "BLANCO GRAU, JULIA",
+     "anio": 2011,
+     "club": "Club Leucante",
+     "id": "BLANCO GRAU, JULIA|2011",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 10
+    },
+    {
+     "puesto": 9,
+     "nombre": "DELGADO CUENCA, CLARA",
+     "anio": 2009,
+     "club": "Club Leucante",
+     "id": "DELGADO CUENCA, CLARA|2009",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 8
+    },
+    {
+     "puesto": 10,
+     "nombre": "UGARTEBURU ESTABLIER, LOREA",
+     "anio": 2010,
+     "club": "Club Leucante",
+     "id": "UGARTEBURU ESTABLIER, LOREA|2010",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 7
+    },
+    {
+     "puesto": 11,
+     "nombre": "HERRAIZ LOPEZ, DIANA",
+     "anio": 2010,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "HERRAIZ LOPEZ, DIANA|2010",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 6
+    },
+    {
+     "puesto": 12,
+     "nombre": "BRICIO MORENO, ALICIA",
+     "anio": 2007,
+     "club": "Club Natación SOS Bétera",
+     "id": "BRICIO MORENO, ALICIA|2007",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 5
+    },
+    {
+     "puesto": 13,
+     "nombre": "BOIX ABAD, KAREN",
+     "anio": 2010,
+     "club": "Club Natación SOS Bétera",
+     "id": "BOIX ABAD, KAREN|2010",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 4
+    },
+    {
+     "puesto": 14,
+     "nombre": "MIRAVET SERRANO, ANGELA",
+     "anio": 2009,
+     "club": "Club Natación SOS Bétera",
+     "id": "MIRAVET SERRANO, ANGELA|2009",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "Baja",
+     "puntos": 0
+    },
+    {
+     "puesto": 15,
+     "nombre": "ORDOÑEZ BOCHONS, ANA INES",
+     "anio": 2007,
+     "club": "Club Natación SOS Bétera",
+     "id": "ORDONEZ BOCHONS, ANA INES|2007",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "Baja",
+     "puntos": 0
+    }
+   ],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 2,
+   "nombre": "sprint absoluta masculina",
+   "categoria": "absoluto",
+   "sexo": "M",
+   "relevo": false,
+   "resultados": [
+    {
+     "puesto": 1,
+     "nombre": "GINERES GARRE, MARIO",
+     "anio": 2003,
+     "club": "Club Leucante",
+     "id": "GINERES GARRE, MARIO|2003",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 20
+    },
+    {
+     "puesto": 2,
+     "nombre": "GARCIA ALONSO, CARLOS",
+     "anio": 2003,
+     "club": "Club Leucante",
+     "id": "GARCIA ALONSO, CARLOS|2003",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 18
+    },
+    {
+     "puesto": 3,
+     "nombre": "PARADINAS PRIETO, IVAN",
+     "anio": 2007,
+     "club": "Club Leucante",
+     "id": "PARADINAS PRIETO, IVAN|2007",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 16
+    },
+    {
+     "puesto": 4,
+     "nombre": "RAMOS PINEDO, FERNANDO",
+     "anio": 1995,
+     "club": "Club Leucante",
+     "id": "RAMOS PINEDO, FERNANDO|1995",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 14
+    },
+    {
+     "puesto": 5,
+     "nombre": "SIRVENT RUIZ, PABLO",
+     "anio": 2003,
+     "club": "Club Leucante",
+     "id": "SIRVENT RUIZ, PABLO|2003",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 13
+    },
+    {
+     "puesto": 6,
+     "nombre": "CESIO MONREAL, NAHUEL",
+     "anio": 2008,
+     "club": "Club Leucante",
+     "id": "CESIO MONREAL, NAHUEL|2008",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 12
+    },
+    {
+     "puesto": 7,
+     "nombre": "DEVESA IVORRA, PABLO",
+     "anio": 2011,
+     "club": "Club Leucante",
+     "id": "DEVESA IVORRA, PABLO|2011",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 11
+    },
+    {
+     "puesto": 8,
+     "nombre": "GOMEZ CASILDA, RICARDO",
+     "anio": 2008,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "GOMEZ CASILDA, RICARDO|2008",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 10
+    },
+    {
+     "puesto": 9,
+     "nombre": "UREÑA JIMENEZ-ORTIZ, PABLO",
+     "anio": 2006,
+     "club": "Club Leucante",
+     "id": "URENA JIMENEZ-ORTIZ, PABLO|2006",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 8
+    },
+    {
+     "puesto": 10,
+     "nombre": "MORA SECADES, BRUNO",
+     "anio": 2005,
+     "club": "Club Leucante",
+     "id": "MORA SECADES, BRUNO|2005",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 7
+    },
+    {
+     "puesto": 12,
+     "nombre": "GONZALEZ MARTINEZ, IKER",
+     "anio": 2007,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "GONZALEZ MARTINEZ, IKER|2007",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 6
+    },
+    {
+     "puesto": 12,
+     "nombre": "LOPEZ VICENTE, IKER",
+     "anio": 2004,
+     "club": "Club Leucante",
+     "id": "LOPEZ VICENTE, IKER|2004",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 6
+    },
+    {
+     "puesto": 14,
+     "nombre": "TARANCON MORENO, HECTOR",
+     "anio": 2006,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "TARANCON MORENO, HECTOR|2006",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 4
+    },
+    {
+     "puesto": 14,
+     "nombre": "ROBLEDO TEBA, HECTOR",
+     "anio": 2010,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "ROBLEDO TEBA, HECTOR|2010",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 4
+    },
+    {
+     "puesto": 15,
+     "nombre": "LOPEZ ALCOLEA, SERGIO",
+     "anio": 2007,
+     "club": "Club Leucante",
+     "id": "LOPEZ ALCOLEA, SERGIO|2007",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 2
+    },
+    {
+     "puesto": 18,
+     "nombre": "UREÑA JIMENEZ-ORTIZ, MARCOS",
+     "anio": 2008,
+     "club": "Club Leucante",
+     "id": "URENA JIMENEZ-ORTIZ, MARCOS|2008",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 18,
+     "nombre": "MONTES MAÑOGIL, RUBÉN",
+     "anio": 2011,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "MONTES MANOGIL, RUBEN|2011",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 18,
+     "nombre": "DIONIS GONZALEZ, GUILLERMO",
+     "anio": 2009,
+     "club": "Club Leucante",
+     "id": "DIONIS GONZALEZ, GUILLERMO|2009",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 1
+    },
+    {
+     "puesto": 21,
+     "nombre": "MONTEMAYOR LOPEZ, MARCOS",
+     "anio": 2010,
+     "club": "Club Natación SOS Bétera",
+     "id": "MONTEMAYOR LOPEZ, MARCOS|2010",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 21,
+     "nombre": "LOPEZ ALCOLEA, MANUEL",
+     "anio": 2004,
+     "club": "Club Leucante",
+     "id": "LOPEZ ALCOLEA, MANUEL|2004",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 21,
+     "nombre": "FERREIRA MICHELANGELI, JUAN DIEGO",
+     "anio": 2010,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "FERREIRA MICHELANGELI, JUAN DIEGO|2010",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 24,
+     "nombre": "PAYÁ TIRAPU, RAFAEL ALEJANDRO",
+     "anio": 2010,
+     "club": "Club Natación SOS Bétera",
+     "id": "PAYA TIRAPU, RAFAEL ALEJANDRO|2010",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 24,
+     "nombre": "CHOCERO SÁNCHEZ, AARÓN",
+     "anio": 2010,
+     "club": "Club Leucante",
+     "id": "CHOCERO SANCHEZ, AARON|2010",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 24,
+     "nombre": "GINERES GARRE, JORGE",
+     "anio": 2008,
+     "club": "Club Leucante",
+     "id": "GINERES GARRE, JORGE|2008",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 27,
+     "nombre": "ALMENDROS DIAZ, JORGE",
+     "anio": 2010,
+     "club": "Club Natación SOS Bétera",
+     "id": "ALMENDROS DIAZ, JORGE|2010",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 27,
+     "nombre": "TARIN MURCIA, ALEJANDRO",
+     "anio": 2011,
+     "club": "Club Leucante",
+     "id": "TARIN MURCIA, ALEJANDRO|2011",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 27,
+     "nombre": "MORA SECADES, OSCAR",
+     "anio": 2007,
+     "club": "Club Leucante",
+     "id": "MORA SECADES, OSCAR|2007",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 28,
+     "nombre": "AGUIRRE MACIA, ALFREDO",
+     "anio": 2009,
+     "club": "Club Leucante",
+     "id": "AGUIRRE MACIA, ALFREDO|2009",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 29,
+     "nombre": "HERRERO LLOPIS, LUCA",
+     "anio": 2011,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "HERRERO LLOPIS, LUCA|2011",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "Baja",
+     "puntos": 0
+    }
+   ],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 3,
+   "nombre": "sprint máster femenina",
+   "categoria": "máster",
+   "sexo": "F",
+   "relevo": false,
+   "resultados": [
+    {
+     "puesto": 1,
+     "nombre": "SEMPERE FERRE, VERONICA",
+     "anio": 1993,
+     "club": "Club Leucante",
+     "id": "SEMPERE FERRE, VERONICA|1993",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 20
+    }
+   ],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 4,
+   "nombre": "sprint máster masculina",
+   "categoria": "máster",
+   "sexo": "M",
+   "relevo": false,
+   "resultados": [
+    {
+     "puesto": 1,
+     "nombre": "PALMA DIAZ, PEDRO",
+     "anio": 1980,
+     "club": "Club Leucante",
+     "id": "PALMA DIAZ, PEDRO|1980",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 20
+    },
+    {
+     "puesto": 2,
+     "nombre": "MOLINA SANCHEZ, ALBERTO",
+     "anio": 1993,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "MOLINA SANCHEZ, ALBERTO|1993",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 18
+    },
+    {
+     "puesto": 3,
+     "nombre": "CLIMENT MIRALLES, ALVARO",
+     "anio": 1992,
+     "club": "Club Leucante",
+     "id": "CLIMENT MIRALLES, ALVARO|1992",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 16
+    },
+    {
+     "puesto": 4,
+     "nombre": "MENCHEN FERNANDEZ, HECTOR",
+     "anio": 1972,
+     "club": "Club Leucante",
+     "id": "MENCHEN FERNANDEZ, HECTOR|1972",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 14
+    },
+    {
+     "puesto": 5,
+     "nombre": "MELGUIZO MEGÍAS, DAVID",
+     "anio": 1980,
+     "club": "Club Leucante",
+     "id": "MELGUIZO MEGIAS, DAVID|1980",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 13
+    },
+    {
+     "puesto": 6,
+     "nombre": "MONTEMAYOR MATILLA, EMILIO",
+     "anio": 1975,
+     "club": "Club Natación SOS Bétera",
+     "id": "MONTEMAYOR MATILLA, EMILIO|1975",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 12
+    },
+    {
+     "puesto": 7,
+     "nombre": "GRANÉ TERUEL, JUAN RAMÓN",
+     "anio": 1968,
+     "club": "Club Leucante",
+     "id": "GRANE TERUEL, JUAN RAMON|1968",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 11
+    },
+    {
+     "puesto": 8,
+     "nombre": "PEREZ PAYNO, IGNACIO",
+     "anio": 1973,
+     "club": "Club Natación SOS Bétera",
+     "id": "PEREZ PAYNO, IGNACIO|1973",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "Baja",
+     "puntos": 0
+    }
+   ],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 5,
+   "nombre": "relevo sprint alevín femenina",
+   "categoria": "alevín",
+   "sexo": "F",
+   "relevo": true,
+   "resultados": [
+    {
+     "puesto": 1,
+     "club": "Club Natación Top Ten Alicante",
+     "equipo": "alevín",
+     "integrantes": [
+      "BOX OLMEDO, MARTINA",
+      "PRATS MARTINEZ, ELENA",
+      "DIEZ IBAÑEZ, ADRIANA",
+      "ENCARNACION NAVARRO, ALBA"
+     ],
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 20
+    }
+   ],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 6,
+   "nombre": "relevo sprint alevín masculina",
+   "categoria": "alevín",
+   "sexo": "M",
+   "relevo": true,
+   "resultados": [
+    {
+     "puesto": 1,
+     "club": "Club Natación Top Ten Alicante",
+     "equipo": "alevín",
+     "integrantes": [
+      "CARINGELLA ACOSTA, MARCO",
+      "MONTES MAÑOGIL, CARLOS",
+      "PASTOR IONANOV, LUCAS",
+      "SANCHEZ SANTOS, OLIVER"
+     ],
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 20
+    }
+   ],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 7,
+   "nombre": "relevo sprint infantil femenina",
+   "categoria": "infantil",
+   "sexo": "F",
+   "relevo": true,
+   "resultados": [
+    {
+     "puesto": 1,
+     "club": "Club Natación Top Ten Alicante",
+     "equipo": "infantil",
+     "integrantes": [
+      "DIEZ IBÁÑEZ, ROCIO",
+      "MORCILLO BENÍTEZ, NOEMÍ",
+      "RUIZ LEGUIZAMÓN, ANDREA",
+      "RAMIREZ VASCO, MARIA CAMILA"
+     ],
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 20
+    }
+   ],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 8,
+   "nombre": "relevo sprint infantil masculina",
+   "categoria": "infantil",
+   "sexo": "M",
+   "relevo": true,
+   "resultados": [
+    {
+     "puesto": 1,
+     "club": "Club Leucante",
+     "equipo": "infantil",
+     "integrantes": [
+      "ARENAS JIMÉNEZ-ORTIZ, IGNACIO",
+      "MELGUIZO WEBER, LEÓN",
+      "OLCINA SELLES, GUILLEM",
+      "OLAVE SÁNCHEZ, UNAI"
+     ],
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 20
+    },
+    {
+     "puesto": 2,
+     "club": "Club Natación Top Ten Alicante",
+     "equipo": "infantil",
+     "integrantes": [
+      "BOCANCA, BOGDAN FABIÁN",
+      "AKCHICHE, MOHAMED ALI",
+      "LEIVA GALLARDO, PABLO",
+      "MONTES MAÑOGIL, JORGE"
+     ],
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 18
+    },
+    {
+     "puesto": 3,
+     "club": "Club Deportivo Natación Aldaia",
+     "equipo": "infantil",
+     "integrantes": [
+      "ALBORS GIL, MARC",
+      "MESA LUCAS, RAUL",
+      "REDONDO ROSALENY, LEO",
+      "CERVERA MANCHA, MARC"
+     ],
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 16
+    }
+   ],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 9,
+   "nombre": "banderas en la playa absoluta femenina",
+   "categoria": "absoluto",
+   "sexo": "F",
+   "relevo": false,
+   "resultados": [
+    {
+     "puesto": 1,
+     "nombre": "ARNAL GARCIA, AINA",
+     "anio": 2008,
+     "club": "Club Natación SOS Bétera",
+     "id": "ARNAL GARCIA, AINA|2008",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 20
+    },
+    {
+     "puesto": 2,
+     "nombre": "IBARS ABELLAN, CARMEN",
+     "anio": 2011,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "IBARS ABELLAN, CARMEN|2011",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 18
+    },
+    {
+     "puesto": 3,
+     "nombre": "SIRVENT RUIZ, MARTA",
+     "anio": 2005,
+     "club": "Club Leucante",
+     "id": "SIRVENT RUIZ, MARTA|2005",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 16
+    },
+    {
+     "puesto": 4,
+     "nombre": "HERRAIZ LOPEZ, DIANA",
+     "anio": 2010,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "HERRAIZ LOPEZ, DIANA|2010",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 14
+    },
+    {
+     "puesto": 5,
+     "nombre": "PALMA PEREZ, CAROLA",
+     "anio": 2010,
+     "club": "Club Leucante",
+     "id": "PALMA PEREZ, CAROLA|2010",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 13
+    },
+    {
+     "puesto": 6,
+     "nombre": "BLANCO GRAU, JULIA",
+     "anio": 2011,
+     "club": "Club Leucante",
+     "id": "BLANCO GRAU, JULIA|2011",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 12
+    },
+    {
+     "puesto": 7,
+     "nombre": "MIRAVET SERRANO, ANGELA",
+     "anio": 2009,
+     "club": "Club Natación SOS Bétera",
+     "id": "MIRAVET SERRANO, ANGELA|2009",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 11
+    },
+    {
+     "puesto": 8,
+     "nombre": "DELGADO CUENCA, CLARA",
+     "anio": 2009,
+     "club": "Club Leucante",
+     "id": "DELGADO CUENCA, CLARA|2009",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 10
+    },
+    {
+     "puesto": 9,
+     "nombre": "DELGADO CUENCA, CARLA",
+     "anio": 2007,
+     "club": "Club Leucante",
+     "id": "DELGADO CUENCA, CARLA|2007",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 8
+    },
+    {
+     "puesto": 10,
+     "nombre": "COMET, LILOU",
+     "anio": 2002,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "COMET, LILOU|2002",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 7
+    },
+    {
+     "puesto": 11,
+     "nombre": "URRA BRAVO, CAMILA ALESSANDRA",
+     "anio": 2010,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "URRA BRAVO, CAMILA ALESSANDRA|2010",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 6
+    },
+    {
+     "puesto": 12,
+     "nombre": "RONCANCIO CARRILLO, DANNA",
+     "anio": 2007,
+     "club": "Club Leucante",
+     "id": "RONCANCIO CARRILLO, DANNA|2007",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 5
+    },
+    {
+     "puesto": 13,
+     "nombre": "UGARTEBURU ESTABLIER, LOREA",
+     "anio": 2010,
+     "club": "Club Leucante",
+     "id": "UGARTEBURU ESTABLIER, LOREA|2010",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 4
+    },
+    {
+     "puesto": 14,
+     "nombre": "BRICIO MORENO, ALICIA",
+     "anio": 2007,
+     "club": "Club Natación SOS Bétera",
+     "id": "BRICIO MORENO, ALICIA|2007",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 3
+    },
+    {
+     "puesto": 15,
+     "nombre": "BOIX ABAD, KAREN",
+     "anio": 2010,
+     "club": "Club Natación SOS Bétera",
+     "id": "BOIX ABAD, KAREN|2010",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 2
+    },
+    {
+     "puesto": 16,
+     "nombre": "ORDOÑEZ BOCHONS, ANA INES",
+     "anio": 2007,
+     "club": "Club Natación SOS Bétera",
+     "id": "ORDONEZ BOCHONS, ANA INES|2007",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "Baja",
+     "puntos": 0
+    }
+   ],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 10,
+   "nombre": "banderas en la playa absoluta masculina",
+   "categoria": "absoluto",
+   "sexo": "M",
+   "relevo": false,
+   "resultados": [
+    {
+     "puesto": 1,
+     "nombre": "GINERES GARRE, MARIO",
+     "anio": 2003,
+     "club": "Club Leucante",
+     "id": "GINERES GARRE, MARIO|2003",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 20
+    },
+    {
+     "puesto": 2,
+     "nombre": "GARCIA ALONSO, CARLOS",
+     "anio": 2003,
+     "club": "Club Leucante",
+     "id": "GARCIA ALONSO, CARLOS|2003",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 18
+    },
+    {
+     "puesto": 3,
+     "nombre": "LOPEZ VICENTE, IKER",
+     "anio": 2004,
+     "club": "Club Leucante",
+     "id": "LOPEZ VICENTE, IKER|2004",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 16
+    },
+    {
+     "puesto": 4,
+     "nombre": "PARADINAS PRIETO, IVAN",
+     "anio": 2007,
+     "club": "Club Leucante",
+     "id": "PARADINAS PRIETO, IVAN|2007",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 14
+    },
+    {
+     "puesto": 5,
+     "nombre": "MORA SECADES, BRUNO",
+     "anio": 2005,
+     "club": "Club Leucante",
+     "id": "MORA SECADES, BRUNO|2005",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 13
+    },
+    {
+     "puesto": 6,
+     "nombre": "CHOCERO SÁNCHEZ, AARÓN",
+     "anio": 2010,
+     "club": "Club Leucante",
+     "id": "CHOCERO SANCHEZ, AARON|2010",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 12
+    },
+    {
+     "puesto": 7,
+     "nombre": "GOMEZ CASILDA, RICARDO",
+     "anio": 2008,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "GOMEZ CASILDA, RICARDO|2008",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 11
+    },
+    {
+     "puesto": 8,
+     "nombre": "MORA SECADES, OSCAR",
+     "anio": 2007,
+     "club": "Club Leucante",
+     "id": "MORA SECADES, OSCAR|2007",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 10
+    },
+    {
+     "puesto": 9,
+     "nombre": "DEVESA IVORRA, PABLO",
+     "anio": 2011,
+     "club": "Club Leucante",
+     "id": "DEVESA IVORRA, PABLO|2011",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 8
+    },
+    {
+     "puesto": 10,
+     "nombre": "UREÑA JIMENEZ-ORTIZ, MARCOS",
+     "anio": 2008,
+     "club": "Club Leucante",
+     "id": "URENA JIMENEZ-ORTIZ, MARCOS|2008",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 7
+    },
+    {
+     "puesto": 11,
+     "nombre": "LOPEZ ALCOLEA, MANUEL",
+     "anio": 2004,
+     "club": "Club Leucante",
+     "id": "LOPEZ ALCOLEA, MANUEL|2004",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 6
+    },
+    {
+     "puesto": 12,
+     "nombre": "UREÑA JIMENEZ-ORTIZ, PABLO",
+     "anio": 2006,
+     "club": "Club Leucante",
+     "id": "URENA JIMENEZ-ORTIZ, PABLO|2006",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 5
+    },
+    {
+     "puesto": 13,
+     "nombre": "CESIO MONREAL, NAHUEL",
+     "anio": 2008,
+     "club": "Club Leucante",
+     "id": "CESIO MONREAL, NAHUEL|2008",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 4
+    },
+    {
+     "puesto": 14,
+     "nombre": "ROBLEDO TEBA, HECTOR",
+     "anio": 2010,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "ROBLEDO TEBA, HECTOR|2010",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 3
+    },
+    {
+     "puesto": 15,
+     "nombre": "RAMOS PINEDO, FERNANDO",
+     "anio": 1995,
+     "club": "Club Leucante",
+     "id": "RAMOS PINEDO, FERNANDO|1995",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 2
+    },
+    {
+     "puesto": 16,
+     "nombre": "MONTEMAYOR LOPEZ, MARCOS",
+     "anio": 2010,
+     "club": "Club Natación SOS Bétera",
+     "id": "MONTEMAYOR LOPEZ, MARCOS|2010",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 1
+    },
+    {
+     "puesto": 18,
+     "nombre": "ALMENDROS DIAZ, JORGE",
+     "anio": 2010,
+     "club": "Club Natación SOS Bétera",
+     "id": "ALMENDROS DIAZ, JORGE|2010",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 18,
+     "nombre": "FERREIRA MICHELANGELI, JUAN DIEGO",
+     "anio": 2010,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "FERREIRA MICHELANGELI, JUAN DIEGO|2010",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 20,
+     "nombre": "AGUIRRE MACIA, ALFREDO",
+     "anio": 2009,
+     "club": "Club Leucante",
+     "id": "AGUIRRE MACIA, ALFREDO|2009",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 20,
+     "nombre": "TARIN MURCIA, ALEJANDRO",
+     "anio": 2011,
+     "club": "Club Leucante",
+     "id": "TARIN MURCIA, ALEJANDRO|2011",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 22,
+     "nombre": "GONZALEZ MARTINEZ, IKER",
+     "anio": 2007,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "GONZALEZ MARTINEZ, IKER|2007",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 22,
+     "nombre": "MONTES MAÑOGIL, RUBÉN",
+     "anio": 2011,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "MONTES MANOGIL, RUBEN|2011",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 24,
+     "nombre": "DIONIS GONZALEZ, GUILLERMO",
+     "anio": 2009,
+     "club": "Club Leucante",
+     "id": "DIONIS GONZALEZ, GUILLERMO|2009",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 24,
+     "nombre": "GINERES GARRE, JORGE",
+     "anio": 2008,
+     "club": "Club Leucante",
+     "id": "GINERES GARRE, JORGE|2008",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 25,
+     "nombre": "PAYÁ TIRAPU, RAFAEL ALEJANDRO",
+     "anio": 2010,
+     "club": "Club Natación SOS Bétera",
+     "id": "PAYA TIRAPU, RAFAEL ALEJANDRO|2010",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 26,
+     "nombre": "LOPEZ ALCOLEA, SERGIO",
+     "anio": 2007,
+     "club": "Club Leucante",
+     "id": "LOPEZ ALCOLEA, SERGIO|2007",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "Baja",
+     "puntos": 0
+    },
+    {
+     "puesto": 27,
+     "nombre": "HERRERO LLOPIS, LUCA",
+     "anio": 2011,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "HERRERO LLOPIS, LUCA|2011",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "Baja",
+     "puntos": 0
+    }
+   ],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 11,
+   "nombre": "banderas en la playa máster femenina",
+   "categoria": "máster",
+   "sexo": "F",
+   "relevo": false,
+   "resultados": [
+    {
+     "puesto": 1,
+     "nombre": "SEMPERE FERRE, VERONICA",
+     "anio": 1993,
+     "club": "Club Leucante",
+     "id": "SEMPERE FERRE, VERONICA|1993",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 20
+    }
+   ],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 12,
+   "nombre": "banderas en la playa máster masculina",
+   "categoria": "máster",
+   "sexo": "M",
+   "relevo": false,
+   "resultados": [
+    {
+     "puesto": 1,
+     "nombre": "PALMA DIAZ, PEDRO",
+     "anio": 1980,
+     "club": "Club Leucante",
+     "id": "PALMA DIAZ, PEDRO|1980",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 20
+    },
+    {
+     "puesto": 2,
+     "nombre": "CLIMENT MIRALLES, ALVARO",
+     "anio": 1992,
+     "club": "Club Leucante",
+     "id": "CLIMENT MIRALLES, ALVARO|1992",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 18
+    },
+    {
+     "puesto": 3,
+     "nombre": "MOLINA SANCHEZ, ALBERTO",
+     "anio": 1993,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "MOLINA SANCHEZ, ALBERTO|1993",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 16
+    },
+    {
+     "puesto": 4,
+     "nombre": "MENCHEN FERNANDEZ, HECTOR",
+     "anio": 1972,
+     "club": "Club Leucante",
+     "id": "MENCHEN FERNANDEZ, HECTOR|1972",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 14
+    },
+    {
+     "puesto": 5,
+     "nombre": "MONTEMAYOR MATILLA, EMILIO",
+     "anio": 1975,
+     "club": "Club Natación SOS Bétera",
+     "id": "MONTEMAYOR MATILLA, EMILIO|1975",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 13
+    },
+    {
+     "puesto": 6,
+     "nombre": "MELGUIZO MEGÍAS, DAVID",
+     "anio": 1980,
+     "club": "Club Leucante",
+     "id": "MELGUIZO MEGIAS, DAVID|1980",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "Baja",
+     "puntos": 0
+    },
+    {
+     "puesto": 7,
+     "nombre": "PEREZ PAYNO, IGNACIO",
+     "anio": 1973,
+     "club": "Club Natación SOS Bétera",
+     "id": "PEREZ PAYNO, IGNACIO|1973",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "Baja",
+     "puntos": 0
+    }
+   ],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 13,
+   "nombre": "banderas en la playa cadete femenina",
+   "categoria": "cadete",
+   "sexo": "F",
+   "relevo": false,
+   "resultados": [
+    {
+     "puesto": 1,
+     "nombre": "VERA VAILLANT, CANDELA",
+     "anio": 2013,
+     "club": "Club Leucante",
+     "id": "VERA VAILLANT, CANDELA|2013",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 20
+    },
+    {
+     "puesto": 2,
+     "nombre": "GUILLOT MARTINEZ, DANIELA",
+     "anio": 2013,
+     "club": "Club Natación SOS Bétera",
+     "id": "GUILLOT MARTINEZ, DANIELA|2013",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 18
+    },
+    {
+     "puesto": 3,
+     "nombre": "BENEYTO PONS, AITANA",
+     "anio": 2013,
+     "club": "Club Natación SOS Bétera",
+     "id": "BENEYTO PONS, AITANA|2013",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 16
+    }
+   ],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 14,
+   "nombre": "banderas en la playa cadete masculina",
+   "categoria": "cadete",
+   "sexo": "M",
+   "relevo": false,
+   "resultados": [
+    {
+     "puesto": 1,
+     "nombre": "BARCO BAIDEZ, TEO",
+     "anio": 2013,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "BARCO BAIDEZ, TEO|2013",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 20
+    },
+    {
+     "puesto": 2,
+     "nombre": "MAS PAÑOS, CARLOS",
+     "anio": 2013,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "MAS PANOS, CARLOS|2013",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 18
+    },
+    {
+     "puesto": 3,
+     "nombre": "MUELA VALLADOLID, PABLO",
+     "anio": 2012,
+     "club": "Club Natación SOS Bétera",
+     "id": "MUELA VALLADOLID, PABLO|2012",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 16
+    },
+    {
+     "puesto": 4,
+     "nombre": "PELÁEZ TALAVERA, GERARD",
+     "anio": 2013,
+     "club": "Club Leucante",
+     "id": "PELAEZ TALAVERA, GERARD|2013",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 14
+    },
+    {
+     "puesto": 5,
+     "nombre": "VILA PEIRO, BRIAN",
+     "anio": 2012,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "VILA PEIRO, BRIAN|2012",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 13
+    }
+   ],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 15,
+   "nombre": "banderas en la playa infantil femenina",
+   "categoria": "infantil",
+   "sexo": "F",
+   "relevo": false,
+   "resultados": [
+    {
+     "puesto": 1,
+     "nombre": "GARCÍA GARCÍA, MARTA",
+     "anio": 2014,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "GARCIA GARCIA, MARTA|2014",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 20
+    },
+    {
+     "puesto": 2,
+     "nombre": "BLANCO GRAU, INÉS",
+     "anio": 2014,
+     "club": "Club Leucante",
+     "id": "BLANCO GRAU, INES|2014",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 18
+    },
+    {
+     "puesto": 3,
+     "nombre": "MORCILLO BENÍTEZ, NOEMÍ",
+     "anio": 2014,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "MORCILLO BENITEZ, NOEMI|2014",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 16
+    },
+    {
+     "puesto": 4,
+     "nombre": "CAMPOS FERNÁNDEZ, VEGA",
+     "anio": 2015,
+     "club": "Club Leucante",
+     "id": "CAMPOS FERNANDEZ, VEGA|2015",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 14
+    },
+    {
+     "puesto": 5,
+     "nombre": "SOTOS CUQUERELLA, AYLIN",
+     "anio": 2015,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "SOTOS CUQUERELLA, AYLIN|2015",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 13
+    },
+    {
+     "puesto": 6,
+     "nombre": "RAMIREZ VASCO, MARIA CAMILA",
+     "anio": 2015,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "RAMIREZ VASCO, MARIA CAMILA|2015",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 12
+    },
+    {
+     "puesto": 7,
+     "nombre": "RUIZ LEGUIZAMÓN, ANDREA",
+     "anio": 2015,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "RUIZ LEGUIZAMON, ANDREA|2015",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 11
+    },
+    {
+     "puesto": 8,
+     "nombre": "GONZÁLEZ BUSTAMANTE, LAURA",
+     "anio": 2015,
+     "club": "Club Leucante",
+     "id": "GONZALEZ BUSTAMANTE, LAURA|2015",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 10
+    },
+    {
+     "puesto": 9,
+     "nombre": "PASTOR APARICIO, TERESA",
+     "anio": 2015,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "PASTOR APARICIO, TERESA|2015",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 8
+    }
+   ],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 16,
+   "nombre": "banderas en la playa infantil masculina",
+   "categoria": "infantil",
+   "sexo": "M",
+   "relevo": false,
+   "resultados": [
+    {
+     "puesto": 1,
+     "nombre": "ARENAS JIMÉNEZ-ORTIZ, IGNACIO",
+     "anio": 2014,
+     "club": "Club Leucante",
+     "id": "ARENAS JIMENEZ-ORTIZ, IGNACIO|2014",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 20
+    },
+    {
+     "puesto": 2,
+     "nombre": "MELGUIZO WEBER, LEÓN",
+     "anio": 2015,
+     "club": "Club Leucante",
+     "id": "MELGUIZO WEBER, LEON|2015",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 18
+    },
+    {
+     "puesto": 3,
+     "nombre": "BOCANCA, BOGDAN FABIÁN",
+     "anio": 2014,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "BOCANCA, BOGDAN FABIAN|2014",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 16
+    },
+    {
+     "puesto": 4,
+     "nombre": "OLCINA SELLES, GUILLEM",
+     "anio": 2014,
+     "club": "Club Leucante",
+     "id": "OLCINA SELLES, GUILLEM|2014",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 14
+    },
+    {
+     "puesto": 5,
+     "nombre": "AKCHICHE, MOHAMED ALI",
+     "anio": 2015,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "AKCHICHE, MOHAMED ALI|2015",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 13
+    },
+    {
+     "puesto": 6,
+     "nombre": "OLAVE SÁNCHEZ, UNAI",
+     "anio": 2014,
+     "club": "Club Leucante",
+     "id": "OLAVE SANCHEZ, UNAI|2014",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 12
+    },
+    {
+     "puesto": 7,
+     "nombre": "ALBORS GIL, MARC",
+     "anio": 2015,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "ALBORS GIL, MARC|2015",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 11
+    },
+    {
+     "puesto": 8,
+     "nombre": "CERVERA MANCHA, MARC",
+     "anio": 2015,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "CERVERA MANCHA, MARC|2015",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 10
+    },
+    {
+     "puesto": 9,
+     "nombre": "PASTOR HERRADOR, ANHEL",
+     "anio": 2015,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "PASTOR HERRADOR, ANHEL|2015",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 8
+    },
+    {
+     "puesto": 10,
+     "nombre": "MONTES MAÑOGIL, JORGE",
+     "anio": 2014,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "MONTES MANOGIL, JORGE|2014",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 7
+    },
+    {
+     "puesto": 11,
+     "nombre": "MESA LUCAS, RAUL",
+     "anio": 2015,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "MESA LUCAS, RAUL|2015",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 6
+    },
+    {
+     "puesto": 12,
+     "nombre": "LEIVA GALLARDO, PABLO",
+     "anio": 2015,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "LEIVA GALLARDO, PABLO|2015",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 5
+    },
+    {
+     "puesto": 13,
+     "nombre": "SERENO RÍOS, PABLO",
+     "anio": 2014,
+     "club": "Club Leucante",
+     "id": "SERENO RIOS, PABLO|2014",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 4
+    },
+    {
+     "puesto": 14,
+     "nombre": "SABIROV, MARSEL",
+     "anio": 2014,
+     "club": "Club Leucante",
+     "id": "SABIROV, MARSEL|2014",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 3
+    }
+   ],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 17,
+   "nombre": "banderas en la playa alevín femenina",
+   "categoria": "alevín",
+   "sexo": "F",
+   "relevo": false,
+   "resultados": [
+    {
+     "puesto": 1,
+     "nombre": "DIEZ IBAÑEZ, ADRIANA",
+     "anio": 2017,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "DIEZ IBANEZ, ADRIANA|2017",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 20
+    },
+    {
+     "puesto": 2,
+     "nombre": "MOROTE BERCIAL, ALMA",
+     "anio": 2017,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "MOROTE BERCIAL, ALMA|2017",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 18
+    },
+    {
+     "puesto": 3,
+     "nombre": "BOX OLMEDO, MARTINA",
+     "anio": 2016,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "BOX OLMEDO, MARTINA|2016",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 16
+    },
+    {
+     "puesto": 4,
+     "nombre": "PRATS MARTINEZ, ELENA",
+     "anio": 2016,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "PRATS MARTINEZ, ELENA|2016",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 14
+    },
+    {
+     "puesto": 5,
+     "nombre": "ENCARNACION NAVARRO, ALBA",
+     "anio": 2016,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "ENCARNACION NAVARRO, ALBA|2016",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 13
+    }
+   ],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 18,
+   "nombre": "banderas en la playa alevín masculina",
+   "categoria": "alevín",
+   "sexo": "M",
+   "relevo": false,
+   "resultados": [
+    {
+     "puesto": 1,
+     "nombre": "VERA VAILLANT, MAEL",
+     "anio": 2016,
+     "club": "Club Leucante",
+     "id": "VERA VAILLANT, MAEL|2016",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 20
+    },
+    {
+     "puesto": 2,
+     "nombre": "REDONDO ROSALENY, LEO",
+     "anio": 2016,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "REDONDO ROSALENY, LEO|2016",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 18
+    },
+    {
+     "puesto": 3,
+     "nombre": "PASTOR IONANOV, LUCAS",
+     "anio": 2017,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "PASTOR IONANOV, LUCAS|2017",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 16
+    },
+    {
+     "puesto": 4,
+     "nombre": "CARINGELLA ACOSTA, MARCO",
+     "anio": 2017,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "CARINGELLA ACOSTA, MARCO|2017",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 14
+    },
+    {
+     "puesto": 5,
+     "nombre": "SANCHEZ SANTOS, OLIVER",
+     "anio": 2016,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "SANCHEZ SANTOS, OLIVER|2016",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 13
+    },
+    {
+     "puesto": 6,
+     "nombre": "SOTOS CUQUERELLA, SAUL",
+     "anio": 2017,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "SOTOS CUQUERELLA, SAUL|2017",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 12
+    },
+    {
+     "puesto": 7,
+     "nombre": "MONTES MAÑOGIL, CARLOS",
+     "anio": 2017,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "MONTES MANOGIL, CARLOS|2017",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 11
+    }
+   ],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 19,
+   "nombre": "banderas en la playa benjamín femenina",
+   "categoria": "benjamín",
+   "sexo": "F",
+   "relevo": false,
+   "resultados": [
+    {
+     "puesto": 1,
+     "nombre": "YOUSEF PÉREZ, JADE",
+     "anio": 2018,
+     "club": "Club Leucante",
+     "id": "YOUSEF PEREZ, JADE|2018",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 20
+    },
+    {
+     "puesto": 2,
+     "nombre": "MILLAN LOPEZ, LAURA",
+     "anio": 2018,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "MILLAN LOPEZ, LAURA|2018",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 18
+    },
+    {
+     "puesto": 3,
+     "nombre": "ANTÓN IVORRA, NEREA",
+     "anio": 2018,
+     "club": "Club Leucante",
+     "id": "ANTON IVORRA, NEREA|2018",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 16
+    }
+   ],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 20,
+   "nombre": "banderas en la playa benjamín masculina",
+   "categoria": "benjamín",
+   "sexo": "M",
+   "relevo": false,
+   "resultados": [
+    {
+     "puesto": 1,
+     "nombre": "SABIROV, DANIEL",
+     "anio": 2018,
+     "club": "Club Leucante",
+     "id": "SABIROV, DANIEL|2018",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 20
+    }
+   ],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 21,
+   "nombre": "carrera con tabla de salvamento absoluta femenina",
+   "categoria": "absoluto",
+   "sexo": "F",
+   "relevo": false,
+   "resultados": [
+    {
+     "puesto": 1,
+     "nombre": "ORDOÑEZ BOCHONS, ANA INES",
+     "anio": 2007,
+     "club": "Club Natación SOS Bétera",
+     "id": "ORDONEZ BOCHONS, ANA INES|2007",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 20
+    },
+    {
+     "puesto": 2,
+     "nombre": "MESA PALLARES, MARIA",
+     "anio": 2004,
+     "club": "Club Leucante",
+     "id": "MESA PALLARES, MARIA|2004",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 18
+    },
+    {
+     "puesto": 3,
+     "nombre": "MIRAVET SERRANO, ANGELA",
+     "anio": 2009,
+     "club": "Club Natación SOS Bétera",
+     "id": "MIRAVET SERRANO, ANGELA|2009",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 16
+    },
+    {
+     "puesto": 4,
+     "nombre": "DELGADO CUENCA, CARLA",
+     "anio": 2007,
+     "club": "Club Leucante",
+     "id": "DELGADO CUENCA, CARLA|2007",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 14
+    },
+    {
+     "puesto": 5,
+     "nombre": "SERRANO ARJONA, NEREA",
+     "anio": 2010,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "SERRANO ARJONA, NEREA|2010",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 13
+    },
+    {
+     "puesto": 6,
+     "nombre": "DELGADO CUENCA, CLARA",
+     "anio": 2009,
+     "club": "Club Leucante",
+     "id": "DELGADO CUENCA, CLARA|2009",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 12
+    },
+    {
+     "puesto": 7,
+     "nombre": "COMET, LILOU",
+     "anio": 2002,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "COMET, LILOU|2002",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 11
+    },
+    {
+     "puesto": 8,
+     "nombre": "URBANO ROBLEDO, AITANA",
+     "anio": 2011,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "URBANO ROBLEDO, AITANA|2011",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 10
+    },
+    {
+     "puesto": 9,
+     "nombre": "GRANÉ SERNA, CLAUDIA",
+     "anio": 2007,
+     "club": "Club Leucante",
+     "id": "GRANE SERNA, CLAUDIA|2007",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 8
+    },
+    {
+     "puesto": 10,
+     "nombre": "PALMA PEREZ, CAROLA",
+     "anio": 2010,
+     "club": "Club Leucante",
+     "id": "PALMA PEREZ, CAROLA|2010",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 7
+    },
+    {
+     "puesto": 11,
+     "nombre": "RONCANCIO CARRILLO, DANNA",
+     "anio": 2007,
+     "club": "Club Leucante",
+     "id": "RONCANCIO CARRILLO, DANNA|2007",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 6
+    },
+    {
+     "puesto": 12,
+     "nombre": "SIRVENT RUIZ, MARTA",
+     "anio": 2005,
+     "club": "Club Leucante",
+     "id": "SIRVENT RUIZ, MARTA|2005",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 5
+    },
+    {
+     "puesto": 13,
+     "nombre": "BLANCO GRAU, JULIA",
+     "anio": 2011,
+     "club": "Club Leucante",
+     "id": "BLANCO GRAU, JULIA|2011",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 4
+    },
+    {
+     "puesto": 14,
+     "nombre": "UGARTEBURU ESTABLIER, IDOIA",
+     "anio": 2010,
+     "club": "Club Leucante",
+     "id": "UGARTEBURU ESTABLIER, IDOIA|2010",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 3
+    },
+    {
+     "puesto": 15,
+     "nombre": "URRA BRAVO, CAMILA ALESSANDRA",
+     "anio": 2010,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "URRA BRAVO, CAMILA ALESSANDRA|2010",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 2
+    },
+    {
+     "puesto": 16,
+     "nombre": "BRICIO MORENO, ALICIA",
+     "anio": 2007,
+     "club": "Club Natación SOS Bétera",
+     "id": "BRICIO MORENO, ALICIA|2007",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 1
+    },
+    {
+     "puesto": 17,
+     "nombre": "UGARTEBURU ESTABLIER, LOREA",
+     "anio": 2010,
+     "club": "Club Leucante",
+     "id": "UGARTEBURU ESTABLIER, LOREA|2010",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 18,
+     "nombre": "HERRAIZ LOPEZ, DIANA",
+     "anio": 2010,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "HERRAIZ LOPEZ, DIANA|2010",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 19,
+     "nombre": "BOIX ABAD, KAREN",
+     "anio": 2010,
+     "club": "Club Natación SOS Bétera",
+     "id": "BOIX ABAD, KAREN|2010",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 20,
+     "nombre": "IBARS ABELLAN, CARMEN",
+     "anio": 2011,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "IBARS ABELLAN, CARMEN|2011",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 0
+    }
+   ],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 22,
+   "nombre": "carrera con tabla de salvamento absoluta masculina",
+   "categoria": "absoluto",
+   "sexo": "M",
+   "relevo": false,
+   "resultados": [
+    {
+     "puesto": 1,
+     "nombre": "ROBLEDO TEBA, HECTOR",
+     "anio": 2010,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "ROBLEDO TEBA, HECTOR|2010",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 20
+    },
+    {
+     "puesto": 2,
+     "nombre": "CHOCERO SÁNCHEZ, AARÓN",
+     "anio": 2010,
+     "club": "Club Leucante",
+     "id": "CHOCERO SANCHEZ, AARON|2010",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 18
+    },
+    {
+     "puesto": 3,
+     "nombre": "GONZALEZ MARTINEZ, IKER",
+     "anio": 2007,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "GONZALEZ MARTINEZ, IKER|2007",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 16
+    },
+    {
+     "puesto": 4,
+     "nombre": "ALMENDROS DIAZ, JORGE",
+     "anio": 2010,
+     "club": "Club Natación SOS Bétera",
+     "id": "ALMENDROS DIAZ, JORGE|2010",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 14
+    },
+    {
+     "puesto": 5,
+     "nombre": "TARANCON MORENO, HECTOR",
+     "anio": 2006,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "TARANCON MORENO, HECTOR|2006",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 13
+    },
+    {
+     "puesto": 6,
+     "nombre": "LOPEZ PIQUERAS, PEDRO",
+     "anio": 2009,
+     "club": "Club Leucante",
+     "id": "LOPEZ PIQUERAS, PEDRO|2009",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 12
+    },
+    {
+     "puesto": 7,
+     "nombre": "MORA SECADES, BRUNO",
+     "anio": 2005,
+     "club": "Club Leucante",
+     "id": "MORA SECADES, BRUNO|2005",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 11
+    },
+    {
+     "puesto": 8,
+     "nombre": "PARADINAS PRIETO, IVAN",
+     "anio": 2007,
+     "club": "Club Leucante",
+     "id": "PARADINAS PRIETO, IVAN|2007",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 10
+    },
+    {
+     "puesto": 9,
+     "nombre": "GINERES GARRE, MARIO",
+     "anio": 2003,
+     "club": "Club Leucante",
+     "id": "GINERES GARRE, MARIO|2003",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 8
+    },
+    {
+     "puesto": 10,
+     "nombre": "AVILA APARICIO, MARIO",
+     "anio": 2003,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "AVILA APARICIO, MARIO|2003",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 7
+    },
+    {
+     "puesto": 11,
+     "nombre": "SIRVENT RUIZ, PABLO",
+     "anio": 2003,
+     "club": "Club Leucante",
+     "id": "SIRVENT RUIZ, PABLO|2003",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 6
+    },
+    {
+     "puesto": 12,
+     "nombre": "MESA ROCA, PAU",
+     "anio": 2010,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "MESA ROCA, PAU|2010",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 5
+    },
+    {
+     "puesto": 13,
+     "nombre": "MORA SECADES, OSCAR",
+     "anio": 2007,
+     "club": "Club Leucante",
+     "id": "MORA SECADES, OSCAR|2007",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 4
+    },
+    {
+     "puesto": 14,
+     "nombre": "GARCIA ALONSO, CARLOS",
+     "anio": 2003,
+     "club": "Club Leucante",
+     "id": "GARCIA ALONSO, CARLOS|2003",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 3
+    },
+    {
+     "puesto": 15,
+     "nombre": "MONTEMAYOR LOPEZ, MARCOS",
+     "anio": 2010,
+     "club": "Club Natación SOS Bétera",
+     "id": "MONTEMAYOR LOPEZ, MARCOS|2010",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 2
+    },
+    {
+     "puesto": 16,
+     "nombre": "LOPEZ ALCOLEA, SERGIO",
+     "anio": 2007,
+     "club": "Club Leucante",
+     "id": "LOPEZ ALCOLEA, SERGIO|2007",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 1
+    },
+    {
+     "puesto": 18,
+     "nombre": "PAYÁ TIRAPU, RAFAEL ALEJANDRO",
+     "anio": 2010,
+     "club": "Club Natación SOS Bétera",
+     "id": "PAYA TIRAPU, RAFAEL ALEJANDRO|2010",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 18,
+     "nombre": "UREÑA JIMENEZ-ORTIZ, PABLO",
+     "anio": 2006,
+     "club": "Club Leucante",
+     "id": "URENA JIMENEZ-ORTIZ, PABLO|2006",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 20,
+     "nombre": "RUBIO IBAÑEZ, IGNACIO",
+     "anio": 2010,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "RUBIO IBANEZ, IGNACIO|2010",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 20,
+     "nombre": "FERREIRA MICHELANGELI, JUAN DIEGO",
+     "anio": 2010,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "FERREIRA MICHELANGELI, JUAN DIEGO|2010",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 22,
+     "nombre": "LOPEZ VICENTE, IKER",
+     "anio": 2004,
+     "club": "Club Leucante",
+     "id": "LOPEZ VICENTE, IKER|2004",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 22,
+     "nombre": "TARIN MURCIA, ALEJANDRO",
+     "anio": 2011,
+     "club": "Club Leucante",
+     "id": "TARIN MURCIA, ALEJANDRO|2011",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 24,
+     "nombre": "GOMEZ CASILDA, RICARDO",
+     "anio": 2008,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "GOMEZ CASILDA, RICARDO|2008",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 24,
+     "nombre": "GONZALEZ RODRIGUEZ, ALEX",
+     "anio": 2007,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "GONZALEZ RODRIGUEZ, ALEX|2007",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 26,
+     "nombre": "AGUIRRE MACIA, ALFREDO",
+     "anio": 2009,
+     "club": "Club Leucante",
+     "id": "AGUIRRE MACIA, ALFREDO|2009",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 26,
+     "nombre": "MONTES MAÑOGIL, RUBÉN",
+     "anio": 2011,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "MONTES MANOGIL, RUBEN|2011",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 28,
+     "nombre": "DIONIS GONZALEZ, GUILLERMO",
+     "anio": 2009,
+     "club": "Club Leucante",
+     "id": "DIONIS GONZALEZ, GUILLERMO|2009",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 28,
+     "nombre": "UREÑA JIMENEZ-ORTIZ, MARCOS",
+     "anio": 2008,
+     "club": "Club Leucante",
+     "id": "URENA JIMENEZ-ORTIZ, MARCOS|2008",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 29,
+     "nombre": "LOPEZ ALCOLEA, MANUEL",
+     "anio": 2004,
+     "club": "Club Leucante",
+     "id": "LOPEZ ALCOLEA, MANUEL|2004",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 30,
+     "nombre": "CARBONELL SEMESHKO, YERAY-ENRIQUE",
+     "anio": 2010,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "CARBONELL SEMESHKO, YERAY-ENRIQUE|2010",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "Baja",
+     "puntos": 0
+    },
+    {
+     "puesto": 31,
+     "nombre": "HERRERO LLOPIS, LUCA",
+     "anio": 2011,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "HERRERO LLOPIS, LUCA|2011",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "Baja",
+     "puntos": 0
+    },
+    {
+     "puesto": 32,
+     "nombre": "GINERES GARRE, JORGE",
+     "anio": 2008,
+     "club": "Club Leucante",
+     "id": "GINERES GARRE, JORGE|2008",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "Descalificado",
+     "puntos": 0
+    }
+   ],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 23,
+   "nombre": "carrera con tabla de salvamento máster femenina",
+   "categoria": "máster",
+   "sexo": "F",
+   "relevo": false,
+   "resultados": [
+    {
+     "puesto": 1,
+     "nombre": "PALLARES NAVARRO, MARIA BELEN",
+     "anio": 1972,
+     "club": "Club Leucante",
+     "id": "PALLARES NAVARRO, MARIA BELEN|1972",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 20
+    },
+    {
+     "puesto": 2,
+     "nombre": "SEMPERE FERRE, VERONICA",
+     "anio": 1993,
+     "club": "Club Leucante",
+     "id": "SEMPERE FERRE, VERONICA|1993",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 18
+    }
+   ],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 24,
+   "nombre": "carrera con tabla de salvamento máster masculina",
+   "categoria": "máster",
+   "sexo": "M",
+   "relevo": false,
+   "resultados": [
+    {
+     "puesto": 1,
+     "nombre": "MOLINA SANCHEZ, ALBERTO",
+     "anio": 1993,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "MOLINA SANCHEZ, ALBERTO|1993",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 20
+    },
+    {
+     "puesto": 2,
+     "nombre": "MENCHEN FERNANDEZ, HECTOR",
+     "anio": 1972,
+     "club": "Club Leucante",
+     "id": "MENCHEN FERNANDEZ, HECTOR|1972",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 18
+    },
+    {
+     "puesto": 3,
+     "nombre": "GOMEZ GRACIA, GONZALO",
+     "anio": 1992,
+     "club": "Club Leucante",
+     "id": "GOMEZ GRACIA, GONZALO|1992",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 16
+    },
+    {
+     "puesto": 4,
+     "nombre": "PEREZ PAYNO, IGNACIO",
+     "anio": 1973,
+     "club": "Club Natación SOS Bétera",
+     "id": "PEREZ PAYNO, IGNACIO|1973",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 14
+    },
+    {
+     "puesto": 5,
+     "nombre": "GRANÉ TERUEL, JUAN RAMÓN",
+     "anio": 1968,
+     "club": "Club Leucante",
+     "id": "GRANE TERUEL, JUAN RAMON|1968",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 13
+    },
+    {
+     "puesto": 6,
+     "nombre": "MONTEMAYOR MATILLA, EMILIO",
+     "anio": 1975,
+     "club": "Club Natación SOS Bétera",
+     "id": "MONTEMAYOR MATILLA, EMILIO|1975",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 12
+    },
+    {
+     "puesto": 7,
+     "nombre": "CLIMENT MIRALLES, ALVARO",
+     "anio": 1992,
+     "club": "Club Leucante",
+     "id": "CLIMENT MIRALLES, ALVARO|1992",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 11
+    },
+    {
+     "puesto": 8,
+     "nombre": "DIONIS RIVERA, PABLO JOSE",
+     "anio": 1974,
+     "club": "Club Leucante",
+     "id": "DIONIS RIVERA, PABLO JOSE|1974",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 10
+    },
+    {
+     "puesto": 9,
+     "nombre": "MELGUIZO MEGÍAS, DAVID",
+     "anio": 1980,
+     "club": "Club Leucante",
+     "id": "MELGUIZO MEGIAS, DAVID|1980",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 8
+    }
+   ],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 25,
+   "nombre": "correr, tabla, correr cadete femenina",
+   "categoria": "cadete",
+   "sexo": "F",
+   "relevo": false,
+   "resultados": [
+    {
+     "puesto": 1,
+     "nombre": "GUILLOT MARTINEZ, DANIELA",
+     "anio": 2013,
+     "club": "Club Natación SOS Bétera",
+     "id": "GUILLOT MARTINEZ, DANIELA|2013",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 20
+    },
+    {
+     "puesto": 2,
+     "nombre": "VERA VAILLANT, CANDELA",
+     "anio": 2013,
+     "club": "Club Leucante",
+     "id": "VERA VAILLANT, CANDELA|2013",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 18
+    },
+    {
+     "puesto": 3,
+     "nombre": "BENEYTO PONS, AITANA",
+     "anio": 2013,
+     "club": "Club Natación SOS Bétera",
+     "id": "BENEYTO PONS, AITANA|2013",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 16
+    }
+   ],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 26,
+   "nombre": "correr, tabla, correr cadete masculina",
+   "categoria": "cadete",
+   "sexo": "M",
+   "relevo": false,
+   "resultados": [
+    {
+     "puesto": 1,
+     "nombre": "VILA PEIRO, BRIAN",
+     "anio": 2012,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "VILA PEIRO, BRIAN|2012",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 20
+    },
+    {
+     "puesto": 2,
+     "nombre": "MUELA VALLADOLID, PABLO",
+     "anio": 2012,
+     "club": "Club Natación SOS Bétera",
+     "id": "MUELA VALLADOLID, PABLO|2012",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 18
+    },
+    {
+     "puesto": 3,
+     "nombre": "BARCO BAIDEZ, TEO",
+     "anio": 2013,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "BARCO BAIDEZ, TEO|2013",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 16
+    },
+    {
+     "puesto": 4,
+     "nombre": "MAS PAÑOS, CARLOS",
+     "anio": 2013,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "MAS PANOS, CARLOS|2013",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 14
+    },
+    {
+     "puesto": 5,
+     "nombre": "PELÁEZ TALAVERA, GERARD",
+     "anio": 2013,
+     "club": "Club Leucante",
+     "id": "PELAEZ TALAVERA, GERARD|2013",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 13
+    }
+   ],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 27,
+   "nombre": "correr, tabla, correr infantil femenina",
+   "categoria": "infantil",
+   "sexo": "F",
+   "relevo": false,
+   "resultados": [
+    {
+     "puesto": 1,
+     "nombre": "BLANCO GRAU, INÉS",
+     "anio": 2014,
+     "club": "Club Leucante",
+     "id": "BLANCO GRAU, INES|2014",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 20
+    },
+    {
+     "puesto": 2,
+     "nombre": "MORCILLO BENÍTEZ, NOEMÍ",
+     "anio": 2014,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "MORCILLO BENITEZ, NOEMI|2014",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 18
+    },
+    {
+     "puesto": 3,
+     "nombre": "RAMIREZ VASCO, MARIA CAMILA",
+     "anio": 2015,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "RAMIREZ VASCO, MARIA CAMILA|2015",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 16
+    },
+    {
+     "puesto": 4,
+     "nombre": "RUIZ LEGUIZAMÓN, ANDREA",
+     "anio": 2015,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "RUIZ LEGUIZAMON, ANDREA|2015",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 14
+    },
+    {
+     "puesto": 5,
+     "nombre": "SOTOS CUQUERELLA, AYLIN",
+     "anio": 2015,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "SOTOS CUQUERELLA, AYLIN|2015",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 13
+    },
+    {
+     "puesto": 6,
+     "nombre": "PASTOR APARICIO, TERESA",
+     "anio": 2015,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "PASTOR APARICIO, TERESA|2015",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 12
+    },
+    {
+     "puesto": 7,
+     "nombre": "GONZÁLEZ BUSTAMANTE, LAURA",
+     "anio": 2015,
+     "club": "Club Leucante",
+     "id": "GONZALEZ BUSTAMANTE, LAURA|2015",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 11
+    },
+    {
+     "puesto": 8,
+     "nombre": "CAMPOS FERNÁNDEZ, VEGA",
+     "anio": 2015,
+     "club": "Club Leucante",
+     "id": "CAMPOS FERNANDEZ, VEGA|2015",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 10
+    }
+   ],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 28,
+   "nombre": "correr, tabla, correr infantil masculina",
+   "categoria": "infantil",
+   "sexo": "M",
+   "relevo": false,
+   "resultados": [
+    {
+     "puesto": 1,
+     "nombre": "BOCANCA, BOGDAN FABIÁN",
+     "anio": 2014,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "BOCANCA, BOGDAN FABIAN|2014",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 20
+    },
+    {
+     "puesto": 2,
+     "nombre": "ARENAS JIMÉNEZ-ORTIZ, IGNACIO",
+     "anio": 2014,
+     "club": "Club Leucante",
+     "id": "ARENAS JIMENEZ-ORTIZ, IGNACIO|2014",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 18
+    },
+    {
+     "puesto": 3,
+     "nombre": "OLAVE SÁNCHEZ, UNAI",
+     "anio": 2014,
+     "club": "Club Leucante",
+     "id": "OLAVE SANCHEZ, UNAI|2014",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 16
+    },
+    {
+     "puesto": 4,
+     "nombre": "OLCINA SELLES, GUILLEM",
+     "anio": 2014,
+     "club": "Club Leucante",
+     "id": "OLCINA SELLES, GUILLEM|2014",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 14
+    },
+    {
+     "puesto": 5,
+     "nombre": "MELGUIZO WEBER, LEÓN",
+     "anio": 2015,
+     "club": "Club Leucante",
+     "id": "MELGUIZO WEBER, LEON|2015",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 13
+    },
+    {
+     "puesto": 6,
+     "nombre": "ALBORS GIL, MARC",
+     "anio": 2015,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "ALBORS GIL, MARC|2015",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 12
+    },
+    {
+     "puesto": 7,
+     "nombre": "LEIVA GALLARDO, PABLO",
+     "anio": 2015,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "LEIVA GALLARDO, PABLO|2015",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 11
+    },
+    {
+     "puesto": 8,
+     "nombre": "CERVERA MANCHA, MARC",
+     "anio": 2015,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "CERVERA MANCHA, MARC|2015",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 10
+    },
+    {
+     "puesto": 9,
+     "nombre": "AKCHICHE, MOHAMED ALI",
+     "anio": 2015,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "AKCHICHE, MOHAMED ALI|2015",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 8
+    },
+    {
+     "puesto": 10,
+     "nombre": "MESA LUCAS, RAUL",
+     "anio": 2015,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "MESA LUCAS, RAUL|2015",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 7
+    },
+    {
+     "puesto": 11,
+     "nombre": "MONTES MAÑOGIL, JORGE",
+     "anio": 2014,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "MONTES MANOGIL, JORGE|2014",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 6
+    },
+    {
+     "puesto": 12,
+     "nombre": "SABIROV, MARSEL",
+     "anio": 2014,
+     "club": "Club Leucante",
+     "id": "SABIROV, MARSEL|2014",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 5
+    },
+    {
+     "puesto": 13,
+     "nombre": "SERENO RÍOS, PABLO",
+     "anio": 2014,
+     "club": "Club Leucante",
+     "id": "SERENO RIOS, PABLO|2014",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 4
+    },
+    {
+     "puesto": 14,
+     "nombre": "PASTOR HERRADOR, ANHEL",
+     "anio": 2015,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "PASTOR HERRADOR, ANHEL|2015",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "Baja",
+     "puntos": 0
+    }
+   ],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 29,
+   "nombre": "correr, tabla, correr alevín femenina",
+   "categoria": "alevín",
+   "sexo": "F",
+   "relevo": false,
+   "resultados": [
+    {
+     "puesto": 1,
+     "nombre": "PRATS MARTINEZ, ELENA",
+     "anio": 2016,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "PRATS MARTINEZ, ELENA|2016",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 20
+    },
+    {
+     "puesto": 2,
+     "nombre": "BOX OLMEDO, MARTINA",
+     "anio": 2016,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "BOX OLMEDO, MARTINA|2016",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 18
+    },
+    {
+     "puesto": 3,
+     "nombre": "ENCARNACION NAVARRO, ALBA",
+     "anio": 2016,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "ENCARNACION NAVARRO, ALBA|2016",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 16
+    },
+    {
+     "puesto": 4,
+     "nombre": "MOROTE BERCIAL, ALMA",
+     "anio": 2017,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "MOROTE BERCIAL, ALMA|2017",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 14
+    },
+    {
+     "puesto": 5,
+     "nombre": "DIEZ IBAÑEZ, ADRIANA",
+     "anio": 2017,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "DIEZ IBANEZ, ADRIANA|2017",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 13
+    }
+   ],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 30,
+   "nombre": "correr, tabla, correr alevín masculina",
+   "categoria": "alevín",
+   "sexo": "M",
+   "relevo": false,
+   "resultados": [
+    {
+     "puesto": 1,
+     "nombre": "REDONDO ROSALENY, LEO",
+     "anio": 2016,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "REDONDO ROSALENY, LEO|2016",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 20
+    },
+    {
+     "puesto": 2,
+     "nombre": "MONTES MAÑOGIL, CARLOS",
+     "anio": 2017,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "MONTES MANOGIL, CARLOS|2017",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 18
+    },
+    {
+     "puesto": 3,
+     "nombre": "VERA VAILLANT, MAEL",
+     "anio": 2016,
+     "club": "Club Leucante",
+     "id": "VERA VAILLANT, MAEL|2016",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 16
+    },
+    {
+     "puesto": 4,
+     "nombre": "PASTOR IONANOV, LUCAS",
+     "anio": 2017,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "PASTOR IONANOV, LUCAS|2017",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 14
+    },
+    {
+     "puesto": 5,
+     "nombre": "CARINGELLA ACOSTA, MARCO",
+     "anio": 2017,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "CARINGELLA ACOSTA, MARCO|2017",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 13
+    },
+    {
+     "puesto": 6,
+     "nombre": "SANCHEZ SANTOS, OLIVER",
+     "anio": 2016,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "SANCHEZ SANTOS, OLIVER|2016",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 12
+    },
+    {
+     "puesto": 7,
+     "nombre": "SOTOS CUQUERELLA, SAUL",
+     "anio": 2017,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "SOTOS CUQUERELLA, SAUL|2017",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 11
+    }
+   ],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 31,
+   "nombre": "correr, tabla, correr benjamín femenina",
+   "categoria": "benjamín",
+   "sexo": "F",
+   "relevo": false,
+   "resultados": [
+    {
+     "puesto": 1,
+     "nombre": "MILLAN LOPEZ, LAURA",
+     "anio": 2018,
+     "club": "Club Natación Top Ten Alicante",
+     "id": "MILLAN LOPEZ, LAURA|2018",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 20
+    },
+    {
+     "puesto": 2,
+     "nombre": "YOUSEF PÉREZ, JADE",
+     "anio": 2018,
+     "club": "Club Leucante",
+     "id": "YOUSEF PEREZ, JADE|2018",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 18
+    }
+   ],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 32,
+   "nombre": "carrera con ski de salvamento absoluta femenina",
+   "categoria": "absoluto",
+   "sexo": "F",
+   "relevo": false,
+   "resultados": [
+    {
+     "puesto": 1,
+     "nombre": "ORDOÑEZ BOCHONS, ANA INES",
+     "anio": 2007,
+     "club": "Club Natación SOS Bétera",
+     "id": "ORDONEZ BOCHONS, ANA INES|2007",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 20
+    },
+    {
+     "puesto": 2,
+     "nombre": "MESA PALLARES, MARIA",
+     "anio": 2004,
+     "club": "Club Leucante",
+     "id": "MESA PALLARES, MARIA|2004",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 18
+    },
+    {
+     "puesto": 3,
+     "nombre": "DELGADO CUENCA, CARLA",
+     "anio": 2007,
+     "club": "Club Leucante",
+     "id": "DELGADO CUENCA, CARLA|2007",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 16
+    },
+    {
+     "puesto": 4,
+     "nombre": "COMET, LILOU",
+     "anio": 2002,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "COMET, LILOU|2002",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 14
+    },
+    {
+     "puesto": 5,
+     "nombre": "DELGADO CUENCA, CLARA",
+     "anio": 2009,
+     "club": "Club Leucante",
+     "id": "DELGADO CUENCA, CLARA|2009",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 13
+    },
+    {
+     "puesto": 6,
+     "nombre": "MIRAVET SERRANO, ANGELA",
+     "anio": 2009,
+     "club": "Club Natación SOS Bétera",
+     "id": "MIRAVET SERRANO, ANGELA|2009",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 12
+    },
+    {
+     "puesto": 7,
+     "nombre": "BLANCO GRAU, JULIA",
+     "anio": 2011,
+     "club": "Club Leucante",
+     "id": "BLANCO GRAU, JULIA|2011",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 11
+    },
+    {
+     "puesto": 8,
+     "nombre": "SERRANO ARJONA, NEREA",
+     "anio": 2010,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "SERRANO ARJONA, NEREA|2010",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 10
+    },
+    {
+     "puesto": 9,
+     "nombre": "ARNAL GARCIA, AINA",
+     "anio": 2008,
+     "club": "Club Natación SOS Bétera",
+     "id": "ARNAL GARCIA, AINA|2008",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 8
+    },
+    {
+     "puesto": 10,
+     "nombre": "UGARTEBURU ESTABLIER, IDOIA",
+     "anio": 2010,
+     "club": "Club Leucante",
+     "id": "UGARTEBURU ESTABLIER, IDOIA|2010",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 7
+    },
+    {
+     "puesto": 11,
+     "nombre": "RONCANCIO CARRILLO, DANNA",
+     "anio": 2007,
+     "club": "Club Leucante",
+     "id": "RONCANCIO CARRILLO, DANNA|2007",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 6
+    },
+    {
+     "puesto": 12,
+     "nombre": "UGARTEBURU ESTABLIER, LOREA",
+     "anio": 2010,
+     "club": "Club Leucante",
+     "id": "UGARTEBURU ESTABLIER, LOREA|2010",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 5
+    },
+    {
+     "puesto": 13,
+     "nombre": "BRICIO MORENO, ALICIA",
+     "anio": 2007,
+     "club": "Club Natación SOS Bétera",
+     "id": "BRICIO MORENO, ALICIA|2007",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 4
+    },
+    {
+     "puesto": 14,
+     "nombre": "BOIX ABAD, KAREN",
+     "anio": 2010,
+     "club": "Club Natación SOS Bétera",
+     "id": "BOIX ABAD, KAREN|2010",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 3
+    },
+    {
+     "puesto": 15,
+     "nombre": "URBANO ROBLEDO, AITANA",
+     "anio": 2011,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "URBANO ROBLEDO, AITANA|2011",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 2
+    },
+    {
+     "puesto": 16,
+     "nombre": "PALMA PEREZ, CAROLA",
+     "anio": 2010,
+     "club": "Club Leucante",
+     "id": "PALMA PEREZ, CAROLA|2010",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 1
+    },
+    {
+     "puesto": 17,
+     "nombre": "URRA BRAVO, CAMILA ALESSANDRA",
+     "anio": 2010,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "URRA BRAVO, CAMILA ALESSANDRA|2010",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 18,
+     "nombre": "SIRVENT RUIZ, MARTA",
+     "anio": 2005,
+     "club": "Club Leucante",
+     "id": "SIRVENT RUIZ, MARTA|2005",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "Baja",
+     "puntos": 0
+    }
+   ],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 33,
+   "nombre": "carrera con ski de salvamento absoluta masculina",
+   "categoria": "absoluto",
+   "sexo": "M",
+   "relevo": false,
+   "resultados": [
+    {
+     "puesto": 1,
+     "nombre": "AVILA APARICIO, MARIO",
+     "anio": 2003,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "AVILA APARICIO, MARIO|2003",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 20
+    },
+    {
+     "puesto": 2,
+     "nombre": "ALMENDROS DÍAZ, PEDRO",
+     "anio": 2004,
+     "club": "Club Natación SOS Bétera",
+     "id": "ALMENDROS DIAZ, PEDRO|2004",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 18
+    },
+    {
+     "puesto": 3,
+     "nombre": "TARANCON MORENO, HECTOR",
+     "anio": 2006,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "TARANCON MORENO, HECTOR|2006",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 16
+    },
+    {
+     "puesto": 4,
+     "nombre": "SIRVENT RUIZ, PABLO",
+     "anio": 2003,
+     "club": "Club Leucante",
+     "id": "SIRVENT RUIZ, PABLO|2003",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 14
+    },
+    {
+     "puesto": 5,
+     "nombre": "GONZALEZ MARTINEZ, IKER",
+     "anio": 2007,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "GONZALEZ MARTINEZ, IKER|2007",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 13
+    },
+    {
+     "puesto": 6,
+     "nombre": "MORA SECADES, OSCAR",
+     "anio": 2007,
+     "club": "Club Leucante",
+     "id": "MORA SECADES, OSCAR|2007",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 12
+    },
+    {
+     "puesto": 7,
+     "nombre": "GINERES GARRE, JORGE",
+     "anio": 2008,
+     "club": "Club Leucante",
+     "id": "GINERES GARRE, JORGE|2008",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 11
+    },
+    {
+     "puesto": 8,
+     "nombre": "PAYÁ TIRAPU, RAFAEL ALEJANDRO",
+     "anio": 2010,
+     "club": "Club Natación SOS Bétera",
+     "id": "PAYA TIRAPU, RAFAEL ALEJANDRO|2010",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 10
+    },
+    {
+     "puesto": 9,
+     "nombre": "CHOCERO SÁNCHEZ, AARÓN",
+     "anio": 2010,
+     "club": "Club Leucante",
+     "id": "CHOCERO SANCHEZ, AARON|2010",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 8
+    },
+    {
+     "puesto": 10,
+     "nombre": "ALMENDROS DIAZ, JORGE",
+     "anio": 2010,
+     "club": "Club Natación SOS Bétera",
+     "id": "ALMENDROS DIAZ, JORGE|2010",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 7
+    },
+    {
+     "puesto": 11,
+     "nombre": "MORA SECADES, BRUNO",
+     "anio": 2005,
+     "club": "Club Leucante",
+     "id": "MORA SECADES, BRUNO|2005",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 6
+    },
+    {
+     "puesto": 12,
+     "nombre": "ROBLEDO TEBA, HECTOR",
+     "anio": 2010,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "ROBLEDO TEBA, HECTOR|2010",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 5
+    },
+    {
+     "puesto": 13,
+     "nombre": "UREÑA JIMENEZ-ORTIZ, MARCOS",
+     "anio": 2008,
+     "club": "Club Leucante",
+     "id": "URENA JIMENEZ-ORTIZ, MARCOS|2008",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 4
+    },
+    {
+     "puesto": 14,
+     "nombre": "LOPEZ ALCOLEA, SERGIO",
+     "anio": 2007,
+     "club": "Club Leucante",
+     "id": "LOPEZ ALCOLEA, SERGIO|2007",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 3
+    },
+    {
+     "puesto": 15,
+     "nombre": "AGUIRRE MACIA, ALFREDO",
+     "anio": 2009,
+     "club": "Club Leucante",
+     "id": "AGUIRRE MACIA, ALFREDO|2009",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 2
+    },
+    {
+     "puesto": 16,
+     "nombre": "GONZALEZ RODRIGUEZ, ALEX",
+     "anio": 2007,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "GONZALEZ RODRIGUEZ, ALEX|2007",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 1
+    },
+    {
+     "puesto": 18,
+     "nombre": "LOPEZ ALCOLEA, MANUEL",
+     "anio": 2004,
+     "club": "Club Leucante",
+     "id": "LOPEZ ALCOLEA, MANUEL|2004",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 18,
+     "nombre": "PARADINAS PRIETO, IVAN",
+     "anio": 2007,
+     "club": "Club Leucante",
+     "id": "PARADINAS PRIETO, IVAN|2007",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 20,
+     "nombre": "GINERES GARRE, MARIO",
+     "anio": 2003,
+     "club": "Club Leucante",
+     "id": "GINERES GARRE, MARIO|2003",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 20,
+     "nombre": "UREÑA JIMENEZ-ORTIZ, PABLO",
+     "anio": 2006,
+     "club": "Club Leucante",
+     "id": "URENA JIMENEZ-ORTIZ, PABLO|2006",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 22,
+     "nombre": "MONTEMAYOR LOPEZ, MARCOS",
+     "anio": 2010,
+     "club": "Club Natación SOS Bétera",
+     "id": "MONTEMAYOR LOPEZ, MARCOS|2010",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 22,
+     "nombre": "TARIN MURCIA, ALEJANDRO",
+     "anio": 2011,
+     "club": "Club Leucante",
+     "id": "TARIN MURCIA, ALEJANDRO|2011",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 24,
+     "nombre": "MESA ROCA, PAU",
+     "anio": 2010,
+     "club": "Club Deportivo Natación Aldaia",
+     "id": "MESA ROCA, PAU|2010",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 24,
+     "nombre": "RUBIO IBAÑEZ, IGNACIO",
+     "anio": 2010,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "RUBIO IBANEZ, IGNACIO|2010",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 0
+    },
+    {
+     "puesto": 25,
+     "nombre": "CARBONELL SEMESHKO, YERAY-ENRIQUE",
+     "anio": 2010,
+     "club": "Club Deportivo Sirenas de Catarroja",
+     "id": "CARBONELL SEMESHKO, YERAY-ENRIQUE|2010",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "Baja",
+     "puntos": 0
+    }
+   ],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 34,
+   "nombre": "carrera con ski de salvamento máster femenina",
+   "categoria": "máster",
+   "sexo": "F",
+   "relevo": false,
+   "resultados": [
+    {
+     "puesto": 1,
+     "nombre": "PALLARES NAVARRO, MARIA BELEN",
+     "anio": 1972,
+     "club": "Club Leucante",
+     "id": "PALLARES NAVARRO, MARIA BELEN|1972",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 20
+    },
+    {
+     "puesto": 2,
+     "nombre": "SEMPERE FERRE, VERONICA",
+     "anio": 1993,
+     "club": "Club Leucante",
+     "id": "SEMPERE FERRE, VERONICA|1993",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 18
+    }
+   ],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 35,
+   "nombre": "carrera con ski de salvamento máster masculina",
+   "categoria": "máster",
+   "sexo": "M",
+   "relevo": false,
+   "resultados": [
+    {
+     "puesto": 1,
+     "nombre": "PEREZ PAYNO, IGNACIO",
+     "anio": 1973,
+     "club": "Club Natación SOS Bétera",
+     "id": "PEREZ PAYNO, IGNACIO|1973",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 20
+    },
+    {
+     "puesto": 2,
+     "nombre": "MENCHEN FERNANDEZ, HECTOR",
+     "anio": 1972,
+     "club": "Club Leucante",
+     "id": "MENCHEN FERNANDEZ, HECTOR|1972",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 18
+    },
+    {
+     "puesto": 3,
+     "nombre": "GOMEZ GRACIA, GONZALO",
+     "anio": 1992,
+     "club": "Club Leucante",
+     "id": "GOMEZ GRACIA, GONZALO|1992",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 16
+    },
+    {
+     "puesto": 4,
+     "nombre": "DE MIGUEL GRANÉ, ARTURO",
+     "anio": 1995,
+     "club": "Club Leucante",
+     "id": "DE MIGUEL GRANE, ARTURO|1995",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 14
+    },
+    {
+     "puesto": 5,
+     "nombre": "PALMA DIAZ, PEDRO",
+     "anio": 1980,
+     "club": "Club Leucante",
+     "id": "PALMA DIAZ, PEDRO|1980",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 13
+    },
+    {
+     "puesto": 6,
+     "nombre": "GRANÉ TERUEL, JUAN RAMÓN",
+     "anio": 1968,
+     "club": "Club Leucante",
+     "id": "GRANE TERUEL, JUAN RAMON|1968",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 12
+    },
+    {
+     "puesto": 7,
+     "nombre": "DIONIS RIVERA, PABLO JOSE",
+     "anio": 1974,
+     "club": "Club Leucante",
+     "id": "DIONIS RIVERA, PABLO JOSE|1974",
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 11
+    }
+   ],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 36,
+   "nombre": "relevo de ski absoluta femenina",
+   "categoria": "absoluto",
+   "sexo": "F",
+   "relevo": true,
+   "resultados": [
+    {
+     "puesto": 1,
+     "club": "Club Leucante",
+     "equipo": "absoluta",
+     "integrantes": [
+      "MESA PALLARES, MARIA",
+      "DELGADO CUENCA, CLARA",
+      "DELGADO CUENCA, CARLA"
+     ],
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 20
+    },
+    {
+     "puesto": 2,
+     "club": "Club Natación SOS Bétera",
+     "equipo": "absoluta",
+     "integrantes": [
+      "ARNAL GARCIA, AINA",
+      "MIRAVET SERRANO, ANGELA",
+      "ORDOÑEZ BOCHONS, ANA INES"
+     ],
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 18
+    },
+    {
+     "puesto": 3,
+     "club": "Club Deportivo Natación Aldaia",
+     "equipo": "absoluta",
+     "integrantes": [
+      "SERRANO ARJONA, NEREA",
+      "COMET, LILOU",
+      "URRA BRAVO, CAMILA ALESSANDRA"
+     ],
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 16
+    }
+   ],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 37,
+   "nombre": "relevo de ski absoluta masculina",
+   "categoria": "absoluto",
+   "sexo": "M",
+   "relevo": true,
+   "resultados": [
+    {
+     "puesto": 1,
+     "club": "Club Leucante",
+     "equipo": "absoluta",
+     "integrantes": [
+      "SIRVENT RUIZ, PABLO",
+      "MORA SECADES, BRUNO",
+      "MORA SECADES, OSCAR"
+     ],
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 20
+    },
+    {
+     "puesto": 2,
+     "club": "Club Deportivo Natación Aldaia",
+     "equipo": "absoluta",
+     "integrantes": [
+      "AVILA APARICIO, MARIO",
+      "ROBLEDO TEBA, HECTOR",
+      "MESA ROCA, PAU"
+     ],
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 18
+    },
+    {
+     "puesto": 3,
+     "club": "Club Natación SOS Bétera",
+     "equipo": "absoluta",
+     "integrantes": [
+      "ALMENDROS DIAZ, JORGE",
+      "MONTEMAYOR LOPEZ, MARCOS",
+      "PAYÁ TIRAPU, RAFAEL ALEJANDRO"
+     ],
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 16
+    }
+   ],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 38,
+   "nombre": "relevo de tabla máster femenina",
+   "categoria": "máster",
+   "sexo": "F",
+   "relevo": true,
+   "resultados": [
+    {
+     "puesto": 1,
+     "club": "Club Leucante",
+     "equipo": "máster 30-34",
+     "integrantes": [
+      "SEMPERE FERRE, VERONICA",
+      "RAYNAUD, MANON MORGANE PAULINE",
+      "PALLARES NAVARRO, MARIA BELEN"
+     ],
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 20
+    }
+   ],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 39,
+   "nombre": "relevo de tabla máster masculina",
+   "categoria": "máster",
+   "sexo": "M",
+   "relevo": true,
+   "resultados": [
+    {
+     "puesto": 1,
+     "club": "Club Leucante",
+     "equipo": "máster 30-34",
+     "integrantes": [
+      "GOMEZ GRACIA, GONZALO",
+      "MENCHEN FERNANDEZ, HECTOR",
+      "CLIMENT MIRALLES, ALVARO"
+     ],
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 20
+    }
+   ],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 40,
+   "nombre": "relevo de tabla absoluta femenina",
+   "categoria": "absoluto",
+   "sexo": "F",
+   "relevo": true,
+   "resultados": [
+    {
+     "puesto": 1,
+     "club": "Club Leucante",
+     "equipo": "absoluta",
+     "integrantes": [
+      "SIRVENT RUIZ, MARTA",
+      "DELGADO CUENCA, CARLA",
+      "MESA PALLARES, MARIA"
+     ],
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 20
+    },
+    {
+     "puesto": 2,
+     "club": "Club Natación SOS Bétera",
+     "equipo": "absoluta",
+     "integrantes": [
+      "MIRAVET SERRANO, ANGELA",
+      "ORDOÑEZ BOCHONS, ANA INES",
+      "ARNAL GARCIA, AINA"
+     ],
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 18
+    },
+    {
+     "puesto": 3,
+     "club": "Club Deportivo Natación Aldaia",
+     "equipo": "absoluta",
+     "integrantes": [
+      "COMET, LILOU",
+      "URRA BRAVO, CAMILA ALESSANDRA",
+      "SERRANO ARJONA, NEREA"
+     ],
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 16
+    }
+   ],
+   "hora": null,
+   "series": []
+  },
+  {
+   "num": 41,
+   "nombre": "relevo de tabla absoluta masculina",
+   "categoria": "absoluto",
+   "sexo": "M",
+   "relevo": true,
+   "resultados": [
+    {
+     "puesto": 1,
+     "club": "Club Leucante",
+     "equipo": "absoluta",
+     "integrantes": [
+      "SIRVENT RUIZ, PABLO",
+      "MORA SECADES, BRUNO",
+      "CHOCERO SÁNCHEZ, AARÓN"
+     ],
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 20
+    },
+    {
+     "puesto": 2,
+     "club": "Club Natación SOS Bétera",
+     "equipo": "absoluta",
+     "integrantes": [
+      "ALMENDROS DIAZ, JORGE",
+      "PAYÁ TIRAPU, RAFAEL ALEJANDRO",
+      "MONTEMAYOR LOPEZ, MARCOS"
+     ],
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 18
+    },
+    {
+     "puesto": 3,
+     "club": "Club Deportivo Natación Aldaia",
+     "equipo": "absoluta",
+     "integrantes": [
+      "MESA ROCA, PAU",
+      "ROBLEDO TEBA, HECTOR",
+      "FERREIRA MICHELANGELI, JUAN DIEGO"
+     ],
+     "tiempo": null,
+     "segundos": null,
+     "estado": "OK",
+     "puntos": 16
+    }
+   ],
+   "hora": null,
+   "series": []
+  }
+ ],
+ "dorsales": [
+  {
+   "dorsal": 1,
+   "nombre": "URBANO ROBLEDO, AITANA",
+   "anio": 2011,
+   "club": "Club Deportivo Sirenas de Catarroja",
+   "id": "URBANO ROBLEDO, AITANA|2011"
+  },
+  {
+   "dorsal": 2,
+   "nombre": "CARBONELL SEMESHKO, YERAY-ENRIQUE",
+   "anio": 2010,
+   "club": "Club Deportivo Sirenas de Catarroja",
+   "id": "CARBONELL SEMESHKO, YERAY-ENRIQUE|2010"
+  },
+  {
+   "dorsal": 3,
+   "nombre": "RUBIO IBAÑEZ, IGNACIO",
+   "anio": 2010,
+   "club": "Club Deportivo Sirenas de Catarroja",
+   "id": "RUBIO IBANEZ, IGNACIO|2010"
+  },
+  {
+   "dorsal": 4,
+   "nombre": "PASTOR HERRADOR, ANHEL",
+   "anio": 2015,
+   "club": "Club Deportivo Sirenas de Catarroja",
+   "id": "PASTOR HERRADOR, ANHEL|2015"
+  },
+  {
+   "dorsal": 5,
+   "nombre": "GARCÍA GARCÍA, MARTA",
+   "anio": 2014,
+   "club": "Club Deportivo Sirenas de Catarroja",
+   "id": "GARCIA GARCIA, MARTA|2014"
+  },
+  {
+   "dorsal": 6,
+   "nombre": "ALMENDROS DÍAZ, PEDRO",
+   "anio": 2004,
+   "club": "Club Natación SOS Bétera",
+   "id": "ALMENDROS DIAZ, PEDRO|2004"
+  },
+  {
+   "dorsal": 7,
+   "nombre": "ARNAL GARCIA, AINA",
+   "anio": 2008,
+   "club": "Club Natación SOS Bétera",
+   "id": "ARNAL GARCIA, AINA|2008"
+  },
+  {
+   "dorsal": 8,
+   "nombre": "ORDOÑEZ BOCHONS, ANA INES",
+   "anio": 2007,
+   "club": "Club Natación SOS Bétera",
+   "id": "ORDONEZ BOCHONS, ANA INES|2007"
+  },
+  {
+   "dorsal": 9,
+   "nombre": "BRICIO MORENO, ALICIA",
+   "anio": 2007,
+   "club": "Club Natación SOS Bétera",
+   "id": "BRICIO MORENO, ALICIA|2007"
+  },
+  {
+   "dorsal": 10,
+   "nombre": "PAYÁ TIRAPU, RAFAEL ALEJANDRO",
+   "anio": 2010,
+   "club": "Club Natación SOS Bétera",
+   "id": "PAYA TIRAPU, RAFAEL ALEJANDRO|2010"
+  },
+  {
+   "dorsal": 11,
+   "nombre": "ALMENDROS DIAZ, JORGE",
+   "anio": 2010,
+   "club": "Club Natación SOS Bétera",
+   "id": "ALMENDROS DIAZ, JORGE|2010"
+  },
+  {
+   "dorsal": 12,
+   "nombre": "PEREZ PAYNO, IGNACIO",
+   "anio": 1973,
+   "club": "Club Natación SOS Bétera",
+   "id": "PEREZ PAYNO, IGNACIO|1973"
+  },
+  {
+   "dorsal": 13,
+   "nombre": "MUELA VALLADOLID, PABLO",
+   "anio": 2012,
+   "club": "Club Natación SOS Bétera",
+   "id": "MUELA VALLADOLID, PABLO|2012"
+  },
+  {
+   "dorsal": 14,
+   "nombre": "MONTEMAYOR LOPEZ, MARCOS",
+   "anio": 2010,
+   "club": "Club Natación SOS Bétera",
+   "id": "MONTEMAYOR LOPEZ, MARCOS|2010"
+  },
+  {
+   "dorsal": 15,
+   "nombre": "BOIX ABAD, KAREN",
+   "anio": 2010,
+   "club": "Club Natación SOS Bétera",
+   "id": "BOIX ABAD, KAREN|2010"
+  },
+  {
+   "dorsal": 16,
+   "nombre": "MIRAVET SERRANO, ANGELA",
+   "anio": 2009,
+   "club": "Club Natación SOS Bétera",
+   "id": "MIRAVET SERRANO, ANGELA|2009"
+  },
+  {
+   "dorsal": 17,
+   "nombre": "GUILLOT MARTINEZ, DANIELA",
+   "anio": 2013,
+   "club": "Club Natación SOS Bétera",
+   "id": "GUILLOT MARTINEZ, DANIELA|2013"
+  },
+  {
+   "dorsal": 18,
+   "nombre": "MONTEMAYOR MATILLA, EMILIO",
+   "anio": 1975,
+   "club": "Club Natación SOS Bétera",
+   "id": "MONTEMAYOR MATILLA, EMILIO|1975"
+  },
+  {
+   "dorsal": 19,
+   "nombre": "BENEYTO PONS, AITANA",
+   "anio": 2013,
+   "club": "Club Natación SOS Bétera",
+   "id": "BENEYTO PONS, AITANA|2013"
+  },
+  {
+   "dorsal": 20,
+   "nombre": "AVILA APARICIO, MARIO",
+   "anio": 2003,
+   "club": "Club Deportivo Natación Aldaia",
+   "id": "AVILA APARICIO, MARIO|2003"
+  },
+  {
+   "dorsal": 21,
+   "nombre": "TARANCON MORENO, HECTOR",
+   "anio": 2006,
+   "club": "Club Deportivo Natación Aldaia",
+   "id": "TARANCON MORENO, HECTOR|2006"
+  },
+  {
+   "dorsal": 22,
+   "nombre": "GONZALEZ RODRIGUEZ, ALEX",
+   "anio": 2007,
+   "club": "Club Deportivo Natación Aldaia",
+   "id": "GONZALEZ RODRIGUEZ, ALEX|2007"
+  },
+  {
+   "dorsal": 23,
+   "nombre": "MESA ROCA, PAU",
+   "anio": 2010,
+   "club": "Club Deportivo Natación Aldaia",
+   "id": "MESA ROCA, PAU|2010"
+  },
+  {
+   "dorsal": 24,
+   "nombre": "GOMEZ CASILDA, RICARDO",
+   "anio": 2008,
+   "club": "Club Deportivo Natación Aldaia",
+   "id": "GOMEZ CASILDA, RICARDO|2008"
+  },
+  {
+   "dorsal": 25,
+   "nombre": "ROBLEDO TEBA, HECTOR",
+   "anio": 2010,
+   "club": "Club Deportivo Natación Aldaia",
+   "id": "ROBLEDO TEBA, HECTOR|2010"
+  },
+  {
+   "dorsal": 26,
+   "nombre": "GONZALEZ MARTINEZ, IKER",
+   "anio": 2007,
+   "club": "Club Deportivo Natación Aldaia",
+   "id": "GONZALEZ MARTINEZ, IKER|2007"
+  },
+  {
+   "dorsal": 27,
+   "nombre": "HERRAIZ LOPEZ, DIANA",
+   "anio": 2010,
+   "club": "Club Deportivo Natación Aldaia",
+   "id": "HERRAIZ LOPEZ, DIANA|2010"
+  },
+  {
+   "dorsal": 28,
+   "nombre": "ALBORS GIL, MARC",
+   "anio": 2015,
+   "club": "Club Deportivo Natación Aldaia",
+   "id": "ALBORS GIL, MARC|2015"
+  },
+  {
+   "dorsal": 29,
+   "nombre": "GARCIA ENCARNACION, EDUARDO",
+   "anio": 2015,
+   "club": "Club Deportivo Natación Aldaia",
+   "id": "GARCIA ENCARNACION, EDUARDO|2015"
+  },
+  {
+   "dorsal": 30,
+   "nombre": "MESA LUCAS, RAUL",
+   "anio": 2015,
+   "club": "Club Deportivo Natación Aldaia",
+   "id": "MESA LUCAS, RAUL|2015"
+  },
+  {
+   "dorsal": 31,
+   "nombre": "FERREIRA MICHELANGELI, JUAN DIEGO",
+   "anio": 2010,
+   "club": "Club Deportivo Natación Aldaia",
+   "id": "FERREIRA MICHELANGELI, JUAN DIEGO|2010"
+  },
+  {
+   "dorsal": 32,
+   "nombre": "CERVERA MANCHA, MARC",
+   "anio": 2015,
+   "club": "Club Deportivo Natación Aldaia",
+   "id": "CERVERA MANCHA, MARC|2015"
+  },
+  {
+   "dorsal": 33,
+   "nombre": "SERRANO ARJONA, NEREA",
+   "anio": 2010,
+   "club": "Club Deportivo Natación Aldaia",
+   "id": "SERRANO ARJONA, NEREA|2010"
+  },
+  {
+   "dorsal": 34,
+   "nombre": "COMET, LILOU",
+   "anio": 2002,
+   "club": "Club Deportivo Natación Aldaia",
+   "id": "COMET, LILOU|2002"
+  },
+  {
+   "dorsal": 35,
+   "nombre": "REDONDO ROSALENY, LEO",
+   "anio": 2016,
+   "club": "Club Deportivo Natación Aldaia",
+   "id": "REDONDO ROSALENY, LEO|2016"
+  },
+  {
+   "dorsal": 36,
+   "nombre": "URRA BRAVO, CAMILA ALESSANDRA",
+   "anio": 2010,
+   "club": "Club Deportivo Natación Aldaia",
+   "id": "URRA BRAVO, CAMILA ALESSANDRA|2010"
+  },
+  {
+   "dorsal": 37,
+   "nombre": "SOTOS CUQUERELLA, SAUL",
+   "anio": 2017,
+   "club": "Club Deportivo Natación Aldaia",
+   "id": "SOTOS CUQUERELLA, SAUL|2017"
+  },
+  {
+   "dorsal": 38,
+   "nombre": "SOTOS CUQUERELLA, AYLIN",
+   "anio": 2015,
+   "club": "Club Deportivo Natación Aldaia",
+   "id": "SOTOS CUQUERELLA, AYLIN|2015"
+  },
+  {
+   "dorsal": 39,
+   "nombre": "MOLINA SANCHEZ, ALBERTO",
+   "anio": 1993,
+   "club": "Club Natación Top Ten Alicante",
+   "id": "MOLINA SANCHEZ, ALBERTO|1993"
+  },
+  {
+   "dorsal": 40,
+   "nombre": "IBARS ABELLAN, CARMEN",
+   "anio": 2011,
+   "club": "Club Natación Top Ten Alicante",
+   "id": "IBARS ABELLAN, CARMEN|2011"
+  },
+  {
+   "dorsal": 41,
+   "nombre": "MONTES MAÑOGIL, RUBÉN",
+   "anio": 2011,
+   "club": "Club Natación Top Ten Alicante",
+   "id": "MONTES MANOGIL, RUBEN|2011"
+  },
+  {
+   "dorsal": 42,
+   "nombre": "MONTES MAÑOGIL, JORGE",
+   "anio": 2014,
+   "club": "Club Natación Top Ten Alicante",
+   "id": "MONTES MANOGIL, JORGE|2014"
+  },
+  {
+   "dorsal": 43,
+   "nombre": "DIEZ IBÁÑEZ, ROCIO",
+   "anio": 2014,
+   "club": "Club Natación Top Ten Alicante",
+   "id": "DIEZ IBANEZ, ROCIO|2014"
+  },
+  {
+   "dorsal": 44,
+   "nombre": "LEIVA GALLARDO, PABLO",
+   "anio": 2015,
+   "club": "Club Natación Top Ten Alicante",
+   "id": "LEIVA GALLARDO, PABLO|2015"
+  },
+  {
+   "dorsal": 45,
+   "nombre": "MORCILLO BENÍTEZ, NOEMÍ",
+   "anio": 2014,
+   "club": "Club Natación Top Ten Alicante",
+   "id": "MORCILLO BENITEZ, NOEMI|2014"
+  },
+  {
+   "dorsal": 46,
+   "nombre": "BOCANCA, BOGDAN FABIÁN",
+   "anio": 2014,
+   "club": "Club Natación Top Ten Alicante",
+   "id": "BOCANCA, BOGDAN FABIAN|2014"
+  },
+  {
+   "dorsal": 47,
+   "nombre": "VILA PEIRO, BRIAN",
+   "anio": 2012,
+   "club": "Club Natación Top Ten Alicante",
+   "id": "VILA PEIRO, BRIAN|2012"
+  },
+  {
+   "dorsal": 48,
+   "nombre": "RUIZ LEGUIZAMÓN, ANDREA",
+   "anio": 2015,
+   "club": "Club Natación Top Ten Alicante",
+   "id": "RUIZ LEGUIZAMON, ANDREA|2015"
+  },
+  {
+   "dorsal": 49,
+   "nombre": "MAS PAÑOS, CARLOS",
+   "anio": 2013,
+   "club": "Club Natación Top Ten Alicante",
+   "id": "MAS PANOS, CARLOS|2013"
+  },
+  {
+   "dorsal": 50,
+   "nombre": "PRATS MARTINEZ, ELENA",
+   "anio": 2016,
+   "club": "Club Natación Top Ten Alicante",
+   "id": "PRATS MARTINEZ, ELENA|2016"
+  },
+  {
+   "dorsal": 51,
+   "nombre": "BOX OLMEDO, MARTINA",
+   "anio": 2016,
+   "club": "Club Natación Top Ten Alicante",
+   "id": "BOX OLMEDO, MARTINA|2016"
+  },
+  {
+   "dorsal": 52,
+   "nombre": "BARCO BAIDEZ, TEO",
+   "anio": 2013,
+   "club": "Club Natación Top Ten Alicante",
+   "id": "BARCO BAIDEZ, TEO|2013"
+  },
+  {
+   "dorsal": 53,
+   "nombre": "HERRERO LLOPIS, LUCA",
+   "anio": 2011,
+   "club": "Club Natación Top Ten Alicante",
+   "id": "HERRERO LLOPIS, LUCA|2011"
+  },
+  {
+   "dorsal": 54,
+   "nombre": "RAMIREZ VASCO, MARIA CAMILA",
+   "anio": 2015,
+   "club": "Club Natación Top Ten Alicante",
+   "id": "RAMIREZ VASCO, MARIA CAMILA|2015"
+  },
+  {
+   "dorsal": 55,
+   "nombre": "MONTES MAÑOGIL, CARLOS",
+   "anio": 2017,
+   "club": "Club Natación Top Ten Alicante",
+   "id": "MONTES MANOGIL, CARLOS|2017"
+  },
+  {
+   "dorsal": 56,
+   "nombre": "SANCHEZ SANTOS, OLIVER",
+   "anio": 2016,
+   "club": "Club Natación Top Ten Alicante",
+   "id": "SANCHEZ SANTOS, OLIVER|2016"
+  },
+  {
+   "dorsal": 57,
+   "nombre": "DIEZ IBAÑEZ, ADRIANA",
+   "anio": 2017,
+   "club": "Club Natación Top Ten Alicante",
+   "id": "DIEZ IBANEZ, ADRIANA|2017"
+  },
+  {
+   "dorsal": 58,
+   "nombre": "PASTOR IONANOV, LUCAS",
+   "anio": 2017,
+   "club": "Club Natación Top Ten Alicante",
+   "id": "PASTOR IONANOV, LUCAS|2017"
+  },
+  {
+   "dorsal": 59,
+   "nombre": "AKCHICHE, MOHAMED ALI",
+   "anio": 2015,
+   "club": "Club Natación Top Ten Alicante",
+   "id": "AKCHICHE, MOHAMED ALI|2015"
+  },
+  {
+   "dorsal": 60,
+   "nombre": "ENCARNACION NAVARRO, ALBA",
+   "anio": 2016,
+   "club": "Club Natación Top Ten Alicante",
+   "id": "ENCARNACION NAVARRO, ALBA|2016"
+  },
+  {
+   "dorsal": 61,
+   "nombre": "MOROTE BERCIAL, ALMA",
+   "anio": 2017,
+   "club": "Club Natación Top Ten Alicante",
+   "id": "MOROTE BERCIAL, ALMA|2017"
+  },
+  {
+   "dorsal": 62,
+   "nombre": "MILLAN LOPEZ, LAURA",
+   "anio": 2018,
+   "club": "Club Natación Top Ten Alicante",
+   "id": "MILLAN LOPEZ, LAURA|2018"
+  },
+  {
+   "dorsal": 63,
+   "nombre": "CARINGELLA ACOSTA, MARCO",
+   "anio": 2017,
+   "club": "Club Natación Top Ten Alicante",
+   "id": "CARINGELLA ACOSTA, MARCO|2017"
+  },
+  {
+   "dorsal": 64,
+   "nombre": "DIONIS RIVERA, PABLO JOSE",
+   "anio": 1974,
+   "club": "Club Leucante",
+   "id": "DIONIS RIVERA, PABLO JOSE|1974"
+  },
+  {
+   "dorsal": 65,
+   "nombre": "MENCHEN FERNANDEZ, HECTOR",
+   "anio": 1972,
+   "club": "Club Leucante",
+   "id": "MENCHEN FERNANDEZ, HECTOR|1972"
+  },
+  {
+   "dorsal": 66,
+   "nombre": "RAMOS PINEDO, FERNANDO",
+   "anio": 1995,
+   "club": "Club Leucante",
+   "id": "RAMOS PINEDO, FERNANDO|1995"
+  },
+  {
+   "dorsal": 67,
+   "nombre": "CLIMENT MIRALLES, ALVARO",
+   "anio": 1992,
+   "club": "Club Leucante",
+   "id": "CLIMENT MIRALLES, ALVARO|1992"
+  },
+  {
+   "dorsal": 68,
+   "nombre": "GARCIA ALONSO, CARLOS",
+   "anio": 2003,
+   "club": "Club Leucante",
+   "id": "GARCIA ALONSO, CARLOS|2003"
+  },
+  {
+   "dorsal": 69,
+   "nombre": "LOPEZ VICENTE, IKER",
+   "anio": 2004,
+   "club": "Club Leucante",
+   "id": "LOPEZ VICENTE, IKER|2004"
+  },
+  {
+   "dorsal": 70,
+   "nombre": "GINERES GARRE, MARIO",
+   "anio": 2003,
+   "club": "Club Leucante",
+   "id": "GINERES GARRE, MARIO|2003"
+  },
+  {
+   "dorsal": 71,
+   "nombre": "MORA SECADES, OSCAR",
+   "anio": 2007,
+   "club": "Club Leucante",
+   "id": "MORA SECADES, OSCAR|2007"
+  },
+  {
+   "dorsal": 72,
+   "nombre": "MORA SECADES, BRUNO",
+   "anio": 2005,
+   "club": "Club Leucante",
+   "id": "MORA SECADES, BRUNO|2005"
+  },
+  {
+   "dorsal": 73,
+   "nombre": "UREÑA JIMENEZ-ORTIZ, PABLO",
+   "anio": 2006,
+   "club": "Club Leucante",
+   "id": "URENA JIMENEZ-ORTIZ, PABLO|2006"
+  },
+  {
+   "dorsal": 74,
+   "nombre": "PALLARES NAVARRO, MARIA BELEN",
+   "anio": 1972,
+   "club": "Club Leucante",
+   "id": "PALLARES NAVARRO, MARIA BELEN|1972"
+  },
+  {
+   "dorsal": 75,
+   "nombre": "GOMEZ GRACIA, GONZALO",
+   "anio": 1992,
+   "club": "Club Leucante",
+   "id": "GOMEZ GRACIA, GONZALO|1992"
+  },
+  {
+   "dorsal": 76,
+   "nombre": "GINERES GARRE, JORGE",
+   "anio": 2008,
+   "club": "Club Leucante",
+   "id": "GINERES GARRE, JORGE|2008"
+  },
+  {
+   "dorsal": 77,
+   "nombre": "LOPEZ ALCOLEA, MANUEL",
+   "anio": 2004,
+   "club": "Club Leucante",
+   "id": "LOPEZ ALCOLEA, MANUEL|2004"
+  },
+  {
+   "dorsal": 78,
+   "nombre": "PARADINAS PRIETO, IVAN",
+   "anio": 2007,
+   "club": "Club Leucante",
+   "id": "PARADINAS PRIETO, IVAN|2007"
+  },
+  {
+   "dorsal": 79,
+   "nombre": "DELGADO CUENCA, CARLA",
+   "anio": 2007,
+   "club": "Club Leucante",
+   "id": "DELGADO CUENCA, CARLA|2007"
+  },
+  {
+   "dorsal": 80,
+   "nombre": "LOPEZ ALCOLEA, SERGIO",
+   "anio": 2007,
+   "club": "Club Leucante",
+   "id": "LOPEZ ALCOLEA, SERGIO|2007"
+  },
+  {
+   "dorsal": 81,
+   "nombre": "DIONIS GONZALEZ, GUILLERMO",
+   "anio": 2009,
+   "club": "Club Leucante",
+   "id": "DIONIS GONZALEZ, GUILLERMO|2009"
+  },
+  {
+   "dorsal": 82,
+   "nombre": "SIRVENT RUIZ, PABLO",
+   "anio": 2003,
+   "club": "Club Leucante",
+   "id": "SIRVENT RUIZ, PABLO|2003"
+  },
+  {
+   "dorsal": 83,
+   "nombre": "SIRVENT RUIZ, MARTA",
+   "anio": 2005,
+   "club": "Club Leucante",
+   "id": "SIRVENT RUIZ, MARTA|2005"
+  },
+  {
+   "dorsal": 84,
+   "nombre": "MESA PALLARES, MARIA",
+   "anio": 2004,
+   "club": "Club Leucante",
+   "id": "MESA PALLARES, MARIA|2004"
+  },
+  {
+   "dorsal": 85,
+   "nombre": "RONCANCIO CARRILLO, DANNA",
+   "anio": 2007,
+   "club": "Club Leucante",
+   "id": "RONCANCIO CARRILLO, DANNA|2007"
+  },
+  {
+   "dorsal": 86,
+   "nombre": "CHOCERO SÁNCHEZ, AARÓN",
+   "anio": 2010,
+   "club": "Club Leucante",
+   "id": "CHOCERO SANCHEZ, AARON|2010"
+  },
+  {
+   "dorsal": 87,
+   "nombre": "DELGADO CUENCA, CLARA",
+   "anio": 2009,
+   "club": "Club Leucante",
+   "id": "DELGADO CUENCA, CLARA|2009"
+  },
+  {
+   "dorsal": 88,
+   "nombre": "SEMPERE FERRE, VERONICA",
+   "anio": 1993,
+   "club": "Club Leucante",
+   "id": "SEMPERE FERRE, VERONICA|1993"
+  },
+  {
+   "dorsal": 89,
+   "nombre": "DEVESA IVORRA, PABLO",
+   "anio": 2011,
+   "club": "Club Leucante",
+   "id": "DEVESA IVORRA, PABLO|2011"
+  },
+  {
+   "dorsal": 90,
+   "nombre": "LOPEZ PIQUERAS, PEDRO",
+   "anio": 2009,
+   "club": "Club Leucante",
+   "id": "LOPEZ PIQUERAS, PEDRO|2009"
+  },
+  {
+   "dorsal": 91,
+   "nombre": "TARIN MURCIA, ALEJANDRO",
+   "anio": 2011,
+   "club": "Club Leucante",
+   "id": "TARIN MURCIA, ALEJANDRO|2011"
+  },
+  {
+   "dorsal": 92,
+   "nombre": "PALMA PEREZ, CAROLA",
+   "anio": 2010,
+   "club": "Club Leucante",
+   "id": "PALMA PEREZ, CAROLA|2010"
+  },
+  {
+   "dorsal": 93,
+   "nombre": "UGARTEBURU ESTABLIER, LOREA",
+   "anio": 2010,
+   "club": "Club Leucante",
+   "id": "UGARTEBURU ESTABLIER, LOREA|2010"
+  },
+  {
+   "dorsal": 94,
+   "nombre": "BLANCO GRAU, JULIA",
+   "anio": 2011,
+   "club": "Club Leucante",
+   "id": "BLANCO GRAU, JULIA|2011"
+  },
+  {
+   "dorsal": 95,
+   "nombre": "UREÑA JIMENEZ-ORTIZ, MARCOS",
+   "anio": 2008,
+   "club": "Club Leucante",
+   "id": "URENA JIMENEZ-ORTIZ, MARCOS|2008"
+  },
+  {
+   "dorsal": 96,
+   "nombre": "GRANÉ SERNA, CLAUDIA",
+   "anio": 2007,
+   "club": "Club Leucante",
+   "id": "GRANE SERNA, CLAUDIA|2007"
+  },
+  {
+   "dorsal": 97,
+   "nombre": "PALMA DIAZ, PEDRO",
+   "anio": 1980,
+   "club": "Club Leucante",
+   "id": "PALMA DIAZ, PEDRO|1980"
+  },
+  {
+   "dorsal": 98,
+   "nombre": "MELGUIZO WEBER, LEÓN",
+   "anio": 2015,
+   "club": "Club Leucante",
+   "id": "MELGUIZO WEBER, LEON|2015"
+  },
+  {
+   "dorsal": 99,
+   "nombre": "CAMPOS FERNÁNDEZ, VEGA",
+   "anio": 2015,
+   "club": "Club Leucante",
+   "id": "CAMPOS FERNANDEZ, VEGA|2015"
+  },
+  {
+   "dorsal": 100,
+   "nombre": "BLANCO GRAU, INÉS",
+   "anio": 2014,
+   "club": "Club Leucante",
+   "id": "BLANCO GRAU, INES|2014"
+  },
+  {
+   "dorsal": 101,
+   "nombre": "RAYNAUD, MANON MORGANE PAULINE",
+   "anio": 1994,
+   "club": "Club Leucante",
+   "id": "RAYNAUD, MANON MORGANE PAULINE|1994"
+  },
+  {
+   "dorsal": 102,
+   "nombre": "OLCINA SELLES, GUILLEM",
+   "anio": 2014,
+   "club": "Club Leucante",
+   "id": "OLCINA SELLES, GUILLEM|2014"
+  },
+  {
+   "dorsal": 103,
+   "nombre": "OLAVE SÁNCHEZ, UNAI",
+   "anio": 2014,
+   "club": "Club Leucante",
+   "id": "OLAVE SANCHEZ, UNAI|2014"
+  },
+  {
+   "dorsal": 104,
+   "nombre": "SERENO RÍOS, PABLO",
+   "anio": 2014,
+   "club": "Club Leucante",
+   "id": "SERENO RIOS, PABLO|2014"
+  },
+  {
+   "dorsal": 105,
+   "nombre": "ARENAS JIMÉNEZ-ORTIZ, IGNACIO",
+   "anio": 2014,
+   "club": "Club Leucante",
+   "id": "ARENAS JIMENEZ-ORTIZ, IGNACIO|2014"
+  },
+  {
+   "dorsal": 106,
+   "nombre": "VERA VAILLANT, CANDELA",
+   "anio": 2013,
+   "club": "Club Leucante",
+   "id": "VERA VAILLANT, CANDELA|2013"
+  },
+  {
+   "dorsal": 107,
+   "nombre": "GRANÉ TERUEL, JUAN RAMÓN",
+   "anio": 1968,
+   "club": "Club Leucante",
+   "id": "GRANE TERUEL, JUAN RAMON|1968"
+  },
+  {
+   "dorsal": 108,
+   "nombre": "AGUIRRE MACIA, ALFREDO",
+   "anio": 2009,
+   "club": "Club Leucante",
+   "id": "AGUIRRE MACIA, ALFREDO|2009"
+  },
+  {
+   "dorsal": 109,
+   "nombre": "GONZÁLEZ BUSTAMANTE, LAURA",
+   "anio": 2015,
+   "club": "Club Leucante",
+   "id": "GONZALEZ BUSTAMANTE, LAURA|2015"
+  },
+  {
+   "dorsal": 110,
+   "nombre": "UGARTEBURU ESTABLIER, IDOIA",
+   "anio": 2010,
+   "club": "Club Leucante",
+   "id": "UGARTEBURU ESTABLIER, IDOIA|2010"
+  },
+  {
+   "dorsal": 111,
+   "nombre": "PELÁEZ TALAVERA, GERARD",
+   "anio": 2013,
+   "club": "Club Leucante",
+   "id": "PELAEZ TALAVERA, GERARD|2013"
+  },
+  {
+   "dorsal": 112,
+   "nombre": "VERA VAILLANT, MAEL",
+   "anio": 2016,
+   "club": "Club Leucante",
+   "id": "VERA VAILLANT, MAEL|2016"
+  },
+  {
+   "dorsal": 113,
+   "nombre": "YOUSEF PÉREZ, JADE",
+   "anio": 2018,
+   "club": "Club Leucante",
+   "id": "YOUSEF PEREZ, JADE|2018"
+  },
+  {
+   "dorsal": 114,
+   "nombre": "DE MIGUEL GRANÉ, ARTURO",
+   "anio": 1995,
+   "club": "Club Leucante",
+   "id": "DE MIGUEL GRANE, ARTURO|1995"
+  },
+  {
+   "dorsal": 115,
+   "nombre": "MELGUIZO MEGÍAS, DAVID",
+   "anio": 1980,
+   "club": "Club Leucante",
+   "id": "MELGUIZO MEGIAS, DAVID|1980"
+  },
+  {
+   "dorsal": 116,
+   "nombre": "SABIROV, MARSEL",
+   "anio": 2014,
+   "club": "Club Leucante",
+   "id": "SABIROV, MARSEL|2014"
+  },
+  {
+   "dorsal": 117,
+   "nombre": "CESIO MONREAL, NAHUEL",
+   "anio": 2008,
+   "club": "Club Leucante",
+   "id": "CESIO MONREAL, NAHUEL|2008"
+  },
+  {
+   "dorsal": 118,
+   "nombre": "SABIROV, DANIEL",
+   "anio": 2018,
+   "club": "Club Leucante",
+   "id": "SABIROV, DANIEL|2018"
+  },
+  {
+   "dorsal": 119,
+   "nombre": "ANTÓN IVORRA, NEREA",
+   "anio": 2018,
+   "club": "Club Leucante",
+   "id": "ANTON IVORRA, NEREA|2018"
+  }
+ ]
+}
