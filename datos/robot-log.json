@@ -1,14 +1,14 @@
 {
- "inicio": "2026-12-27T16:00:43+00:00",
+ "inicio": "2026-12-28T06:00:42+00:00",
  "nuevas": [],
  "procesadas": [],
  "pendientes": [],
  "errores": [],
- "sin_cambios": 2,
+ "sin_cambios": 50,
  "modo": "diario",
  "aviso_directo": "apagado (HTTP 200)",
- "repaso": "2 de 52 (nuevas, próximas y recientes)",
- "competiciones_revisadas": 2,
+ "repaso": "completo",
+ "competiciones_revisadas": 53,
  "calendario_anual_nuevo": "https://fsscv.es/wp-content/uploads/2026/12/CALENDARIO-COMPETICION-1.pdf",
- "fin": "2026-12-27T16:02:24+00:00"
+ "fin": "2026-12-28T06:13:15+00:00"
 }
