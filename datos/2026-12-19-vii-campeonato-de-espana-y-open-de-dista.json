@@ -393,7 +393,7 @@
      "puntos": 18
     },
     {
-     "puesto": 3,
+     "puesto": 2,
      "nombre": "DÍAZ GÓMEZ, BLANCA",
      "anio": 2010,
      "club": "Club Natación y Salvamento Oriol Imperial",
@@ -1922,7 +1922,7 @@
      "puntos": 8
     },
     {
-     "puesto": 10,
+     "puesto": 9,
      "nombre": "CALVO SANTOS, IAN",
      "anio": 2006,
      "club": "Club Noja Playa Dorada NetCan",
@@ -1930,7 +1930,7 @@
      "tiempo": "00:25:74",
      "segundos": 25.74,
      "estado": "OK",
-     "puntos": 7
+     "puntos": 8
     },
     {
      "puesto": 11,
@@ -4305,7 +4305,7 @@
      "tiempo": "00:29:56",
      "segundos": 29.56,
      "estado": "OK",
-     "puntos": 5
+     "puntos": 0
     },
     {
      "puesto": 13,
@@ -4327,7 +4327,7 @@
      "tiempo": "00:30:11",
      "segundos": 30.11,
      "estado": "OK",
-     "puntos": 3
+     "puntos": 0
     },
     {
      "puesto": 15,
@@ -5683,7 +5683,7 @@
      "puntos": 12
     },
     {
-     "puesto": 7,
+     "puesto": 6,
      "nombre": "VARAS GONZÁLEZ, MIRIAM",
      "anio": 2009,
      "club": "Club Laguna SOS",
@@ -6112,7 +6112,7 @@
      "puntos": 5
     },
     {
-     "puesto": 13,
+     "puesto": 12,
      "nombre": "COLOM ESCOTS, CARLOTTA",
      "anio": 2006,
      "club": "Club Amics de Riudoms",
@@ -6120,7 +6120,7 @@
      "tiempo": "00:34:96",
      "segundos": 34.96,
      "estado": "OK",
-     "puntos": 4
+     "puntos": 5
     },
     {
      "puesto": 14,
@@ -6153,7 +6153,7 @@
      "tiempo": "00:35:49",
      "segundos": 35.49,
      "estado": "OK",
-     "puntos": 1
+     "puntos": 0
     },
     {
      "puesto": 17,
@@ -6365,7 +6365,7 @@
      "puntos": 18
     },
     {
-     "puesto": 3,
+     "puesto": 2,
      "nombre": "ALMONACID MATA, ARTEMIO",
      "anio": 2011,
      "club": "Club Deportivo Sirenas de Catarroja",
@@ -6486,7 +6486,7 @@
      "puntos": 4
     },
     {
-     "puesto": 14,
+     "puesto": 13,
      "nombre": "CASTILLO CUETOS, NICOLAS",
      "anio": 2012,
      "club": "Club A.C.N. Marisma",
@@ -6494,7 +6494,7 @@
      "tiempo": "00:32:56",
      "segundos": 32.56,
      "estado": "OK",
-     "puntos": 3
+     "puntos": 4
     },
     {
      "puesto": 15,
@@ -6805,7 +6805,7 @@
      "puntos": 8
     },
     {
-     "puesto": 10,
+     "puesto": 9,
      "nombre": "NEGREIRA MARTINEZ, VICTOR",
      "anio": 2010,
      "club": "Club Natación Santa Comba LB",
@@ -6813,7 +6813,7 @@
      "tiempo": "00:30:47",
      "segundos": 30.47,
      "estado": "OK",
-     "puntos": 7
+     "puntos": 8
     },
     {
      "puesto": 11,
@@ -9200,7 +9200,7 @@
      "tiempo": "01:16:98",
      "segundos": 76.98,
      "estado": "OK",
-     "puntos": 8
+     "puntos": 0
     },
     {
      "puesto": 10,
@@ -10960,7 +10960,7 @@
      "tiempo": "00:17:04",
      "segundos": 17.04,
      "estado": "OK",
-     "puntos": 14
+     "puntos": 0
     },
     {
      "puesto": 5,
@@ -11004,7 +11004,7 @@
      "tiempo": "00:17:40",
      "segundos": 17.4,
      "estado": "OK",
-     "puntos": 10
+     "puntos": 0
     },
     {
      "puesto": 9,
@@ -11070,7 +11070,7 @@
      "tiempo": "00:18:26",
      "segundos": 18.26,
      "estado": "OK",
-     "puntos": 3
+     "puntos": 0
     },
     {
      "puesto": 15,
@@ -11081,10 +11081,10 @@
      "tiempo": "00:18:42",
      "segundos": 18.42,
      "estado": "OK",
-     "puntos": 2
+     "puntos": 0
     },
     {
-     "puesto": 16,
+     "puesto": 15,
      "nombre": "GONZALEZ CANTARERO, CLAUDIA",
      "anio": 2006,
      "club": "Club Laguna SOS",
@@ -11092,7 +11092,7 @@
      "tiempo": "00:18:42",
      "segundos": 18.42,
      "estado": "OK",
-     "puntos": 1
+     "puntos": 0
     },
     {
      "puesto": 17,
@@ -11348,7 +11348,7 @@
      "puntos": 12
     },
     {
-     "puesto": 7,
+     "puesto": 6,
      "nombre": "SOLANO MARTINEZ DE BANOS, ALVARO",
      "anio": 2011,
      "club": "C.D 27 Grados",
@@ -11777,7 +11777,7 @@
      "puntos": 5
     },
     {
-     "puesto": 13,
+     "puesto": 12,
      "nombre": "FUENTES GARCIA, MARCOS",
      "anio": 2009,
      "club": "Club Deportivo Natación Aldaia",
@@ -11785,7 +11785,7 @@
      "tiempo": "00:15:81",
      "segundos": 15.81,
      "estado": "OK",
-     "puntos": 4
+     "puntos": 5
     },
     {
      "puesto": 14,
@@ -11796,10 +11796,10 @@
      "tiempo": "00:15:83",
      "segundos": 15.83,
      "estado": "OK",
-     "puntos": 3
+     "puntos": 0
     },
     {
-     "puesto": 15,
+     "puesto": 14,
      "nombre": "MURCIA CONDE, JORGE",
      "anio": 2009,
      "club": "C.D.E Pacífico Salvamento",
@@ -11807,7 +11807,7 @@
      "tiempo": "00:15:83",
      "segundos": 15.83,
      "estado": "OK",
-     "puntos": 2
+     "puntos": 3
     },
     {
      "puesto": 16,
@@ -12140,7 +12140,7 @@
      "puntos": 6
     },
     {
-     "puesto": 12,
+     "puesto": 11,
      "nombre": "SAN JOSE GONZALEZ, MARCOS",
      "anio": 2008,
      "club": "Club Multideporte Valladolid",
@@ -12148,7 +12148,7 @@
      "tiempo": "00:15:25",
      "segundos": 15.25,
      "estado": "OK",
-     "puntos": 5
+     "puntos": 6
     },
     {
      "puesto": 13,
@@ -12162,7 +12162,7 @@
      "puntos": 4
     },
     {
-     "puesto": 14,
+     "puesto": 13,
      "nombre": "CASTILLA YEBENES, IKER",
      "anio": 2004,
      "club": "C.D.E Pacífico Salvamento",
@@ -12170,7 +12170,7 @@
      "tiempo": "00:15:43",
      "segundos": 15.43,
      "estado": "OK",
-     "puntos": 3
+     "puntos": 4
     },
     {
      "puesto": 15,
@@ -12827,23 +12827,23 @@
     },
     {
      "puesto": 2,
-     "nombre": "ORTS JIMENEZ, MARTINA",
-     "anio": 2012,
+     "nombre": "ORTS JIMÉNEZ, MARTINA",
+     "anio": 2011,
      "club": "Club Natación Top Ten Alicante",
-     "id": "ORTS JIMENEZ, MARTINA|2012",
-     "tiempo": "00:26:90",
-     "segundos": 26.9,
+     "id": "ORTS JIMENEZ, MARTINA|2011",
+     "tiempo": "00:26:94",
+     "segundos": 26.94,
      "estado": "OK",
      "puntos": 18
     },
     {
      "puesto": 3,
      "nombre": "ALVAREZ ALVES, TAMIRA",
-     "anio": 2011,
+     "anio": 2012,
      "club": "Club Deportivo Neptuno Benidorm",
-     "id": "ALVAREZ ALVES, TAMIRA|2011",
-     "tiempo": "00:26:94",
-     "segundos": 26.94,
+     "id": "ALVAREZ ALVES, TAMIRA|2012",
+     "tiempo": "00:26:90",
+     "segundos": 26.9,
      "estado": "OK",
      "puntos": 16
     },
@@ -13093,7 +13093,7 @@
      "puesto": 26,
      "nombre": "MIGUELEZ MARTINEZ, CARMEN",
      "anio": 2012,
-     "club": "Club Salvamento y Socorrismo Benavente",
+     "club": "Club Salvamento y Socorrismo",
      "id": "MIGUELEZ MARTINEZ, CARMEN|2012",
      "tiempo": "00:31:32",
      "segundos": 31.32,
@@ -13104,7 +13104,7 @@
      "puesto": 27,
      "nombre": "DOMINGUEZ SAMPER, INES",
      "anio": 2011,
-     "club": "Club Deportivo Sacualud",
+     "club": "Benavente Club Deportivo Sacualud",
      "id": "DOMINGUEZ SAMPER, INES|2011",
      "tiempo": "00:31:99",
      "segundos": 31.99,
@@ -13244,7 +13244,7 @@
      "puntos": 12
     },
     {
-     "puesto": 7,
+     "puesto": 6,
      "nombre": "CUESTA KCHITIL, CARLA",
      "anio": 2010,
      "club": "Club Natació Salou",
@@ -13252,7 +13252,7 @@
      "tiempo": "00:26:19",
      "segundos": 26.19,
      "estado": "OK",
-     "puntos": 11
+     "puntos": 12
     },
     {
      "puesto": 8,
@@ -13299,7 +13299,7 @@
      "puntos": 6
     },
     {
-     "puesto": 12,
+     "puesto": 11,
      "nombre": "HUERTAS SÁNCHEZ, GABRIELA",
      "anio": 2009,
      "club": "C.D.E Pacífico Salvamento",
@@ -13307,7 +13307,7 @@
      "tiempo": "00:26:92",
      "segundos": 26.92,
      "estado": "OK",
-     "puntos": 5
+     "puntos": 6
     },
     {
      "puesto": 13,
@@ -13321,7 +13321,7 @@
      "puntos": 4
     },
     {
-     "puesto": 14,
+     "puesto": 13,
      "nombre": "EIRÍS VAZQUEZ, MARTA",
      "anio": 2010,
      "club": "Club Salvamento y Socorrismo Carballo - SYSCA",
@@ -13329,7 +13329,7 @@
      "tiempo": "00:26:93",
      "segundos": 26.93,
      "estado": "OK",
-     "puntos": 3
+     "puntos": 4
     },
     {
      "puesto": 15,
@@ -13535,7 +13535,7 @@
   },
   {
    "num": 36,
-   "nombre": "50 m. remolque de maniquí con aleta absoluta femenino",
+   "nombre": "50 m. remolque de maniquí con aletas absoluta femenino",
    "categoria": "absoluto",
    "sexo": "F",
    "relevo": false,
@@ -13898,7 +13898,7 @@
   },
   {
    "num": 37,
-   "nombre": "50 m. remolque de maniquí con aleta juvenil masculino",
+   "nombre": "50 m. remolque de maniquí con aletas juvenil masculino",
    "categoria": "juvenil",
    "sexo": "M",
    "relevo": false,
@@ -14033,7 +14033,7 @@
      "tiempo": "00:25:24",
      "segundos": 25.24,
      "estado": "OK",
-     "puntos": 4
+     "puntos": 5
     },
     {
      "puesto": 13,
@@ -14044,7 +14044,7 @@
      "tiempo": "00:25:28",
      "segundos": 25.28,
      "estado": "OK",
-     "puntos": 3
+     "puntos": 4
     },
     {
      "puesto": 14,
@@ -14055,7 +14055,7 @@
      "tiempo": "00:25:30",
      "segundos": 25.3,
      "estado": "OK",
-     "puntos": 2
+     "puntos": 3
     },
     {
      "puesto": 15,
@@ -14066,7 +14066,7 @@
      "tiempo": "00:25:37",
      "segundos": 25.37,
      "estado": "OK",
-     "puntos": 1
+     "puntos": 2
     },
     {
      "puesto": 16,
@@ -14077,7 +14077,7 @@
      "tiempo": "00:25:60",
      "segundos": 25.6,
      "estado": "OK",
-     "puntos": 0
+     "puntos": 1
     },
     {
      "puesto": 17,
@@ -14272,7 +14272,7 @@
   },
   {
    "num": 38,
-   "nombre": "50 m. remolque de maniquí con aleta junior masculino",
+   "nombre": "50 m. remolque de maniquí con aletas junior masculino",
    "categoria": "junior",
    "sexo": "M",
    "relevo": false,
@@ -14410,7 +14410,7 @@
      "puntos": 5
     },
     {
-     "puesto": 13,
+     "puesto": 12,
      "nombre": "MESA ROCA, PAU",
      "anio": 2010,
      "club": "Club Deportivo Natación Aldaia",
@@ -14418,7 +14418,7 @@
      "tiempo": "00:23:72",
      "segundos": 23.72,
      "estado": "OK",
-     "puntos": 4
+     "puntos": 5
     },
     {
      "puesto": 14,
@@ -14635,7 +14635,7 @@
   },
   {
    "num": 39,
-   "nombre": "50 m. remolque de maniquí con aleta absoluta masculino",
+   "nombre": "50 m. remolque de maniquí con aletas absoluta masculino",
    "categoria": "absoluto",
    "sexo": "M",
    "relevo": false,
@@ -14762,7 +14762,7 @@
      "puntos": 6
     },
     {
-     "puesto": 12,
+     "puesto": 11,
      "nombre": "GONZALEZ RODRIGUEZ, ALEX",
      "anio": 2007,
      "club": "Club Deportivo Natación Aldaia",
@@ -14770,7 +14770,7 @@
      "tiempo": "00:22:67",
      "segundos": 22.67,
      "estado": "OK",
-     "puntos": 5
+     "puntos": 6
     },
     {
      "puesto": 13,

@@ -1967,7 +1967,8 @@
  },
  "2026-12-19-vii-campeonato-de-espana-y-open-de-dista": {
   "huellas": {
-   "Resultados": "1f22b24c2b718e20",
+   "Resultados": "43498b2bb7811c90",
+   "Finales|17-DCOpen26_Finales.pdf": "c126c90216c6f922",
    "Dorsales": "2162ee9ffa3c4779",
    "Series": "b36d750bf363668c",
    "Preliminares|01-DCopen26_preliminares.pdf": "86df97887ccd27ec",
@@ -1992,8 +1993,7 @@
    "Finales|11-DCOpen26_Finales.pdf": "2b5bcd8829a643f7",
    "Finales|12-DCOpen26_Finales.pdf": "53629364e9585493",
    "Finales|13-DCOpen26_Finales.pdf": "fd8ac6cc43b931cc",
-   "Finales|16-DCOpen26_Finales.pdf": "4cad8de3693756d8",
-   "Finales|17-DCOpen26_Finales.pdf": "c126c90216c6f922"
+   "Finales|16-DCOpen26_Finales.pdf": "4cad8de3693756d8"
   },
   "http": {
    "Dorsales": {
@@ -2005,8 +2005,8 @@
     "lm": "Mon, 14 Dec 2026 11:16:40 GMT"
    },
    "Resultados": {
-    "etag": "\"6b2aa8df-23ac54d\"",
-    "lm": "Tue, 22 Dec 2026 16:44:15 GMT"
+    "etag": "\"6b323c0c-cd0586\"",
+    "lm": "Mon, 28 Dec 2026 10:38:04 GMT"
    },
    "Preliminares|01-DCopen26_preliminares.pdf": {
     "etag": "\"6b265921-12a324\"",
@@ -2101,18 +2101,18 @@
     "lm": "Sun, 20 Dec 2026 12:41:31 GMT"
    },
    "Finales|17-DCOpen26_Finales.pdf": {
-    "etag": "\"6b27cdfc-1665f2\"",
-    "lm": "Sun, 20 Dec 2026 12:45:48 GMT"
+    "etag": "\"6b323d65-1665f2\"",
+    "lm": "Mon, 28 Dec 2026 10:43:49 GMT"
    }
   },
   "urls": {
    "Series": "https://rfess.es/wp-content/uploads/2026/11/DCOPEN26_ListadesalidaV5.pdf",
    "Dorsales": "https://rfess.es/wp-content/uploads/2026/11/DCOPEN26_Dorsales.pdf",
-   "Resultados": "https://rfess.es/wp-content/uploads/2026/12/DCOpen_Resultados-3.pdf",
+   "Resultados": "https://rfess.es/wp-content/uploads/2026/12/DCOpen_Resultados-4.pdf",
    "Preliminares": "https://rfess.es/wp-content/uploads/2026/12/01-DCopen26_preliminares.pdf",
    "Finales": "https://rfess.es/wp-content/uploads/2026/12/01-DCOpen26_Finales.pdf"
   },
-  "lector": "a9ab5accf3cd",
+  "lector": "3f256f90c6ad",
   "urls_partes": {
    "Preliminares|01-DCopen26_preliminares.pdf": "https://rfess.es/wp-content/uploads/2026/12/01-DCopen26_preliminares.pdf",
    "Preliminares|02-DCopen26_preliminares.pdf": "https://rfess.es/wp-content/uploads/2026/12/02-DCopen26_preliminares.pdf",
@@ -2180,14 +2180,14 @@
     "25 m. remolque de maniquí absoluta masculino",
     "50 m. remolque de maniquí con aletas juvenil femenino",
     "50 m. remolque de maniquí con aletas junior femenino",
-    "50 m. remolque de maniquí con aleta absoluta femenino",
-    "50 m. remolque de maniquí con aleta juvenil masculino",
-    "50 m. remolque de maniquí con aleta junior masculino",
-    "50 m. remolque de maniquí con aleta absoluta masculino",
+    "50 m. remolque de maniquí con aletas absoluta femenino",
+    "50 m. remolque de maniquí con aletas juvenil masculino",
+    "50 m. remolque de maniquí con aletas junior masculino",
+    "50 m. remolque de maniquí con aletas absoluta masculino",
     "4x25 m. relevo combinado absoluta femenina",
     "4x25 m. relevo combinado absoluta masculina"
    ]
   },
-  "fecha_proceso": "2026-12-23T06:03:48+00:00"
+  "fecha_proceso": "2026-12-28T16:04:05+00:00"
  }
 }
