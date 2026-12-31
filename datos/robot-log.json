@@ -1,24 +1,14 @@
 {
- "inicio": "2026-12-31T06:00:58+00:00",
+ "inicio": "2026-12-31T16:00:47+00:00",
  "nuevas": [],
  "procesadas": [],
  "pendientes": [],
- "errores": [
-  {
-   "url": "calendario-deportivo",
-   "error": "URLError: <urlopen error timed out>"
-  }
- ],
- "sin_cambios": 1,
+ "errores": [],
+ "sin_cambios": 2,
  "modo": "diario",
  "aviso_directo": "apagado (HTTP 200)",
- "avisos": [
-  {
-   "url": "https://fsscv.es/proximas-competiciones/",
-   "error": "web de la FSSCV sin respuesta: URLError: <urlopen error timed out>"
-  }
- ],
- "repaso": "1 de 0 (nuevas, próximas y recientes)",
- "competiciones_revisadas": 1,
- "fin": "2026-12-31T06:07:26+00:00"
+ "repaso": "2 de 52 (nuevas, próximas y recientes)",
+ "competiciones_revisadas": 2,
+ "calendario_anual_nuevo": "https://fsscv.es/wp-content/uploads/2026/12/CALENDARIO-COMPETICION-1.pdf",
+ "fin": "2026-12-31T16:02:17+00:00"
 }
